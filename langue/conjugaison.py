@@ -222,8 +222,41 @@ def accord(pp, genre="m", nombre="s"):
     return pp
 
 
+# passé simple : radical + série de terminaisons (a : mangea, i : finit, u : put, in : vint)
+TERM_PS = {"a": "ai as a âmes âtes èrent", "i": "is is it îmes îtes irent", "u": "us us ut ûmes ûtes urent",
+           "in": "ins ins int înmes întes inrent"}
+PS_IRREG = {"être": ("f", "u"), "avoir": ("e", "u"), "faire": ("f", "i"), "dire": ("d", "i"), "voir": ("v", "i"),
+            "savoir": ("s", "u"), "venir": ("v", "in"), "tenir": ("t", "in"), "prendre": ("pr", "i"),
+            "mettre": ("m", "i"), "boire": ("b", "u"), "vivre": ("véc", "u"), "mourir": ("mour", "u"),
+            "courir": ("cour", "u"), "connaître": ("conn", "u"), "naître": ("naqu", "i"), "craindre": ("craign", "i"),
+            "pouvoir": ("p", "u"), "vouloir": ("voul", "u"), "devoir": ("d", "u"), "croire": ("cr", "u"),
+            "lire": ("l", "u"), "écrire": ("écriv", "i"), "conduire": ("conduis", "i"),
+            "construire": ("construis", "i"), "cuire": ("cuis", "i"), "recevoir": ("reç", "u"), "asseoir": ("ass", "i"),
+            "falloir": ("fall", "u"), "pleuvoir": ("pl", "u"), "plaire": ("pl", "u"), "coudre": ("cous", "i"),
+            "rire": ("r", "i"), "ouvrir": ("ouvr", "i"), "couvrir": ("couvr", "i"), "souffrir": ("souffr", "i"),
+            "offrir": ("offr", "i"), "sentir": ("sent", "i"), "partir": ("part", "i"), "sortir": ("sort", "i"),
+            "dormir": ("dorm", "i"), "mentir": ("ment", "i"), "servir": ("serv", "i"), "suivre": ("suiv", "i"),
+            "battre": ("batt", "i"), "taire": ("t", "u"), "paraître": ("par", "u"), "valoir": ("val", "u")}
+
+
+def passe_simple(inf, p):
+    """Passé simple, surtout pour reconnaître les récits : il mangea, ils partirent, elle fut."""
+    base, pre = _base(inf)
+    if base in PS_IRREG:
+        rad, serie = PS_IRREG[base]
+        return pre + rad + TERM_PS[serie].split()[p]
+    if inf.endswith("er"):               # aller compris : il alla
+        term = TERM_PS["a"].split()[p]
+        return _er_dur(inf[:-2], term) + term
+    if inf.endswith("oir"):
+        return inf[:-3] + TERM_PS["u"].split()[p]
+    if inf.endswith("ir"):
+        return inf[:-2] + TERM_PS["i"].split()[p]
+    return inf[:-2] + TERM_PS["i"].split()[p]   # rendre -> rendit
+
+
 SIMPLES = {"présent": present, "imparfait": imparfait, "futur": futur, "conditionnel": conditionnel,
-           "subjonctif": subjonctif}
+           "subjonctif": subjonctif, "passé simple": passe_simple}
 COMPOSES = {"passé composé": "présent", "plus-que-parfait": "imparfait", "futur antérieur": "futur",
             "conditionnel passé": "conditionnel", "subjonctif passé": "subjonctif"}
 

@@ -95,9 +95,10 @@ SUJETS = {"je": 0, "j'": 0, "tu": 1, "il": 2, "elle": 2, "on": 2, "nous": 3, "vo
 CLITIQUES_AV = {"ne", "n'", "me", "m'", "te", "t'", "se", "s'", "le", "la", "l'", "les", "lui", "leur", "y",
                 "en", "nous", "vous"}
 DETERMINANTS = {"le", "la", "les", "l'", "un", "une", "des", "du", "ce", "cet", "cette", "ces", "chaque"}
-TEMPS_SIMPLES = ("présent", "imparfait", "futur", "conditionnel", "subjonctif")
+TEMPS_SIMPLES = ("présent", "imparfait", "futur", "conditionnel", "subjonctif", "passé simple")
 TEMPS_MORPH = {"présent": "Mood=Ind|Tense=Pres", "imparfait": "Mood=Ind|Tense=Imp", "futur": "Mood=Ind|Tense=Fut",
-               "conditionnel": "Mood=Cnd|Tense=Pres", "subjonctif": "Mood=Sub|Tense=Pres"}
+               "conditionnel": "Mood=Cnd|Tense=Pres", "subjonctif": "Mood=Sub|Tense=Pres",
+               "passé simple": "Mood=Ind|Tense=Past"}
 
 
 def morph_verbe(temps, p):
@@ -356,7 +357,11 @@ class Traducteur:
                     noms.add(k)
                     k = j
                     continue
-            if w in F and t.pos_ not in ("VERB", "AUX") and prev is not None and prev.pos_ not in ("DET", "ADP"):
+            # (dernier cas : spaCy coupe la phrase juste avant le verbe, « Mes amis | ont trois chats »)
+            coupe = t.is_sent_start and prev is not None and prev.text not in ".!?;:"
+            if w in F and (t.pos_ not in ("VERB", "AUX") or coupe
+                           or t.dep_ in ("amod", "acl", "flat:name", "nmod", "appos")) \
+                    and prev is not None and (prev.pos_ not in ("DET", "ADP") or bas(prev) in SUJETS):
                 j = k - 1
                 while j > 0 and bas(toks[j]) in CLITIQUES_AV and bas(toks[j]) not in SUJETS \
                         and toks[j].pos_ != "DET":
@@ -372,7 +377,8 @@ class Traducteur:
                     nxt = toks[k + 1] if k + 1 < len(toks) else None
                     transitif = nxt is not None and (nxt.pos_ in ("DET", "NOUN", "PROPN", "NUM")
                                                      or bas(nxt) in POSSESSIFS)
-                    rempl = CJ.conjuguer("voir" if transitif else "dormir", temps, p)
+                    # au présent : spaCy le connaît mieux ; le vrai temps est remis par set_morph
+                    rempl = CJ.conjuguer("voir" if transitif else "dormir", "présent", p)
                     subs[k] = (rempl.capitalize() if t.text[:1].isupper() else rempl, 1,
                                ("verbe", (inf, morph_verbe(temps, p))))
             # « j'irai voir » : spaCy fait du verbe conjugué un dépendant de l'infinitif ; on analyse
@@ -617,7 +623,10 @@ class Traducteur:
         aux_t = auxs[0].morph.get("Tense") if auxs else []
         aux_mood = auxs[0].morph.get("Mood") if auxs else []
         part_passe = "Part" in v.morph.get("VerbForm") and "Past" in tense
-        futur_suffixe = re.search(r"(rai|ras|ra|rons|rez|ront)$", texte_v) and not re.search(r"(rais|rait)$", texte_v)
+        # passé simple reconnu à sa forme (spaCy le lit souvent comme un présent) : il mangea, ils partirent
+        temps_ecrits = {x[1] for x in formes().get(texte_v, [])}
+        passe_simple = temps_ecrits == {"passé simple"}
+        futur_suffixe = re.search(r"(rai|ras|ra|rons|rez|ront)$", texte_v) and not re.search(r"(rais|rait)$", texte_v)             and not passe_simple                       # « il pleura » n'est pas un futur
         cond_suffixe = re.search(r"(rais|rait|rions|riez|raient)$", texte_v)
         if any(a.dep_ == "aux:tense" or (a.dep_ == "aux:pass" and (lemme or v.lemma_) in ETRE_AUX)
                for a in auxs) and part_passe:
@@ -628,6 +637,8 @@ class Traducteur:
             else:
                 # passé composé : récit -> passé perfectif ; « déjà », « jamais » -> présent accompli
                 A = "sa" if parfait else "pi"
+        elif passe_simple:
+            A = "pi"                  # passé simple -> passé perfectif
         elif "Fut" in tense or (futur_suffixe and "Ind" in mood and v.lemma_.endswith(("r", "re"))):
             A = "ka"
         elif cond_suffixe or "Cnd" in mood:
@@ -963,7 +974,9 @@ class Traducteur:
         # verbe
         mode = modal or mode_force
         if possession:
-            mods, verbe, parts = [], "tukin", []
+            # « j'avais un chat », « il eut un fils » : exister, au temps du verbe avoir
+            mods, verbe, parts = self.forme_verbale(v_temps, (3, "s", "m"), notes, lemme="exister", mode_force=mode,
+                                                    temps_force=temps_force, aspect=aspect, parfait=parfait)
         elif cop is not None and v.pos_ in ("NOUN", "PROPN", "PRON") and any(
                 x.dep_ == "case" for x in v.children):
             cas = " ".join(x.text.lower() for x in v.children if x.dep_ in ("case", "fixed"))
@@ -1039,9 +1052,9 @@ class Traducteur:
         for t in doc:
             # « je serai content » : spaCy lit « conter » ; avec une copule, c'est la qualité du lexique
             cop = next((c for c in t.children if c.dep_ in ("cop", "aux:pass") and c.lemma_ == "être"), None)
-            if cop is not None and t.pos_ == "VERB" and classe(t.text.lower()) == "qualité" \
-                    and classe(t.lemma_) != "verbe":
-                t.lemma_, t.pos_ = t.text.lower(), "ADJ"
+            qual = next((x for x in (t.text.lower(), t.lemma_) if classe(x) == "qualité"), None)
+            if cop is not None and t.pos_ == "VERB" and qual and classe(t.lemma_) != "verbe":
+                t.lemma_, t.pos_ = qual, "ADJ"
                 cop.dep_ = "cop"
             if t.text.lower() in FORMES_AVOIR and t.lemma_ not in ("avoir",):
                 t.lemma_ = "avoir"

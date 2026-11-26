@@ -518,7 +518,7 @@ def grouper(items, verbe=None):
     avoir = verbe is not None and verbe.get("racine") == LEX.get("exister")
     for g in out:
         if g["g"] == "np" and res and res[-1]["g"] == "np" and res[-1]["role"] == "k" \
-                and not res[-1].get("postpos") and g["role"] != "k" and (not avoir or g["role"] != "w"):
+                and not res[-1].get("postpos") and (not avoir or g["role"] != "w"):
             poss = res.pop()
             g["mods"] = poss["mods"] + g["mods"]   # « ʘ … RIpa-ka sapa-la » : la relative va au nom possédé
             poss["mods"] = []
