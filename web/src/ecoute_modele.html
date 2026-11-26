@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Langue construite : écoute</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: carnet de labo de phonétique, sobre et précis
+   IDEA: une console d'écoute, chaque son est une touche qu'on presse
+   PICTURE: les tests eux-mêmes, rangées de touches et de réponses
+   COLOUR and TYPE: bande cobalt pleine largeur, touches orange, Noto Sans (couvre l'API)
+   LAYOUT: titre modeste, liens de section, écoute en grille, tests en colonne */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101318);--ink:light-dark(#16181d,#e9ebf0);
+--mute:light-dark(#5b6170,#9aa1b2);--band:#1f3c99;--band-ink:#ffffff;--key:#ff5a36;--line:light-dark(#e3e6ee,#262b36);
+--card:light-dark(#f3f5fa,#171b23);--ok:light-dark(#11744a,#4fd39a);--ko:light-dark(#c2311b,#ff7a62)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,52px) max(5vw,16px)}
+header.band{background:var(--band);color:var(--band-ink)}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.05;margin:0 0 10px;font-weight:800;text-wrap:balance}
+header p{margin:0;max-width:62ch;opacity:.9}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+nav a{color:var(--band-ink);text-decoration:none;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:8px 14px;font-size:15px}
+nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.15);outline:none}
+main{max-width:1240px;margin:0 auto}
+h2{font-size:26px;line-height:1.15;margin:0 0 6px}
+h3{font-size:17px;margin:26px 0 10px}
+.note{color:var(--mute);margin:0 0 8px;max-width:70ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+.ex{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:10px;padding:6px 12px 6px 6px}
+.lang{font-weight:600;font-size:17px;white-space:nowrap}
+.fr{color:var(--mute);font-size:14px;margin-left:auto;text-align:right}
+button{font:inherit;cursor:pointer}
+.play{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--key);color:#fff;font-size:16px}
+.play:focus-visible,.choice:focus-visible,input:focus-visible,.go:focus-visible{outline:3px solid var(--band);outline-offset:2px}
+.play.on{animation:pulse .6s ease-in-out infinite alternate}
+@keyframes pulse{to{transform:scale(1.08)}}
+@media (prefers-reduced-motion:reduce){.play.on{animation:none}}
+section.test{border-top:1px solid var(--line)}
+.rows{display:grid;gap:8px;margin-top:14px}
+.row{display:grid;grid-template-columns:34px 44px 1fr auto;align-items:center;gap:10px;background:var(--card);border-radius:10px;padding:8px 12px 8px 8px}
+.num{color:var(--mute);text-align:right;font-variant-numeric:tabular-nums}
+.snr{color:var(--mute);font-size:13px;white-space:nowrap}
+.ans{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+input{font:inherit;font-size:16px;width:7em;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.choice{min-width:44px;height:40px;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.choice[aria-pressed=true]{background:var(--band);border-color:var(--band);color:#fff}
+.verdict{font-size:14px;font-weight:600;white-space:nowrap}
+.verdict.ok{color:var(--ok)}.verdict.ko{color:var(--ko)}
+.bar{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:14px}
+.go{height:44px;padding:0 18px;border:0;border-radius:10px;background:var(--band);color:#fff;font-weight:600}
+.reset{background:transparent;border:1px solid var(--line);color:var(--ink)}
+.score{font-size:18px;font-weight:600}
+.score small{display:block;font-size:14px;font-weight:400;color:var(--mute)}
+@media(max-width:600px){.row{grid-template-columns:44px 1fr;grid-template-areas:"p n" "a a"}.num{display:none}.row .play{grid-area:p}.row .snr{grid-area:n;text-align:right}.row .ans{grid-area:a}.fr{font-size:13px}}
+</style>
+</head>
+<body>
+<header class="band">
+<h1>Écouter la langue</h1>
+<p>Les sons de la spécification, puis trois tests d'écoute dans le bruit pour trancher les points de vigilance. Synthèse espeak-ng (voix finnoise), audio intégré à la page.</p>
+<nav><a href="#ecoute">Écouter</a><a href="#t1">Test 1 : chiffres</a><a href="#t2">Test 2 : les clics</a><a href="#t3">Test 3 : accent</a></nav>
+</header>
+<main>
+<section class="band" id="ecoute">
+<h2>Écouter</h2>
+<p class="note">Appuie sur ▶ pour entendre chaque mot. Le synthé est robotique : on juge si les sons se distinguent, pas s'ils sont jolis.</p>
+/*ECOUTE*/
+</section>
+<div id="tests"></div>
+</main>
+<script>
+{
+const TESTS = /*TESTS*/;
+const player = new Audio();
+let current = null;
+function play(btn){
+  if(current) current.classList.remove('on');
+  player.src = btn.dataset.src;
+  current = btn; btn.classList.add('on');
+  player.play().catch(()=>btn.classList.remove('on'));
+}
+player.addEventListener('ended',()=>{ if(current) current.classList.remove('on'); });
+document.addEventListener('click',e=>{ const b=e.target.closest('.play'); if(b) play(b); });
+
+const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const wrap = document.getElementById('tests');
+wrap.innerHTML = TESTS.map(t => `
+<section class="band test" id="${t.id}">
+  <h2>${esc(t.titre)}</h2>
+  <p class="note">${esc(t.consigne)}</p>
+  <div class="rows">${t.items.map((it,i)=>`
+    <div class="row" data-i="${i}">
+      <span class="num">${i+1}</span>
+      <button class="play" data-src="${it.src}" aria-label="Écouter l'item ${i+1}">▶</button>
+      <span class="snr">${esc(it.info)}</span>
+      <span class="ans">${t.type==='texte'
+        ? `<input inputmode="numeric" maxlength="3" aria-label="Réponse ${i+1}">`
+        : t.choix.map(c=>`<button class="choice" aria-pressed="false" data-v="${esc(c)}">${esc(c)}</button>`).join('')}
+        <span class="verdict"></span></span>
+    </div>`).join('')}
+  </div>
+  <div class="bar">
+    <button class="go" data-t="${t.id}">Corriger</button>
+    <button class="go reset" data-r="${t.id}">Recommencer</button>
+    <span class="score" aria-live="polite"></span>
+  </div>
+</section>`).join('');
+
+wrap.addEventListener('click',e=>{
+  const c = e.target.closest('.choice');
+  if(c){ c.parentElement.querySelectorAll('.choice').forEach(b=>b.setAttribute('aria-pressed', b===c)); return; }
+  const g = e.target.closest('[data-t]');
+  if(g){ corriger(g.dataset.t); return; }
+  const r = e.target.closest('[data-r]');
+  if(r){ const s=document.getElementById(r.dataset.r);
+    s.querySelectorAll('input').forEach(i=>i.value='');
+    s.querySelectorAll('.choice').forEach(b=>b.setAttribute('aria-pressed','false'));
+    s.querySelectorAll('.verdict').forEach(v=>{v.textContent='';v.className='verdict';});
+    s.querySelector('.score').textContent=''; }
+});
+
+function corriger(id){
+  const t = TESTS.find(x=>x.id===id), s = document.getElementById(id);
+  const parInfo = {}; let ok = 0;
+  s.querySelectorAll('.row').forEach(row=>{
+    const it = t.items[+row.dataset.i];
+    let rep = '';
+    if(t.type==='texte') rep = row.querySelector('input').value.replace(/\D/g,'');
+    else { const p=row.querySelector('.choice[aria-pressed=true]'); rep = p ? p.dataset.v : ''; }
+    const bon = rep === it.rep;
+    const v = row.querySelector('.verdict');
+    v.textContent = bon ? '✓' : '✗ ' + it.rep;
+    v.className = 'verdict ' + (bon ? 'ok' : 'ko');
+    ok += bon;
+    (parInfo[it.info] ??= [0,0]); parInfo[it.info][0]+=bon; parInfo[it.info][1]++;
+  });
+  const detail = Object.entries(parInfo).map(([k,[a,n]])=>`${k} : ${a}/${n}`).join(' · ');
+  s.querySelector('.score').innerHTML = `${ok} / ${t.items.length}<small>${esc(detail)}</small>`;
+}
+}
+</script>
+</body>
+</html>

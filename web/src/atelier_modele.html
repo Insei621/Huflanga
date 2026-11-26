@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atelier de la langue</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: établi d'un linguiste-ingénieur, précis et calme
+   IDEA: une console de codage : on règle des curseurs, la trame sort en clair
+   PICTURE: la forme produite, en grand, avec sa décomposition syllabe par syllabe
+   COLOUR and TYPE: bande cobalt, syllabes colorées par trame, Noto Sans (couvre l'API)
+   LAYOUT: deux onglets (Construire / Décoder), réglages à gauche, sortie à droite, phrase en bas */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101318);--ink:light-dark(#16181d,#e9ebf0);
+--mute:light-dark(#5b6170,#9aa1b2);--band:#1f3c99;--line:light-dark(#e3e6ee,#262b36);--card:light-dark(#f3f5fa,#171b23);
+--key:#ff5a36;--cR:light-dark(#1f3c99,#8fa8ff);--cC:light-dark(#b04a00,#ffad6b);--cA:light-dark(#0f7a5a,#5fe0b4);
+--cB:light-dark(#8a2fb5,#d79bff);--cS:light-dark(#b0123b,#ff7f9e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--band);color:#fff;padding:clamp(20px,3.5vw,40px) max(5vw,16px) 0}
+h1{font-size:clamp(30px,4.5vw,44px);line-height:1.05;margin:0 0 8px;font-weight:800}
+header p{margin:0 0 18px;max-width:64ch;opacity:.9}
+.tabs{display:flex;gap:4px}
+.tabs button{font:inherit;font-weight:600;border:0;padding:12px 20px;border-radius:10px 10px 0 0;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;min-height:44px}
+.tabs button[aria-selected=true]{background:var(--bg);color:var(--ink)}
+main{max-width:1240px;margin:0 auto;padding:24px max(4vw,16px) 48px}
+section[hidden]{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:18px}
+.card{background:var(--card);border-radius:14px;padding:18px}
+h2{font-size:22px;margin:0 0 12px}
+h3{font-size:16px;margin:18px 0 8px}
+label{display:block;font-size:14px;color:var(--mute);margin:10px 0 4px}
+select,input,textarea{font:inherit;font-size:16px;width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+textarea{min-height:90px;resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.out{margin-top:14px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px}
+.form{font-size:clamp(24px,3.4vw,32px);font-weight:800;letter-spacing:.01em;word-break:break-word}
+.form .R{color:var(--cR)}.form .C{color:var(--cC)}.form .A{color:var(--cA)}.form .B{color:var(--cB)}.form .S{color:var(--cS)}
+.gloss{color:var(--mute);font-size:14px;margin-top:4px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--mute);margin-top:8px}
+.legend b{font-weight:800}
+button.act{font:inherit;font-weight:600;min-height:44px;padding:0 16px;border:0;border-radius:10px;background:var(--band);color:#fff;cursor:pointer;margin-top:12px}
+button.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--key);outline-offset:2px}
+.phrase{margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;min-height:44px;align-items:center}
+.chip{display:flex;align-items:center;gap:4px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 6px 4px 12px;font-weight:600}
+.chip button{font:inherit;border:0;background:transparent;color:var(--mute);cursor:pointer;width:32px;height:32px;border-radius:50%}
+.chip button:hover{background:var(--card)}
+.empty{color:var(--mute);font-size:14px}
+table{border-collapse:collapse;width:100%;margin-top:14px;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600}
+td.w{font-weight:800;white-space:nowrap}
+.warn{color:var(--cS)}
+.note{color:var(--mute);font-size:14px;max-width:72ch}
+@media(max-width:600px){.row2{grid-template-columns:1fr}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--mute);font-size:12px}}
+</style>
+</head>
+<body>
+<header>
+<h1>Atelier de la langue</h1>
+<p>Construire des mots et des phrases à partir des grilles, ou décoder une phrase mot par mot. Tout est calculé par les règles de la spécification v0.1, sans IA.</p>
+<div class="tabs" role="tablist">
+<button role="tab" id="tab-c" aria-selected="true" aria-controls="p-c">Construire</button>
+<button role="tab" id="tab-d" aria-selected="false" aria-controls="p-d">Décoder</button>
+</div>
+</header>
+<main>
+<section id="p-c" role="tabpanel" aria-labelledby="tab-c">
+<div class="grid">
+  <div class="card">
+    <h2>Verbe</h2>
+    <label for="v-root">Racine</label><select id="v-root"></select>
+    <label for="v-pers">Personne (trame C)</label><select id="v-pers"></select>
+    <h3>Trame A</h3>
+    <div class="row2">
+      <div><label for="v-temps">Temps</label><select id="v-temps"><option value="t">présent</option><option value="p">passé</option><option value="k">futur</option></select></div>
+      <div><label for="v-ant">Antériorité</label><select id="v-ant"><option value="0">aucune</option><option value="1">avant la référence</option><option value="2">après la référence</option></select></div>
+    </div>
+    <label for="v-asp">Aspect</label><select id="v-asp"><option value="a">neutre</option><option value="i">perfectif</option><option value="e">en cours</option><option value="o">accompli</option><option value="u">habituel</option></select>
+    <h3>Trame B</h3>
+    <div class="row2">
+      <div><label for="v-evi">Source</label><select id="v-evi"><option value="w">constaté</option><option value="l">ouï-dire</option><option value="j">déduit</option></select></div>
+      <div><label for="v-mode">Mode</label><select id="v-mode"><option value="a">réel</option><option value="e">hypothétique (si)</option><option value="i">souhaité</option><option value="o">possible</option><option value="u">obligatoire</option></select></div>
+    </div>
+    <h3>Particules autour du verbe</h3>
+    <div class="row2">
+      <div><label for="v-neg">Négation (avant)</label><select id="v-neg"><option value="">aucune</option><option value="ʔa">pas</option><option value="ʔe">pas encore</option><option value="ʔi">pas du tout</option><option value="ʔo">ne… plus</option><option value="ʔu">jamais</option></select></div>
+      <div><label for="v-phase">Phase (après)</label><select id="v-phase"><option value="">aucune</option><option value="ǀa">se mettre à</option><option value="ǀe">continuer</option><option value="ǀi">finir de</option><option value="ǀo">arrêter de</option><option value="ǀu">recommencer</option></select></div>
+    </div>
+    <label for="v-val">Valence (après)</label><select id="v-val"><option value="">aucune</option><option value="ǁa">causatif (faire faire)</option><option value="ǁe">réciproque (l'un l'autre)</option></select>
+    <div class="out" aria-live="polite"><div class="form" id="v-form"></div><div class="gloss" id="v-gloss"></div>
+      <div class="legend"><span><b style="color:var(--cR)">■</b> racine</span><span><b style="color:var(--cC)">■</b> trame C</span><span><b style="color:var(--cA)">■</b> trame A</span><span><b style="color:var(--cB)">■</b> trame B</span><span><b style="color:var(--cS)">■</b> particules</span></div>
+    </div>
+    <button class="act" data-add="v">Ajouter à la phrase</button>
+  </div>
+
+  <div class="card">
+    <h2>Nom ou pronom</h2>
+    <label for="n-kind">Tête</label>
+    <select id="n-kind"><option value="root">un nom du lexique</option><option value="pro">un pronom</option></select>
+    <div id="n-root-w"><label for="n-root">Racine</label><select id="n-root"></select></div>
+    <div id="n-pro-w" hidden><label for="n-pro">Pronom</label><select id="n-pro"></select></div>
+    <div class="row2">
+      <div><label for="n-role">Rôle (consonne de trame)</label><select id="n-role"></select></div>
+      <div><label for="n-num">Nombre (voyelle)</label><select id="n-num"><option value="a">singulier</option><option value="e">duel</option><option value="i">pluriel</option><option value="o">non comptable</option><option value="u">générique</option></select></div>
+    </div>
+    <label><input type="checkbox" id="n-acc" style="width:auto"> accentué (suit une épithète ou une relative)</label>
+    <div class="out" aria-live="polite"><div class="form" id="n-form"></div><div class="gloss" id="n-gloss"></div></div>
+    <button class="act" data-add="n">Ajouter à la phrase</button>
+
+    <h2 style="margin-top:26px">Nombre</h2>
+    <label for="x-val">Valeur (ex. 427, 3,14, −5, 3000000)</label><input id="x-val" value="427" inputmode="decimal">
+    <div class="out" aria-live="polite"><div class="form" id="x-form"></div><div class="gloss" id="x-gloss"></div></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="act" data-add="x1">Ajouter (puissances)</button><button class="act ghost" data-add="x2">Ajouter (exposant)</button></div>
+  </div>
+
+  <div class="card">
+    <h2>Autres mots</h2>
+    <label for="o-word">Mot-outil, corrélatif ou qualité nue (épithète, adverbe)</label><select id="o-word"></select>
+    <div class="out"><div class="form" id="o-form"></div><div class="gloss" id="o-gloss"></div></div>
+    <button class="act" data-add="o">Ajouter à la phrase</button>
+    <h3>Marqueurs</h3>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button class="act ghost" data-mk="ʘ" title="ouvre une proposition enchâssée">ʘ proposition</button>
+      <button class="act ghost" data-mk="ǃ" title="annonce un nom propre">ǃ nom propre</button>
+      <button class="act ghost" data-mk=",">virgule</button>
+    </div>
+    <label for="o-free">Texte libre (nom propre en API, etc.)</label>
+    <div style="display:flex;gap:8px"><input id="o-free" placeholder="matjø"><button class="act" data-add="f" style="margin-top:0">+</button></div>
+  </div>
+</div>
+
+<div class="card phrase">
+  <h2>Phrase</h2>
+  <div class="row2" style="max-width:520px"><div><label for="s-part">Type de phrase (particule en tête)</label>
+  <select id="s-part"><option value="">affirmation</option><option value="ha">ha : question</option><option value="he">he : ordre</option><option value="hi">hi : exclamation</option><option value="ho">ho : topique</option></select></div></div>
+  <p class="note">Ordre conseillé : sujet, lieu, objet, verbe. Le possesseur, les épithètes, les relatives et le nombre se placent avant le nom.</p>
+  <div class="chips" id="s-chips"></div>
+  <div class="out"><div class="form" id="s-form"></div><div class="gloss" id="s-gloss"></div></div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="act" id="s-copy">Copier</button><button class="act ghost" id="s-dec">Décoder cette phrase</button><button class="act ghost" id="s-clear">Vider</button></div>
+</div>
+</section>
+
+<section id="p-d" role="tabpanel" aria-labelledby="tab-d" hidden>
+<div class="card">
+  <h2>Décoder une phrase</h2>
+  <label for="d-in">Phrase (tirets facultatifs, MAJUSCULES = syllabe accentuée)</label>
+  <textarea id="d-in">ha potu-wa tupu ve TIju-la kakin-sa</textarea>
+  <button class="act" id="d-go">Décoder</button>
+  <div id="d-out"></div>
+  <p class="note">Exemples : <a href="#" data-ex="rexa-wa ripa-sa ʘ nowa-ta wutin-ma pali-la talun-pi">rexa-wa ripa-sa ʘ nowa-ta wutin-ma pali-la talun-pi</a> · <a href="#" data-ex="ho teke-la, ripa-ka liki-wa suwun-pi, tapi mina-wa ripa-la jaken-pi ǁa">ho teke-la, ripa-ka liki-wa suwun-pi, tapi mina-wa ripa-la jaken-pi ǁa</a> · <a href="#" data-ex="ripa-ka ʘ ǃ mimi JImi-la lanun VE towu-wa tukin">ripa-ka ʘ ǃ mimi JImi-la lanun VE towu-wa tukin</a></p>
+</div>
+</section>
+</main>
+
+<script>
+{
+const LEX = /*LEX*/;
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const BYROOT = {}; LEX.forEach(e=>{ BYROOT[e.r]=e; });
+
+// ---------- grilles ----------
+const A_CONS = {p:['passé','aucune'],t:['présent','aucune'],k:['futur','aucune'],f:['passé','avant la référence'],s:['présent','avant la référence'],x:['futur','avant la référence'],m:['passé','après la référence'],n:['présent','après la référence'],'ŋ':['futur','après la référence']};
+const A_GRID = {p:['p','f','m'],t:['t','s','n'],k:['k','x','ŋ']};
+const ASP = {a:'neutre',i:'perfectif',e:'en cours',o:'accompli',u:'habituel'};
+const B_CONS = {w:'constaté',l:'ouï-dire',j:'déduit'};
+const MODE = {a:'réel',e:'hypothétique',i:'souhaité',o:'possible',u:'obligatoire'};
+const C_CONS = {p:'je/nous',t:'tu/vous',s:'vous (politesse)',k:'il/ils',x:'elle/elles','ŋ':'ça (chose)'};
+const C_VOW = {a:'singulier',e:'duel',i:'pluriel',o:'nous avec toi',u:'on'};
+const PERSONS = [
+ ['pa','je'],['pe','nous deux'],['pi','nous (sans toi)'],['po','nous (avec toi)'],
+ ['ta','tu'],['te','vous deux'],['ti','vous'],['sa','vous (politesse, sg)'],['si','vous (politesse, pl)'],
+ ['N','il / elle / ça (-n)'],['ke','eux deux'],['ki','ils'],['xi','elles'],['ŋi','ces choses'],['ku','on']];
+const ROLES = [['w','sujet'],['l','objet'],['j','avec'],['p','dans (on y est)'],['f','dans (on y va)'],['m','hors de (on en vient)'],
+ ['t','sur, à (on y est)'],['s','vers, à (datif)'],['n','depuis, que (comparatif)'],['k','chez, de (possesseur)'],['x','vers chez'],['ŋ','de chez']];
+const ROLE = Object.fromEntries(ROLES);
+const NUM = {a:'singulier',e:'duel',i:'pluriel',o:'non comptable',u:'générique'};
+const PRO_P = {i:'1re',u:'2e',a:'3e masc.',e:'3e fém.',o:'3e chose'};
+const PRONOUNS = [['ripa','moi'],['ripe','nous deux'],['ripi','nous (sans toi)'],['ripo','nous (avec toi)'],['ruta','toi'],['rute','vous deux'],['ruti','vous'],['rusa','vous (politesse)'],
+ ['raka','lui'],['rexa','elle'],['roŋa','ça'],['rake','eux deux'],['raki','eux'],['rexi','elles'],['roŋi','ces choses'],['raku','on']];
+const PRO = Object.fromEntries(PRONOUNS);
+const DIG = ['da','ve','di','vo','du','va','de','vi','do','vu'];
+const DIGV = Object.fromEntries(DIG.map((d,i)=>[d,i]));
+const POW = {ga:10,ge:100,gi:1e3,go:1e6,gu:1e9};
+const NEG = {'ʔa':'pas','ʔe':'pas encore','ʔi':'pas du tout','ʔo':'ne… plus','ʔu':'jamais'};
+const PHASE = {'ǀa':'se mettre à','ǀe':'continuer','ǀi':'finir de','ǀo':'arrêter de','ǀu':'recommencer'};
+const VAL = {'ǁa':'causatif (faire faire)','ǁe':'réciproque (l\'un l\'autre)'};
+const PART = {ha:'question',he:'ordre',hi:'exclamation',ho:'topique'};
+const ENDERS = {nipa:'temps (ferme « quand »)',pali:'chose (ferme « que »)',miki:'pour (ferme le but)',malu:'parce que (ferme la cause)'};
+const CATS = {lama:'personne',nuka:'pays, région',lomu:'ville',kime:'rivière',kisu:'montagne',jimi:'animal',pali:'chose'};
+
+// ---------- remplir les listes ----------
+const opt = (v,t)=>`<option value="${esc(v)}">${esc(t)}</option>`;
+const byC = (a,b)=>a.c.localeCompare(b.c,'fr');
+const lexOpts = f => LEX.filter(f).sort(byC).map(e=>opt(e.r,`${e.c} — ${e.r}`)).join('');
+$('v-root').innerHTML = lexOpts(e=>e.k==='verbe')+'<optgroup label="Qualités et noms (racines neutres)">'+lexOpts(e=>e.k==='qualité'||e.k==='nom')+'</optgroup>';
+$('v-root').value = 'kaki';
+$('v-pers').innerHTML = PERSONS.map(([v,t])=>opt(v,t)).join(''); $('v-pers').value='N';
+$('n-root').innerHTML = lexOpts(e=>e.k==='nom')+'<optgroup label="Qualités et verbes (racines neutres)">'+lexOpts(e=>e.k==='qualité'||e.k==='verbe')+'</optgroup>';
+$('n-root').value='tiju';
+$('n-pro').innerHTML = PRONOUNS.map(([v,t])=>opt(v,`${t} — ${v}`)).join('');
+$('n-role').innerHTML = ROLES.map(([v,t])=>opt(v,`${v} : ${t}`)).join('');
+$('o-word').innerHTML = '<optgroup label="Mots-outils">'+lexOpts(e=>e.k==='outil')+'</optgroup><optgroup label="Corrélatifs">'+lexOpts(e=>e.k==='corrélatif')+'</optgroup><optgroup label="Qualités">'+lexOpts(e=>e.k==='qualité')+'</optgroup>';
+
+// ---------- construire ----------
+const span = (cls,t)=>`<span class="${cls}">${esc(t)}</span>`;
+let cur = {};
+function buildVerb(){
+  const r=$('v-root').value, p=$('v-pers').value;
+  const A = A_GRID[$('v-temps').value][+$('v-ant').value] + $('v-asp').value;
+  const B = $('v-evi').value + $('v-mode').value;
+  const showA = A!=='ta', showB = B!=='wa';
+  let html='', txt='';
+  const neg=$('v-neg').value, ph=$('v-phase').value, va=$('v-val').value;
+  if(neg){ html+=span('S',neg)+' '; txt+=neg+' '; }
+  html+=span('R',r); txt+=r;
+  if(p==='N'){ html+=span('C','n'); txt+='n'; } else { html+='-'+span('C',p); txt+='-'+p; }
+  if(showA){ html+='-'+span('A',A); txt+='-'+A; }
+  if(showB){ html+='-'+span('B',B); txt+='-'+B; }
+  if(ph){ html+=' '+span('S',ph); txt+=' '+ph; }
+  if(va){ html+=' '+span('S',va); txt+=' '+va; }
+  const [tps,ant] = A_CONS[A[0]];
+  const g=[BYROOT[r].c, PERSONS.find(x=>x[0]===p)[1], `${tps}${ant!=='aucune'?', '+ant:''}, ${ASP[A[1]]}`, `${B_CONS[B[0]]}, ${MODE[B[1]]}`];
+  if(neg) g.unshift(NEG[neg]); if(ph) g.push(PHASE[ph]); if(va) g.push(VAL[va]);
+  $('v-form').innerHTML=html; $('v-gloss').textContent=g.join(' · ');
+  cur.v={txt, gloss:g.join(' · ')};
+}
+function buildNoun(){
+  const pro = $('n-kind').value==='pro';
+  $('n-root-w').hidden=pro; $('n-pro-w').hidden=!pro;
+  const head = pro ? $('n-pro').value : $('n-root').value;
+  const fr = $('n-role').value + $('n-num').value;
+  let headShown = head;
+  if($('n-acc').checked) headShown = head.slice(0,2).toUpperCase()+head.slice(2);
+  const txt = headShown+'-'+fr;
+  $('n-form').innerHTML = span('R',headShown)+'-'+span('C',fr);
+  const meaning = pro ? PRO[head] : BYROOT[head].c;
+  const g = `${meaning} · ${ROLE[fr[0]]} · ${NUM[fr[1]]}${$('n-acc').checked?' · accentué':''}`;
+  $('n-gloss').textContent=g; cur.n={txt,gloss:g};
+}
+function parseNumIn(s){
+  s=s.trim().replace(/\s/g,'').replace('−','-').replace(',', '.');
+  if(!/^-?\d+(\.\d+)?$/.test(s)) return null;
+  const neg=s.startsWith('-'); if(neg) s=s.slice(1);
+  const [ip,dp='']=s.split('.');
+  return {neg, ip:ip.replace(/^0+(?=\d)/,''), dp};
+}
+function under1000(n){ // n entier < 1000 -> mots
+  const out=[]; const h=Math.floor(n/100), t=Math.floor(n%100/10), u=n%10;
+  if(h) out.push(DIG[h]+'-ge'); if(t) out.push(DIG[t]+'-ga'); if(u) out.push(DIG[u]);
+  return out;
+}
+function numPow(o){
+  let n=BigInt(o.ip||'0'); const parts=[];
+  if(n===0n) parts.push(DIG[0]);
+  const big=[[1000000000n,'gu'],[1000000n,'go'],[1000n,'gi']];
+  for(const [v,w] of big){ if(n>=v){ const g=Number(n/v); n%=v; parts.push(...under1000(g), w); } }
+  if(n>0n) parts.push(...under1000(Number(n)));
+  let s=(o.neg?'be ':'')+parts.join(' ');
+  if(o.dp) s+=' bi '+[...o.dp].map(d=>DIG[+d]).join(' ');
+  return s;
+}
+function numExp(o){
+  let digits=(o.ip==='0'?'':o.ip)+o.dp; let exp=-o.dp.length;
+  digits=digits.replace(/^0+/,''); if(!digits) return (o.neg?'be ':'')+DIG[0];
+  while(digits.length>1 && digits.endsWith('0')){ digits=digits.slice(0,-1); exp++; }
+  let s=(o.neg?'be ':'')+[...digits].map(d=>DIG[+d]).join(' ');
+  if(exp>0) s+=' ba '+[...String(exp)].map(d=>DIG[+d]).join(' ');
+  if(exp<0) s+=' bu '+[...String(-exp)].map(d=>DIG[+d]).join(' ');
+  return s;
+}
+function buildNum(){
+  const o=parseNumIn($('x-val').value);
+  if(!o){ $('x-form').textContent='—'; $('x-gloss').textContent='Nombre non reconnu'; cur.x1=cur.x2=null; return; }
+  const a=numPow(o), b=numExp(o);
+  $('x-form').innerHTML=span('S',a); $('x-gloss').textContent='Exposant : '+b;
+  cur.x1={txt:a,gloss:$('x-val').value}; cur.x2={txt:b,gloss:$('x-val').value};
+}
+function buildOther(){
+  const r=$('o-word').value; $('o-form').innerHTML=span('R',r); $('o-gloss').textContent=BYROOT[r].c+' ('+BYROOT[r].k+')';
+  cur.o={txt:r,gloss:BYROOT[r].c};
+}
+
+// ---------- phrase ----------
+let phrase = [];
+function renderPhrase(){
+  $('s-chips').innerHTML = phrase.length ? phrase.map((w,i)=>`<span class="chip" title="${esc(w.gloss)}">${esc(w.txt)}<button aria-label="Déplacer à gauche" data-mv="${i}" data-d="-1">←</button><button aria-label="Déplacer à droite" data-mv="${i}" data-d="1">→</button><button aria-label="Retirer" data-rm="${i}">×</button></span>`).join('') : '<span class="empty">Ajoute des mots avec les boutons ci-dessus.</span>';
+  const p=$('s-part').value;
+  const words=(p?[p]:[]).concat(phrase.map(w=>w.txt));
+  const s=words.join(' ').replace(/ ,/g,',');
+  $('s-form').textContent = s || '—';
+  $('s-gloss').textContent = (p?PART[p]+' · ':'') + phrase.map(w=>w.gloss).join(' | ');
+}
+function add(w){ if(w){ phrase.push({...w}); renderPhrase(); } }
+document.addEventListener('click',e=>{
+  const a=e.target.closest('[data-add]'); if(a){ const k=a.dataset.add;
+    if(k==='f'){ const v=$('o-free').value.trim(); if(v) add({txt:v,gloss:'(texte libre)'}); $('o-free').value=''; }
+    else add(cur[k]); return; }
+  const m=e.target.closest('[data-mk]'); if(m){ const k=m.dataset.mk; add({txt:k,gloss:k==='ʘ'?'proposition':k==='ǃ'?'nom propre':','}); return; }
+  const mv=e.target.closest('[data-mv]'); if(mv){ const i=+mv.dataset.mv,j=i+ +mv.dataset.d; if(j>=0&&j<phrase.length){[phrase[i],phrase[j]]=[phrase[j],phrase[i]]; renderPhrase();} return; }
+  const rm=e.target.closest('[data-rm]'); if(rm){ phrase.splice(+rm.dataset.rm,1); renderPhrase(); return; }
+  const ex=e.target.closest('[data-ex]'); if(ex){ e.preventDefault(); $('d-in').value=ex.dataset.ex; decode(); }
+});
+$('s-part').addEventListener('change',renderPhrase);
+$('s-clear').addEventListener('click',()=>{ phrase=[]; renderPhrase(); });
+$('s-copy').addEventListener('click',()=>{ navigator.clipboard?.writeText($('s-form').textContent).catch(()=>{}); });
+$('s-dec').addEventListener('click',()=>{ $('d-in').value=$('s-form').textContent; showTab('d'); decode(); });
+
+['v-root','v-pers','v-temps','v-ant','v-asp','v-evi','v-mode','v-neg','v-phase','v-val'].forEach(id=>$(id).addEventListener('change',buildVerb));
+['n-kind','n-root','n-pro','n-role','n-num','n-acc'].forEach(id=>$(id).addEventListener('change',buildNoun));
+$('x-val').addEventListener('input',buildNum);
+$('o-word').addEventListener('change',buildOther);
+
+// ---------- décoder ----------
+const VOW='aeiou';
+function syllabes(w){ // w sans tirets, minuscule
+  const s=[]; let i=0;
+  while(i<w.length){
+    const c=w[i], v=w[i+1];
+    if(VOW.includes(c)){ s.push(c); i++; continue; }
+    if(v && VOW.includes(v)){
+      let syl=c+v; i+=2;
+      if(w[i]==='n' && !(w[i+1] && VOW.includes(w[i+1]))){ syl+='n'; i++; }
+      s.push(syl);
+    } else { s.push(c); i++; }
+  }
+  return s;
+}
+function anaNum(sy){
+  if(!sy.length || !sy.every(x=>x in DIGV || x in POW || ['ba','bu','bi','be'].includes(x))) return null;
+  // exposant ?
+  let neg=false; let s=[...sy]; if(s[0]==='be'){ neg=true; s.shift(); }
+  const iv=s.indexOf('bi');
+  let intPart=iv>=0?s.slice(0,iv):s, dec=iv>=0?s.slice(iv+1):[];
+  const eb=intPart.findIndex(x=>x==='ba'||x==='bu');
+  let val;
+  if(eb>=0){
+    const mant=intPart.slice(0,eb).map(x=>DIGV[x]).join(''), ex=intPart.slice(eb+1).map(x=>DIGV[x]).join('');
+    val=`${mant} × 10^${intPart[eb]==='bu'?'−':''}${ex}`;
+  } else if(intPart.some(x=>x in POW)){
+    let total=0, group=0, last=0;
+    for(const x of intPart){
+      if(x in DIGV){ last=DIGV[x]; }
+      else if(POW[x]<1000){ group+=last*POW[x]; last=0; }
+      else { group+=last; total+=group*POW[x]; group=0; last=0; }
+    }
+    total+=group+last; val=String(total);
+  } else val=intPart.map(x=>DIGV[x]).join('');
+  if(dec.length) val+=','+dec.map(x=>DIGV[x]).join('');
+  return (neg?'−':'')+val;
+}
+function decodeWord(raw, ctx){
+  const acc = /^[A-ZÀ-Ý]/.test(raw.replace(/[^\p{L}]/gu,''));
+  const w = raw.toLowerCase().replace(/-/g,'').replace(/ /g,'');
+  const accTxt = acc ? ' · accentué : suit une épithète ou une relative' : '';
+  if(w===',') return ['ponctuation',''];
+  if(w==='ʘ') return ['ouvreur','ouvre une proposition enchâssée'];
+  if(w==='ǃ') { ctx.name=true; return ['nom propre','annonce un nom propre (prononciation d\'origine)']; }
+  if(w in NEG) return ['négation',NEG[w]];
+  if(w in PHASE) return ['phase',PHASE[w]];
+  if(w in VAL) return ['valence',VAL[w]];
+  if(ctx.first && w in PART) return ['particule de phrase',PART[w]];
+  const sy = syllabes(w);
+  const num = anaNum(sy); if(num!==null) return ['nombre',num+accTxt];
+  // pronom
+  if(w[0]==='r' && sy.length>=2 && sy[0].length===2){
+    const base=sy[0]+sy[1];
+    if(base in PRO){ const fr=sy[2]; return ['pronom', PRO[base]+(fr?` · ${ROLE[fr[0]]||'?'} · ${NUM[fr[1]]||'?'}`:'')+accTxt]; }
+  }
+  const root = sy.slice(0,2).join('');
+  // nom propre en cours ?
+  if(ctx.name){
+    const r2=(sy[0]+(sy[1]||'')).replace(/n$/,'');
+    if(r2 in CATS){ ctx.name=false; const fr=sy[2]||''; return ['nom (catégorie)', `${CATS[r2]} : ferme le nom propre`+(fr?` · ${ROLE[fr[0]]||'?'} · ${NUM[fr[1]]||'?'}`:'')+accTxt]; }
+    return ['nom propre', `« ${raw} » (prononciation d'origine)`];
+  }
+  const e = BYROOT[root] || BYROOT[root.replace(/n$/,'')];
+  if(!e) return ['?', 'racine inconnue : '+root, true];
+  const rest = sy.slice(2);
+  const hasN = sy[1] && sy[1].endsWith('n');
+  if(e.k==='corrélatif' || e.k==='outil'){
+    const fr=rest[0]; return [e.k, e.c+(fr?` · ${ROLE[fr[0]]||'?'} · ${NUM[fr[1]]||'?'}`:'')+(w in ENDERS?' · '+ENDERS[w]:'')+accTxt]; }
+  if(w in ENDERS) return ['mot de fin', ENDERS[w]];
+  if(!rest.length && !hasN) return [e.k==='qualité'?'épithète / adverbe':'racine nue', e.c+accTxt];
+  // nom : exactement une syllabe de trame, pas de -n, pas le dernier mot du groupe verbal
+  const isVerb = hasN || rest.length>1 || (ctx.lastContent && !'wlj'.includes(rest[0][0]));
+  if(!isVerb){ const fr=rest[0]; return ['nom', `${e.c} · ${ROLE[fr[0]]||'?'} · ${NUM[fr[1]]||'?'}`+accTxt]; }
+  const g=[e.c]; let r=[...rest];
+  if(hasN) g.push('il/elle/ça (-n)');
+  else { const c=r.shift(); g.push(`${C_CONS[c[0]]||'?'} · ${C_VOW[c[1]]||'?'}`); }
+  let A='ta',B='wa';
+  if(r.length && A_CONS[r[0][0]]) A=r.shift();
+  if(r.length && B_CONS[r[0][0]]) B=r.shift();
+  const [tps,ant]=A_CONS[A[0]];
+  g.push(`${tps}${ant!=='aucune'?', '+ant:''}, ${ASP[A[1]]}`+(A==='ta'?' (défaut)':''));
+  g.push(`${B_CONS[B[0]]}, ${MODE[B[1]]}`+(B==='wa'?' (défaut)':''));
+  if(r.length) g.push('reste non reconnu : '+r.join('-'));
+  return ['verbe', g.join(' · ')+accTxt];
+}
+function decode(){
+  const raw = $('d-in').value.replace(/,/g,' , ').split(/\s+/).filter(Boolean);
+  const isNum = t => anaNum(syllabes(t.toLowerCase().replace(/[-\s]/g,'')))!==null;
+  const toks = [];
+  raw.forEach(t=>{ if(isNum(t) && toks.length && isNum(toks[toks.length-1])) toks[toks.length-1]+=' '+t; else toks.push(t); });
+  const ctx={name:false};
+  // repère le dernier mot « de contenu » de chaque groupe (avant virgule, particule après verbe ou fin)
+  const after = new Set(['ʘ',',',...Object.keys(PHASE),...Object.keys(VAL)]);
+  const rows = toks.map((t,i)=>{
+    let j=i+1; while(j<toks.length && (Object.keys(PHASE).includes(toks[j].toLowerCase())||Object.keys(VAL).includes(toks[j].toLowerCase()))) j++;
+    const nxt = toks[j];
+    ctx.first = i===0 || toks[i-1]===',' || toks[i-1].toLowerCase() in PART;
+    ctx.lastContent = !nxt || nxt===',' || nxt==='ʘ' || nxt.toLowerCase().replace(/-/g,'').slice(0,4) in ENDERS || /^tapi$/i.test(nxt);
+    const [type,sens,bad]=decodeWord(t,ctx);
+    return t===','?'':`<tr><td class="w" data-l="Mot">${esc(t)}</td><td data-l="Type">${esc(type)}</td><td data-l="Sens"${bad?' class="warn"':''}>${esc(sens)}</td></tr>`;
+  }).join('');
+  $('d-out').innerHTML = `<table class="stack"><thead><tr><th>Mot</th><th>Type</th><th>Sens</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
+$('d-go').addEventListener('click',decode);
+
+// ---------- onglets ----------
+function showTab(k){
+  ['c','d'].forEach(x=>{ $('tab-'+x).setAttribute('aria-selected',x===k); $('p-'+x).hidden = x!==k; });
+}
+$('tab-c').addEventListener('click',()=>showTab('c'));
+$('tab-d').addEventListener('click',()=>showTab('d'));
+
+const qd = new URLSearchParams(location.search).get('d');
+if(qd){ $('d-in').value = qd; showTab('d'); }
+buildVerb(); buildNoun(); buildNum(); buildOther(); renderPhrase(); decode();
+}
+</script>
+</body>
+</html>
