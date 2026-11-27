@@ -106,8 +106,8 @@ def schema():
         "required": ["mot", "sens", "parties", "explication"]}}}, "required": ["mots"]}
 
 
-def demander_brut(messages, format_):
-    corps = json.dumps({"model": MODELE, "messages": messages, "stream": False, "format": format_,
+def demander_brut(messages, format_, modele=None):
+    corps = json.dumps({"model": modele or MODELE, "messages": messages, "stream": False, "format": format_,
                         "keep_alive": "30m", "options": {"temperature": 0.3, "num_ctx": 4096}}).encode()
     req = urllib.request.Request(OLLAMA, data=corps, headers={"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=1800) as r:
@@ -277,6 +277,8 @@ class Recherche:
                 l = norm(t.lemma_)
                 if l in LEX and RACINES[LEX[l]]["fr"] not in out:
                     out.append(RACINES[LEX[l]]["fr"])
+                elif l in COMPOSES and l not in out:              # ex. « internet » pour « site »
+                    out.append(l)
                 else:
                     out += [r for r in self.proches(l, 2) if r not in out]
         out += [r for r in self.proches(mot, 8) if r not in out]
@@ -287,6 +289,7 @@ class Recherche:
 
 
 _RECHERCHE = None
+MODELE_INVERSE = None
 
 
 def definir(lignes):
@@ -332,30 +335,184 @@ Réponds en JSON : {{"precision": "…", "tete": "…", "explication": "une phra
     return (t if p == t else f"{p}+{t}"), rep.get("explication", "")
 
 
+def proposer_options(l, definition, cands, exemples, n=3):
+    """Étape 3 : plusieurs compositions différentes (précision + tête parmi les candidats)."""
+    tetes = [r for r in cands if classe(r) == l["classe"]] or cands
+    schema_opts = {"type": "object", "properties": {"options": {"type": "array", "minItems": 1, "maxItems": n,
+        "items": {"type": "object", "properties": {
+            "precision": {"type": "string", "enum": ["(aucune)"] + cands},
+            "tete": {"type": "string", "enum": tetes}}, "required": ["precision", "tete"]}}},
+        "required": ["options"]}
+    ex = []
+    for m in exemples:
+        c = COMPOSES[m]
+        ex.append(f"- {m} = {' + '.join(RACINES[p]['fr'] if p in RACINES else p for p in c['parties'])}")
+    demande = f"""Langue construite Huflanga : un mot nouveau se compose de 2 racines. La DERNIÈRE est la tête et
+donne la classe du mot ; la première la précise. Choisis des têtes qui disent ce qu'est la chose (pas « chose »
+ni « faire » si un mot plus précis existe).
+
+Mot à composer : {l['mot']} ({l['classe']}) — définition : {definition}
+
+Exemples de compositions du lexique :
+{chr(10).join(ex)}
+
+Racines possibles : {", ".join(f"{r} ({classe(r)})" for r in cands)}
+Têtes possibles ({l['classe']}) : {", ".join(tetes)}
+
+Propose {n} compositions DIFFÉRENTES, la meilleure d'abord.
+Si une racine dit DÉJÀ ce sens à elle seule (un synonyme : « site » ≈ endroit), propose-la seule, avec
+"precision": "(aucune)" : un synonyme vaut mieux qu'une composition forcée.
+Réponds en JSON : {{"options": [{{"precision": "…", "tete": "…"}}]}}"""
+    rep = demander_brut([{"role": "user", "content": demande}], schema_opts)
+    out = []
+    for o in rep.get("options", []):
+        pr, t = o.get("precision", ""), o.get("tete", "")
+        compo = t if pr in (t, "(aucune)", "") else f"{pr}+{t}"
+        if compo and compo not in out:
+            out.append(compo)
+    return out
+
+
+def dictionnaire_inverse(options, cl):
+    """Reranker : pour chaque composition, sans dire de quel mot il s'agit, quels mots français elle évoque ?
+    Renvoie {composition: [mots devinés, du plus probable au moins probable]}."""
+    schema_inv = {"type": "object", "properties": {"reponses": {"type": "array", "items": {"type": "object",
+        "properties": {"composition": {"type": "string"},
+                       "paraphrase": {"type": "string", "maxLength": 80},
+                       "mots": {"type": "array", "items": {"type": "string"}, "minItems": 3, "maxItems": 6}},
+        "required": ["composition", "paraphrase", "mots"]}}}, "required": ["reponses"]}
+    lignes = "\n".join(f"- {o.replace('+', ' + ')}" for o in options)
+    demande = f"""Dans une langue construite, un mot se forme d'une précision puis d'une tête (la tête dit ce
+qu'est la chose) ; un mot peut aussi être une tête seule, au sens large. Pour chaque entrée ci-dessous :
+1. paraphrase : dis en français naturel ce que ça désigne (ex. « endroit + important » → « un endroit
+   important » ; « endroit » → « un endroit, un lieu ») ;
+2. mots : les mots français courants ({cl}) qui correspondent à cette paraphrase, du plus probable au moins
+   probable. Uniquement des mots qui existent dans le dictionnaire, au singulier, sans article, jamais
+   deux mots collés.
+
+{lignes}
+
+Réponds en JSON : {{"reponses": [{{"composition": "a + b", "paraphrase": "…", "mots": ["…", "…", "…"]}}]}}"""
+    rep = demander_brut([{"role": "user", "content": demande}], schema_inv, MODELE_INVERSE)
+    vocab = nlp_fr().vocab
+    out = {}
+    for r in rep.get("reponses", []):
+        cle = r.get("composition", "").replace(" ", "")
+        mots = [norm(m) for m in r.get("mots", [])]
+        # mots inventés (« lieuimportant ») écartés : il faut un mot connu du vocabulaire français
+        mots = [m for m in mots if " " not in m and vocab[m].has_vector and vocab[m].is_alpha]
+        out[cle] = (r.get("paraphrase", ""), mots)
+    return out
+
+
+def note_inverse(mot, devines):
+    """1 si le mot est deviné en premier, 1/2 en deuxième… ; sinon la proximité de sens du meilleur mot deviné."""
+    m = norm(mot)
+    for rang, d in enumerate(devines):                 # trouvé à n'importe quelle place : 1, 0,8, 0,65…
+        if d == m or (len(m) > 4 and (d.startswith(m[:-1]) or m.startswith(d[:-1]))):
+            return 1.0 / (1 + 0.25 * rang)
+    return 0.0      # pas retrouvé : la proximité des vecteurs n'est pas fiable (« chat » pour « site »)
+
+
+# ---------------------------------------------------------------- reranker par embeddings (bge-m3, via Ollama)
+EMBED = "http://localhost:11434/api/embed"
+MODELE_EMBED = "bge-m3"
+BONUS_SYNONYME = 0.06      # une racine seule est un texte court : elle ressemble moins à une définition
+INVERSE_LLM = False        # --inverse-llm : ancien reranker (le LLM devine le mot), lent
+
+
+def lecture(compo):
+    """La composition lue pour l'embedding : la tête d'abord, puis sa précision (« argent — combien »)."""
+    parts = compo.split("+")
+    return parts[-1] + (" — " + " ".join(parts[:-1]) if len(parts) > 1 else "")
+
+
+def similarites(cible, textes):
+    import numpy as np
+    corps = json.dumps({"model": MODELE_EMBED, "input": [cible] + textes, "keep_alive": "30m"}).encode()
+    req = urllib.request.Request(EMBED, data=corps, headers={"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=300) as r:
+        e = np.array(json.load(r)["embeddings"], dtype="float32")
+    e /= np.linalg.norm(e, axis=1, keepdims=True) + 1e-9
+    return [float(x) for x in e[1:] @ e[0]]
+
+
 def composer_rag(lignes):
+    """Définir, rechercher les candidats, proposer plusieurs compositions, puis les reclasser par le
+    dictionnaire inverse (la composition qui fait le mieux retrouver le mot gagne)."""
     global _RECHERCHE
     if _RECHERCHE is None:
         _RECHERCHE = Recherche()
     res = {}
+    t0 = time.time()
     try:
         defs = definir(lignes)
     except Exception as e:
         return {l["mot"]: ("", "", f"erreur du modèle : {e}") for l in lignes}
-    for l in lignes:
+    print(f"  définitions : {time.time() - t0:.0f} s\n", flush=True)
+    for n, l in enumerate(lignes, 1):
+        print(f"  [{n}/{len(lignes)}] {l['mot']} …", flush=True)
         definition = defs.get(norm(l["mot"]), "")
         cands = _RECHERCHE.candidats(l["mot"], definition, l["classe"])
         exemples = _RECHERCHE.exemples_proches(l["mot"])
-        err = ""
-        for _ in range(2):                                     # une seconde chance si la règle n'est pas respectée
+        print(f"        définition : {definition}", flush=True)
+        print(f"        racines candidates ({len(cands)}) : {', '.join(cands)}", flush=True)
+        print(f"        exemples du lexique : {', '.join(exemples)}", flush=True)
+        t1 = time.time()
+        try:
             try:
-                compo, expl = choisir(l, definition, cands, exemples, err)
+                options = proposer_options(l, definition, cands, exemples)
+            except Exception:
+                time.sleep(3)
+                options = proposer_options(l, definition, cands, exemples)
+        except Exception as e:
+            print(f"        ERREUR à la génération : {e}\n", flush=True)
+            res[l["mot"]] = ("", definition, f"erreur du modèle : {e}")
+            continue
+        tetes = [r for r in cands if classe(r) == l["classe"] and r not in COMPOSES]
+        if tetes and tetes[0] not in options:
+            options.append(tetes[0])                    # le synonyme (ex. « site » ≈ endroit) concourt toujours
+        piste = (l.get("proposition") or "").replace(" ", "")
+        if piste and l.get("source") == "composition proposée" and piste not in options:
+            options.append(piste)                       # la piste des vecteurs concourt aussi
+        print(f"        compositions proposées ({time.time() - t1:.0f} s, ordre du générateur) :", flush=True)
+        for k, o in enumerate(options, 1):
+            e = verifier(l["mot"], o, l["classe"])
+            print(f"          {k}. {o:24} {'refusée : ' + e if e else 'valide'}", flush=True)
+        valides = [o for o in options if not verifier(l["mot"], o, l["classe"])]
+        if not valides:
+            res[l["mot"]] = ("", definition, verifier(l["mot"], options[0], l["classe"]) if options else "aucune option")
+            continue
+        t2 = time.time()
+        if INVERSE_LLM:                                  # ancien reranker : le LLM devine le mot (lent)
+            try:
+                inv = dictionnaire_inverse(valides, l["classe"])
+            except Exception:
+                inv = {}
+            devines = {o: v[1] for o, v in inv.items()}
+            notes = sorted(((note_inverse(l["mot"], devines.get(o, [])) + 0.1 / (1 + options.index(o)), o)
+                            for o in valides), reverse=True)
+            print(f"        dictionnaire inverse ({time.time() - t2:.0f} s) :", flush=True)
+            for n_, o in notes:
+                print(f"          {o:24} « {inv.get(o, ('', []))[0]} » → {', '.join(devines.get(o, [])) or '(rien)'}"
+                      f"   note {n_:.2f}", flush=True)
+        else:                                            # reranker bge-m3 : sens de la composition ↔ définition
+            try:
+                sims = similarites(f"{l['mot']} : {definition}", [lecture(o) for o in valides])
             except Exception as e:
-                compo, expl, err = "", "", f"erreur du modèle : {e}"
-                break
-            err = verifier(l["mot"], compo, l["classe"])
-            if not err:
-                break
-        res[l["mot"]] = (compo, f"{definition} — {expl}", "") if not err else ("", definition, err)
+                print(f"        reranker indisponible ({e}) : ordre du générateur", flush=True)
+                sims = [0.0] * len(valides)
+            notes = sorted(((sim + (BONUS_SYNONYME if "+" not in o else 0.0), o)
+                            for sim, o in zip(sims, valides)), reverse=True)
+            print(f"        reranker bge-m3 ({time.time() - t2:.1f} s ; proximité avec « mot : définition ») :",
+                  flush=True)
+            for n_, o in notes:
+                print(f"          {o:24} « {lecture(o)} »   note {n_:.2f}", flush=True)
+        meilleure, score = notes[0][1], notes[0][0]
+        autres = " | ".join(f"{o} ({n:.2f})" for n, o in notes[1:])
+        print(f"        ⇒ RETENUE : {meilleure}\n", flush=True)
+        res[l["mot"]] = (meilleure, f"note {score:.2f} — {definition}"
+                                    + (f" — autres : {autres}" if autres else ""), "")
     return res
 
 
@@ -394,18 +551,22 @@ def ecrire(lignes):
 
 
 def main():
-    global MODELE, RAPPROCHER, RAG_ACTIF
+    global MODELE, RAPPROCHER, RAG_ACTIF, MODELE_INVERSE, INVERSE_LLM
     ap = argparse.ArgumentParser()
     ap.add_argument("--mot", action="append", help="tester sur ce mot (n'écrit rien)")
     ap.add_argument("--nombre", type=int, help="nombre de mots à traiter")
     ap.add_argument("--jusqua", help="heure d'arrêt, ex. 07:00")
     ap.add_argument("--modele", default=MODELE, help="modèle Ollama (défaut : qwen2.5:7b)")
     ap.add_argument("--rag", action="store_true", help="méthode RAG : définition, candidats, choix")
+    ap.add_argument("--modele-inverse", help="modèle du reranker LLM (avec --inverse-llm), par défaut le même")
+    ap.add_argument("--inverse-llm", action="store_true", help="reranker par LLM (lent) au lieu de bge-m3")
     ap.add_argument("--rapprocher", action="store_true",
                     help="ramener les mots inventés à la racine la plus proche (charge spaCy, ~1 Go de plus)")
     a = ap.parse_args()
     RAPPROCHER = a.rapprocher
     RAG_ACTIF = a.rag
+    MODELE_INVERSE = a.modele_inverse
+    INVERSE_LLM = a.inverse_llm
     MODELE = a.modele
 
     if a.mot:                            # test : affiche, n'enregistre rien
