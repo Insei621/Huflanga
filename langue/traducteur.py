@@ -88,6 +88,16 @@ ARTICLE_APRES = {"de la ": "la ", "de l'": "l'", "de l’": "l'", "du ": "le ", 
 AIMER = {"aimer", "adorer", "détester", "préférer", "haïr"}       # « j'aime les pommes » : générique
 METEO = {"chaud", "froid", "beau", "doux", "frais", "sec", "humide", "sombre", "clair", "nuit", "jour"}
 LIENS_PROP = {"donc": "donc", "mais": "mais", "puis": "puis", "ensuite": "puis"}
+# « avoir hâte / envie / besoin / peur de + infinitif » : expressions figées, rendues par un verbe
+IDIOMES_AVOIR = {"hâte": ("vouloir", "beaucoup"), "envie": ("vouloir", ""), "besoin": ("devoir", ""),
+                 "peur": ("craindre", "")}
+IDIOME_RE = re.compile(r"\b(j['’])?([^\W\d_]+) (hâte|envie|besoin|peur) d(?:e\s+|['’])(?=[^\W\d_]+(?:er|ir|re|oir)\b)",
+                       re.I)
+# « j'ai peur du chien », « j'ai envie d'une pomme » : l'expression suivie d'un nom
+IDIOME_NOM_RE = re.compile(r"\b(j['’])?([^\W\d_]+) (hâte|envie|besoin|peur) (du |de la |de l['’]|des |d['’]une |d['’]un )",
+                           re.I)
+ARTICLE_IDIOME = {"du ": "le ", "de la ": "la ", "de l'": "l'", "de l’": "l'", "des ": "les ", "d'une ": "une ",
+                  "d’une ": "une ", "d'un ": "un ", "d’un ": "un "}
 PAIRES = {"main", "œil", "pied", "oreille", "jambe", "bras", "genou", "épaule", "aile", "joue", "lèvre", "sein"}
 HABITUEL = {"souvent", "habituellement", "généralement", "régulièrement", "fréquemment"}
 PARFAIT = {"déjà", "enfin", "récemment"}
@@ -460,8 +470,10 @@ class Traducteur:
     def categorie(t, role):
         """Mot de catégorie d'un nom propre : personne (lama), ville (lomu) ou pays (nuka)."""
         cas = next((c.text.lower() for c in t.children if c.dep_ == "case"), "")
-        lieu = t.ent_type_ in ("LOC", "GPE") or role in "pfmtn"
-        if t.ent_type_ == "PER" or not lieu or role in "wljkxŋ":
+        # « rentrer à l'Hermite » : après un verbe de mouvement, « à X » est un lieu, pas une personne
+        vers_lieu = role in "sfm" and t.head.lemma_ in MOUVEMENT and cas in ("à", "au", "en", "dans", "de", "du")
+        lieu = t.ent_type_ in ("LOC", "GPE") or role in "pfmtn" or vers_lieu
+        if (t.ent_type_ == "PER" and not vers_lieu) or not lieu or (role in "wljkxŋ" and not vers_lieu):
             return "lama"
         return "lomu" if cas == "à" else "nuka"
 
@@ -1103,6 +1115,24 @@ class Traducteur:
                 return c
         return None
 
+    def idiomes(self, phrase):
+        """« J'ai hâte de partir » -> « Je veux beaucoup partir » (même personne, même temps)."""
+        def remplacer(m):
+            elide, aux, nom = m.group(1), m.group(2), m.group(3).lower()
+            avoir = next(((tps, p) for inf, tps, p in formes().get(aux.lower(), []) if inf == "avoir"), None)
+            if avoir is None:
+                return m.group(0)
+            verbe, adverbe = IDIOMES_AVOIR[nom]
+            forme = CJ.conjuguer(verbe, *avoir)
+            sujet = ("Je " if elide[0].isupper() else "je ") if elide else ""
+            if not elide and aux[0].isupper():
+                forme = forme.capitalize()
+            self.originaux[verbe] = f"{aux} {nom}"
+            return f"{sujet}{forme} {adverbe + ' ' if adverbe else ''}"
+        phrase = IDIOME_RE.sub(remplacer, phrase)
+        return IDIOME_NOM_RE.sub(lambda m: remplacer(m) + ARTICLE_IDIOME[m.group(4).lower()]
+                                 if remplacer(m) != m.group(0) else m.group(0), phrase)
+
     @staticmethod
     def forme_imperative(mot):
         """« viens » -> ('venir', personne) ; personne = (2, s), (2, p) ou (1, p) ; None sinon."""
@@ -1201,6 +1231,7 @@ class Traducteur:
         phrase = phrase[:1].upper() + phrase[1:]
         if phrase.rstrip().endswith("?"):
             phrase = INVERSION.sub(lambda m: f"{m.group(2)} {m.group(1).lower()}", phrase)   # « vois-tu » -> « tu vois »
+        phrase = self.idiomes(phrase)
         imp = self.imperatif(phrase) if len(re.findall(r"[.!?](?=\s|$)", phrase.strip())) <= 1 else None
         if imp:
             doc = self.analyser(imp[0])
