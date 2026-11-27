@@ -630,6 +630,7 @@ class Francais:
         self.notes = []
         self.mentions = set()   # racines déjà nommées dans le texte : « des oiseaux… les oiseaux »
         self.negation = False   # proposition niée : « pas de pain », « pas d'oiseaux »
+        self.exclamation = False  # phrase en hi : « Vivement que… ! »
 
     def noter(self, txt):
         if txt not in self.notes:
@@ -1105,6 +1106,8 @@ class Francais:
                 chaine = [("faire", "", False)] + chaine
             elif x == "ǁe":
                 circ.append("l'un l'autre")
+        if peri == "aller" and mode == "i":
+            peri = None                   # « que je rentre bientôt » : le souhait porte déjà l'avenir
         if peri == "aller":
             chaine = [("aller", "", False)] + chaine
             peri = None
@@ -1145,7 +1148,7 @@ class Francais:
         elif relative and C not in (None, "ka", "ki", "xa", "xi"):
             corps = [pro] + corps
         if mode == "i" and not imperatif:
-            corps = ["pourvu que"] + corps
+            corps = ["vivement que" if self.exclamation else "pourvu que"] + corps   # hi + souhaité
         if evid == "l":
             corps.append(", paraît-il")
         elif evid == "j":
@@ -1218,6 +1221,7 @@ class Francais:
     # ---------------------------------------------------------------- phrase
     def phrase(self, parts, props, reprise=None):
         imperatif = "he" in parts
+        self.exclamation = "hi" in parts
         out = []
         for k, p in enumerate(props):
             si = (p["verbe"] is not None and p["verbe"]["B"][1] == "e" and k + 1 < len(props)
