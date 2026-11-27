@@ -20,7 +20,7 @@ import spacy
 
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, RACINE)
-from langue.lexique import chercher, classe, Voisins, norm  # noqa: E402
+from langue.lexique import chercher, classe, Voisins, norm, RACINES, LEX, INVERSE_CLASSE  # noqa: E402
 
 CLASSE_DE = {"NOUN": "nom", "VERB": "verbe", "ADJ": "qualité", "ADV": "qualité"}
 SEUIL_SYNONYME = 0.70      # au-dessus : synonyme probable ; en dessous : à composer
@@ -57,10 +57,69 @@ def derive(lemme, cl):
 SORTIE = os.path.join(RACINE, "langue", "data", "propositions.csv")
 
 
+# racines que les vecteurs rapprochent à tort de tout (« au sein de » rend « sein » institutionnel)
+FAUX_AMIS = {"sein"}
+
+
+class Compositeur:
+    """Propose une composition « précision + tête » dont le sens combiné approche celui du mot.
+
+    Comme « roi - homme + femme ≈ reine » : on cherche la paire de racines (a, b) dont la somme des vecteurs
+    est la plus proche du mot ; b est la tête (même classe que le mot), a la précision placée devant.
+    """
+    def __init__(self, nlp):
+        import numpy as np
+        self.np = np
+        self.mots, self.classes, vecs = [], [], []
+        for r, info in RACINES.items():
+            fr = info["fr"]
+            if info["classe"] in ("nom", "verbe", "qualité") and " " not in fr and nlp.vocab[fr].has_vector                     and fr not in FAUX_AMIS:
+                self.mots.append(fr)
+                self.classes.append(info["classe"])
+                vecs.append(nlp.vocab[fr].vector)
+        m = np.array(vecs, dtype="float32")
+        self.m = m / (np.linalg.norm(m, axis=1, keepdims=True) + 1e-9)
+        self.nlp = nlp
+
+    def proposer(self, mot, cl, n=3, voisins_max=25):
+        np = self.np
+        lex = self.nlp.vocab[mot]
+        if not lex.has_vector:
+            return []
+        v = lex.vector / (np.linalg.norm(lex.vector) + 1e-9)
+        sims = self.m @ v
+        proches = [int(i) for i in np.argsort(-sims)[:voisins_max]]
+        tetes = [i for i in proches if self.classes[i] == (cl if cl != "qualité" else "qualité")]
+        if cl == "nom":
+            tetes = [i for i in proches if self.classes[i] == "nom"]
+        essais = []
+        for b in tetes:
+            for a in proches:
+                if a == b:
+                    continue
+                somme = self.m[a] + self.m[b]
+                score = float(somme @ v / (np.linalg.norm(somme) + 1e-9))
+                if score > sims[b] + 0.02:                 # la précision doit apporter quelque chose
+                    essais.append((score, f"{self.mots[a]}+{self.mots[b]}"))
+        essais.sort(reverse=True)
+        vus, out = set(), []
+        for score, compo in essais:
+            cle = (tuple(LEX[norm(p)] for p in compo.split("+")), cl)
+            inverse = "+".join(reversed(compo.split("+")))
+            if compo in vus or inverse in vus or cle in INVERSE_CLASSE:
+                continue                                   # déjà proposée (même paire) ou prise par un autre mot
+            vus.add(compo)
+            out.append(compo)
+            if len(out) >= n:
+                break
+        return out
+
+
 def main():
     voulu = int(sys.argv[1]) if len(sys.argv) > 1 else 3000
     nlp = spacy.load("fr_core_news_lg")
     voisins = Voisins(nlp)
+    compositeur = Compositeur(nlp)
     vec = nlp.vocab.vectors
     formes = [nlp.vocab.strings[k] for k, _ in sorted(vec.key2row.items(), key=lambda kr: kr[1])]
     # formes ordinaires seulement : minuscules, lettres (trait d'union permis), 3 lettres au moins
@@ -92,9 +151,14 @@ def main():
                 prop, sim, source = v[0], v[1], "sens proche"
             elif v:
                 sim = v[1]
+            autres = ""
+            if not source:                       # à composer : les meilleures paires de racines
+                options = compositeur.proposer(lemme, cl)
+                if options:
+                    prop, source, autres = options[0], "composition proposée", " | ".join(options[1:])
             lignes.append({"rang": rang, "mot": lemme, "classe": cl, "genre": genre,
                            "proposition": prop, "source": source or "à composer", "similarite": f"{sim:.2f}",
-                           "proche": v[0] if v else "",
+                           "proche": v[0] if v else "", "autres": autres,
                            "decision": ""})
             if len(lignes) >= voulu:
                 break

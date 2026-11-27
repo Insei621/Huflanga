@@ -74,7 +74,9 @@ Puis `python outils/construire.py` (lexique et atelier) et `python outils/page_e
      toujours juste, mais à vérifier (*parlement* ← parler est faux) ;
    - **dérivé ?** : nom court tiré d'un verbe (*saut* ← sauter, mais *coup* ← couper est faux) ;
    - **sens proche** : le mot du lexique le plus proche par le sens (*démontrer* → prouver), à vérifier ;
-   - **à composer** : rien de proche, il faut une composition.
+   - **composition proposée** : la paire de racines dont le sens combiné approche le mot (*centre* = ville + milieu),
+     avec deux autres idées dans la colonne « autres » ; une piste, souvent à corriger ;
+   - **à composer** : aucune piste trouvée.
 2. Ouvrir le fichier dans un tableur et remplir la colonne **decision** : `o` pour accepter la proposition, une
    composition (`aller+outil`) pour en mettre une autre, rien pour passer.
 3. `python outils/integrer.py --essai` pour voir ce qui serait ajouté, puis `python outils/integrer.py` pour
