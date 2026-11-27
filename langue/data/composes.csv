@@ -290,3 +290,5 @@ lorsque,quand,outil,
 appeler,nom,verbe,
 nommer,nom,verbe,
 écrit,écrire,verbe,
+transport,aller+outil,nom,m
+transporter,porter+aller,verbe,

@@ -478,7 +478,7 @@
 
 ## Composés
 
-133 mots formés de plusieurs racines, d'après `langue/data/composes.csv`. Les premières racines sont des épithètes (ou des adverbes devant un verbe), la dernière porte la trame et l'accent ; ǁa (causatif) et ǀ… (phase) se placent après le verbe.
+135 mots formés de plusieurs racines, d'après `langue/data/composes.csv`. Les premières racines sont des épithètes (ou des adverbes devant un verbe), la dernière porte la trame et l'accent ; ǁa (causatif) et ǀ… (phase) se placent après le verbe.
 
 | Mot | Composition | Forme | Classe |
 | --- | --- | --- | --- |
@@ -600,6 +600,8 @@
 | temple | dieu + maison | tewe MAmi | nom |
 | tempête | fort + vent | lije NOli | nom |
 | tonnerre | ciel + bruit | pako FUne | nom |
+| transport | aller + outil | muni ŊOni | nom |
+| transporter | porter + aller | fika MUni | verbe |
 | tronc | arbre + corps | sana PAta | nom |
 | université | grand + école | tupu TIfi | nom |
 | usine | fabriquer + maison | kojo MAmi | nom |

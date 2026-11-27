@@ -266,32 +266,38 @@ const MOUV=['on y est','on y va','on en vient'], PLACE=['dedans','dessus / à','
 const SUBS={
   quand:{titre:'« quand… »',ouvre:true,fin:['nipa-ta'],ex:'ʘ + proposition + nipa-ta (« au temps où »), placée en tête'},
   si:{titre:'« si… »',ouvre:false,fin:[','],ex:'aucun mot : le verbe de la condition prend le mode hypothétique -we ; une virgule la sépare'},
-  que:{titre:'« que… »',ouvre:true,fin:['pali-la'],ex:'ʘ + proposition + pali-la (« la chose que… »), à la place de l\'objet'}};
+  que:{titre:'« que… »',ouvre:true,fin:['pali-la'],ex:'ʘ + proposition + pali-la (« la chose que… »), à la place de l\'objet'},
+  parce:{titre:'« parce que… »',ouvre:true,fin:['malu',','],ex:'ʘ + proposition + malu : la cause vient en premier, en tête de phrase'},
+  pour:{titre:'« pour… »',ouvre:true,fin:['miki'],ex:'ʘ + proposition + miki, placée juste avant le verbe comme une postposition'},
+  rel:{titre:'relative (qui / que…)',ouvre:true,fin:[],ex:'ʘ + proposition, placée avant le nom comme une grande épithète ; le mot qui suit prend l\'accent. Laisse vide la case du nom décrit : « le chat qui dort » → pas de sujet, « le fruit que je mange » → pas d\'objet.'}};
+const sorteDe=cle=>cle.startsWith('rel_')?'rel':cle;
 const PROF_MAX=2;   // une proposition peut en contenir une autre, pas plus (lisibilité)
 
 function nomVide(){return {mot:'',nb:'a',un:false,poss:'',epi:''};}
 function propVide(){return {type:'',pers:'pa',insiste:false,pro3:'raka',sujet:nomVide(),temps:nomVide(),
   lieu:{...nomVide(),role:'p'},objet:nomVide(),neg:'',adv:'',verbe:'',ref:1,ant:1,asp:'a',evid:'w',mode:'a',part:'',
-  tempsMode:'nom',objetMode:'nom',sub:{},ferme:false};}
+  tempsMode:'nom',objetMode:'nom',causeMode:'',sub:{},ferme:false};}
 let LEX={}, etat=propVide();
 function prop(chemin){ return chemin?chemin.split('.').reduce((p,k)=>p.sub[k]||(p.sub[k]=propVide()),etat):etat; }
 
 // ------------------------------------------------------------ fabrication des mots
 const acc=w=>w&&/^[a-zŋ]/.test(w)?w.slice(0,2).toUpperCase()+w.slice(2):w;
 function entree(mot){ return LEX[(mot||'').trim().toLowerCase()]; }
-function groupe(n,role){
-  if(!n.mot.trim()) return {mots:[],err:''};
-  const e=entree(n.mot); if(!e) return {mots:[],err:`« ${n.mot} » n'est pas dans le lexique`};
-  if(e.c==='pronom') return {mots:[e.r[0]+'-'+role+'a'],err:''};
-  const mots=[]; if(n.poss) mots.push(n.poss+'-ka');
-  let epi=[]; if(n.epi.trim()){ const q=entree(n.epi); if(q) epi=q.r; else return {mots:[],err:`« ${n.epi} » n'est pas dans le lexique`}; }
-  mots.push(...epi);
+// ordre devant le nom (spécification) : possesseur, relatives et épithètes, nombre, nom
+function groupe(n,role,f,rel){
+  if(!n.mot.trim()) return {out:[],err:''};
+  const e=entree(n.mot); if(!e) return {out:[],err:`« ${n.mot} » n'est pas dans le lexique`};
+  if(e.c==='pronom') return {out:[[e.r[0]+'-'+role+'a',f]],err:''};
+  const out=[]; if(n.poss) out.push([n.poss+'-ka',f]);
+  if(rel&&rel.length) out.push(...rel);
+  let epi=[]; if(n.epi.trim()){ const q=entree(n.epi); if(q) epi=q.r; else return {out:[],err:`« ${n.epi} » n'est pas dans le lexique`}; }
+  out.push(...epi.map(w=>[w,f]));
   const suite=[]; if(n.un&&n.nb==='a') suite.push('ve');
   const mods=e.r.slice(0,-1).filter(x=>!/^[ǀǁ]/.test(x)), tete=e.r[e.r.length-1];
   suite.push(...mods, tete+'-'+role+n.nb);
-  if(epi.length) suite[0]=acc(suite[0]);                           // accent après une épithète
-  if(mods.length) suite[suite.length-1]=acc(suite[suite.length-1]); // tête d'un composé accentuée
-  return {mots:mots.concat(suite),err:''};
+  if(epi.length||(rel&&rel.length)) suite[0]=acc(suite[0]);           // accent après une épithète ou une relative
+  if(mods.length) suite[suite.length-1]=acc(suite[suite.length-1]);   // tête d'un composé accentuée
+  return {out:out.concat(suite.map(w=>[w,f])),err:''};
 }
 function trameA(P){ return [['p','t','k'],['f','s','x'],['m','n','ŋ']][[1,0,2][P.ant]][P.ref]+P.asp; }
 function personneC(P){
@@ -305,16 +311,23 @@ const texte=out=>out.map(([w])=>w).join(' ').replace(/ ,/g,',');
 function construire(P,sorte){
   const out=[], err=[], ex=[];
   const aj=(f,mots)=>mots.forEach(w=>out.push([w,f]));
-  const pre=sorte?`dans ${SUBS[sorte].titre} : `:'';
+  const pre=sorte?`dans la proposition ${SUBS[sorte].titre} : `:'';
   const fusion=r=>{ out.push(...r.out); err.push(...r.err); ex.push(...r.ex); };
+  const nom=(cle,role,f)=>{                // groupe nominal, avec sa relative éventuelle
+    let rel=null;
+    if(P[cle].rel){ const r=construire(P.sub['rel_'+cle]||(P.sub['rel_'+cle]=propVide()),'rel'); rel=r.out; err.push(...r.err); ex.push(...r.ex); }
+    const g=groupe(P[cle],role,f,rel); out.push(...g.out); if(g.err) err.push(pre+g.err);
+  };
   if(!sorte&&P.type) aj('phrase',[P.type]);
+  if(P.causeMode==='parce') fusion(construire(P.sub.parce||(P.sub.parce=propVide()),'parce'));
   if(P.tempsMode!=='nom') fusion(construire(P.sub[P.tempsMode]||(P.sub[P.tempsMode]=propVide()),P.tempsMode));
-  if(P.pers==='NOM'){ const g=groupe(P.sujet,'w'); aj('sujet',g.mots); if(g.err) err.push(pre+g.err); }
+  if(P.pers==='NOM') nom('sujet','w','sujet');
   else if(P.insiste) aj('sujet',[(P.pers?PRO_DE_C[P.pers]:P.pro3)+'-wa']);
-  if(P.tempsMode==='nom'){ const t=groupe(P.temps,'t'); aj('temps',t.mots); if(t.err) err.push(pre+t.err); }
-  const l=groupe(P.lieu,P.lieu.role); aj('lieu',l.mots); if(l.err) err.push(pre+l.err);
+  if(P.tempsMode==='nom') nom('temps','t','temps');
+  nom('lieu',P.lieu.role,'lieu');
   if(P.objetMode==='que') fusion(construire(P.sub.que||(P.sub.que=propVide()),'que'));
-  else{ const o=groupe(P.objet,'l'); aj('objet',o.mots); if(o.err) err.push(pre+o.err); }
+  else nom('objet','l','objet');
+  if(P.causeMode==='pour') fusion(construire(P.sub.pour||(P.sub.pour=propVide()),'pour'));
   if(P.neg) aj('négation',[P.neg]);
   let adv=[]; if(P.adv.trim()){ const q=entree(P.adv); if(q) adv=q.r; else err.push(pre+`« ${P.adv} » n'est pas dans le lexique`); }
   aj('adverbe',adv);
@@ -351,13 +364,14 @@ const C={phrase:'var(--f-phrase)',sujet:'var(--f-sujet)',temps:'var(--f-temps)',
 function boutons(ch,choix,val,cle,sous){
   return `<div class="seg2">${choix.map(([v,l,p])=>`<button type="button" data-p="${ch}" data-k="${cle}" ${sous?`data-sous="${sous}"`:''} data-v="${esc(v??'')}" aria-pressed="${(v??'')===(val??'')}" title="${esc(l)}">${p?`<span class="pict">${esc(p)}</span>&nbsp;`:''}${esc(l)}</button>`).join('')}</div>`;
 }
-function caseNom(ch,cle,titre,n,extra=''){
+function caseNom(ch,cle,titre,n,extra='',P=null,prof=0){
   const pron=entree(n.mot)?.c==='pronom';
+  const rel=P&&!pron&&n.mot&&prof<PROF_MAX?`<div class="rangee"><label><input type="checkbox" data-p="${ch}" data-k="rel" data-sous="${cle}" ${n.rel?'checked':''}> décrire avec une relative (qui… / que…)</label></div>${n.rel?blocSub(P,ch,'rel_'+cle,prof):''}`:'';
   return `<div class="rangee"><input class="champ" list="dl-noms" data-p="${ch}" data-k="mot" data-sous="${cle}" value="${esc(n.mot)}" placeholder="nom (ex. fruit, maison)" aria-label="${esc(titre)} : nom">
     ${pron?'':`<label>possesseur <select class="champ" data-p="${ch}" data-k="poss" data-sous="${cle}">${POSS.map(([l,v])=>`<option value="${v}" ${v===n.poss?'selected':''}>${esc(l)}</option>`).join('')}</select></label>
     <input class="champ" list="dl-qual" data-p="${ch}" data-k="epi" data-sous="${cle}" value="${esc(n.epi)}" placeholder="qualité (ex. rouge)" aria-label="${esc(titre)} : épithète">`}</div>
     ${pron||!n.mot?'':`<div class="rangee">${boutons(ch,NOMBRES,n.nb,'nb',cle)}
-      ${n.nb==='a'?`<label><input type="checkbox" data-p="${ch}" data-k="un" data-sous="${cle}" ${n.un?'checked':''}> « un » (ve)</label>`:''}</div>`}${extra}`;
+      ${n.nb==='a'?`<label><input type="checkbox" data-p="${ch}" data-k="un" data-sous="${cle}" ${n.un?'checked':''}> « un » (ve)</label>`:''}</div>`}${rel}${extra}`;
 }
 function frise(P,ch){
   const centre=[16.67,50,83.33][P.ref], dec=[-11,0,11][P.ant], act=centre+dec;
@@ -370,11 +384,11 @@ function frise(P,ch){
   </div>
   <div class="rangee"><label>L'action est</label>${boutons(ch,ANT.map(([l],i)=>[String(i),l+' la référence']),String(P.ant),'ant')}</div>`;
 }
-function blocSub(P,ch,mode,prof){
-  const S=P.sub[mode]||(P.sub[mode]=propVide()), sc=(ch?ch+'.':'')+mode;
+function blocSub(P,ch,cle,prof){
+  const sorte=sorteDe(cle), S=P.sub[cle]||(P.sub[cle]=propVide()), sc=(ch?ch+'.':'')+cle;
   return `<details class="sub" data-p="${sc}" ${S.ferme?'':'open'}>
-    <summary>${esc(SUBS[mode].titre)} <span class="apercu">${esc(texte(construire(S,mode).out))}</span></summary>
-    <p class="hint">${esc(SUBS[mode].ex)}</p>${cases(S,sc,prof+1,mode)}</details>`;
+    <summary>${esc(SUBS[sorte].titre)} <span class="apercu">${esc(texte(construire(S,sorte).out))}</span></summary>
+    <p class="hint">${esc(SUBS[sorte].ex)}</p>${cases(S,sc,prof+1,sorte)}</details>`;
 }
 function cases(P,ch,prof,sorte){
   const choixTemps=[['nom','un moment']].concat(prof<PROF_MAX?[['quand','« quand… »'],['si','« si… »']]:[]);
@@ -382,17 +396,20 @@ function cases(P,ch,prof,sorte){
   const liste=[
     ...(prof===0?[['phrase','Type de phrase','particule en tête',boutons(ch,TYPES,P.type,'type')]]:[]),
     ['sujet','Qui fait l\'action ?','la personne est portée par le verbe ; un nom prend -w',
-      boutons(ch,PERSONNES.map(([l,c])=>[c??'',l]),P.pers??'','pers')+(P.pers==='NOM'?caseNom(ch,'sujet','Sujet',P.sujet):
+      boutons(ch,PERSONNES.map(([l,c])=>[c??'',l]),P.pers??'','pers')+(P.pers==='NOM'?caseNom(ch,'sujet','Sujet',P.sujet,'',P,prof):
       `<div class="rangee"><label><input type="checkbox" data-p="${ch}" data-k="insiste" ${P.insiste?'checked':''}> insister avec le pronom (moi, je… : r- + -wa)</label>
        ${P.insiste&&!P.pers?boutons(ch,PRO3,P.pro3,'pro3'):''}</div>`)],
     ['temps','Quand ?','facultatif · un nom de temps (-t), ou une proposition',
       (choixTemps.length>1?`<div class="rangee">${boutons(ch,choixTemps,P.tempsMode,'tempsMode')}</div>`:'')+
-      (P.tempsMode==='nom'?caseNom(ch,'temps','Moment',P.temps):blocSub(P,ch,P.tempsMode,prof))],
+      (P.tempsMode==='nom'?caseNom(ch,'temps','Moment',P.temps,'',P,prof):blocSub(P,ch,P.tempsMode,prof))],
     ['lieu','Où ?','facultatif · la consonne dit le genre d\'endroit et le mouvement',caseNom(ch,'lieu','Lieu',P.lieu,
-      `<div class="grille" style="margin-top:6px"><span></span>${PLACE.map(p=>`<span>${p}</span>`).join('')}${MOUV.map((m,i)=>`<span>${m}</span>${LIEUX[i].map(c=>`<button type="button" data-p="${ch}" data-k="role" data-v="${c}" aria-pressed="${P.lieu.role===c}">-${c}</button>`).join('')}`).join('')}<span>avec</span><button type="button" data-p="${ch}" data-k="role" data-v="j" aria-pressed="${P.lieu.role==='j'}">-j</button></div>`)],
+      `<div class="grille" style="margin-top:6px"><span></span>${PLACE.map(p=>`<span>${p}</span>`).join('')}${MOUV.map((m,i)=>`<span>${m}</span>${LIEUX[i].map(c=>`<button type="button" data-p="${ch}" data-k="role" data-v="${c}" aria-pressed="${P.lieu.role===c}">-${c}</button>`).join('')}`).join('')}<span>avec</span><button type="button" data-p="${ch}" data-k="role" data-v="j" aria-pressed="${P.lieu.role==='j'}">-j</button></div>`,P,prof)],
     ['objet','Quoi ? (objet)','facultatif · -l, juste avant le verbe ; ou « que… »',
       (choixObjet.length>1?`<div class="rangee">${boutons(ch,choixObjet,P.objetMode,'objetMode')}</div>`:'')+
-      (P.objetMode==='nom'?caseNom(ch,'objet','Objet',P.objet):blocSub(P,ch,'que',prof))],
+      (P.objetMode==='nom'?caseNom(ch,'objet','Objet',P.objet,'',P,prof):blocSub(P,ch,'que',prof))],
+    ...(prof<PROF_MAX?[['subordonnée','Pourquoi ?','facultatif · une cause (en tête de phrase) ou un but (avant le verbe)',
+      `<div class="rangee">${boutons(ch,[['','—'],['parce','« parce que… »'],['pour','« pour… »']],P.causeMode,'causeMode')}</div>`+
+      (P.causeMode?blocSub(P,ch,P.causeMode,prof):'')]]:[]),
     ['négation','Négation','juste devant le verbe',boutons(ch,NEGS,P.neg,'neg')],
     ['verbe','Verbe','racine + personne + temps + attitude',
       `<div class="rangee"><input class="champ" list="dl-verbes" data-p="${ch}" data-k="verbe" value="${esc(P.verbe)}" placeholder="verbe ou qualité (ex. manger, rouge)" aria-label="Verbe">
@@ -413,7 +430,7 @@ function sortie(){
   $('c-res').innerHTML=out.length?out.map(([w,f])=>w===','?',':` <mark class="seg" style="--c:${C[f]}" title="${esc(f)}">${esc(w)}</mark>`).join('').trim():'—';
   $('c-ex').innerHTML=(err.length?`<div class="err">${err.map(esc).join(' · ')}</div>`:'')+ex.map(esc).join('<br>');
   document.querySelectorAll('#cases details.sub').forEach(d=>{   // aperçu des propositions repliées
-    const s=d.querySelector(':scope>summary .apercu'), sorte=d.dataset.p.split('.').pop();
+    const s=d.querySelector(':scope>summary .apercu'), sorte=sorteDe(d.dataset.p.split('.').pop());
     if(s) s.textContent=texte(construire(prop(d.dataset.p),sorte).out);
   });
   derniere=phrase;
