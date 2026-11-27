@@ -15,10 +15,10 @@ import re
 
 try:
     from langue import conjugaison as cj
-    from langue.lexique import RACINES, COMPOSES, INVERSE_COMPOSES, PARTICULES, LEX, nom_lisible
+    from langue.lexique import RACINES, COMPOSES, INVERSE_COMPOSES, INVERSE_CLASSE, PARTICULES, LEX, nom_lisible
 except ImportError:
     import conjugaison as cj
-    from lexique import RACINES, COMPOSES, INVERSE_COMPOSES, PARTICULES, LEX, nom_lisible
+    from lexique import RACINES, COMPOSES, INVERSE_COMPOSES, INVERSE_CLASSE, PARTICULES, LEX, nom_lisible
 
 VOY = "aeiou"
 DIG = ["da", "ve", "di", "vo", "du", "va", "de", "vi", "do", "vu"]
@@ -614,7 +614,8 @@ def gn_simple(g):
     for n in range(min(3, len(mods)), 0, -1):
         cle = tuple(x["racine"] for x in mods[-n:]) + (tete,)
         if cle in INVERSE_COMPOSES:
-            mot = INVERSE_COMPOSES[cle]
+            # un groupe nominal : on préfère le composé nom (« calcul ») au verbe (« calculer »)
+            mot = INVERSE_CLASSE.get((cle, "nom")) or INVERSE_CLASSE.get((cle, "qualité")) or INVERSE_COMPOSES[cle]
             info = COMPOSES.get(mot.lower(), {})
             reste = [x for x in g["mods"] if not (x[0] == "nue" and x[1] in mods[-n:])]
             return mot, info.get("genre") or "m", reste
@@ -657,8 +658,9 @@ class Francais:
             n = len(g["mods"]) - len(mods)
             parts = [x["info"]["fr"] for k, x in g["mods"] if k == "nue"][-n:] + [info["fr"]]
             self.noter(f"« {fr} » est un composé ({' + '.join(parts)}) ; il peut aussi se lire mot à mot")
-        if info["classe"] in ("verbe",) and fr == info["fr"]:
+        if info["classe"] in ("verbe", "qualité") and fr == info["fr"]:   # vitesse <- rapide
             fr = self.nom_de_verbe(m["racine"], fr)
+            genre = COMPOSES.get(fr, {}).get("genre") or genre
         # précisions
         avant, apres, nombre_txt, possesseur, rels, demonstratif = [], [], None, None, [], None
         sup = False
@@ -838,9 +840,8 @@ class Francais:
         for n in range(min(2, len(mods)), -1, -1):
             for avec_parts in (True, False):
                 cle = tuple(mods[len(mods) - n:]) + (r,) + (tuple(parts) if avec_parts else ())
-                if len(cle) > 1 and cle in INVERSE_COMPOSES and COMPOSES.get(INVERSE_COMPOSES[cle].lower(), {}).get(
-                        "classe") == "verbe":
-                    mot = INVERSE_COMPOSES[cle]
+                if len(cle) > 1 and (cle, "verbe") in INVERSE_CLASSE:
+                    mot = INVERSE_CLASSE[(cle, "verbe")]
                     restants = parts if not avec_parts else []
                     lit = " + ".join(RACINES[x]["fr"] if x in RACINES else x for x in cle)
                     self.noter(f"« {mot} » est un composé ({lit}) ; il peut aussi se lire mot à mot")

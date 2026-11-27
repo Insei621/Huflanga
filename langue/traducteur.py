@@ -626,7 +626,9 @@ class Traducteur:
         # passé simple reconnu à sa forme (spaCy le lit souvent comme un présent) : il mangea, ils partirent
         temps_ecrits = {x[1] for x in formes().get(texte_v, [])}
         passe_simple = temps_ecrits == {"passé simple"}
-        futur_suffixe = re.search(r"(rai|ras|ra|rons|rez|ront)$", texte_v) and not re.search(r"(rais|rait)$", texte_v)             and not passe_simple                       # « il pleura » n'est pas un futur
+        # futur reconnu à sa terminaison, sauf si la table des formes dit autre chose
+        # (« nous mesurons » est un présent, « il pleura » un passé simple)
+        futur_suffixe = re.search(r"(rai|ras|ra|rons|rez|ront)$", texte_v) and not re.search(r"(rais|rait)$", texte_v)             and not passe_simple and (not temps_ecrits or "futur" in temps_ecrits)
         cond_suffixe = re.search(r"(rais|rait|rions|riez|raient)$", texte_v)
         if any(a.dep_ == "aux:tense" or (a.dep_ == "aux:pass" and (lemme or v.lemma_) in ETRE_AUX)
                for a in auxs) and part_passe:

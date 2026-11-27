@@ -478,21 +478,31 @@
 
 ## Composés
 
-135 mots formés de plusieurs racines, d'après `langue/data/composes.csv`. Les premières racines sont des épithètes (ou des adverbes devant un verbe), la dernière porte la trame et l'accent ; ǁa (causatif) et ǀ… (phase) se placent après le verbe.
+240 mots formés de plusieurs racines, d'après `langue/data/composes.csv`. Les premières racines sont des épithètes (ou des adverbes devant un verbe), la dernière porte la trame et l'accent ; ǁa (causatif) et ǀ… (phase) se placent après le verbe.
 
 | Mot | Composition | Forme | Classe |
 | --- | --- | --- | --- |
+| acide | mordre + eau | menu LApu | nom |
 | aigle | grand + oiseau | tupu TEti | nom |
+| aimant | métal + tirer | miŋe JInu | nom |
 | allumer | brûler + ǁa | muke ǁa | verbe |
+| analyse | partie + voir | ŋeti MAka | nom |
+| analyser | partie + voir | ŋeti MAka | verbe |
 | approcher | près + aller | kiwa MUni | verbe |
+| astronomie | étoile + savoir | sita KUpa | nom |
+| atome | petit + partie | pupi ŊEti | nom |
 | aube | début + jour | lajo PIti | nom |
 | aurore | début + jour | lajo PIti | nom |
 | automne | vieux + saison | taku NIxi | nom |
 | autrefois | vieux + temps | taku NIpa | nom |
 | avion | voler + bateau | lila NEŋi | nom |
+| bactérie | petit + vivre | pupi KUmi | nom |
 | barbe | visage + cheveu | saso JUwi | nom |
+| barrage | eau + mur | lapu JEje | nom |
+| batterie | métal + feu + boîte | miŋe nimi JAxa | nom |
 | bibliothèque | livre + maison | teke MAmi | nom |
 | bientôt | près + temps | kiwa NIpa | nom |
+| biologie | vivre + savoir | kumi KUpa | nom |
 | blanchir | blanc + devenir | lepe PEsu | verbe |
 | blesser | douleur + faire | pexo PApu | verbe |
 | boue | mouillé + terre | jepi NUka | nom |
@@ -501,84 +511,155 @@
 | brise | petit + vent | pupi NOli | nom |
 | buisson | petit + arbre | pupi SAna | nom |
 | bureau | travail + chambre | wema PIso | nom |
+| bâtiment | grand + maison | tupu MAmi | nom |
 | caillou | petit + pierre | pupi PUwu | nom |
+| calcul | nombre + penser | ŋota TUni | nom |
+| calculatrice | compter + outil | kuji ŊOni | nom |
+| calculer | nombre + penser | ŋota TUni | verbe |
 | canard | eau + oiseau | lapu TEti | nom |
 | capitale | chef + ville | wuso LOmu | nom |
+| capteur | ressentir + outil | wifi ŊOni | nom |
+| cellule | petit + boîte | pupi JAxa | nom |
+| cercle | rond + chemin | kuse NAlo | nom |
+| cerveau | penser + tête | tuni LUku | nom |
 | chaise | s'asseoir + outil | suti ŊOni | nom |
 | chanteur | chanter + personne | naju KAtu | nom |
 | chapeau | tête + vêtement | luku JOfe | nom |
+| charbon | feu + pierre | nimi PUwu | nom |
 | chasseur | chasser + personne | koka KAtu | nom |
 | chauffer | chaud + ǁa | kawi ǁa | verbe |
+| chercheur | chercher + personne | jipe KAtu | nom |
+| chimie | mélanger + savoir | felu KUpa | nom |
+| climat | air + saison | mefa NIxi | nom |
 | clé | porte + outil | luse ŊOni | nom |
+| code | signe + langage | niŋo ŊEpa | nom |
 | colline | petit + montagne | pupi KIsu | nom |
+| conception | penser + construire | tuni KOjo | nom |
+| concevoir | penser + construire | tuni KOjo | verbe |
 | continuer | faire + ǀe | papu ǀe | verbe |
 | crépuscule | fin + jour | sile PIti | nom |
 | cuillère | manger + outil | kaki ŊOni | nom |
 | cuisine | cuire + chambre | lufu PIso | nom |
 | côte | mer + bord | tuja WOwu | nom |
+| dessin | image + faire | ŋemi PApu | nom |
 | dessiner | image + faire | ŋemi PApu | verbe |
+| donnée | nombre + chose | ŋota PAli | nom |
 | désert | sec + terre | saja NUka | nom |
 | enseigner | apprendre + ǁa | jaji ǁa | verbe |
 | escalier | monter + chemin | jote NAlo | nom |
+| espace | vide + endroit | lofo JOma | nom |
+| espèce | vivre + famille | kumi FAme | nom |
 | expliquer | comprendre + ǁa | weka ǁa | verbe |
+| expérience | essayer + chose | lafi PAli | nom |
+| expérimenter | essayer + chose | lafi PAli | verbe |
+| fil | métal + corde | miŋe KApe | nom |
 | fille | femme + enfant | tina LAka | nom |
 | fils | homme + enfant | luta LAka | nom |
 | fleuve | grand + rivière | tupu KIme | nom |
 | foule | beaucoup + personne | mupu KAtu | nom |
 | four | cuire + boîte | lufu JAxa | nom |
+| fraction | partie + nombre | ŋeti ŊOta | nom |
 | frontière | pays + bord | fipi WOwu | nom |
+| galaxie | étoile + famille | sita FAme | nom |
 | gant | main + vêtement | kita JOfe | nom |
 | garçon | homme + enfant | luta LAka | nom |
+| gaz | air + chose | mefa PAli | nom |
 | grand-mère | vieux + mère | taku KIpi | nom |
 | grand-père | vieux + père | taku LIki | nom |
 | grandir | grand + devenir | tupu PEsu | verbe |
+| gravité | terre + tirer | nuka JInu | nom |
+| gène | graine + signe | mopa NIŋo | nom |
+| hypothèse | essayer + idée | lafi FIto | nom |
 | hôpital | guérir + maison | sone MAmi | nom |
 | hôtel | dormir + maison | mawa MAmi | nom |
+| infini | sans + fin | loke SIle | qualité |
+| information | savoir + chose | kupa PAli | nom |
+| ingénierie | construire + savoir | kojo KUpa | nom |
+| ingénieur | construire + personne | kojo KAtu | nom |
+| internet | monde + lier + corde | jile nupe KApe | nom |
 | inventer | nouveau + faire | muta PApu | verbe |
 | jaunir | jaune + devenir | jisa PEsu | verbe |
+| laboratoire | essayer + maison | lafi MAmi | nom |
 | lampe | lumière + outil | foti ŊOni | nom |
 | larme | œil + eau | lati LApu | nom |
+| levier | lever + bâton | sufe PEni | nom |
+| ligne | mince + chemin | jeku NAlo | nom |
+| liquide | couler + chose | tawa PAli | nom |
 | longtemps | long + temps | jumu NIpa | nom |
 | loup | forêt + chien | muja NOpu | nom |
 | lèvre | bouche + bord | joki WOwu | nom |
+| machine | travailler + outil | naki ŊOni | nom |
 | magasin | vendre + maison | joju MAmi | nom |
 | manteau | froid + vêtement | pike JOfe | nom |
 | marchand | vendre + personne | joju KAtu | nom |
+| masse | lourd + chose | pujo PAli | nom |
+| mathématiques | nombre + savoir | ŋota KUpa | nom |
+| matériau | construire + chose | kojo PAli | nom |
+| mesure | grand + compter | tupu KUji | nom |
+| mesurer | grand + compter | tupu KUji | verbe |
 | midi | milieu + jour | jeno PIti | nom |
 | minuit | milieu + nuit | jeno WAku | nom |
 | minute | petit + heure | pupi TOme | nom |
+| modèle | petit + image | pupi ŊEmi | nom |
+| moitié | milieu + partie | jeno ŊEti | nom |
+| molécule | lier + partie | nupe ŊEti | nom |
+| moteur | tourner + outil | tepa ŊOni | nom |
 | mouiller | mouillé + ǁa | jepi ǁa | verbe |
+| mouvement | changer + endroit | susa JOma | nom |
+| multiplication | beaucoup + ajouter | mupu NUxu | nom |
+| multiplier | beaucoup + ajouter | mupu NUxu | verbe |
 | murmurer | doux + parler | fete LIni | verbe |
+| muscle | fort + viande | lije WUlu | nom |
 | médecin | guérir + personne | sone KAtu | nom |
+| médecine | guérir + savoir | sone KUpa | nom |
+| médicament | guérir + chose | sone PAli | nom |
+| méthode | savoir + chemin | kupa NAlo | nom |
+| nerf | ressentir + corde | wifi KApe | nom |
 | nettoyer | propre + ǁa | tiŋi ǁa | verbe |
 | noircir | noir + devenir | liwi PEsu | verbe |
 | nourrir | manger + ǁa | kaki ǁa | verbe |
 | nouvelle | nouveau + mot | muta TUto | nom |
 | océan | grand + mer | tupu TUja | nom |
+| onde | tourner + chemin | tepa NAlo | nom |
 | orage | fort + pluie | lije WUti | nom |
+| ordinateur | penser + boîte | tuni JAxa | nom |
+| organe | corps + partie | pata ŊEti | nom |
 | orteil | pied + doigt | leko WAje | nom |
 | ouvrier | travail + personne | wema KAtu | nom |
+| oxygène | vivre + air | kumi MEfa | nom |
 | pantalon | jambe + vêtement | wiko JOfe | nom |
 | paysan | champ + personne | fusi KAtu | nom |
 | peindre | couleur + mettre | wala NIku | verbe |
+| physique | chose + savoir | pali KUpa | nom |
 | plage | mer + bord | tuja WOwu | nom |
+| plan | construire + image | kojo ŊEmi | nom |
+| planète | ciel + terre | pako NUka | nom |
+| point | petit + signe | pupi NIŋo | nom |
 | pont | rivière + chemin | kime NAlo | nom |
 | port | bateau + endroit | neŋi JOma | nom |
 | pouce | grand + doigt | tupu WAje | nom |
+| preuve | vrai + signe | moku NIŋo | nom |
 | printemps | nouveau + saison | muta NIxi | nom |
 | problème | difficile + chose | sola PAli | nom |
 | professeur | école + personne | tifi KAtu | nom |
+| programme | écrire + chemin | suwu NAlo | nom |
+| programmer | écrire + chemin | suwu NAlo | verbe |
+| prouver | vrai + montrer | moku JUpo | verbe |
 | pâlir | blanc + devenir | lepe PEsu | verbe |
 | pêcheur | poisson + personne | jiti KAtu | nom |
 | raconter | histoire + dire | fife TAlu | verbe |
+| radio | loin + son | lime FUne | nom |
 | refroidir | froid + ǁa | pike ǁa | verbe |
 | reine | femme + roi | tina WUso | nom |
 | restaurant | manger + maison | kaki MAmi | nom |
 | rive | rivière + bord | kime WOwu | nom |
+| robot | métal + personne | miŋe KAtu | nom |
 | rocher | grand + pierre | tupu PUwu | nom |
 | rougir | rouge + devenir | wiwa PEsu | verbe |
 | ruisseau | petit + rivière | pupi KIme | nom |
 | réchauffer | chaud + ǁa | kawi ǁa | verbe |
+| réseau | lier + corde | nupe KApe | nom |
+| résultat | fin + chose | sile PAli | nom |
 | réveiller | dormir + ǀo + ǁa | mawa ǀo ǁa | verbe |
 | s'approcher | près + aller | kiwa MUni | verbe |
 | s'assombrir | sombre + devenir | tefo PEsu | verbe |
@@ -586,6 +667,9 @@
 | s'éloigner | loin + aller | lime MUni | verbe |
 | salir | sale + ǁa | note ǁa | verbe |
 | salive | bouche + eau | joki LApu | nom |
+| santé | bon + corps | panu PAta | nom |
+| science | vrai + savoir | moku KUpa | nom |
+| scientifique | savoir + personne | kupa KAtu | nom |
 | se reposer | calme + rester | ŋika FUma | verbe |
 | se réveiller | dormir + ǀo | mawa ǀo | verbe |
 | se taire | parler + ǀo | lini ǀo | verbe |
@@ -597,34 +681,57 @@
 | sueur | peau + eau | pute LApu | nom |
 | sécher | sec + ǁa | saja ǁa | verbe |
 | tasse | boire + outil | nilu ŊOni | nom |
+| technique | faire + manière | papu JEli | nom |
+| technologie | outil + savoir | ŋoni KUpa | nom |
 | temple | dieu + maison | tewe MAmi | nom |
+| température | chaud + nombre | kawi ŊOta | nom |
 | tempête | fort + vent | lije NOli | nom |
+| théorie | savoir + idée | kupa FIto | nom |
 | tonnerre | ciel + bruit | pako FUne | nom |
+| tour | haut + maison | jujo MAmi | nom |
 | transport | aller + outil | muni ŊOni | nom |
 | transporter | porter + aller | fika MUni | verbe |
 | tronc | arbre + corps | sana PAta | nom |
+| tunnel | dessous + chemin | fopu NAlo | nom |
+| tuyau | eau + chemin | lapu NAlo | nom |
+| téléphone | loin + voix | lime KIxi | nom |
+| télévision | loin + image | lime ŊEmi | nom |
+| univers | tout + monde | kena JIle | nom |
 | université | grand + école | tupu TIfi | nom |
 | usine | fabriquer + maison | kojo MAmi | nom |
+| vaccin | contre + maladie | nefe KIŋo | nom |
 | vallée | bas + terre | wene NUka | nom |
 | vendeur | vendre + personne | joju KAtu | nom |
 | verdir | vert + devenir | topo PEsu | verbe |
 | verre | boire + outil | nilu ŊOni | nom |
 | vider | vide + ǁa | lofo ǁa | verbe |
 | vieillir | vieux + devenir | taku PEsu | verbe |
+| virus | petit + maladie | pupi KIŋo | nom |
+| volcan | feu + montagne | nimi KIsu | nom |
 | voleur | dérober + personne | noxa KAtu | nom |
 | éclair | ciel + feu | pako NImi | nom |
+| écran | image + mur | ŋemi JEje | nom |
 | écrivain | écrire + personne | suwu KAtu | nom |
 | église | dieu + maison | tewe MAmi | nom |
+| électricité | métal + feu | miŋe NImi | nom |
+| électrique | métal + feu | miŋe NImi | qualité |
 | élève | apprendre + enfant | jaji LAka | nom |
+| élément | premier + chose | wosa PAli | nom |
+| énergie | fort + chose | lije PAli | nom |
+| équation | même + signe | nata NIŋo | nom |
 | étudiant | apprendre + personne | jaji KAtu | nom |
+| évoluer | lent + changer | loja SUsa | verbe |
+| évolution | lent + changer | loja SUsa | nom |
 
 ## Synonymes
 
-158 mots français rendus par une racine existante.
+178 mots français rendus par une racine existante.
 
 | Mot | Rendu par | Racine |
 | --- | --- | --- |
 | achever | finir | meto |
+| addition | ajouter | nuxu |
+| additionner | ajouter | nuxu |
 | adorer | aimer | pipa |
 | affirmer | dire | talu |
 | aide | aider | lale |
@@ -649,6 +756,7 @@
 | briser | casser | fuwi |
 | brûlant | chaud | kawi |
 | camarade | ami | sapa |
+| chaleur | chaud | kawi |
 | chanson | chanter | naju |
 | choix | choisir | seju |
 | classe | école | tifi |
@@ -656,6 +764,7 @@
 | considérer | penser | tuni |
 | content | heureux | soku |
 | copain | ami | sapa |
+| courant | couler | tawa |
 | croiser | rencontrer | woni |
 | créer | faire | papu |
 | cueillir | prendre | nani |
@@ -665,6 +774,8 @@
 | différent | autre | puka |
 | diriger | conduire | fiwu |
 | discuter | parler | lini |
+| diviser | partager | toso |
+| division | partager | toso |
 | débuter | commencer | kosa |
 | décision | décider | juxu |
 | déclarer | dire | talu |
@@ -707,6 +818,7 @@
 | mal | mauvais | kuti |
 | maman | mère | kipi |
 | matinée | matin | june |
+| matière | chose | pali |
 | mener | conduire | fiwu |
 | mensonge | mentir | suxi |
 | mignon | beau | muwe |
@@ -715,6 +827,7 @@
 | mort | mourir | mati |
 | musique | chanter | naju |
 | méchant | mauvais | kuti |
+| mélange | mélanger | felu |
 | mémoire | se souvenir | lixu |
 | naissance | naître | wopo |
 | neiger | neige | tipe |
@@ -733,9 +846,11 @@
 | placer | mettre | niku |
 | plante | herbe | tuwi |
 | pleuvoir | pluie | wuti |
+| poids | lourd | pujo |
 | pomme | fruit | tiju |
 | poser | mettre | niku |
 | posséder | garder | nono |
+| pression | serrer | sunu |
 | principal | important | ŋipu |
 | produire | faire | papu |
 | promesse | promettre | maxe |
@@ -745,10 +860,13 @@
 | prêter | donner | kiku |
 | question | demander | tafu |
 | quitter | partir | tiwo |
+| recherche | chercher | jipe |
+| rechercher | chercher | jipe |
 | reconnaître | connaître | tusu |
 | regarder | voir | maka |
 | rentrer | retourner | suje |
 | rouler | tourner | tepa |
+| réaction | répondre | jeta |
 | réfléchir | penser | tuni |
 | réponse | répondre | jeta |
 | rêve | rêver | somo |
@@ -764,10 +882,14 @@
 | soigner | guérir | sone |
 | soirée | soir | luwa |
 | sol | terre | nuka |
+| solide | dur | kaxe |
 | souhaiter | vouloir | wisu |
+| soustraction | enlever | paxu |
+| soustraire | enlever | paxu |
 | souvenir | se souvenir | lixu |
 | sucré | sucre | noŋu |
 | supposer | croire | pele |
+| surface | dessus | seto |
 | taper | frapper | nuji |
 | terminer | finir | meto |
 | trancher | couper | tota |
@@ -775,10 +897,13 @@
 | vaincre | gagner | jewa |
 | vie | vivre | kumi |
 | visiter | voir | maka |
+| vitesse | rapide | losi |
 | voyage | voyager | lifa |
 | vraiment | vrai | moku |
+| vérité | vrai | moku |
 | vérité | vrai | moku |
 | âgé | vieux | taku |
 | écouter | entendre | tili |
 | écrit | écrire | suwu |
+| égal | même | nata |
 | énorme | grand | tupu |

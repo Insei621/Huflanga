@@ -54,6 +54,8 @@ for r in sorted(_lignes, key=lambda r: r["classe"] == "corrélatif"):
 
 COMPOSES = {}          # mot français -> {parties: [racines ou particules], classe, genre}
 INVERSE_COMPOSES = {}  # tuple de racines (≥ 2) -> mot français (le premier listé l'emporte)
+# même tuple, selon l'emploi : toute racine peut être nom ou verbe (calcul / calculer = nombre + penser)
+INVERSE_CLASSE = {}    # (tuple, classe) -> mot français
 ERREURS_COMPOSES = []
 with open(os.path.join(DATA, "composes.csv"), encoding="utf-8") as f:
     for r in csv.DictReader(f):
@@ -76,6 +78,7 @@ with open(os.path.join(DATA, "composes.csv"), encoding="utf-8") as f:
         COMPOSES[mot] = {"parties": parties, "classe": r["classe"], "genre": r.get("genre", "")}
         if len(parties) > 1:
             INVERSE_COMPOSES.setdefault(tuple(parties), r["mot"])
+            INVERSE_CLASSE.setdefault((tuple(parties), r["classe"]), r["mot"])
 
 
 def chercher(lemme):
