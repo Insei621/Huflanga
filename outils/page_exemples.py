@@ -1,4 +1,4 @@
-"""Construit web/exemples.html : toutes les formulations de la langue, chacune avec sa traduction française.
+"""Construit web/exemples.html, wiki/Exemples.md et wiki/Avantages.md : toutes les formulations de la langue, chacune avec sa traduction française.
 
   python outils/page_exemples.py
 
@@ -362,6 +362,85 @@ def section_phrases():
             + "</div></section>")
 
 
+
+# ---------------------------------------------------------------- wiki (Markdown)
+MENU = '[Accueil](Accueil.md) · [Phonologie](Phonologie.md) · [Le verbe](Le-verbe.md) · [Le nom](Le-nom.md) · [La phrase](La-phrase.md) · [Nombres](Nombres.md) · [Lexique](Lexique.md) · [Exemples](Exemples.md) · [Avantages](Avantages.md) · [Décisions](Decisions.md) · [Outils](Outils.md)'
+
+
+def md_exemple(texte):
+    """« [contexte] cœur [suite] — note » -> Markdown : contexte en italique, cœur en gras."""
+    note = ""
+    if " — " in texte:
+        texte, note = texte.split(" — ", 1)
+    out = []
+    for i, bout in enumerate(texte.replace("]", "[").split("[")):
+        if bout.strip():
+            b = bout.strip()
+            out.append(f"*{b}*" if i % 2 else f"**{b}**")
+    return " ".join(out) + (f" — {note}" if note else "")
+
+
+def md_cellule(t):
+    return t.replace("|", "\\|")
+
+
+def wiki_exemples():
+    l = [MENU, "", "# Exemples", "",
+         "Chaque forme avec un exemple français en contexte : le *contexte en italique* impose le sens, le **texte en "
+         "gras** correspond au mot de la langue. La colonne « traduction automatique » montre ce que donne la relecture "
+         "de la forme seule. Page générée par `outils/page_exemples.py` (aussi en HTML : `web/exemples.html`).", "",
+         "## Ce qui change le sens", ""]
+    for titre, expl, exs in CONTRASTES:
+        l += [f"### {titre}", "", expl, "", "| Langue | Traduction | Sens |", "| --- | --- | --- |"]
+        l += [f"| `{md_cellule(x)}` | {md_cellule(fr(x))} | {md_cellule(s)} |" for x, s in exs]
+        l.append("")
+    l += ["## Le temps : trame A", "",
+          "Trois moments : **maintenant**, la **référence** (le moment dont on parle) et l'**action**. Le lieu de la "
+          "consonne place la référence (lèvres = passé, avant de la langue = présent, arrière = futur), son mode place "
+          "l'action (occlusive = pile, fricative = avant, nasale = après), la voyelle donne l'aspect. "
+          "Explication détaillée : [Le verbe](Le-verbe.md#lire-le-temps--maintenant-référence-action).", ""]
+    for li, ligne in enumerate(A_CONS):
+        for ti, c in enumerate(ligne):
+            l += [f"### -{c}… · {TEMPS[ti]}, {ANT[li]}", "", CADRES[c], "",
+                  "| Forme | Aspect | Exemple en contexte | Traduction automatique |", "| --- | --- | --- | --- |"]
+            for v, nom, _ in ASPECTS:
+                A = c + v
+                forme = "kaki-ta" + ("" if A == "ta" else "-" + A)
+                l.append(f"| `{forme}` | {nom} | {md_cellule(md_exemple(EXEMPLES_A[A]))} | {md_cellule(fr(forme))} |")
+            l += ["", f"> **Ce que la langue gagne :** {GAINS_A[c]}", ""]
+    l += ["### Les aspects", ""] + [f"- **-{v}** {n} : {s}" for v, n, s in ASPECTS] + [""]
+    l += ["## La source et le mode : trame B", "",
+          "La consonne dit d'où vient l'information, la voyelle dit si l'action est réelle, supposée, souhaitée, "
+          "possible ou obligatoire. Exemple : `wutin` = il pleut.", ""]
+    for e, en, es in EVID:
+        l += [f"### -{e}… · {en} ({es})", "", "| Forme | Mode | Exemple en contexte | Traduction automatique |",
+              "| --- | --- | --- | --- |"]
+        for m, mn, _ in MODES:
+            B = e + m
+            forme = "wutin" + ("" if B == "wa" else "-" + B)
+            l.append(f"| `{forme}` | {mn} | {md_cellule(md_exemple(EXEMPLES_B[B]))} | {md_cellule(fr(forme))} |")
+        l.append("")
+    l += [f"> **Ce que la langue gagne :** {GAINS_B}", "", "## Les personnes : trame C", "",
+          "| Forme | Personne | Traduction |", "| --- | --- | --- |"]
+    for c, nom in PERSONNES:
+        forme = "tiju-la kaki" + ("n" if c is None else "-" + c)
+        l.append(f"| `{forme}` | {nom} | {fr(forme)} |")
+    l += ["", "## Construire des phrases", "", "| Tournure | Langue | Traduction | Règle |", "| --- | --- | --- | --- |"]
+    l += [f"| {t} | `{md_cellule(x)}` | {md_cellule(fr(x))} | {md_cellule(s)} |" for t, x, s in PHRASES]
+    return "\n".join(l) + "\n"
+
+
+def wiki_avantages():
+    l = [MENU, "", "# Ce que la langue fait mieux que le français", ""]
+    for t, d in AVANTAGES:
+        l += [f"## {t}", "", d, ""]
+    l += ["## Temps par temps", "", "| Cadre | Ce que la langue gagne |", "| --- | --- |"]
+    l += [f"| -{c}… ({TEMPS[ti]}, {ANT[li]}) | {GAINS_A[c]} |" for li, ligne in enumerate(A_CONS)
+          for ti, c in enumerate(ligne)]
+    l += ["", "## Source et mode", "", GAINS_B, "", "Exemples en contexte : [Exemples](Exemples.md)."]
+    return "\n".join(l) + "\n"
+
+
 STYLE = """
 :root{color-scheme:light dark;--bg:#fff;--ink:#16181d;--mute:#5b6170;--band:#1f3c99;--line:#e3e6ee;--card:#f3f5fa;
 --key:#e0561b;--lc:#1f3c99;--ref:#d6336c;--act:#1f9d55}
@@ -451,6 +530,10 @@ Pour la régénérer : <code>py -3.13 outils/page_exemples.py</code>.</footer>
     with open(chemin, "w", encoding="utf-8") as f:
         f.write(page)
     print(f"ok : web/exemples.html ({len(page) // 1024} ko)")
+    for nom, contenu in (("Exemples", wiki_exemples()), ("Avantages", wiki_avantages())):
+        with open(os.path.join(RACINE, "wiki", nom + ".md"), "w", encoding="utf-8") as f:
+            f.write(contenu)
+    print("ok : wiki/Exemples.md et wiki/Avantages.md")
 
 
 if __name__ == "__main__":

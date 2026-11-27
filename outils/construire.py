@@ -1,7 +1,7 @@
 """Reconstruit les fichiers dérivés du lexique.
 
   web/atelier.html   l'atelier (construire et décoder des phrases), lexique intégré
-  docs/lexique.md    le lexique en tableau lisible
+  wiki/Lexique.md    le lexique en tableau lisible (page du wiki)
 
 Usage (depuis la racine du dépôt) : python outils/construire.py
 À relancer après chaque modification de langue/data/lexique.csv.
@@ -22,13 +22,26 @@ modele = open(os.path.join(RACINE, "web", "src", "atelier_modele.html"), encodin
 page = modele.replace("/*LEX*/", json.dumps(lex, ensure_ascii=False, separators=(",", ":")))
 open(os.path.join(RACINE, "web", "atelier.html"), "w", encoding="utf-8").write(page)
 
-# --- docs/lexique.md
+# --- wiki/Lexique.md
 TYPES = [("question", "po"), ("proche", "nu"), ("lointain", "mi"), ("quelque", "ne"), ("tout", "ke"), ("aucun", "ka")]
 CATS = [("personne", "tu"), ("chose", "na"), ("lieu", "mu"), ("temps", "la"), ("manière", "ma"),
         ("quantité", "mo"), ("raison", "si")]
 cor = {l["racine"]: l["concept"] for l in lignes if l["classe"] == "corrélatif"}
 concepts = [l for l in lignes if l["classe"] != "corrélatif"]
-md = ["# Lexique v0.1", "",
+MENU = '[Accueil](Accueil.md) · [Phonologie](Phonologie.md) · [Le verbe](Le-verbe.md) · [Le nom](Le-nom.md) · [La phrase](La-phrase.md) · [Nombres](Nombres.md) · [Lexique](Lexique.md) · [Exemples](Exemples.md) · [Avantages](Avantages.md) · [Décisions](Decisions.md) · [Outils](Outils.md)'
+COMPOSITION = '''## Comment se forment les mots
+
+Les racines de 2 syllabes ne suffisent pas pour tout dire : avec la distance minimale de 2 traits, la grille n'en offre qu'environ 540, et le lexique en utilise 500. Les racines sont donc réservées aux concepts fréquents, et les autres mots se **composent** avec la grammaire déjà en place, sans règle nouvelle.
+
+- **Nom composé** : les premières racines se placent devant la tête comme des épithètes, et la tête porte la trame et l'accent. lajo PIti-ta = à l'aube (début + jour) ; tifi LAma-wa = le professeur (école + personne).
+- **Verbe composé** : la précision se place devant le verbe comme un adverbe, et le verbe prend l'accent. lepe PEsun = il blanchit (blanc + devenir).
+- **Avec une particule** : la valence ou la phase après le verbe. jaji-pa ǁa = j'enseigne (faire apprendre) ; chaud + ǁa = chauffer ; mawa-pa ǀo = je me réveille (arrêter de dormir).
+- **Synonyme** : un mot français rendu par une racine existante (regarder = maka, voir).
+- **Nom ou verbe** : comme toute racine, un composé peut servir de nom ou de verbe (calcul / calculer = nombre + penser).
+
+La liste vit dans `langue/data/composes.csv`. Une suite de racines peut toujours se lire littéralement : lajo PIti, c'est aussi « le début du jour ». Comme en chinois ou en toki pona, c'est le contexte qui tranche.
+'''
+md = [MENU, "", "# Lexique", "", COMPOSITION, "## Les racines", "",
       f"{len(lignes)} racines générées par `langue/generer_lexique.py` à partir de `langue/data/concepts.csv`. "
       "Racines de 2 syllabes prises dans la grille de base, au moins 2 traits de différence entre deux racines, "
       "sons les plus simples pour les concepts les plus fréquents, aucune racine commençant par x. "
@@ -72,5 +85,5 @@ md += [f"| {c['mot']} | {c['composition'].replace('+', ' + ')} | {forme(c)} | {c
 md += ["", "## Synonymes", "", f"{len(syn)} mots français rendus par une racine existante.", "",
        "| Mot | Rendu par | Racine |", "| --- | --- | --- |"]
 md += [f"| {c['mot']} | {c['composition']} | {forme(c)} |" for c in sorted(syn, key=lambda c: c["mot"])]
-open(os.path.join(RACINE, "docs", "lexique.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
-print(f"ok : web/atelier.html et docs/lexique.md ({len(lignes)} racines)")
+open(os.path.join(RACINE, "wiki", "Lexique.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
+print(f"ok : web/atelier.html et wiki/Lexique.md ({len(lignes)} racines)")

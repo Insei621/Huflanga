@@ -1,0 +1,100 @@
+[Accueil](Accueil.md) · [Phonologie](Phonologie.md) · [Le verbe](Le-verbe.md) · [Le nom](Le-nom.md) · [La phrase](La-phrase.md) · [Nombres](Nombres.md) · [Lexique](Lexique.md) · [Exemples](Exemples.md) · [Avantages](Avantages.md) · [Décisions](Decisions.md) · [Outils](Outils.md)
+
+# Outils
+
+| Outil | Fichier | À quoi il sert | Prérequis |
+| --- | --- | --- | --- |
+| Traducteur | `Traducteur.bat`, `langue/interface.py` | traduire dans les deux sens et prononcer ; voir comment chaque fonction est traduite | Python, spaCy, espeak-ng |
+| Construire | `Construire.bat` (onglet de l'interface) | fabriquer une phrase case par case, dans l'ordre de la langue ; retrouver les réglages d'une phrase | idem |
+| Exemples | `web/exemples.html` | toutes les formulations, avec la nuance de sens | un navigateur |
+| Atelier | `web/atelier.html` | construire un mot, décoder une phrase mot par mot | un navigateur |
+| Page d'écoute | `web/ecoute.html` | entendre les sons, tests d'écoute dans le bruit | un navigateur |
+| Générateur de lexique | `langue/generer_lexique.py` | attribuer les racines aux concepts | Python |
+
+## Installation
+
+```bash
+pip install -r requirements.txt
+python -m spacy download fr_core_news_lg    # ~550 Mo ; version légère : fr_core_news_md (~45 Mo)
+```
+
+Pour la voix, il faut **espeak-ng** : le `.msi` sur https://github.com/espeak-ng/espeak-ng/releases (Windows),
+`brew install espeak-ng` (macOS), `sudo apt install espeak-ng` (Linux).
+
+## Le traducteur
+
+**Raccourcis** : double-cliquer sur `Traducteur.bat` (onglet Traduire) ou `Construire.bat` (onglet Construire) à la
+racine du dossier. La fenêtre noire qui s'ouvre fait tourner le traducteur : la fermer l'arrête. Si le traducteur
+tourne déjà, le raccourci ouvre simplement la page. Sans raccourci : `python -m langue.interface`.
+
+- **Traduire** : une phrase en français ou dans la langue (le sens est détecté). Sous la traduction, « Comment la
+  phrase est traduite » surligne chaque fonction avec la même couleur dans les deux langues, et un tableau explique
+  chaque choix. « Ouvrir dans Construire » montre les réglages de la phrase.
+- **Construire** : les cases dans l'ordre de la langue (sujet, moment, lieu, objet, négation, verbe), une frise
+  pour placer la référence et l'action, les propositions « quand », « si », « que », « parce que », « pour », les
+  relatives, les noms propres. « Décomposer une phrase » fait l'inverse : il remplit les cases à partir d'une
+  phrase.
+
+**En ligne de commande** :
+
+```bash
+python -m langue.traducteur "Mon frère mangera une pomme."     # ripa-ka wili-wa ve tiju-la kakin-ka
+python -m langue.traducteur "ripa-ka ʘ ǃ mimi LAma-la lanun VE towu-wa tukin."   # J'ai un chat qui s'appelle Mimi.
+python -m langue.decomposer "hi ǃ lermite KOwe-ka mami-fa losi SUje-pa-ni-wi"   # réglages de la phrase
+```
+
+spaCy n'est utilisé que pour **analyser** le français ; la traduction applique uniquement les règles de la
+langue. Un mot absent du lexique est remplacé par le mot connu le plus proche par le sens, et une note le signale.
+Le sens inverse (`langue/inverse.py`) n'utilise pas spaCy : il décode chaque mot par les grilles.
+
+## Ajouter des mots
+
+Les racines de 2 syllabes plafonnent vers 540 et sont réservées aux concepts fréquents. Tout le reste se forme par
+**composition** : une ligne dans `langue/data/composes.csv` (`mot,composition,classe,genre`).
+
+```
+aube,début+jour,nom,f           -> lajo PIti-ta = à l'aube
+enseigner,apprendre+ǁa,verbe,   -> jaji-pa ǁa = j'enseigne (je fais apprendre)
+regarder,voir,verbe,            -> simple synonyme de maka
+```
+
+Puis `python outils/construire.py` (lexique et atelier) et `python outils/page_exemples.py` (exemples).
+
+**Une nouvelle racine** (concept fréquent seulement) : une ligne à la fin de `langue/data/concepts.csv`, puis
+`python -m langue.generer_lexique` (incrémental : les racines existantes ne bougent pas ; ne jamais utiliser
+`--tout`), puis `python outils/construire.py`.
+
+## Régénérer les pages
+
+| Commande | Met à jour |
+| --- | --- |
+| `python outils/construire.py` | `wiki/Lexique.md`, `web/atelier.html` |
+| `python outils/page_exemples.py` | `wiki/Exemples.md`, `wiki/Avantages.md`, `web/exemples.html` |
+| `python outils/page_ecoute.py` | `web/ecoute.html` (il faut espeak-ng et ffmpeg) |
+
+## Structure du dossier
+
+```
+wiki/                  ce wiki (Lexique, Exemples, Avantages : générés)
+langue/
+  interface.py         interface locale (Traduire, Construire)
+  traducteur.py        français -> langue
+  inverse.py           langue -> français
+  decomposer.py        phrase -> réglages de Construire
+  conjugaison.py       conjugueur français
+  lexique.py           lexique partagé, noms propres en API
+  synth.py             synthèse vocale
+  generer_lexique.py   attribution des racines
+  data/                concepts, racines, composés
+outils/                générateurs de pages
+web/                   pages autonomes (atelier, écoute, exemples)
+```
+
+## Limites connues
+
+- **Traducteur** : spaCy se trompe encore sur certaines phrases ; le traducteur répare les erreurs fréquentes
+  (nom propre en tête, verbe lu comme nom, « j'irai voir », passé simple…). Il reste fragile sur la poésie, les
+  phrases longues et les formes qui existent à deux temps (« il vit » : vivre ou voir).
+- **Noms propres** : la transcription en API suit les règles de lecture du français ; un nom étranger est approximatif.
+- **Sens inverse** : sans articles dans la langue, la relecture devine « des » / « les » / « de ».
+- **Voix** : espeak-ng avec une voix finnoise, robotique mais suffisante pour juger si les sons se distinguent.

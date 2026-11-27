@@ -1,4 +1,20 @@
-# Lexique v0.1
+[Accueil](Accueil.md) · [Phonologie](Phonologie.md) · [Le verbe](Le-verbe.md) · [Le nom](Le-nom.md) · [La phrase](La-phrase.md) · [Nombres](Nombres.md) · [Lexique](Lexique.md) · [Exemples](Exemples.md) · [Avantages](Avantages.md) · [Décisions](Decisions.md) · [Outils](Outils.md)
+
+# Lexique
+
+## Comment se forment les mots
+
+Les racines de 2 syllabes ne suffisent pas pour tout dire : avec la distance minimale de 2 traits, la grille n'en offre qu'environ 540, et le lexique en utilise 500. Les racines sont donc réservées aux concepts fréquents, et les autres mots se **composent** avec la grammaire déjà en place, sans règle nouvelle.
+
+- **Nom composé** : les premières racines se placent devant la tête comme des épithètes, et la tête porte la trame et l'accent. lajo PIti-ta = à l'aube (début + jour) ; tifi LAma-wa = le professeur (école + personne).
+- **Verbe composé** : la précision se place devant le verbe comme un adverbe, et le verbe prend l'accent. lepe PEsun = il blanchit (blanc + devenir).
+- **Avec une particule** : la valence ou la phase après le verbe. jaji-pa ǁa = j'enseigne (faire apprendre) ; chaud + ǁa = chauffer ; mawa-pa ǀo = je me réveille (arrêter de dormir).
+- **Synonyme** : un mot français rendu par une racine existante (regarder = maka, voir).
+- **Nom ou verbe** : comme toute racine, un composé peut servir de nom ou de verbe (calcul / calculer = nombre + penser).
+
+La liste vit dans `langue/data/composes.csv`. Une suite de racines peut toujours se lire littéralement : lajo PIti, c'est aussi « le début du jour ». Comme en chinois ou en toki pona, c'est le contexte qui tranche.
+
+## Les racines
 
 500 racines générées par `langue/generer_lexique.py` à partir de `langue/data/concepts.csv`. Racines de 2 syllabes prises dans la grille de base, au moins 2 traits de différence entre deux racines, sons les plus simples pour les concepts les plus fréquents, aucune racine commençant par x. Fichier généré par `outils/construire.py` : ne pas modifier à la main.
 
