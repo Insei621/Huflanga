@@ -63,6 +63,8 @@ Pour la voix, il faut **espeak-ng** :
 
 **Onglet Construire** : on fabrique une phrase case par case, dans l'ordre de la langue (sujet, moment, lieu, objet, négation, verbe), avec une frise pour placer la référence et l'action dans le temps. À l'inverse, « Décomposer une phrase » remplit les cases à partir d'une phrase de la langue, pour voir quels réglages l'ont produite ; « Ouvrir dans Construire », sous une traduction, fait la même chose. En ligne de commande : `python -m langue.decomposer "phrase"`.
 
+**Exemples** : `web/exemples.html` (double-clic, ou lien « Exemples » dans l'interface) montre toutes les formulations de la langue avec leur traduction : les 45 temps de la trame A sur des frises, la source et le mode, les personnes, et des séries où un seul trait change le sens. Elle se régénère avec `python outils/page_exemples.py`.
+
 **Avec l'interface**, depuis la racine du dépôt :
 
 ```bash

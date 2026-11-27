@@ -123,6 +123,7 @@ details.sub .case{background:transparent}
 <nav class="onglets" role="tablist">
   <button role="tab" id="o-trad" aria-selected="true">Traduire</button>
   <button role="tab" id="o-cons" aria-selected="false">Construire</button>
+  <a class="btn ghost" href="/exemples" target="_blank" style="margin-left:auto;border:0;color:var(--mute)">Exemples ↗</a>
 </nav>
 <section id="tab-cons" hidden>
   <p class="hint">Les cases sont dans l'ordre de la langue : on ne peut pas se tromper d'ordre. Remplis celles dont tu as besoin, laisse les autres vides. La phrase se construit en bas au fur et à mesure.</p>
@@ -548,6 +549,11 @@ class Gestionnaire(BaseHTTPRequestHandler):
         url = urlparse(self.path)
         if url.path == "/":
             return self._envoyer(200, PAGE)
+        if url.path == "/exemples":
+            chemin = os.path.join(RACINE, "web", "exemples.html")
+            if not os.path.exists(chemin):
+                return self._envoyer(404, "web/exemples.html introuvable : lance python outils/page_exemples.py")
+            return self._envoyer(200, open(chemin, encoding="utf-8").read())
         if url.path == "/atelier":
             chemin = os.path.join(RACINE, "web", "atelier.html")
             if not os.path.exists(chemin):

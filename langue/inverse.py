@@ -41,9 +41,9 @@ ASP = {"a": "neutre", "i": "perfectif", "e": "en cours", "o": "accompli", "u": "
 B_CONS = {"w": "constaté", "l": "ouï-dire", "j": "déduit"}
 MODE = {"a": "réel", "e": "hypothétique", "i": "souhaité", "o": "possible", "u": "obligatoire"}
 # personne de la trame C -> (personne 0-5 pour la conjugaison, pronom sujet, genre, glose)
-PERS = {"pa": (0, "je", "m"), "pe": (3, "nous deux", "m"), "pi": (3, "nous", "m"), "po": (3, "nous", "m"),
-        "ta": (1, "tu", "m"), "te": (4, "vous deux", "m"), "ti": (4, "vous", "m"), "sa": (4, "vous", "m"),
-        "si": (4, "vous", "m"), "ke": (5, "ils deux", "m"), "ki": (5, "ils", "m"), "xi": (5, "elles", "f"),
+PERS = {"pa": (0, "je", "m"), "pe": (3, "nous", "m"), "pi": (3, "nous", "m"), "po": (3, "nous", "m"),
+        "ta": (1, "tu", "m"), "te": (4, "vous", "m"), "ti": (4, "vous", "m"), "sa": (4, "vous", "m"),
+        "si": (4, "vous", "m"), "ke": (5, "ils", "m"), "ki": (5, "ils", "m"), "xi": (5, "elles", "f"),
         "ŋi": (5, "elles", "f"), "ŋa": (2, "ça", "m"), "ku": (2, "on", "m"), "xa": (2, "elle", "f"),
         "ka": (2, "il", "m"), None: (2, "il", "m")}
 # pronoms : base -> (personne 0-5, genre, sujet, tonique, objet, datif, possessif m/f/pl)
@@ -605,7 +605,7 @@ def elider(txt):
 
 def nom_fr(r):
     """Racine -> (mot français, genre)."""
-    info = RACINES[r]
+    info = RACINES.get(r) or {"fr": f"«{r}»", "genre": "m"}   # racine absente du lexique : on la garde telle quelle
     return info["fr"], info.get("genre") or "m"
 
 
@@ -816,9 +816,10 @@ class Francais:
             return t, "circ"
         mouv = verbe_fr in MOUVEMENT
         lieu_a = bool(g.get("m")) and g["m"].get("info", {}).get("fr") in LIEUX_A
-        prep = {"p": "dans", "f": "à" if mouv else "dans", "m": "de" if mouv else "hors de",
+        poser = verbe_fr in ("mettre", "poser", "jeter", "tomber", "monter", "lever", "placer")
+        prep = {"p": "dans", "f": "dans", "m": "de" if mouv else "hors de",
                 "t": "à" if lieu_a else "sur",
-                "s": "à" if verbe_fr in DATIF or mouv else "vers", "n": "depuis", "k": "chez", "x": "chez",
+                "s": "sur" if poser and not lieu_a else "à" if verbe_fr in DATIF or mouv else "vers", "n": "depuis", "k": "chez", "x": "chez",
                 "ŋ": "de chez", "j": "avec"}.get(role, "")
         txt, *_ = self.gn(g, "ton" if g.get("m") and g["m"]["type"] == "pronom" else role)
         if txt.startswith("en "):
@@ -874,34 +875,55 @@ class Francais:
             return "être couché", False, None, parts, 0
         return fr, False, None, parts, 0
 
-    def temps(self, A):
-        lieu, ant = A_CONS[A[0]]
-        asp = A[1]
-        if lieu == "présent":
-            if ant == "avant" or asp == "o":
-                return "passé composé", None
-            if ant == "après":
-                return "présent", "aller"
-            return "présent", {"e": "en train", "u": "d'habitude"}.get(asp)
-        if lieu == "passé":
-            if ant == "avant":
-                return "plus-que-parfait", None
-            if ant == "après":
-                return "conditionnel", None
-            if asp in ("e", "u"):
-                return "imparfait", "d'habitude" if asp == "u" else None
-            return "passé composé", None
-        if ant == "avant" or asp == "o":
-            return "futur antérieur", None
-        if ant == "après":
-            return "futur", "sur le point"
-        return "futur", {"e": "en train", "u": "régulièrement"}.get(asp)
+    # trame A -> (temps du premier verbe, verbes d'appui [(verbe, liaison vers la suite)], adverbe)
+    # Le français n'a pas d'aspect perfectif hors du passé simple : -a et -i se rendent pareil.
+    TRAME_A = {
+        "p": {"a": ("passé composé", [], None), "i": ("passé composé", [], None),
+              "e": ("imparfait", [], None), "o": ("plus-que-parfait", [("finir", "de")], None),
+              "u": ("imparfait", [], "d'habitude")},
+        "t": {"a": ("présent", [], None), "i": ("présent", [], None),
+              "e": ("présent", [("être", "en train de")], None), "o": ("passé composé", [("finir", "de")], None),
+              "u": ("présent", [], "d'habitude")},
+        "k": {"a": ("futur", [], None), "i": ("futur", [], None),
+              "e": ("futur", [("être", "en train de")], None), "o": ("futur antérieur", [("finir", "de")], None),
+              "u": ("futur", [], "régulièrement")},
+        "f": {"a": ("plus-que-parfait", [], None), "i": ("plus-que-parfait", [], None),
+              "e": ("plus-que-parfait", [("être", "en train de")], None), "o": ("plus-que-parfait", [], None),
+              "u": ("imparfait", [("avoir", "l'habitude de")], None)},
+        "s": {"a": ("passé composé", [], None), "i": ("passé composé", [], None),
+              "e": ("passé composé", [("être", "en train de")], None), "o": ("passé composé", [], None),
+              "u": ("passé composé", [], "souvent")},
+        "x": {"a": ("futur antérieur", [], None), "i": ("futur antérieur", [], None),
+              "e": ("futur antérieur", [("être", "en train de")], None), "o": ("futur antérieur", [], None),
+              "u": ("futur antérieur", [], "souvent")},
+        "m": {"a": ("imparfait", [("aller", "")], None), "i": ("imparfait", [("aller", "")], None),
+              "e": ("imparfait", [("aller", ""), ("être", "en train de")], None),
+              "o": ("imparfait", [("aller", ""), ("avoir fini", "de")], None),
+              "u": ("imparfait", [("aller", "")], "régulièrement")},
+        "n": {"a": ("présent", [("aller", "")], None), "i": ("présent", [("aller", "")], None),
+              "e": ("présent", [("aller", ""), ("être", "en train de")], None),
+              "o": ("présent", [("aller", ""), ("avoir fini", "de")], None),
+              "u": ("présent", [("aller", "")], "régulièrement")},
+        "ŋ": {"a": ("futur", [("être", "sur le point de")], None), "i": ("futur", [("être", "sur le point de")], None),
+              "e": ("futur", [("être", "sur le point d'être en train de")], None),
+              "o": ("futur", [("être", "sur le point d'avoir fini de")], None),
+              "u": ("futur", [("être", "sur le point de")], "régulièrement")},
+    }
 
-    def groupe_verbal(self, chaine, temps, p, genre, neg, clitiques, imperatif=False, hypo=False):
+    def temps(self, A):
+        """Trame A -> (temps, verbes d'appui, adverbe) ; dans une subordonnée, le futur du passé est un conditionnel
+        (« elle m'a dit qu'il pleuvrait ») ; dans la principale, « j'allais manger »."""
+        t, appui, adv = self.TRAME_A[A[0]][A[1]]
+        if A[0] == "m" and getattr(self, "profondeur", 1) > 1:
+            t, appui = "conditionnel", [x for x in appui if x[0] != "aller"]
+        return t, list(appui), adv
+
+    def groupe_verbal(self, chaine, temps, p, genre, neg, clitiques, imperatif=False, hypo=False, adv_milieu=None):
         """chaine = [(infinitif, liaison, pronominal)…] ; le premier est conjugué, les autres à l'infinitif."""
         inf0, _, pron0 = chaine[0]
         if hypo:
             temps = {"présent": "conditionnel", "futur": "conditionnel", "passé composé": "conditionnel passé",
+                     "passé simple": "conditionnel passé",
                      "imparfait": "conditionnel", "plus-que-parfait": "conditionnel passé",
                      "futur antérieur": "conditionnel passé"}.get(temps, temps)
         refl = {0: "me", 1: "te", 2: "se", 3: "nous", 4: "vous", 5: "se"}[p]
@@ -929,9 +951,9 @@ class Francais:
         reste = " ".join(x for x in [pp] + [(l + " " if l else "") + ("se " if pr else "") + inf
                                               for inf, l, pr in chaine[1:]] if x)
         if neg:
-            mots = ["ne", avant, aux, neg, reste]
+            mots = ["ne", avant, aux, neg, adv_milieu, reste]
         else:
-            mots = [avant, aux, reste]
+            mots = [avant, aux, adv_milieu, reste]
         return " ".join(x for x in mots if x).strip()
 
     # ---------------------------------------------------------------- proposition
@@ -967,11 +989,13 @@ class Francais:
             pron = True       # « il se lave les mains »
         neg = next((NEG[g["val"]] for g in groupes if g["g"] == "neg"), None)
         negation_avant, self.negation = self.negation, neg is not None
+        self.profondeur = getattr(self, "profondeur", 0) + 1
         try:
             return self._proposition(p, groupes, v, inf, pron, attribut, parts, adverbes, neg, relative,
                                      imperatif, si, reprise)
         finally:
             self.negation = negation_avant
+            self.profondeur -= 1
 
     def _proposition(self, p, groupes, v, inf, pron, attribut, parts, adverbes, neg, relative, imperatif, si,
                      reprise):
@@ -987,6 +1011,8 @@ class Francais:
             pers, pro, genre = PERS.get(C, (2, "il", "m"))
         nombre = "p" if pers >= 3 else "s"
         objets, circ, clitiques, subs_avant, subs_apres = [], [], [], [], []
+        if C in ("pe", "te", "ke"):
+            circ.append("tous les deux")       # duel : « nous mangeons tous les deux »
         sujet_orig = sujet_g
         if reprise and not any(g["g"] == "np" and g.get("role") == "l" for g in groupes):
             clitiques.append(reprise)      # topique repris : « Quant au livre, mon père l'a écrit »
@@ -1083,7 +1109,7 @@ class Francais:
             else:
                 adv_txt.append(self.mot_seul(a))
         # trames A et B
-        temps, peri = self.temps(v["A"])
+        temps, appui, adv_temps = self.temps(v["A"])
         evid, mode = v["B"][0], v["B"][1]
         if isinstance(attribut, str) and attribut in METEO and sujet_g is None and C is None \
                 and possesseur_g is None:
@@ -1107,19 +1133,21 @@ class Francais:
             elif x == "ǁa":
                 chaine = [("faire", "", False)] + chaine
             elif x == "ǁe":
-                circ.append("l'un l'autre")
-        if peri == "aller" and mode == "i":
-            peri = None                   # « que je rentre bientôt » : le souhait porte déjà l'avenir
-        if peri == "aller":
-            chaine = [("aller", "", False)] + chaine
-            peri = None
-        elif peri == "en train":
-            chaine = [("être", "", False), ("en train", "", False)] + [(i, "de" if k == 0 else l, pr)
-                                                                     for k, (i, l, pr) in enumerate(chaine)]
-            chaine = [("être", "", False)] + [(f"en train de {'se ' if chaine[2][2] else ''}{chaine[2][0]}", "", False)] \
-                + chaine[3:]
-        elif peri == "sur le point":
-            chaine = [("être", "", False), (f"sur le point de {chaine[0][0]}", "", False)] + chaine[1:]
+                circ.append("l'un l'autre")     # réciproque : « ils se voient l'un l'autre »
+                chaine = [(chaine[0][0], chaine[0][1], True)] + chaine[1:]
+        if mode == "i" and appui and appui[0][0] == "aller":
+            appui = appui[1:]             # « que je rentre bientôt » : le souhait porte déjà l'avenir
+        if chaine[0][0] == "être":        # un état (« être heureux ») : ni « en train de » ni « finir de »
+            appui = [(v_, "sur le point de") if "sur le point" in l_ else (v_, l_) for v_, l_ in appui
+                     if v_ not in ("finir", "avoir fini") and "en train" not in l_ or "sur le point" in l_]
+            appui = [x for x in appui if not (x[0] == "être" and "sur le point" not in x[1])]
+        if appui:                         # verbes d'appui : « j'allais être en train de manger »
+            tete = chaine[0]
+            nouvelle = [(appui[0][0], "", False)]
+            for k in range(1, len(appui)):
+                nouvelle.append((appui[k][0], appui[k - 1][1], False))
+            nouvelle.append((tete[0], appui[-1][1], tete[2]))
+            chaine = nouvelle + chaine[1:]
         hypo = False
         if mode == "o":
             chaine = [("pouvoir", "", False)] + chaine
@@ -1132,14 +1160,17 @@ class Francais:
                          "conditionnel passé": "plus-que-parfait"}.get(temps, temps)
         elif mode == "i":
             temps = "subjonctif"
-        if peri in ("d'habitude", "régulièrement"):
-            adv_txt.append(peri)
+        adv_milieu = None
+        if adv_temps in ("souvent",):
+            adv_milieu = adv_temps        # « j'ai souvent mangé »
+        elif adv_temps:
+            adv_txt.append(adv_temps)
         if neg is None:
             neg_txt = None
         else:
             neg_txt = neg
         vg = self.groupe_verbal(chaine, temps, pers, genre, neg_txt if neg_txt is not None else None, clitiques,
-                                imperatif=imperatif, hypo=hypo)
+                                imperatif=imperatif, hypo=hypo, adv_milieu=adv_milieu)
         if neg_txt == "":
             vg = "ne " + vg
         corps = [vg] + adv_txt + objets + circ
