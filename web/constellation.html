@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Constellation de Huflanga</title>
+<style>
+.viz-root{color-scheme:light;--surface-1:#ffffff;--surface-2:#f4f5f8;--line:#e3e5ea;--grid:#eef0f3;
+--text-primary:#191919;--text-secondary:#666666;--series-1:#257de0;--series-2:#f47230;--series-3:#00b894;
+--accent:#1f3c99;--err:#c62828}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;
+--surface-1:#191919;--surface-2:#222326;--line:#33353a;--grid:#26282c;--text-primary:#efefef;--text-secondary:#9c9c9c;
+--series-1:#338ced;--series-2:#e76624;--series-3:#00a888;--accent:#8fb0ff;--err:#ff8a80}}
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--surface-1:#191919;--surface-2:#222326;--line:#33353a;
+--grid:#26282c;--text-primary:#efefef;--text-secondary:#9c9c9c;--series-1:#338ced;--series-2:#e76624;
+--series-3:#00a888;--accent:#8fb0ff;--err:#ff8a80}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body.viz-root{background:var(--surface-1);color:var(--text-primary);font:16px/1.55 "Noto Sans",system-ui,sans-serif}
+header{padding:28px max(5vw,16px) 8px;max-width:1100px;margin:0 auto}
+h1{margin:0 0 6px;font-size:clamp(26px,4vw,38px);line-height:1.1}
+header p{margin:0;color:var(--text-secondary);max-width:75ch}
+main{max-width:1100px;margin:0 auto;padding:8px max(4vw,16px) 48px}
+.controles{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin:14px 0 6px}
+.controles label{font-size:14px;color:var(--text-secondary);display:flex;gap:8px;align-items:center}
+input[type=range]{width:min(260px,60vw);accent-color:var(--accent)}
+.stat{font-variant-numeric:tabular-nums;font-weight:700}
+.legende{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--text-secondary);margin:4px 0 10px}
+.legende span{display:inline-flex;gap:6px;align-items:center}
+.legende i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.cadre{position:relative;background:var(--surface-1);border:1px solid var(--line);border-radius:14px;padding:8px}
+svg{width:100%;height:auto;display:block}
+.axe-lbl{fill:var(--text-secondary);font-size:13px;font-weight:600}
+.cell{fill:var(--surface-2)}
+.sy{font:600 12px ui-monospace,Consolas,monospace;fill:var(--text-primary);pointer-events:none}
+.pt{stroke:var(--surface-1);stroke-width:2}
+.recu{opacity:.35}
+.recu.faux{opacity:.9}
+.hit{fill:transparent;cursor:pointer}
+.tip{position:absolute;pointer-events:none;background:var(--surface-1);border:1px solid var(--line);border-radius:8px;
+padding:6px 10px;font-size:13px;box-shadow:0 4px 14px rgb(0 0 0/.15);white-space:nowrap;display:none}
+.tip b{font-family:ui-monospace,Consolas,monospace}
+.err{color:var(--err)}
+.grille2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:18px}
+.bloc{background:var(--surface-2);border-radius:12px;padding:12px 14px}
+.bloc h2{font-size:16px;margin:0 0 6px}
+.bloc p,.bloc li{font-size:14px;color:var(--text-secondary)}
+.bloc ol{margin:0;padding-left:20px}
+details{margin-top:18px}
+summary{cursor:pointer;font-weight:600}
+table{border-collapse:collapse;font-size:13px;margin-top:8px}
+th,td{border:1px solid var(--line);padding:3px 8px;text-align:left}
+td.m{font-family:ui-monospace,Consolas,monospace;font-weight:600}
+.defile{overflow-x:auto}
+button{font:inherit;font-weight:600;min-height:40px;padding:0 16px;border:0;border-radius:10px;background:var(--accent);color:var(--surface-1);cursor:pointer}
+</style></head>
+<body class="viz-root">
+<header>
+  <h1>La constellation de Huflanga</h1>
+  <p>Les 60 syllabes de la grille de base, placées comme les symboles d'une modulation QAM. La <b>consonne</b> choisit
+  la case (lieu en colonne, mode en ligne) ; la <b>voyelle</b> place le point dans la case, à sa vraie position
+  acoustique (formants F1 / F2 : i en haut à gauche, u en haut à droite, a en bas). Montez le bruit : les syllabes
+  reçues s'éparpillent, et l'on voit lesquelles se confondent.</p>
+</header>
+<main>
+  <div class="controles">
+    <label for="bruit">Bruit <input type="range" id="bruit" min="0" max="0.6" step="0.01" value="0.12"></label>
+    <span>σ = <span class="stat" id="sigma"></span> · RSB ≈ <span class="stat" id="rsb"></span> dB ·
+      erreurs : <span class="stat" id="taux"></span></span>
+    <button id="tirer" type="button">Réémettre</button>
+  </div>
+  <div class="legende" aria-label="Légende">
+    <span><i style="background:var(--series-1)"></i>lèvres (p f m w)</span>
+    <span><i style="background:var(--series-2)"></i>avant de la langue (t s n l)</span>
+    <span><i style="background:var(--series-3)"></i>arrière de la langue (k x ŋ j)</span>
+    <span>● émis · <span style="opacity:.5">●</span> reçu · <span class="err">●</span> reçu et mal décodé</span>
+  </div>
+  <div class="cadre" id="cadre"><svg id="plan" role="img" aria-label="Constellation des 60 syllabes"></svg>
+    <div class="tip" id="tip" role="status"></div></div>
+  <div class="grille2">
+    <div class="bloc"><h2>Les confusions les plus fréquentes</h2><ol id="confusions"></ol></div>
+    <div class="bloc"><h2>Pourquoi ça ressemble à de la QAM</h2>
+      <p>En QAM, chaque symbole combine deux grandeurs (phase et amplitude) ; ici, chaque syllabe combine une consonne
+      et une voyelle. Comme en QAM, on garde <b>peu de niveaux par axe</b> (3 lieux, 4 modes, 5 voyelles bien écartées)
+      pour que les points restent loin les uns des autres : c'est le principe « robustesse avant densité ».</p>
+      <p>Les sons hors grille (voisées des nombres, coup de glotte de la négation, clics) sont des <b>canaux
+      séparés</b>, comme des sous-porteuses : ils ne figurent pas sur ce plan.</p></div>
+    <div class="bloc"><h2>Ce que montre le bruit</h2>
+      <p>Les erreurs touchent d'abord les voisines dans une case : <b>o / u</b> et <b>e / i</b>, proches en formants.
+      C'est pourquoi deux racines du lexique diffèrent toujours d'<b>au moins deux traits</b> : une seule voyelle mal
+      entendue donne un mot impossible, pas un autre mot.</p></div>
+  </div>
+  <details><summary>Voir les 60 syllabes en tableau</summary><div class="defile"><table id="table"></table></div></details>
+</main>
+<script>
+{
+const $=id=>document.getElementById(id);
+const LIEUX=[['lèvres',['p','f','m','w']],['avant',['t','s','n','l']],['arrière',['k','x','ŋ','j']]];
+const MODES=['occlusive','fricative','nasale','spirante'];
+// voyelles : formants typiques d'un système à 5 voyelles (Hz) -> position dans la case
+const VOY={i:[280,2250],e:[400,2000],a:[750,1300],o:[450,850],u:[300,800]};
+const F2MAX=2250,F2MIN=800,F1MIN=280,F1MAX=750;
+const CASE=1, MARGE=0.22, PAD=0.12;            // unités du plan
+// construire les 60 symboles
+const SYM=[];
+LIEUX.forEach(([lieu,cons],c)=>cons.forEach((k,r)=>Object.entries(VOY).forEach(([v,[f1,f2]])=>{
+  const fx=(F2MAX-f2)/(F2MAX-F2MIN), fy=(f1-F1MIN)/(F1MAX-F1MIN);
+  SYM.push({s:k+v,lieu,c,mode:MODES[r],r,v,
+    x:c*(CASE+MARGE)+PAD+fx*(CASE-2*PAD), y:r*(CASE+MARGE)+PAD+fy*(CASE-2*PAD)});
+})));
+const W=3*CASE+2*MARGE, H=4*CASE+3*MARGE, L=0.55, T=0.32;   // marges pour les étiquettes d'axe
+const S=200;                                                 // pixels par unité
+const coul=c=>`var(--series-${c+1})`;
+// énergie moyenne (constellation centrée), pour le RSB
+const mx=SYM.reduce((a,p)=>a+p.x,0)/SYM.length, my=SYM.reduce((a,p)=>a+p.y,0)/SYM.length;
+const ES=SYM.reduce((a,p)=>a+(p.x-mx)**2+(p.y-my)**2,0)/SYM.length;
+function gauss(){let u=0,v=0;while(!u)u=Math.random();while(!v)v=Math.random();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v);}
+function decoder(x,y){let best=0,bd=1e9;SYM.forEach((p,i)=>{const d=(p.x-x)**2+(p.y-y)**2;if(d<bd){bd=d;best=i;}});return best;}
+const svg=$('plan');
+svg.setAttribute('viewBox',`${-L*S} ${-T*S} ${(W+L+0.05)*S} ${(H+T+0.05)*S}`);
+let recus=[], stats={};
+function simuler(){
+  const sigma=+$('bruit').value, N=4000; recus=[]; const errParSym=new Array(SYM.length).fill(0), conf={};
+  let erreurs=0;
+  for(let n=0;n<N;n++){
+    const i=n%SYM.length, p=SYM[i], x=p.x+sigma*gauss(), y=p.y+sigma*gauss(), j=decoder(x,y);
+    if(j!==i){erreurs++;errParSym[i]++;const k=SYM[i].s+' → '+SYM[j].s;conf[k]=(conf[k]||0)+1;}
+    if(n<900) recus.push({x,y,i,faux:j!==i});
+  }
+  stats={erreurs,N,errParSym,conf,sigma};
+  dessiner();
+}
+function dessiner(){
+  const {sigma,erreurs,N,errParSym,conf}=stats;
+  $('sigma').textContent=sigma.toFixed(2);
+  $('rsb').textContent=sigma>0?(10*Math.log10(ES/(2*sigma*sigma))).toFixed(1):'∞';
+  $('taux').textContent=(100*erreurs/N).toFixed(1)+' %';
+  let h='';
+  // cases (consonnes)
+  LIEUX.forEach(([lieu,cons],c)=>cons.forEach((k,r)=>{
+    const x=c*(CASE+MARGE), y=r*(CASE+MARGE);
+    h+=`<rect class="cell" x="${x*S}" y="${y*S}" width="${CASE*S}" height="${CASE*S}" rx="14"/>`;
+    h+=`<text class="axe-lbl" x="${(x+CASE-0.04)*S}" y="${(y+CASE-0.05)*S}" text-anchor="end" opacity=".7">${k}-</text>`;
+  }));
+  LIEUX.forEach(([lieu],c)=>{h+=`<text class="axe-lbl" x="${(c*(CASE+MARGE)+CASE/2)*S}" y="${-0.12*S}" text-anchor="middle">${lieu}</text>`;});
+  MODES.forEach((m,r)=>{h+=`<text class="axe-lbl" x="${-0.08*S}" y="${(r*(CASE+MARGE)+CASE/2)*S}" text-anchor="end" dominant-baseline="middle">${m}</text>`;});
+  // points reçus (sous les points émis)
+  recus.forEach(q=>{const p=SYM[q.i];
+    h+=`<circle class="recu${q.faux?' faux':''}" cx="${q.x*S}" cy="${q.y*S}" r="${q.faux?3.5:2.5}" fill="${q.faux?'var(--err)':coul(p.c)}"/>`;});
+  // points émis + étiquettes + cibles de survol
+  SYM.forEach((p,i)=>{
+    h+=`<circle class="pt" cx="${p.x*S}" cy="${p.y*S}" r="6" fill="${coul(p.c)}"/>`;
+    h+=`<text class="sy" x="${(p.x)*S+9}" y="${(p.y)*S+4}">${p.s}</text>`;
+    h+=`<circle class="hit" data-i="${i}" cx="${p.x*S}" cy="${p.y*S}" r="14"/>`;
+  });
+  svg.innerHTML=h;
+  // confusions
+  const top=Object.entries(conf).sort((a,b)=>b[1]-a[1]).slice(0,6);
+  $('confusions').innerHTML=top.length?top.map(([k,n])=>`<li><b>${k}</b> : ${n} fois sur ${N/SYM.length|0} envois</li>`).join('')
+    :'<li>Aucune erreur à ce niveau de bruit.</li>';
+}
+// survol
+const tip=$('tip'), cadre=$('cadre');
+svg.addEventListener('mousemove',e=>{
+  const t=e.target.closest('.hit'); if(!t){tip.style.display='none';return;}
+  const p=SYM[+t.dataset.i], e2=stats.errParSym[+t.dataset.i], n=stats.N/SYM.length|0;
+  tip.innerHTML=`<b>${p.s}</b> · ${p.lieu}, ${p.mode}, voyelle ${p.v}<br>mal décodée ${e2} fois sur ${n}`;
+  const r=cadre.getBoundingClientRect(); tip.style.display='block';
+  let x=e.clientX-r.left+14, y=e.clientY-r.top+14;
+  if(x+tip.offsetWidth>r.width) x=e.clientX-r.left-tip.offsetWidth-14;
+  tip.style.left=x+'px'; tip.style.top=y+'px';
+});
+svg.addEventListener('mouseleave',()=>tip.style.display='none');
+$('bruit').addEventListener('input',()=>{clearTimeout(window._t);window._t=setTimeout(simuler,60);});
+$('tirer').addEventListener('click',simuler);
+// table
+$('table').innerHTML='<tr><th>Syllabe</th><th>Lieu</th><th>Mode</th><th>Voyelle</th><th>F1 (Hz)</th><th>F2 (Hz)</th></tr>'+
+  SYM.map(p=>`<tr><td class="m">${p.s}</td><td>${p.lieu}</td><td>${p.mode}</td><td>${p.v}</td><td>${VOY[p.v][0]}</td><td>${VOY[p.v][1]}</td></tr>`).join('');
+simuler();
+}
+</script>
+</body></html>

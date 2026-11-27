@@ -49,3 +49,10 @@ Une erreur de prononciation doit produire un mot impossible, donc détectable, p
 - **Séries de consonnes disjointes** : une syllabe de trame B (w, l, j) entendue à la place d'une trame A, ou l'inverse, donne une séquence illégale.
 - **Distance minimale entre racines** : deux racines fréquentes ne doivent pas différer d'un seul trait (lieu, mode ou voyelle). On impose une distance de Hamming d'au moins 2 traits lors de la génération du lexique.
 - **Piste ****écartée** : une syllabe de contrôle (parité), comme un bit de parité en transmission. Personne ne la calculerait de tête en parlant.
+
+## La constellation
+
+Pour voir la grille comme une modulation QAM, ouvrir `web/constellation.html` : les 60 syllabes y sont placées
+comme des symboles (consonne = case, voyelle = position acoustique dans la case). Un curseur de bruit montre quelles
+syllabes se confondent quand l'écoute se dégrade : surtout *o / u* et *e / i*, d'où la règle des deux traits de
+différence entre racines.

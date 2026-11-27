@@ -7,6 +7,7 @@
 | Traducteur | `Traducteur.bat`, `langue/interface.py` | traduire dans les deux sens et prononcer ; voir comment chaque fonction est traduite | Python, spaCy, espeak-ng |
 | Construire | `Construire.bat` (onglet de l'interface) | fabriquer une phrase case par case, dans l'ordre de la langue ; retrouver les réglages d'une phrase | idem |
 | Exemples | `web/exemples.html` | toutes les formulations, avec la nuance de sens | un navigateur |
+| Constellation | `web/constellation.html` | les 60 syllabes comme une constellation QAM, avec un curseur de bruit | un navigateur |
 | Atelier | `web/atelier.html` | construire un mot, décoder une phrase mot par mot | un navigateur |
 | Page d'écoute | `web/ecoute.html` | entendre les sons, tests d'écoute dans le bruit | un navigateur |
 | Générateur de lexique | `langue/generer_lexique.py` | attribuer les racines aux concepts | Python |
