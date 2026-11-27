@@ -30,6 +30,7 @@ JOURNAL = os.path.join(RACINE, "langue", "data", "nuit.log")
 OLLAMA = "http://localhost:11434/api/chat"
 MODELE = "qwen2.5:7b"
 PAQUET = 10
+TETES_VAGUES = {"chose", "faire"}       # refusées comme tête : le modèle doit préciser
 A_TRAITER = ("composition proposée", "à composer")
 
 # exemples variés : abstraits surtout (les plus difficiles), quelques objets, personnes, verbes, qualités
@@ -154,6 +155,8 @@ def verifier(mot, compo, cl):
     if len([p for p in parts if p not in PARTICULES]) != len({norm(p) for p in parts if p not in PARTICULES}):
         return "la même racine deux fois"
     tete = next((p for p in reversed(parts) if p not in PARTICULES), None)
+    if norm(tete) in TETES_VAGUES and len(parts) > 1:
+        return f"la tête « {tete} » est trop vague : choisis un nom qui dit ce qu'est la chose (personne, endroit, idée, nombre, signe, manière, outil…)"
     cl_tete = classe(tete)
     if cl_tete != cl and not (cl == "qualité" and cl_tete in ("qualité", "outil")):
         return f"la tête « {tete} » est un(e) {cl_tete}, il faut un(e) {cl}"
