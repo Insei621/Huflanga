@@ -114,9 +114,9 @@ def demander_brut(messages, format_, modele=None):
         return json.loads(json.load(r)["message"]["content"])
 
 
-def demander(messages, format_=None):
+def demander(messages, format_=None, modele=None):
     if format_ is not None:
-        return demander_brut(messages, format_)["mots"]
+        return demander_brut(messages, format_, modele)["mots"]
     corps = json.dumps({"model": MODELE, "messages": messages, "stream": False, "format": schema(),
                         "keep_alive": "30m", "options": {"temperature": 0.3, "num_ctx": 8192}}).encode()
     req = urllib.request.Request(OLLAMA, data=corps, headers={"Content-Type": "application/json"})
@@ -290,6 +290,7 @@ class Recherche:
 
 _RECHERCHE = None
 MODELE_INVERSE = None
+MODELE_DEF = None          # --modele-definition : modèle des définitions (phase 1), par défaut le même
 
 
 def definir(lignes):
@@ -301,7 +302,7 @@ def definir(lignes):
                "une phrase courte avec des mots de tous les jours (ex. « équipe : des personnes qui travaillent "
                "ensemble »). Prends le sens le plus courant.\n" +
                "\n".join(f"- {l['mot']} ({l['classe']})" for l in lignes))
-    rep = demander([{"role": "user", "content": demande}], format_=schema_def)
+    rep = demander([{"role": "user", "content": demande}], format_=schema_def, modele=MODELE_DEF)
     return {norm(r.get("mot", "")): r.get("definition", "") for r in rep}
 
 
@@ -337,7 +338,8 @@ Réponds en JSON : {{"precision": "…", "tete": "…", "explication": "une phra
 
 def proposer_options(l, definition, cands, exemples, n=3):
     """Étape 3 : plusieurs compositions différentes (précision + tête parmi les candidats)."""
-    tetes = [r for r in cands if classe(r) == l["classe"]] or cands
+    # la tête est une racine simple ; un composé (« internet ») ne peut être que précision
+    tetes = [r for r in cands if classe(r) == l["classe"] and r not in COMPOSES] or         [r for r in cands if r not in COMPOSES] or cands
     schema_opts = {"type": "object", "properties": {"options": {"type": "array", "minItems": 1, "maxItems": n,
         "items": {"type": "object", "properties": {
             "precision": {"type": "string", "enum": ["(aucune)"] + cands},
@@ -417,8 +419,30 @@ def note_inverse(mot, devines):
 # ---------------------------------------------------------------- reranker par embeddings (bge-m3, via Ollama)
 EMBED = "http://localhost:11434/api/embed"
 MODELE_EMBED = "bge-m3"
-BONUS_SYNONYME = 0.06      # une racine seule est un texte court : elle ressemble moins à une définition
+COUT_RACINE = 0.12         # chaque racine en plus doit rapporter du sens (Huffman : le plus court gagne à égalité)
+K_CONSENSUS = 0.05         # poids d'une racine citée par plusieurs options et par la définition
 INVERSE_LLM = False        # --inverse-llm : ancien reranker (le LLM devine le mot), lent
+
+
+def poids_racines(options, definition):
+    """Consensus : part des options qui contiennent la racine, + 1 si la définition la cite (hors mots vagues)."""
+    doc = nlp_fr()(definition)
+    cites = {norm(t.lemma_) for t in doc} | {norm(t.text) for t in doc}
+    P = {}
+    for o in options:
+        for r in set(o.split("+")):
+            P[r] = P.get(r, 0) + 1 / len(options)
+    return {r: (0 if norm(r) in TETES_VAGUES else v + (1 if norm(r) in cites else 0)) for r, v in P.items()}
+
+
+def decharger(modele, embed=False):
+    """Retire un modèle de la mémoire (keep_alive 0) : un seul gros modèle à la fois sur le GPU intégré."""
+    url, corps = (EMBED, {"model": modele, "input": "", "keep_alive": 0}) if embed else         (OLLAMA, {"model": modele, "messages": [], "keep_alive": 0})
+    try:
+        urllib.request.urlopen(urllib.request.Request(url, data=json.dumps(corps).encode(),
+                               headers={"Content-Type": "application/json"}), timeout=60).read()
+    except Exception:
+        pass
 
 
 def lecture(compo):
@@ -445,10 +469,17 @@ def composer_rag(lignes):
         _RECHERCHE = Recherche()
     res = {}
     t0 = time.time()
+    defs = {}
+    if MODELE_DEF and MODELE_DEF != MODELE:                  # le GPU intégré ne tient pas deux modèles
+        decharger(MODELE)
+        decharger(MODELE_EMBED, embed=True)
     try:
-        defs = definir(lignes)
+        for i in range(0, len(lignes), 10):                  # phase 1 : toutes les définitions du paquet
+            defs.update(definir(lignes[i:i + 10]))
     except Exception as e:
         return {l["mot"]: ("", "", f"erreur du modèle : {e}") for l in lignes}
+    if MODELE_DEF and MODELE_DEF != MODELE:                  # libère la mémoire avant la phase 2
+        decharger(MODELE_DEF)
     print(f"  définitions : {time.time() - t0:.0f} s\n", flush=True)
     for n, l in enumerate(lignes, 1):
         print(f"  [{n}/{len(lignes)}] {l['mot']} …", flush=True)
@@ -469,7 +500,7 @@ def composer_rag(lignes):
             print(f"        ERREUR à la génération : {e}\n", flush=True)
             res[l["mot"]] = ("", definition, f"erreur du modèle : {e}")
             continue
-        tetes = [r for r in cands if classe(r) == l["classe"] and r not in COMPOSES]
+        tetes = [r for r in cands if classe(r) == l["classe"] and r not in COMPOSES and norm(r) not in TETES_VAGUES]
         if tetes and tetes[0] not in options:
             options.append(tetes[0])                    # le synonyme (ex. « site » ≈ endroit) concourt toujours
         piste = (l.get("proposition") or "").replace(" ", "")
@@ -502,8 +533,11 @@ def composer_rag(lignes):
             except Exception as e:
                 print(f"        reranker indisponible ({e}) : ordre du générateur", flush=True)
                 sims = [0.0] * len(valides)
-            notes = sorted(((sim + (BONUS_SYNONYME if "+" not in o else 0.0), o)
-                            for sim, o in zip(sims, valides)), reverse=True)
+            P = poids_racines(valides, definition)
+            def note(sim, o):
+                rs = o.split("+")
+                return sim + K_CONSENSUS * sum(P.get(r, 0) for r in rs) / len(rs) - COUT_RACINE * (len(rs) - 1)
+            notes = sorted(((note(sim, o), o) for sim, o in zip(sims, valides)), reverse=True)
             print(f"        reranker bge-m3 ({time.time() - t2:.1f} s ; proximité avec « mot : définition ») :",
                   flush=True)
             for n_, o in notes:
@@ -551,7 +585,7 @@ def ecrire(lignes):
 
 
 def main():
-    global MODELE, RAPPROCHER, RAG_ACTIF, MODELE_INVERSE, INVERSE_LLM
+    global MODELE, RAPPROCHER, RAG_ACTIF, MODELE_INVERSE, INVERSE_LLM, MODELE_DEF, PAQUET
     ap = argparse.ArgumentParser()
     ap.add_argument("--mot", action="append", help="tester sur ce mot (n'écrit rien)")
     ap.add_argument("--nombre", type=int, help="nombre de mots à traiter")
@@ -560,6 +594,7 @@ def main():
     ap.add_argument("--rag", action="store_true", help="méthode RAG : définition, candidats, choix")
     ap.add_argument("--modele-inverse", help="modèle du reranker LLM (avec --inverse-llm), par défaut le même")
     ap.add_argument("--inverse-llm", action="store_true", help="reranker par LLM (lent) au lieu de bge-m3")
+    ap.add_argument("--modele-definition", help="modèle des définitions (ex. qwen2.5:14b), --modele pour le reste")
     ap.add_argument("--rapprocher", action="store_true",
                     help="ramener les mots inventés à la racine la plus proche (charge spaCy, ~1 Go de plus)")
     a = ap.parse_args()
@@ -567,6 +602,9 @@ def main():
     RAG_ACTIF = a.rag
     MODELE_INVERSE = a.modele_inverse
     INVERSE_LLM = a.inverse_llm
+    MODELE_DEF = a.modele_definition
+    if RAG_ACTIF and MODELE_DEF and MODELE_DEF != MODELE:
+        PAQUET = 40            # deux modèles : de grands paquets, pour changer de modèle rarement
     MODELE = a.modele
 
     if a.mot:                            # test : affiche, n'enregistre rien
