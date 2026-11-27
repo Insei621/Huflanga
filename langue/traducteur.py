@@ -110,6 +110,9 @@ SUJETS = {"je": 0, "j'": 0, "tu": 1, "il": 2, "elle": 2, "on": 2, "nous": 3, "vo
 CLITIQUES_AV = {"ne", "n'", "me", "m'", "te", "t'", "se", "s'", "le", "la", "l'", "les", "lui", "leur", "y",
                 "en", "nous", "vous"}
 DETERMINANTS = {"le", "la", "les", "l'", "un", "une", "des", "du", "ce", "cet", "cette", "ces", "chaque"}
+# mots de secours que spaCy analyse bien, essayés à tour de rôle (« le vent souffle » -> « le vent dort »)
+SECOURS_INTRANSITIFS = ("dormir", "parler", "partir", "venir")
+SECOURS_TRANSITIFS = ("voir", "regarder", "prendre", "voir")
 TEMPS_SIMPLES = ("présent", "imparfait", "futur", "conditionnel", "subjonctif", "passé simple")
 TEMPS_MORPH = {"présent": "Mood=Ind|Tense=Pres", "imparfait": "Mood=Ind|Tense=Imp", "futur": "Mood=Ind|Tense=Fut",
                "conditionnel": "Mood=Cnd|Tense=Pres", "subjonctif": "Mood=Sub|Tense=Pres",
@@ -292,8 +295,18 @@ class Traducteur:
     def analyser(self, texte):
         self.noms = {}
         self.substituts = {}
-        doc = self.nlp(texte)
-        subs = self.reparations(doc)
+        doc0 = self.nlp(texte)
+        for essai in range(len(SECOURS_INTRANSITIFS)):
+            self.noms, self.substituts = {}, {}
+            doc = self.reanalyser(doc0, essai)
+            mal = [t for t in doc if t.i in self.substituts and t.dep_ in ("acl", "amod", "nmod", "flat:name", "appos")]
+            if not mal:
+                break             # le mot de secours est bien lu comme un verbe ; sinon on essaie le suivant
+        return self.corriger_lemmes(doc)
+
+    def reanalyser(self, doc, essai):
+        """Applique les réparations (essai = quel mot de secours) et réanalyse ; renvoie le doc."""
+        subs = self.reparations(doc, essai)
         if subs:
             toks, out, cibles, k, origine = list(doc), "", {}, 0, {}
             while k < len(toks):
@@ -319,7 +332,7 @@ class Traducteur:
                         t.set_morph(val[1])
         return self.corriger_lemmes(doc)
 
-    def reparations(self, doc):
+    def reparations(self, doc, essai=0):
         """Repère ce que spaCy analyse mal et propose une phrase de remplacement à réanalyser.
 
         - un nom propre sujet (« Pierre mange et Marie boit ») : spaCy le soude au verbe
@@ -394,7 +407,9 @@ class Traducteur:
                     transitif = nxt is not None and (nxt.pos_ in ("DET", "NOUN", "PROPN", "NUM")
                                                      or bas(nxt) in POSSESSIFS)
                     # au présent : spaCy le connaît mieux ; le vrai temps est remis par set_morph
-                    rempl = CJ.conjuguer("voir" if transitif else "dormir", "présent", p)
+                    secours = SECOURS_TRANSITIFS if transitif else SECOURS_INTRANSITIFS
+                    choix = [x for x in secours if CJ.conjuguer(x, "présent", p) != w]
+                    rempl = CJ.conjuguer(choix[essai % len(choix)], "présent", p)
                     subs[k] = (rempl.capitalize() if t.text[:1].isupper() else rempl, 1,
                                ("verbe", (inf, morph_verbe(temps, p))))
             # « j'irai voir » : spaCy fait du verbe conjugué un dépendant de l'infinitif ; on analyse
@@ -648,6 +663,7 @@ class Traducteur:
         # passé simple reconnu à sa forme (spaCy le lit souvent comme un présent) : il mangea, ils partirent
         temps_ecrits = {x[1] for x in formes().get(texte_v, [])}
         passe_simple = temps_ecrits == {"passé simple"}
+        temps_indic = temps_ecrits - ({"subjonctif"} if "Sub" not in mood else set())   # « parles » : présent ou subj.
         # futur reconnu à sa terminaison, sauf si la table des formes dit autre chose
         # (« nous mesurons » est un présent, « il pleura » un passé simple)
         futur_suffixe = re.search(r"(rai|ras|ra|rons|rez|ront)$", texte_v) and not re.search(r"(rais|rait)$", texte_v)             and not passe_simple and (not temps_ecrits or "futur" in temps_ecrits)
@@ -663,6 +679,9 @@ class Traducteur:
                 A = "sa" if parfait else "pi"
         elif passe_simple:
             A = "pi"                  # passé simple -> passé perfectif
+        elif len(temps_indic) == 1 and not auxs and temps_indic <= {"présent", "imparfait", "futur", "conditionnel"}:
+            # « tu parles » : spaCy y voit parfois un futur ; la forme dit présent
+            A = {"présent": "ta", "imparfait": "pe", "futur": "ka", "conditionnel": "ma"}[next(iter(temps_indic))]
         elif "Fut" in tense or (futur_suffixe and "Ind" in mood and v.lemma_.endswith(("r", "re"))):
             A = "ka"
         elif cond_suffixe or "Cnd" in mood:

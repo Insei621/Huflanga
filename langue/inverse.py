@@ -703,6 +703,8 @@ class Francais:
             if pg.get("m") and pg["m"]["type"] == "pronom":
                 poss = PRONOMS[pg["m"]["base"]][6]
                 det = poss[2] if pl == "p" else poss[1] if genre == "f" and not VOYELLE_INIT.match(noyau) else poss[0]
+                if nb == "e" and fr not in PAIRES_PL and pluriel(fr) not in PAIRES_PL:
+                    noyau = "deux " + noyau           # « ripa-ka wili-we » : mes deux frères
                 txt = f"{det} {noyau}"
             else:
                 ptxt = self.gn(pg, "obj")[0]
