@@ -1,4 +1,4 @@
-[Accueil](Accueil.md) · [Phonologie](Phonologie.md) · [Le verbe](Le-verbe.md) · [Le nom](Le-nom.md) · [La phrase](La-phrase.md) · [Nombres](Nombres.md) · [Lexique](Lexique.md) · [Exemples](Exemples.md) · [Avantages](Avantages.md) · [Décisions](Decisions.md) · [Outils](Outils.md)
+[Accueil](Accueil.md) · [Prononciation](Prononciation.md) · [Phonologie](Phonologie.md) · [Le verbe](Le-verbe.md) · [Le nom](Le-nom.md) · [La phrase](La-phrase.md) · [Nombres](Nombres.md) · [Lexique](Lexique.md) · [Exemples](Exemples.md) · [Avantages](Avantages.md) · [Décisions](Decisions.md) · [Outils](Outils.md)
 
 # Huflanga
 
@@ -36,7 +36,8 @@ Chaque fonction grammaticale est un paramètre discret, porté par un trait phon
 
 | Pour… | Lire |
 | --- | --- |
-| Entendre et prononcer les sons | [Phonologie](Phonologie.md) |
+| Prononcer, sans connaître l'alphabet phonétique | [Prononciation](Prononciation.md) |
+| Comprendre pourquoi ces sons (robustesse, canaux spéciaux) | [Phonologie](Phonologie.md) |
 | Conjuguer : personne, temps, aspect, source, mode | [Le verbe](Le-verbe.md) |
 | Nommer : rôle, nombre, possession, pronoms, noms propres | [Le nom](Le-nom.md) |
 | Construire une phrase : question, ordre, « quand », « si », relatives… | [La phrase](La-phrase.md) |

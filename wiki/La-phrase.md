@@ -1,6 +1,10 @@
-[Accueil](Accueil.md) · [Phonologie](Phonologie.md) · [Le verbe](Le-verbe.md) · [Le nom](Le-nom.md) · [La phrase](La-phrase.md) · [Nombres](Nombres.md) · [Lexique](Lexique.md) · [Exemples](Exemples.md) · [Avantages](Avantages.md) · [Décisions](Decisions.md) · [Outils](Outils.md)
+[Accueil](Accueil.md) · [Prononciation](Prononciation.md) · [Phonologie](Phonologie.md) · [Le verbe](Le-verbe.md) · [Le nom](Le-nom.md) · [La phrase](La-phrase.md) · [Nombres](Nombres.md) · [Lexique](Lexique.md) · [Exemples](Exemples.md) · [Avantages](Avantages.md) · [Décisions](Decisions.md) · [Outils](Outils.md)
 
 # La phrase
+
+![L'ordre de la phrase en Huflanga : chaque case, sa trame, et un exemple aligné](images/ordre-de-la-phrase.svg)
+
+*Le schéma se régénère avec `python outils/schema_phrase.py`.*
 
 ## Particules de phrase
 
@@ -41,13 +45,13 @@ Règles tirées des premières traductions. Elles suivent toutes le principe SOV
 - **Cause** : proposition + malu (parce que), placé après, la cause en premier.
 - **Frère, sœur** : une seule racine, wili (germain) ; genre par épithète si besoin (luta WIli = frère, tina WIli = sœur).
 
-*ʘ** mupu KAkin** malu, ripa-ka wili-wa ripa-na tupun.* = Mon frère est plus grand que moi parce qu'il mange beaucoup.
+*ʘ mupu KAkin malu, ripa-ka wili-wa ripa-na tupun.* = Mon frère est plus grand que moi parce qu'il mange beaucoup.
 
 - **Proposition complément (« dire que », « savoir que »)** : proposition + pali (chose) avec sa trame, comme こと en japonais.
 - **Racines neutres** : toute racine peut être nom ou verbe ; ce sont la place et les trames qui décident. wuti-la = la pluie, wutin = il pleut.
 - **Futur dans le passé** : déjà couvert par la trame A, passé + après la référence (ma).
 
-*rexa-wa ripa-sa **ʘ** nowa-ta wutin-ma** pali-la talun-pi.* = Elle m'a dit qu'il pleuvrait demain.
+*rexa-wa ripa-sa ʘ nowa-ta wutin-ma pali-la talun-pi.* = Elle m'a dit qu'il pleuvrait demain.
 
 - **Impératif** : particule he + verbe à la 2e personne (jato-ta ; politesse jato-sa). Pas de forme spéciale.
 - **« Et » entre propositions** : tapi, placé entre les deux. Une particule de phrase en tête vaut pour toute la phrase.
@@ -60,7 +64,7 @@ Règles tirées des premières traductions. Elles suivent toutes le principe SOV
 - **S'appeler** : la racine lanu (nom) employée comme verbe, le nom propre en objet.
 - **Ordre des précisions devant un nom** : possesseur, épithètes et relatives, nombre, nom.
 
-*ripa-ka **ʘ** ǃ mimi JImi-la lanun VE towu-wa tukin.* = J'ai un chat qui s'appelle Mimi.
+*ripa-ka ʘ ǃ mimi JImi-la lanun VE towu-wa tukin.* = J'ai un chat qui s'appelle Mimi.
 
 - **Pas de passif** : on met l'objet en topique avec ho ; sans auteur, on emploie « on » (trame ku). teke-la suwu-ku-pi = le livre a été écrit.
 - **« Ça » renvoyant à une phrase** : mina (cela), du tableau croisé.
@@ -70,7 +74,7 @@ Règles tirées des premières traductions. Elles suivent toutes le principe SOV
 
 Phrase complète : *Demain, si je ne suis pas fatigué, j'irai en cours voir mon ami Mathieu, que j'ai rencontré en arrivant en Chine en septembre.*
 
-**nowa-ta ʔa telo-pa-ka-we, ****ʘ ʘ ʘ**** ****wuji-ta vu ****ǃ ʈʂʊ́ŋkwǒ NUka****-fa noko-pa**** nipa-ta woni-pa-pi RI****pa-ka sapa-la ****ǃ matjø LAma****-la maka-pa miki tifi-fa muni-pa-ka.**
+*nowa-ta ʔa telo-pa-ka-we, ʘ ʘ ʘ wuji-ta vu ǃ ʈʂʊ́ŋkwǒ NUka-fa noko-pa nipa-ta woni-pa-pi RIpa-ka sapa-la ǃ matjø LAma-la maka-pa miki tifi-fa muni-pa-ka.*
 
 **Noms propres** : prononcés dans leur langue d'origine, écrits en API. Le clic ǃ (le « pop » de bouchon) annonce le nom. Le nom se comporte ensuite comme une épithète devant un mot de catégorie, qui porte la trame et l'accent : c'est cet accent qui marque la fin du nom. Aucune règle nouvelle, seulement le clic.
 

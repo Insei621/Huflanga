@@ -1,4 +1,4 @@
-[Accueil](Accueil.md) · [Phonologie](Phonologie.md) · [Le verbe](Le-verbe.md) · [Le nom](Le-nom.md) · [La phrase](La-phrase.md) · [Nombres](Nombres.md) · [Lexique](Lexique.md) · [Exemples](Exemples.md) · [Avantages](Avantages.md) · [Décisions](Decisions.md) · [Outils](Outils.md)
+[Accueil](Accueil.md) · [Prononciation](Prononciation.md) · [Phonologie](Phonologie.md) · [Le verbe](Le-verbe.md) · [Le nom](Le-nom.md) · [La phrase](La-phrase.md) · [Nombres](Nombres.md) · [Lexique](Lexique.md) · [Exemples](Exemples.md) · [Avantages](Avantages.md) · [Décisions](Decisions.md) · [Outils](Outils.md)
 
 # Le verbe
 
@@ -80,7 +80,7 @@ Les 45 formes, chacune avec un exemple en contexte et une frise : [Exemples](Exe
 
 ## Exemples décodés
 
-Avec la racine du lexique, *ka**ki* = manger, la même grille produit des nuances que le français et l'anglais rendent chacun à leur façon.
+Avec la racine du lexique, *kaki* = manger, la même grille produit des nuances que le français et l'anglais rendent chacun à leur façon.
 
 | Mot | Décodage | Français |
 | --- | --- | --- |

@@ -1,4 +1,4 @@
-[Accueil](Accueil.md) · [Phonologie](Phonologie.md) · [Le verbe](Le-verbe.md) · [Le nom](Le-nom.md) · [La phrase](La-phrase.md) · [Nombres](Nombres.md) · [Lexique](Lexique.md) · [Exemples](Exemples.md) · [Avantages](Avantages.md) · [Décisions](Decisions.md) · [Outils](Outils.md)
+[Accueil](Accueil.md) · [Prononciation](Prononciation.md) · [Phonologie](Phonologie.md) · [Le verbe](Le-verbe.md) · [Le nom](Le-nom.md) · [La phrase](La-phrase.md) · [Nombres](Nombres.md) · [Lexique](Lexique.md) · [Exemples](Exemples.md) · [Avantages](Avantages.md) · [Décisions](Decisions.md) · [Outils](Outils.md)
 
 # Le nom
 
@@ -48,7 +48,7 @@ Pas d'article, comme en chinois, en russe ou en japonais.
 - **Ce qui est connu** passe en topique avec ho.
 - **Sinon**, c'est le contexte qui tranche.
 
-Exemple complet : **pelu-wa ****v****e ****tij****u-la ka****ki****n-pi** = Pierre mangea un fruit.
+Exemple complet : *pelu-wa ve tiju-la kakin-pi* = Pierre mangea un fruit.
 
 ### Ordre dans la phrase
 
@@ -95,7 +95,7 @@ Sur le verbe, la 3e personne du singulier reste le -n neutre (kakin = il, elle o
 
 ### Forme des pronoms
 
-Un pronom s'écrit **r + voyelle ****de personne ****+ syllabe de la grille**. La première voyelle dit la personne : i = 1re, u = 2e, et pour la 3e a = masculin, e = féminin, o = chose. Elle double le lieu de la consonne, donc deux pronoms de personnes ou de genres différents diffèrent toujours par deux traits. La voyelle finale donne le nombre, et le r signale à coup sûr un pronom. Comme tout nom, le pronom prend ensuite sa trame nominale.
+Un pronom s'écrit **r + voyelle de personne + syllabe de la grille**. La première voyelle dit la personne : i = 1re, u = 2e, et pour la 3e a = masculin, e = féminin, o = chose. Elle double le lieu de la consonne, donc deux pronoms de personnes ou de genres différents diffèrent toujours par deux traits. La voyelle finale donne le nombre, et le r signale à coup sûr un pronom. Comme tout nom, le pronom prend ensuite sa trame nominale.
 
 | Pronom | Sens | Pronom | Sens |
 | --- | --- | --- | --- |

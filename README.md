@@ -19,6 +19,7 @@ Toute la langue est décrite dans le dossier [`wiki/`](wiki/Accueil.md) :
 | Page | Contenu |
 | --- | --- |
 | [Accueil](wiki/Accueil.md) | présentation, principes, aperçu, feuille de route |
+| [Prononciation](wiki/Prononciation.md) | comment prononcer, sans connaître l'API |
 | [Phonologie](wiki/Phonologie.md) | sons, canaux spéciaux, robustesse |
 | [Le verbe](wiki/Le-verbe.md) | trames A (temps), B (source, mode), lire la frise |
 | [Le nom](wiki/Le-nom.md) | rôles, nombre, possession, pronoms, noms propres, lieux |

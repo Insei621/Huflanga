@@ -1,6 +1,8 @@
-[Accueil](Accueil.md) · [Phonologie](Phonologie.md) · [Le verbe](Le-verbe.md) · [Le nom](Le-nom.md) · [La phrase](La-phrase.md) · [Nombres](Nombres.md) · [Lexique](Lexique.md) · [Exemples](Exemples.md) · [Avantages](Avantages.md) · [Décisions](Decisions.md) · [Outils](Outils.md)
+[Accueil](Accueil.md) · [Prononciation](Prononciation.md) · [Phonologie](Phonologie.md) · [Le verbe](Le-verbe.md) · [Le nom](Le-nom.md) · [La phrase](La-phrase.md) · [Nombres](Nombres.md) · [Lexique](Lexique.md) · [Exemples](Exemples.md) · [Avantages](Avantages.md) · [Décisions](Decisions.md) · [Outils](Outils.md)
 
 # Phonologie
+
+> Pour savoir **comment prononcer** chaque lettre sans connaître l'API, voir [Prononciation](Prononciation.md). Cette page-ci explique **pourquoi** ces sons ont été choisis.
 
 ## Inventaire phonologique
 
@@ -48,7 +50,7 @@ Une erreur de prononciation doit produire un mot impossible, donc détectable, p
 - **Peu de niveaux par trait** : 3 lieux, 4 modes, 5 voyelles bien écartées.
 - **Séries de consonnes disjointes** : une syllabe de trame B (w, l, j) entendue à la place d'une trame A, ou l'inverse, donne une séquence illégale.
 - **Distance minimale entre racines** : deux racines fréquentes ne doivent pas différer d'un seul trait (lieu, mode ou voyelle). On impose une distance de Hamming d'au moins 2 traits lors de la génération du lexique.
-- **Piste ****écartée** : une syllabe de contrôle (parité), comme un bit de parité en transmission. Personne ne la calculerait de tête en parlant.
+- **Piste écartée** : une syllabe de contrôle (parité), comme un bit de parité en transmission. Personne ne la calculerait de tête en parlant.
 
 ## La constellation
 
