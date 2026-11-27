@@ -8,6 +8,7 @@ Les explications de nuance (colonne « sens ») sont écrites à la main.
 """
 import html
 import os
+import re
 import sys
 
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -18,7 +19,9 @@ from langue.lexique import api  # noqa: E402
 for _n in ("Pierre", "Mathieu"):   # graphie d'origine des noms des exemples, pour la relecture
     api(_n)
 
-E = html.escape
+def E(texte):
+    """Échappe le HTML ; « -te », « -fe » ne se coupent pas en fin de ligne (tiret insécable)."""
+    return re.sub(r"(?<![\w])-(?=[a-zŋ]{1,3}\b)", "‑", html.escape(str(texte)))
 
 
 def fr(texte):
@@ -162,10 +165,125 @@ PHRASES = [
 ]
 
 
+
+# ---------------------------------------------------------------- exemples en contexte (écrits à la main)
+# Le contexte entre [crochets] impose le sens ; seul le reste correspond au mot de la langue.
+EXEMPLES_A = {
+    "pa": "[Hier soir,] tu as mangé.",
+    "pi": "[Hier, tu es rentré,] tu as mangé[, puis tu es reparti.] — une étape du récit, vue en entier",
+    "pe": "[Hier, quand je suis arrivé,] tu mangeais. — tu étais au milieu du repas",
+    "po": "[Hier à 13 h,] tu avais fini de manger. — à ce moment-là, c'était terminé",
+    "pu": "[Quand tu étais petit,] tu mangeais[ à la cantine tous les midis.]",
+    "ta": "Tu manges. — simple constat, sans préciser",
+    "ti": "[Le serveur pose l'assiette et hop,] tu manges[ tout d'un coup.]",
+    "te": "[Pendant que je prépare à manger,] tu manges.",
+    "to": "[Inutile de te resservir :] tu as fini de manger.",
+    "tu": "[D'habitude, le matin,] tu manges[ des fruits.]",
+    "ka": "[Demain à midi,] tu mangeras.",
+    "ki": "[Demain, tu arriveras,] tu mangeras[, et tu repartiras.]",
+    "ke": "[Demain, quand j'arriverai,] tu seras en train de manger.",
+    "ko": "[Demain à 13 h,] tu auras fini de manger.",
+    "ku": "[L'an prochain, à ton travail,] tu mangeras[ à la cantine tous les jours.]",
+    "fa": "[Quand je suis arrivé hier,] tu avais mangé.",
+    "fi": "[Quand je suis arrivé hier,] tu avais mangé[ ton repas en entier.]",
+    "fe": "[Quand je suis arrivé hier,] tu avais été en train de manger[ : il restait des miettes.]",
+    "fo": "[Quand je suis arrivé hier,] tu avais déjà mangé. — le plus-que-parfait",
+    "fu": "[Avant de déménager l'an dernier,] tu avais l'habitude de manger[ au restaurant.]",
+    "sa": "Tu as mangé[ : ton assiette est vide.] — c'est fait, ça compte maintenant",
+    "si": "Tu as mangé[ ton repas en entier : il ne reste rien.]",
+    "se": "Tu étais en train de manger[ ? Je t'ai dérangé ?] — jusqu'à il y a un instant",
+    "so": "Tu as déjà mangé[ : pas besoin de t'attendre.]",
+    "su": "Tu as souvent mangé[ ici : tu connais le menu.]",
+    "xa": "[Demain, quand j'arriverai,] tu auras mangé.",
+    "xi": "[Demain, quand j'arriverai,] tu auras mangé[ ton repas en entier.]",
+    "xe": "[Demain soir,] tu auras été en train de manger[ toute la journée !]",
+    "xo": "[Demain, quand j'arriverai,] tu auras déjà mangé. — le futur antérieur",
+    "xu": "[D'ici l'an prochain,] tu auras souvent mangé[ dans ce restaurant.]",
+    "ma": "[Hier, je t'ai appelé juste au moment où] tu allais manger.",
+    "mi": "[Hier matin, tu ne savais pas encore que le soir] tu mangerais[ tout le gâteau.]",
+    "me": "[Hier à 18 h, tu ne savais pas qu'à 20 h] tu serais en train de manger[ chez moi.]",
+    "mo": "[Hier matin, tu pensais qu'à midi] tu aurais fini de manger.",
+    "mu": "[Enfant, tu ne savais pas que plus tard] tu mangerais[ à la cantine tous les jours.]",
+    "na": "[Mets la table :] tu vas manger.",
+    "ni": "[Attention,] tu vas manger[ tout le plat d'un coup !]",
+    "ne": "[Dans une minute,] tu vas être en train de manger[ : je ne te dérangerai pas.]",
+    "no": "[Dans une heure,] tu vas avoir fini de manger.",
+    "nu": "[Avec ton nouveau travail,] tu vas manger[ là-bas tous les jours.]",
+    "ŋa": "[Demain à midi pile,] tu seras sur le point de manger.",
+    "ŋi": "[Demain à midi pile,] tu seras sur le point de manger[ — et tu avaleras tout d'un coup.]",
+    "ŋe": "[Demain à 12 h 59,] tu seras sur le point d'être en train de manger[ : à table dans une minute.]",
+    "ŋo": "[Demain à 13 h 59,] tu seras sur le point d'avoir fini de manger.",
+    "ŋu": "[Fin août,] tu seras sur le point de manger[ à la cantine tous les jours : la rentrée approche.]",
+}
+GAINS_A = {
+    "p": "Le français dit « tu mangeais » pour deux choses : être en train (-pe) et avoir l'habitude (-pu). Ici, une voyelle les sépare.",
+    "t": "« En train de » (4 mots) devient une voyelle : -te. Et « tu manges » ne mélange plus maintenant (-ta, -te) et habitude (-tu).",
+    "k": "Toutes les nuances du futur tiennent dans une syllabe : en train (-ke), fini (-ko), régulièrement (-ku).",
+    "f": "Le plus-que-parfait existe aussi en cours (-fe) et en habitude (-fu), ce que le français ne peut dire qu'avec des périphrases.",
+    "s": "« Tu as mangé » est un résultat présent (-sa), pas un récit (-pi) : le français utilise la même forme pour les deux.",
+    "x": "Le futur antérieur, avec ses cinq aspects, sans auxiliaire.",
+    "m": "« Le futur vu depuis le passé » (j'allais, je mangerais) a sa propre forme, distincte du conditionnel (-we).",
+    "n": "Le futur proche, compté depuis maintenant, avec ses aspects : pas besoin du verbe « aller ».",
+    "ŋ": "Une forme rare, mais régulière : on la construit sans l'apprendre, en combinant la grille.",
+}
+EXEMPLES_B = {
+    "wa": "Il pleut[ — je le vois par la fenêtre.]",
+    "we": "Il pleuvrait[ si le vent tournait.]",
+    "wi": "Pourvu qu'il pleuve[ : le jardin a soif.]",
+    "wo": "Il peut pleuvoir[ : prends un parapluie.]",
+    "wu": "Il doit pleuvoir[ : c'est la saison des pluies, c'est forcé.]",
+    "la": "Il pleut[, m'a dit ma mère au téléphone.]",
+    "le": "Il pleuvrait[ si le vent tournait, d'après la météo.]",
+    "li": "Pourvu qu'il pleuve[, disent les paysans.]",
+    "lo": "Il pourrait pleuvoir[, a annoncé la radio.]",
+    "lu": "Il doit pleuvoir[ cet après-midi, c'est ce qu'on m'a dit.]",
+    "ja": "Il pleut[ : les gens dehors ont des parapluies.]",
+    "je": "Il pleuvrait[ si le vent tombait : vu ces nuages, je le devine.]",
+    "ji": "Pourvu qu'il pleuve[ : vu ces nuages, c'est bien parti.]",
+    "jo": "Il peut pleuvoir[ : les nuages sont noirs.]",
+    "ju": "Il doit pleuvoir[ là-haut : la rivière monte.] — « devoir » de déduction",
+}
+GAINS_B = ("Le français mélange les deux sens de « il doit pleuvoir » : l'obligation (-wu) et la déduction (-ju, "
+           "« ça doit être le cas »). Et il ne dit jamais d'où vient une information, alors qu'ici on ne peut pas "
+           "parler sans le dire : vu (-w), entendu (-l) ou déduit (-j).")
+AVANTAGES = [
+    ("Une syllabe, une information", "Chaque trame dit en un son ce que le français dit avec des auxiliaires et "
+     "des périphrases : « j'avais été en train de » = -fe."),
+    ("Pas d'ambiguïté", "« Tu mangeais » (en train ou d'habitude ?), « il doit pleuvoir » (obligation ou déduction ?), "
+     "« j'ai mangé » (récit ou résultat ?) : chaque sens a sa forme."),
+    ("Le temps relatif", "La référence et l'action se placent séparément sur la frise : avant, pendant, après, "
+     "dans le passé, le présent ou le futur. Neuf cadres, tous réguliers."),
+    ("La source de l'information", "Vu, entendu dire ou déduit : obligatoire, donc on sait toujours ce qu'on "
+     "peut croire."),
+    ("Qui fait quoi", "Le sujet (-w) et l'objet (-l) sont marqués : on comprend même si l'ordre est mal entendu."),
+    ("Des nombres que le français n'a pas", "Le duel (-e, « les deux ») et le générique (-u, « les fruits en "
+     "général »)."),
+    ("Aucune exception", "Pas de verbe irrégulier, pas de genre à apprendre, pas d'accord : tout se lit sur la grille."),
+]
+
+
 # ---------------------------------------------------------------- page
 def carte_exemple(langue, sens=""):
     return (f'<div class="ex"><div class="lc">{E(langue)}</div><div class="fr">{E(fr(langue))}</div>'
             + (f'<div class="sens">{E(sens)}</div>' if sens else "") + "</div>")
+
+
+def exemple_fr(texte):
+    """« [contexte] cœur [suite] — note » -> HTML : le contexte en gris, la note à part."""
+    note = ""
+    if " — " in texte:
+        texte, note = texte.split(" — ", 1)
+    morceaux = []
+    for i, bout in enumerate(texte.replace("]", "[").split("[")):
+        if bout:
+            morceaux.append(f'<span class="ctx">{E(bout)}</span>' if i % 2 else f"<b>{E(bout)}</b>")
+    return "".join(morceaux) + (f'<span class="note"> — {E(note)}</span>' if note else "")
+
+
+def section_avantages():
+    return ('<section id="avantages"><h2>Ce que la langue fait mieux que le français</h2><div class="avs">'
+            + "".join(f'<div class="av"><h3>{E(t)}</h3><p>{E(d)}</p></div>' for t, d in AVANTAGES)
+            + "</div></section>")
 
 
 def section_trame_a():
@@ -174,20 +292,23 @@ def section_trame_a():
            'parle (▼) — et l\'<b>action</b> (●). Le lieu de la consonne place la référence (lèvres = passé, avant de '
            'la langue = présent, arrière = futur) ; son mode place l\'action par rapport à elle (occlusive = pile, '
            'fricative = avant, nasale = après). La voyelle donne l\'aspect.</p>',
-           '<p class="intro">Les 45 formes avec « manger » (<span class="lc">tiju-la kaki-pa-…</span> = je … le fruit). '
-           'Le français ne distingue pas le neutre et le perfectif hors du passé simple : leur traduction est la même, '
-           'la différence est expliquée dans la liste des aspects, sous la grille.</p><div class="grilleA">']
+           '<p class="intro">Chaque forme avec « tu manges » (<span class="lc">kaki-ta-…</span>). '
+           'Le <span class="ctx">contexte en gris</span> impose le sens ; le <b>texte en gras</b> correspond au mot de '
+           'la langue. Sous l\'exemple, en petit, la traduction automatique de la forme seule.</p><div class="grilleA">']
     for li, ligne in enumerate(A_CONS):
         for ti, c in enumerate(ligne):
             lignes = []
             for v, nom, sens in ASPECTS:
                 A = c + v
-                langue = "tiju-la kaki-pa" + ("" if A == "ta" else "-" + A)
-                lignes.append(f'<tr><td class="lc">-{E(A)}</td><td><span class="pict">{ASPECT_PICT[v]}</span> {nom}</td>'
-                              f'<td class="fr">{E(fr(langue))}</td></tr>')
+                langue = "kaki-ta" + ("" if A == "ta" else "-" + A)
+                lignes.append(f'<li><div class="forme"><span class="lc">{E(langue)}</span>'
+                              f'<span class="asp"><span class="pict">{ASPECT_PICT[v]}</span> {nom}</span></div>'
+                              f'<div class="fr2">{exemple_fr(EXEMPLES_A[A])}</div>'
+                              f'<div class="auto">{E(fr(langue))}</div></li>')
             out.append(f'<article class="cadre"><header>{frise(ti, ANT_IDX[li])}<div><h3>-{c}…  ·  {TEMPS[ti]}, '
                        f'{ANT[li]}</h3><p>{E(CADRES[c])}</p></div></header>'
-                       f'<table><tbody>{"".join(lignes)}</tbody></table></article>')
+                       f'<ul class="formes">{"".join(lignes)}</ul>'
+                       f'<p class="gain"><b>Ce que la langue gagne :</b> {E(GAINS_A[c])}</p></article>')
     out.append('</div><h3 class="sous">Les aspects</h3><ul class="aspects">' +
                "".join(f'<li><span class="pict">{ASPECT_PICT[v] or "·"}</span> <b>-{v}</b> {n} : {E(s)}</li>'
                        for v, n, s in ASPECTS) + "</ul></section>")
@@ -195,20 +316,21 @@ def section_trame_a():
 
 
 def section_trame_b():
-    lignes = []
+    cartes = []
     for e, en, es in EVID:
-        cells = []
+        lignes = []
         for m, mn, ms in MODES:
             B = e + m
             langue = "wutin" + ("" if B == "wa" else "-" + B)
-            cells.append(f'<td><div class="lc">-{E(B)}</div><div class="fr">{E(fr(langue))}</div></td>')
-        lignes.append(f'<tr><th>{en}<small>{es}</small></th>{"".join(cells)}</tr>')
-    tete = "".join(f"<th>{mn}<small>{ms}</small></th>" for _, mn, ms in MODES)
+            lignes.append(f'<li><div class="forme"><span class="lc">{E(langue)}</span><span class="asp">{mn}</span></div>'
+                          f'<div class="fr2">{exemple_fr(EXEMPLES_B[B])}</div><div class="auto">{E(fr(langue))}</div></li>')
+        cartes.append(f'<article class="cadre"><header><div><h3>-{e}…  ·  {en}</h3><p>{E(es)}</p></div></header>'
+                      f'<ul class="formes">{"".join(lignes)}</ul></article>')
     return ('<section id="attitude"><h2>La source et le mode : trame B</h2><p class="intro">La consonne dit '
             'd\'où vient l\'information, la voyelle dit si l\'action est réelle, supposée, souhaitée, possible ou '
             'obligatoire. Exemple : <span class="lc">wutin</span> = il pleut.</p>'
-            f'<div class="defile"><table class="tb"><thead><tr><th></th>{tete}</tr></thead><tbody>{"".join(lignes)}'
-            '</tbody></table></div></section>')
+            f'<div class="grilleA">{"".join(cartes)}</div>'
+            f'<p class="gain"><b>Ce que la langue gagne :</b> {E(GAINS_B)}</p></section>')
 
 
 def section_personnes():
@@ -263,7 +385,7 @@ h3{font-size:17px;margin:0 0 4px}
 .fr{font-weight:600}
 .sens{color:var(--mute);font-size:14px}
 .tag{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--key)}
-.grilleA{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:12px}
+.grilleA{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:12px}
 .cadre{border:1px solid var(--line);border-radius:14px;padding:12px;background:var(--card)}
 .cadre header{display:flex;gap:10px;align-items:center;margin-bottom:6px}
 .cadre header p{margin:0;color:var(--mute);font-size:13px}
@@ -278,6 +400,19 @@ svg .lb{font-size:8px;fill:var(--mute);text-anchor:middle}
 svg .ref{fill:var(--ref)}
 svg .act{fill:var(--act)}
 svg .fl{stroke:var(--act);stroke-width:2;stroke-dasharray:3 2}
+.ctx{color:var(--mute);font-weight:400}
+.note{color:var(--mute);font-size:13px;font-style:italic}
+.formes{list-style:none;margin:0;padding:0}
+.formes li{border-top:1px solid var(--line);padding:7px 2px;display:grid;gap:2px}
+.forme{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.asp{color:var(--mute);font-size:13px}
+.fr2{font-size:15px}
+.auto{font-size:12px;color:var(--mute)}
+.auto::before{content:"traduction automatique : "}
+.gain{margin:8px 0 0;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,var(--act) 10%,transparent);font-size:14px}
+.avs{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.av{border-left:4px solid var(--band);padding:4px 12px}
+.av p{margin:2px 0 0;color:var(--mute);font-size:14px}
 .pict{font-family:ui-monospace,Consolas,monospace;letter-spacing:-1px;color:var(--act)}
 .sous{margin-top:18px}
 .aspects{padding-left:18px;color:var(--mute)}
@@ -300,9 +435,10 @@ def main():
 <header class="haut"><h1>Exemples de la langue</h1><p>Toutes les formulations de la langue, chacune avec sa
 traduction française, pour voir ce qui change le sens. Les traductions sont produites par la relecture du traducteur ;
 les explications de la colonne « sens » sont écrites à la main.</p></header>
-<nav class="toc"><a href="#contrastes">Ce qui change le sens</a><a href="#temps">Le temps (A)</a>
+<nav class="toc"><a href="#avantages">Avantages</a><a href="#contrastes">Ce qui change le sens</a><a href="#temps">Le temps (A)</a>
 <a href="#attitude">Source et mode (B)</a><a href="#personnes">Personnes (C)</a><a href="#phrases">Phrases</a></nav>
 <main>
+{section_avantages()}
 {section_contrastes()}
 {section_trame_a()}
 {section_trame_b()}
