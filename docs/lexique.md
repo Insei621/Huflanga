@@ -478,7 +478,7 @@
 
 ## Composés
 
-240 mots formés de plusieurs racines, d'après `langue/data/composes.csv`. Les premières racines sont des épithètes (ou des adverbes devant un verbe), la dernière porte la trame et l'accent ; ǁa (causatif) et ǀ… (phase) se placent après le verbe.
+244 mots formés de plusieurs racines, d'après `langue/data/composes.csv`. Les premières racines sont des épithètes (ou des adverbes devant un verbe), la dernière porte la trame et l'accent ; ǁa (causatif) et ǀ… (phase) se placent après le verbe.
 
 | Mot | Composition | Forme | Classe |
 | --- | --- | --- | --- |
@@ -494,6 +494,7 @@
 | aube | début + jour | lajo PIti | nom |
 | aurore | début + jour | lajo PIti | nom |
 | automne | vieux + saison | taku NIxi | nom |
+| autour | tourner + bord | tepa WOwu | nom |
 | autrefois | vieux + temps | taku NIpa | nom |
 | avion | voler + bateau | lila NEŋi | nom |
 | bactérie | petit + vivre | pupi KUmi | nom |
@@ -530,6 +531,7 @@
 | chauffer | chaud + ǁa | kawi ǁa | verbe |
 | chercheur | chercher + personne | jipe KAtu | nom |
 | chimie | mélanger + savoir | felu KUpa | nom |
+| château | roi + maison | wuso MAmi | nom |
 | climat | air + saison | mefa NIxi | nom |
 | clé | porte + outil | luse ŊOni | nom |
 | code | signe + langage | niŋo ŊEpa | nom |
@@ -582,6 +584,7 @@
 | laboratoire | essayer + maison | lafi MAmi | nom |
 | lampe | lumière + outil | foti ŊOni | nom |
 | larme | œil + eau | lati LApu | nom |
+| lettre | écrire + papier | suwu MEŋa | nom |
 | levier | lever + bâton | sufe PEni | nom |
 | ligne | mince + chemin | jeku NAlo | nom |
 | liquide | couler + chose | tawa PAli | nom |
@@ -675,6 +678,7 @@
 | se taire | parler + ǀo | lini ǀo | verbe |
 | secret | cacher + chose | fupo PAli | nom |
 | soldat | guerre + personne | woxu KAtu | nom |
+| soupe | eau + nourriture | lapu JUfa | nom |
 | sourcil | œil + cheveu | lati JUwi | nom |
 | sourire | petit + rire | pupi PUme | verbe |
 | souris | petit + animal | pupi JImi | nom |

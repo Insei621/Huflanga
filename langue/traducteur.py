@@ -80,6 +80,11 @@ MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août
 # prépositions de lieu rendues par un nom de lieu possédé : « devant la maison » = mami-ka fomi-ta
 PREP_LIEU = {"devant": "devant", "derrière": "derrière", "sous": "dessous", "au-dessous": "dessous",
              "dessous": "dessous", "au-dessus": "dessus", "dessus": "dessus", "dehors": "dehors"}
+# locutions de lieu en plusieurs mots : spaCy les analyse mal, on les remplace par « devant » le temps
+# de l'analyse et on se souvient de la vraie (autour du soleil -> soleil-ka + autour-ta)
+LOCUTIONS = {"autour": "autour", "à côté": "côté", "au milieu": "milieu", "en face": "devant", "au bord": "bord"}
+LOCUTION_RE = re.compile(r"\b(autour|à côté|au milieu|en face|au bord)\s+(de la |de l'|de l’|du |des |de |d'|d’)", re.I)
+ARTICLE_APRES = {"de la ": "la ", "de l'": "l'", "de l’": "l'", "du ": "le ", "des ": "les ", "de ": "", "d'": "", "d’": ""}
 AIMER = {"aimer", "adorer", "détester", "préférer", "haïr"}       # « j'aime les pommes » : générique
 METEO = {"chaud", "froid", "beau", "doux", "frais", "sec", "humide", "sombre", "clair", "nuit", "jour"}
 LIENS_PROP = {"donc": "donc", "mais": "mais", "puis": "puis", "ensuite": "puis"}
@@ -243,6 +248,7 @@ class Traducteur:
         self.topique = None  # objet d'un passif mis en topique (ho) par la proposition principale
         self.segments = []   # analyse surlignée : fonction, mots français, mots de la langue, explication
         self.originaux = {}  # mot de la phrase réécrite -> mot tapé (impératif : manger -> Mange)
+        self.locutions = []  # pour chaque « devant » de la phrase analysée : la vraie locution, ou None
         self.substituts = {} # indice de jeton -> mot tapé, quand spaCy a analysé un mot de remplacement
 
     # ---- analyse surlignée
@@ -758,6 +764,8 @@ class Traducteur:
 
         for c in enfants:
             d, low = c.dep_, c.text.lower()
+            if d in ("xcomp", "ccomp", "advcl", "dep") and c.pos_ in ("NOUN", "PROPN")                     and any(x.dep_ == "case" for x in c.children):
+                d = "obl"            # « dort devant la porte » : un nom avec préposition est un complément
             if d in ("punct", "cop", "aux:tense", "aux", "aux:pass", "mark", "case", "cc", "fixed"):
                 continue
             if c is sujet or c is patient:
@@ -853,16 +861,17 @@ class Traducteur:
                 if cas in ("que", "qu'") or (c.pos_ == "PRON" and any(x.text.lower() in ("que", "qu'") for x in c.children)):
                     lieux += self.groupe_nominal(c, "n", notes)   # comparatif
                     continue
-                prep_lieu = next((PREP_LIEU[x] for x in cas.split(" ") if x in PREP_LIEU), None)
-                if prep_lieu and racine(prep_lieu):
+                prep_lieu = self.lieu_relatif(cas, c)
+                if prep_lieu:
                     # « devant la maison » = le devant de la maison : mami-ka fomi-ta (comme 家の前に)
                     r = "s" if lemme_v in MOUVEMENT else "t"
-                    lieux += self.groupe_nominal(c, "k", notes) + [f"{racine(prep_lieu)}-{r}a"]
+                    mots_l = self.mots_lieu(prep_lieu, r)
+                    lieux += self.groupe_nominal(c, "k", notes) + mots_l
                     prep_toks = [x for x in c.children if x.dep_ in ("case", "fixed")]
                     self.segments[-1]["fr"] = [w for w in self.segments[-1]["fr"]
                                                if w not in [x.text for x in prep_toks]]
-                    self.noter("lieu", prep_toks, [f"{racine(prep_lieu)}-{r}a"],
-                               f"« {cas} X » = le {prep_lieu} de X : X-ka + {racine(prep_lieu)}-{r}a, comme 家の前に")
+                    self.noter("lieu", prep_toks, mots_l,
+                               f"« {prep_lieu} de X » = le {prep_lieu} de X : X-ka + {' '.join(mots_l)}, comme 家の前に")
                     continue
                 if cas in POSTPOS or cas.split(" ")[0] in POSTPOS:
                     lieux += self.groupe_nominal(c, "l", notes) + [POSTPOS.get(cas) or POSTPOS[cas.split(" ")[0]]]
@@ -982,9 +991,9 @@ class Traducteur:
         elif cop is not None and v.pos_ in ("NOUN", "PROPN", "PRON") and any(
                 x.dep_ == "case" for x in v.children):
             cas = " ".join(x.text.lower() for x in v.children if x.dep_ in ("case", "fixed"))
-            prep_lieu = next((PREP_LIEU[x] for x in cas.split() if x in PREP_LIEU), None)
-            if prep_lieu and racine(prep_lieu):
-                lieux += self.groupe_nominal(v, "k", notes) + [f"{racine(prep_lieu)}-ta"]
+            prep_lieu = self.lieu_relatif(cas, v)
+            if prep_lieu:
+                lieux += self.groupe_nominal(v, "k", notes) + self.mots_lieu(prep_lieu, "t")
             else:
                 lieux += self.groupe_nominal(v, PREP_ROLE.get(cas.split()[0], ("t", "s"))[0], notes)
             mods, verbe, parts = self.forme_verbale(cop, pers, notes, lemme="exister", mode_force=mode,
@@ -1011,6 +1020,23 @@ class Traducteur:
             self.noter("négation", neg_toks, neg, "négation : coup de glotte + ton haut, juste devant le verbe "
                                                   "(ʔa pas, ʔe pas encore, ʔi pas du tout, ʔo plus, ʔu jamais)")
         return sub_avant + sujet_mots + temps_ + lieux + objets + neg + adverbes + mods + [verbe] + parts + apres
+
+    def lieu_relatif(self, cas, doc_tok):
+        """Préposition de lieu du groupe -> nom de lieu du lexique (devant, autour…), ou None."""
+        prep = next((PREP_LIEU[x] for x in cas.split(" ") if x in PREP_LIEU), None)
+        if prep == "devant" and doc_tok is not None:
+            rang = [t.i for t in doc_tok.doc if t.text.lower() == "devant"]
+            cas_tok = next((x for x in doc_tok.children if x.text.lower() == "devant"), None)
+            if cas_tok is not None and cas_tok.i in rang and rang.index(cas_tok.i) < len(self.locutions):
+                prep = self.locutions[rang.index(cas_tok.i)] or prep
+        return prep if prep and chercher(prep) else None
+
+    @staticmethod
+    def mots_lieu(prep, r):
+        """« autour », rôle t -> ['muni', 'WOwu-ta'] : précisions du composé, puis le nom de lieu."""
+        p = chercher(prep)
+        mots = p[:-1] + [f"{p[-1]}-{r}a"]
+        return mots[:-1] + [accentuer(mots[-1])] if len(mots) > 1 else mots
 
     def futur_ecrit(self, v):
         w = self.texte_original(v).lower()
@@ -1188,6 +1214,20 @@ class Traducteur:
                 self.noter("phrase", ["!"] if phrase.strip().endswith("!") else [], ["he"],
                            "ordre : particule he en tête, verbe à la 2e personne (pas de forme spéciale)")
                 return " ".join(mots).replace(" ,", ","), notes
+        # « autour du soleil » -> « devant le soleil » pour spaCy ; la vraie locution est retenue
+        self.locutions = []
+
+        def locution(m):
+            self.locutions.append(LOCUTIONS[m.group(1).lower()])
+            return "devant " + ARTICLE_APRES[m.group(2).lower()]
+        morceaux, pos = [], 0
+        for m in re.finditer(r"\bdevant\b|" + LOCUTION_RE.pattern, phrase, re.I):
+            if m.group(0).lower() == "devant":
+                self.locutions.append(None)
+            else:
+                morceaux.append(phrase[pos:m.start()] + locution(m))
+                pos = m.end()
+        phrase = "".join(morceaux) + phrase[pos:] if morceaux else phrase
         doc = self.analyser(phrase)
         sortie = []
         for sent in doc.sents:

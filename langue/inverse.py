@@ -111,7 +111,9 @@ PLURIEL_IRREG = {"œil": "yeux", "ciel": "cieux", "travail": "travaux", "pou": "
 VOYELLE_INIT = re.compile(r"^[aeiouyéèêëàâîïôöûüœh]", re.I)
 # noms de lieu employés comme prépositions : « mami-ka fomi-ta » = devant la maison
 LIEUX_REL = {"devant": ("devant", "devant"), "derrière": ("derrière", "derrière"), "dessous": ("sous", "dessous"),
-             "dessus": ("au-dessus de", "dessus"), "dehors": ("hors de", "dehors")}
+             "dessus": ("au-dessus de", "dessus"), "dehors": ("hors de", "dehors"),
+             "autour": ("autour de", "autour"), "côté": ("à côté de", "à côté"), "milieu": ("au milieu de", "au milieu"),
+             "bord": ("au bord de", "au bord")}
 H_ASPIRE = {"haut", "haine", "hibou", "héros", "honte", "hache", "hasard", "hutte"}
 VERBE_DE_NOM = {}      # racine de nom employée comme verbe -> verbe français (wuti -> pleuvoir)
 for _mot, _c in COMPOSES.items():
@@ -790,7 +792,8 @@ class Francais:
                 return self.gn(g, "dat")[0], "clitique"
         if role == "l":
             return self.gn(g, "obj")[0], "objet"
-        lieu_rel = g.get("m") and g["m"].get("info") and LIEUX_REL.get(g["m"]["info"]["fr"])
+        lieu_rel = g.get("m") and g["m"].get("info") and (LIEUX_REL.get(gn_simple(g)[0])
+                                                          or LIEUX_REL.get(g["m"]["info"]["fr"]))
         if lieu_rel and role in ("t", "s", "p", "f"):
             if g.get("possesseur") is not None:
                 pg = g["possesseur"]
@@ -1001,6 +1004,9 @@ class Francais:
             st, pers_g, genre, nombre, est_pro = self.gn(sujet_g, "sujet")
             pers = pers_g if C in (None, "ki", "xi", "ŋi", "ke", "ka", "xa") else pers
             sujet_txt = st
+        elif inf == "exister" and sujet_g is None:
+            inf = "être"                 # « muja-ka jeno-ta tukin » : il est au milieu de la forêt
+            sujet_txt = pro
         elif inf == "exister":
             sujet_txt = "il"
             pers, genre = 2, "m"
