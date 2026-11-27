@@ -544,7 +544,11 @@ class Traducteur:
                     superlatif = True
             elif d.dep_ == "nummod":
                 n = nombre_fr(d)
-                if n is not None:
+                defini = any(x.dep_ == "det" and x.text.lower() in ("les", "ces", "mes", "tes", "ses", "nos", "vos",
+                                                                    "leurs") for x in t.children)
+                if n == 2 and defini and not nombre_force:
+                    nombre = "e"       # « les deux fruits » : la paire connue, le duel (tiju-le)
+                elif n is not None:
                     chiffre = [nombre_puissances(n)]
             elif d.dep_ == "amod":
                 p = self.parties(d, notes)
