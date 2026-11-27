@@ -106,7 +106,17 @@ def schema():
         "required": ["mot", "sens", "parties", "explication"]}}}, "required": ["mots"]}
 
 
-def demander(messages):
+def demander_brut(messages, format_):
+    corps = json.dumps({"model": MODELE, "messages": messages, "stream": False, "format": format_,
+                        "keep_alive": "30m", "options": {"temperature": 0.3, "num_ctx": 4096}}).encode()
+    req = urllib.request.Request(OLLAMA, data=corps, headers={"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=1800) as r:
+        return json.loads(json.load(r)["message"]["content"])
+
+
+def demander(messages, format_=None):
+    if format_ is not None:
+        return demander_brut(messages, format_)["mots"]
     corps = json.dumps({"model": MODELE, "messages": messages, "stream": False, "format": schema(),
                         "keep_alive": "30m", "options": {"temperature": 0.3, "num_ctx": 8192}}).encode()
     req = urllib.request.Request(OLLAMA, data=corps, headers={"Content-Type": "application/json"})
@@ -120,6 +130,7 @@ def demander(messages):
 
 
 _VOISINS = None
+RAG_ACTIF = False       # --rag : définir, rechercher les racines candidates, choisir parmi elles
 RAPPROCHER = False      # charger spaCy (~1 Go) pour ramener les mots inventés à une racine : --rapprocher
 
 
@@ -203,6 +214,151 @@ def composer(lignes):
     return res
 
 
+# ---------------------------------------------------------------- méthode RAG (--rag)
+# 1. le modèle DÉFINIT le mot (ce qu'il fait bien) ;
+# 2. une recherche par le sens (vecteurs spaCy) trouve les racines candidates dans cette définition,
+#    et les exemples du lexique les plus proches ;
+# 3. le modèle CHOISIT parmi ces candidats seulement (liste imposée, courte).
+_NLP = None
+
+
+def nlp_fr():
+    global _NLP
+    if _NLP is None:
+        import spacy
+        _NLP = spacy.load("fr_core_news_lg")
+    return _NLP
+
+
+class Recherche:
+    """Racines et exemples proches par le sens."""
+    def __init__(self):
+        import numpy as np
+        self.np, nlp = np, nlp_fr()
+        self.racines, vecs = [], []
+        for info in RACINES.values():
+            fr = info["fr"]
+            if info["classe"] in ("nom", "verbe", "qualité", "outil") and " " not in fr and nlp.vocab[fr].has_vector                     and fr not in ("sein",):        # « au sein de » : les vecteurs le rapprochent de tout
+                self.racines.append(fr)
+                vecs.append(nlp.vocab[fr].vector)
+        m = np.array(vecs, dtype="float32")
+        self.m = m / (np.linalg.norm(m, axis=1, keepdims=True) + 1e-9)
+        self.exemples, evecs = [], []
+        for mot, c in COMPOSES.items():
+            if len(c["parties"]) > 1 and " " not in mot and nlp.vocab[mot].has_vector:
+                self.exemples.append(mot)
+                evecs.append(nlp.vocab[mot].vector)
+        e = np.array(evecs, dtype="float32")
+        self.e = e / (np.linalg.norm(e, axis=1, keepdims=True) + 1e-9)
+
+    def _vec(self, mot):
+        lex = nlp_fr().vocab[norm(mot)]
+        if not lex.has_vector:
+            return None
+        return lex.vector / (self.np.linalg.norm(lex.vector) + 1e-9)
+
+    def proches(self, mot, k):
+        v = self._vec(mot)
+        if v is None:
+            return []
+        return [self.racines[i] for i in self.np.argsort(-(self.m @ v))[:k]]
+
+    def exemples_proches(self, mot, k=4):
+        v = self._vec(mot)
+        if v is None:
+            return []
+        return [self.exemples[i] for i in self.np.argsort(-(self.e @ v))[:k]]
+
+    def candidats(self, mot, definition, cl):
+        """Racines tirées de la définition (mot exact ou plus proche) + racines proches du mot lui-même."""
+        out = []
+        for t in nlp_fr()(definition):
+            if t.pos_ in ("NOUN", "VERB", "ADJ", "ADV") and norm(t.lemma_) != norm(mot):
+                l = norm(t.lemma_)
+                if l in LEX and RACINES[LEX[l]]["fr"] not in out:
+                    out.append(RACINES[LEX[l]]["fr"])
+                else:
+                    out += [r for r in self.proches(l, 2) if r not in out]
+        out += [r for r in self.proches(mot, 8) if r not in out]
+        # au moins quelques têtes de la bonne classe
+        if not any(classe(r) == cl for r in out):
+            out += [r for r in self.proches(mot, 30) if classe(r) == cl][:4]
+        return out[:24]
+
+
+_RECHERCHE = None
+
+
+def definir(lignes):
+    """Étape 1 : une définition simple par mot (sans la liste des racines : consigne courte)."""
+    schema_def = {"type": "object", "properties": {"mots": {"type": "array", "items": {"type": "object",
+                  "properties": {"mot": {"type": "string"}, "definition": {"type": "string"}},
+                  "required": ["mot", "definition"]}}}, "required": ["mots"]}
+    demande = ("Pour chaque mot, donne une définition très simple, comme dans un dictionnaire pour enfants, en "
+               "une phrase courte avec des mots de tous les jours (ex. « équipe : des personnes qui travaillent "
+               "ensemble »). Prends le sens le plus courant.\n" +
+               "\n".join(f"- {l['mot']} ({l['classe']})" for l in lignes))
+    rep = demander([{"role": "user", "content": demande}], format_=schema_def)
+    return {norm(r.get("mot", "")): r.get("definition", "") for r in rep}
+
+
+def choisir(l, definition, cands, exemples, erreur=""):
+    """Étape 3 : choisir 1 à 3 racines parmi les candidats (liste imposée)."""
+    tetes = [r for r in cands if classe(r) == l["classe"]] or cands
+    schema_choix = {"type": "object", "properties": {
+        "precision": {"type": "string", "enum": cands},
+        "tete": {"type": "string", "enum": tetes},
+        "explication": {"type": "string", "maxLength": 120}}, "required": ["precision", "tete", "explication"]}
+    ex = []
+    for m in exemples:
+        c = COMPOSES[m]
+        ex.append(f"- {m} = {' + '.join(RACINES[p]['fr'] if p in RACINES else p for p in c['parties'])}")
+    liste = ", ".join(f"{r} ({classe(r)})" for r in cands)
+    demande = f"""Langue construite Huflanga : un mot nouveau se compose de 2 racines (3 au plus). La DERNIÈRE
+est la tête et donne la classe du mot ; les premières la précisent. Choisis une tête qui dit ce qu'est la chose
+(pas « chose » ni « faire » si un mot plus précis existe).
+
+Mot à composer : {l['mot']} ({l['classe']}) — définition : {definition}
+
+Exemples de compositions du lexique :
+{chr(10).join(ex)}
+
+Racines possibles : {liste}
+Têtes possibles ({l['classe']}) : {", ".join(tetes)}
+{f"Ta réponse précédente n'allait pas : {erreur}. Corrige." if erreur else ""}
+Réponds en JSON : {{"precision": "…", "tete": "…", "explication": "une phrase courte"}}"""
+    rep = demander_brut([{"role": "user", "content": demande}], schema_choix)
+    p, t = rep.get("precision", ""), rep.get("tete", "")
+    return (t if p == t else f"{p}+{t}"), rep.get("explication", "")
+
+
+def composer_rag(lignes):
+    global _RECHERCHE
+    if _RECHERCHE is None:
+        _RECHERCHE = Recherche()
+    res = {}
+    try:
+        defs = definir(lignes)
+    except Exception as e:
+        return {l["mot"]: ("", "", f"erreur du modèle : {e}") for l in lignes}
+    for l in lignes:
+        definition = defs.get(norm(l["mot"]), "")
+        cands = _RECHERCHE.candidats(l["mot"], definition, l["classe"])
+        exemples = _RECHERCHE.exemples_proches(l["mot"])
+        err = ""
+        for _ in range(2):                                     # une seconde chance si la règle n'est pas respectée
+            try:
+                compo, expl = choisir(l, definition, cands, exemples, err)
+            except Exception as e:
+                compo, expl, err = "", "", f"erreur du modèle : {e}"
+                break
+            err = verifier(l["mot"], compo, l["classe"])
+            if not err:
+                break
+        res[l["mot"]] = (compo, f"{definition} — {expl}", "") if not err else ("", definition, err)
+    return res
+
+
 def garder_eveille(oui):
     """Empêche Windows de se mettre en veille pendant le travail."""
     try:
@@ -238,23 +394,25 @@ def ecrire(lignes):
 
 
 def main():
-    global MODELE, RAPPROCHER
+    global MODELE, RAPPROCHER, RAG_ACTIF
     ap = argparse.ArgumentParser()
     ap.add_argument("--mot", action="append", help="tester sur ce mot (n'écrit rien)")
     ap.add_argument("--nombre", type=int, help="nombre de mots à traiter")
     ap.add_argument("--jusqua", help="heure d'arrêt, ex. 07:00")
     ap.add_argument("--modele", default=MODELE, help="modèle Ollama (défaut : qwen2.5:7b)")
+    ap.add_argument("--rag", action="store_true", help="méthode RAG : définition, candidats, choix")
     ap.add_argument("--rapprocher", action="store_true",
                     help="ramener les mots inventés à la racine la plus proche (charge spaCy, ~1 Go de plus)")
     a = ap.parse_args()
     RAPPROCHER = a.rapprocher
+    RAG_ACTIF = a.rag
     MODELE = a.modele
 
     if a.mot:                            # test : affiche, n'enregistre rien
         lignes = lire()
         cibles = [next((l for l in lignes if l["mot"] == m), {"mot": m, "classe": classe(m) or "nom"}) for m in a.mot]
         t0 = time.time()
-        for mot, (compo, expl, err) in composer(cibles).items():
+        for mot, (compo, expl, err) in (composer_rag if RAG_ACTIF else composer)(cibles).items():
             auto = next((l.get("proposition", "") for l in lignes if l["mot"] == mot), "")
             print(f"{mot:14} → {compo or '—':24} {expl}" + (f"  [refusé : {err}]" if err else "")
                   + (f"\n{'':14}   (piste automatique : {auto})" if auto else ""))
@@ -282,7 +440,7 @@ def main():
                 break
             paquet = attente[:PAQUET if not a.nombre else min(PAQUET, a.nombre - fait)]
             t0 = time.time()
-            res = composer(paquet)
+            res = (composer_rag if RAG_ACTIF else composer)(paquet)
             for l in lignes:
                 if l["mot"] in res:
                     compo, expl, err = res[l["mot"]]
