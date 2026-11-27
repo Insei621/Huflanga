@@ -76,6 +76,42 @@ Phrase complète : *Demain, si je ne suis pas fatigué, j'irai en cours voir mon
 
 *nowa-ta ʔa telo-pa-ka-we, ʘ ʘ ʘ wuji-ta vu ǃ ʈʂʊ́ŋkwǒ NUka-fa noko-pa nipa-ta woni-pa-pi RIpa-ka sapa-la ǃ matjø LAma-la maka-pa miki tifi-fa muni-pa-ka.*
 
+### Pourquoi trois ʘ de suite
+
+La phrase contient **trois propositions emboîtées**. Chaque *ʘ* en ouvre une, comme une parenthèse ouvrante. Ce
+qui précise vient *avant* ce qu'il précise : une proposition se place devant le mot qu'elle décrit, et celle
+qu'elle contient vient encore avant. Les trois commencent donc au même endroit, et leurs ouvertures se suivent.
+
+1. **« pour voir mon ami Mathieu »** : le but de « j'irai » ; ouverte par *ʘ*, fermée par *miki* (pour).
+2. Dedans, « mon ami » est décrit par **« que j'ai rencontré »** : une relative ; ouverte par *ʘ*, fermée par
+   l'accent du mot qui suit (*RIpa*).
+3. Dedans encore, « j'ai rencontré » est précisé par **« en arrivant en Chine en septembre »** ; ouverte par *ʘ*,
+   fermée par *nipa-ta* (au moment de).
+
+```
+nowa-ta ʔa telo-pa-ka-we,                      Demain, si je ne suis pas fatigué,
+ʘ  ( 1 : pour voir…
+ ʘ  ( 2 : que j'ai rencontré…
+  ʘ  ( 3 : en arrivant…
+     wuji-ta vu  ǃ ʈʂʊ́ŋkwǒ NUka-fa  noko-pa         en septembre, en Chine, j'arrive
+     nipa-ta )                                 ← ferme 3 : « au moment où »
+    woni-pa-pi )                               ← ferme 2 : j'ai rencontré (l'accent de RIpa marque la fin)
+   RIpa-ka sapa-la  ǃ matjø LAma-la             mon ami Mathieu
+   maka-pa  miki )                             ← ferme 1 : voir, « pour »
+tifi-fa  muni-pa-ka.                           en cours, j'irai.
+```
+
+Le français fait le même emboîtement à l'envers : « j'irai voir mon ami (que j'ai rencontré (en arrivant en
+Chine)) » ; il met les précisions *après* le nom, Huflanga *avant*. L'oreille s'y retrouve parce que chaque
+fermeture est un mot fixe (*nipa-ta*, *miki*) ou un accent, et que « ʘ ʘ ʘ » s'entend comme « trois niveaux ».
+
+**Plus léger, en deux phrases** :
+
+- *ʘ wuji-ta vu ǃ ʈʂʊ́ŋkwǒ NUka-fa noko-pa nipa-ta, ǃ matjø LAma-la woni-pa-pi.* = En arrivant en Chine en
+  septembre, j'ai rencontré Mathieu.
+- *nowa-ta ʔa telo-pa-ka-we, ʘ ǃ matjø LAma-la maka-pa miki tifi-fa muni-pa-ka.* = Demain, si je ne suis pas
+  fatigué, j'irai en cours voir Mathieu.
+
 **Noms propres** : prononcés dans leur langue d'origine, écrits en API. Le clic ǃ (le « pop » de bouchon) annonce le nom. Le nom se comporte ensuite comme une épithète devant un mot de catégorie, qui porte la trame et l'accent : c'est cet accent qui marque la fin du nom. Aucune règle nouvelle, seulement le clic.
 
 | Catégorie | Mot | Exemple |

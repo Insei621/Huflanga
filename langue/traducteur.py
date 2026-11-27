@@ -214,6 +214,31 @@ def nombre_fr(t):
     return None
 
 
+def nombre_lc(t):
+    """Jeton français -> nombre dans la langue (texte), ou None.
+
+    0,3 -> vo be ga (trois dixièmes) ; 0,427 -> du-ge di-ga vi be gi ; 3,14 -> vo bi ve du (virgule) ;
+    -3 -> be vo ; 1/2 -> ve bo di (sur).
+    """
+    s = t.text.replace(" ", "").replace("\u2212", "-") if hasattr(t, "text") else str(t)
+    neg = s.startswith("-")
+    s = s.lstrip("-+")
+    pre = "be " if neg else ""
+    m = re.fullmatch(r"(\d+)/(\d+)", s)
+    if m:
+        return pre + nombre_puissances(int(m.group(1))) + " bo " + nombre_puissances(int(m.group(2)))
+    m = re.fullmatch(r"(\d+)[,.](\d+)", s)
+    if m:
+        entier, dec = m.group(1), m.group(2)
+        if int(entier) == 0 and len(dec) <= 3:      # 0,3 = trois dixièmes : be + puissance
+            return pre + nombre_puissances(int(dec)) + " be " + ["ga", "ge", "gi"][len(dec) - 1]
+        return pre + " ".join([nombre_puissances(int(entier)), "bi"] + [DIG[int(c)] for c in dec])
+    n = nombre_fr(t) if hasattr(t, "text") else None
+    if n is None and re.fullmatch(r"\d+", s):
+        n = int(s)
+    return pre + nombre_puissances(n) if n is not None else None
+
+
 def nombre_puissances(n):
     if n == 0:
         return DIG[0]
@@ -559,12 +584,13 @@ class Traducteur:
                     superlatif = True
             elif d.dep_ == "nummod":
                 n = nombre_fr(d)
+                lc_n = nombre_lc(d)
                 defini = any(x.dep_ == "det" and x.text.lower() in ("les", "ces", "mes", "tes", "ses", "nos", "vos",
                                                                     "leurs") for x in t.children)
                 if n == 2 and defini and not nombre_force:
                     nombre = "e"       # « les deux fruits » : la paire connue, le duel (tiju-le)
-                elif n is not None:
-                    chiffre = [nombre_puissances(n)]
+                elif lc_n is not None:
+                    chiffre = [lc_n]
             elif d.dep_ == "amod":
                 p = self.parties(d, notes)
                 if p:
@@ -597,8 +623,8 @@ class Traducteur:
                     suite += ["tapi"] + self.groupe_nominal(cj, role, notes)
             return possesseur + epithetes + chiffre + tete + suite
         if t.pos_ == "NUM":
-            n = nombre_fr(t)
-            return [nombre_puissances(n)] if n is not None else [f"«{t.text}»"]
+            lc_n = nombre_lc(t)
+            return [lc_n] if lc_n is not None else [f"«{t.text}»"]
         mot = cle(t)
         mods = []          # racines d'un composé, placées juste avant la tête
         if t.pos_ == "PRON":

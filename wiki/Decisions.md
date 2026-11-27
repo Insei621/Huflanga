@@ -35,6 +35,10 @@ Décisions prises en traduisant et en construisant des phrases, avec leur raison
 - **Vocabulaire nouveau** : par composition, jamais par nouvelle racine sauf concept très fréquent. Un même composé
   peut être nom ou verbe (*calcul* / *calculer* = nombre + penser), comme toute racine.
 
+- **Dixièmes, centièmes, millièmes** : *be* + puissance = puissance inverse (*vo be ga* = 0,3), comme le préfixe
+  « milli » ; *be* + chiffre reste le moins (*be vo* = −3). La syllabe qui suit départage, sans ambiguïté.
+- **Fractions** : *bo*, la seule syllabe libre de la série *b*, veut dire « sur » (*ve bo di* = ½).
+
 ## Questions ouvertes
 
 - **X-ka … tukin** veut dire à la fois « X a … » et « … est chez / sur X » : « Mes amis sont à la maison »

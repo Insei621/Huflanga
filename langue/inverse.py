@@ -147,12 +147,37 @@ def syllabes(w):
     return s
 
 
+def _texte_nombre(v):
+    """Valeur (int, float ou Fraction) -> texte français : 427, 0,03, -0,3."""
+    if isinstance(v, float):
+        t = f"{v:.10f}".rstrip("0").rstrip(".")
+        return t.replace(".", ",")
+    return str(v)
+
+
 def valeur_nombre(sy):
-    """Syllabes voisées -> nombre (texte), ou None."""
-    if not sy or not all(x in DIGV or x in POW or x in ("ba", "bu", "bi", "be") for x in sy):
+    """Syllabes voisées -> nombre (texte), ou None.
+
+    Chiffres (da ve di…), puissances (ga 10, ge 100, gi 10³, go 10⁶, gu 10⁹), et :
+      be en tête      = moins            be vo = -3
+      be + puissance  = puissance inverse vo be ga = 0,3 ; du-ge di-ga vi be gi = 0,427
+      bo              = « sur »           ve bo di = 1/2
+      bi              = virgule           vo bi ve du = 3,14
+      ba / bu         = × 10 puissance ±  vo ba de = 3 000 000
+    """
+    if not sy or not all(x in DIGV or x in POW or x in ("ba", "bu", "bi", "be", "bo") for x in sy):
         return None
-    neg = sy[0] == "be"
+    if "bo" in sy:                          # fraction : chaque côté est un nombre
+        i = sy.index("bo")
+        haut, bas = valeur_nombre(sy[:i]), valeur_nombre(sy[i + 1:])
+        if not haut or not bas or haut.startswith("?") or bas.startswith("?"):
+            return "?" + "-".join(sy)
+        return f"{haut}/{bas}"
+    neg = sy[0] == "be" and len(sy) > 1 and sy[1] in DIGV
     s = sy[1:] if neg else list(sy)
+    # « be » ailleurs n'est permis que devant une puissance (puissance inverse)
+    if any(x == "be" and (k + 1 >= len(s) or s[k + 1] not in POW) for k, x in enumerate(s)) or s.count("bi") > 1:
+        return "?" + "-".join(sy)
     dec = []
     if "bi" in s:
         i = s.index("bi")
@@ -162,22 +187,31 @@ def valeur_nombre(sy):
         mant = "".join(str(DIGV[x]) for x in s[:exp] if x in DIGV)
         e = "".join(str(DIGV[x]) for x in s[exp + 1:] if x in DIGV)
         val = float(mant or "0") * 10 ** (int(e or "0") * (-1 if s[exp] == "bu" else 1))
-        txt = (f"{val:g}").replace(".", ",")
+        txt = _texte_nombre(val if val != int(val) else int(val))
     elif any(x in POW for x in s):
-        total = group = last = 0
+        total, group, last, inverse = 0, 0, 0, False
         for x in s:
-            if x in DIGV:
+            if x == "be":
+                inverse = True
+            elif x in DIGV:
                 last = DIGV[x]
+            elif inverse:                     # « be gi » : le groupe qui précède, en millièmes
+                total += (group + last or 1) / POW[x]      # « be gi » seul = un millième
+                group = last = 0
+                inverse = False
             elif POW[x] < 1000:
-                group += last * POW[x]
+                group += (last or 1) * POW[x]
                 last = 0
             else:
                 group += last
-                total += group * POW[x]
+                total += (group or 1) * POW[x]
                 group = last = 0
-        txt = str(total + group + last)
-    else:
+        v = total + group + last
+        txt = _texte_nombre(round(v, 9) if isinstance(v, float) and v != int(v) else int(v))
+    elif all(x in DIGV for x in s):
         txt = "".join(str(DIGV[x]) for x in s)
+    else:
+        return "?" + "-".join(sy)          # nombre mal formé : on le garde tel quel, sans planter
     if dec:
         txt += "," + "".join(str(DIGV[x]) for x in dec if x in DIGV)
     return ("-" if neg else "") + txt
@@ -717,6 +751,8 @@ class Francais:
                 txt = ("d'" if VOYELLE_INIT.match(noyau) else "de ") + noyau     # je n'ai pas de chat
             elif nombre_txt == "1":
                 txt = ("une " if genre == "f" else "un ") + noyau
+            elif "/" in nombre_txt or "," in nombre_txt and abs(float(nombre_txt.replace(",", ".").lstrip("?") or 0)) < 2:
+                txt = f"{nombre_txt} {noyau}"          # 0,3 litre, 1/2 fruit : singulier sous 2
             else:
                 pl = "p"
                 tete = pluriel(fr)
