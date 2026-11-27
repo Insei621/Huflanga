@@ -65,6 +65,22 @@ Puis `python outils/construire.py` (lexique et atelier) et `python outils/page_e
 `python -m langue.generer_lexique` (incrémental : les racines existantes ne bougent pas ; ne jamais utiliser
 `--tout`), puis `python outils/construire.py`.
 
+## Compléter le lexique à partir des mots fréquents
+
+1. `python outils/manquants.py 3000` : cherche les 3000 mots français les plus fréquents absents du lexique (la
+   fréquence vient de l'ordre des vecteurs spaCy, rien n'est téléchargé) et écrit `langue/data/propositions.csv`.
+   Colonne « source » :
+   - **dérivé** : même racine qu'un mot du lexique (*rencontre* ← rencontrer, *rapidement* ← rapide), presque
+     toujours juste, mais à vérifier (*parlement* ← parler est faux) ;
+   - **dérivé ?** : nom court tiré d'un verbe (*saut* ← sauter, mais *coup* ← couper est faux) ;
+   - **sens proche** : le mot du lexique le plus proche par le sens (*démontrer* → prouver), à vérifier ;
+   - **à composer** : rien de proche, il faut une composition.
+2. Ouvrir le fichier dans un tableur et remplir la colonne **decision** : `o` pour accepter la proposition, une
+   composition (`aller+outil`) pour en mettre une autre, rien pour passer.
+3. `python outils/integrer.py --essai` pour voir ce qui serait ajouté, puis `python outils/integrer.py` pour
+   l'ajouter (chaque ligne est vérifiée ; les lignes ajoutées sortent du fichier).
+4. `python outils/construire.py` et `python outils/page_exemples.py`.
+
 ## Régénérer les pages
 
 | Commande | Met à jour |
