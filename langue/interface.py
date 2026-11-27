@@ -258,7 +258,10 @@ const LIEUX=[['p','t','k'],['f','s','x'],['m','n','ŋ']];
 const MOUV=['on y est','on y va','on en vient'], PLACE=['dedans','dessus / à','près de / chez'];
 
 let LEX={}, etat={type:'',pers:'pa',sujet:nomVide(),temps:nomVide(),lieu:{...nomVide(),role:'p'},objet:nomVide(),
-  neg:'',adv:'',verbe:'',ref:1,ant:1,asp:'a',evid:'w',mode:'a',part:''};
+  neg:'',adv:'',verbe:'',ref:1,ant:1,asp:'a',evid:'w',mode:'a',part:'',insiste:false,pro3:'raka'};
+// pronom d'insistance (« ripa-wa kaki-pa » = moi, je mange) : trame C -> pronom
+const PRO_DE_C={pa:'ripa',ta:'ruta',pi:'ripi',po:'ripo',ti:'ruti',sa:'rusa',ki:'raki',xi:'rexi',ku:'raku'};
+const PRO3=[['raka','lui'],['rexa','elle'],['roŋa','ça']];
 function nomVide(){return {mot:'',nb:'a',un:false,poss:'',epi:''};}
 
 // ------------------------------------------------------------ fabrication des mots
@@ -291,6 +294,7 @@ function construire(){
   const ajoute=(f,mots)=>mots.forEach(w=>out.push([w,f]));
   if(etat.type) ajoute('phrase',[etat.type]);
   if(etat.pers==='NOM'){ const g=groupe(etat.sujet,'w'); ajoute('sujet',g.mots); if(g.err) err.push(g.err); }
+  else if(etat.insiste) ajoute('sujet',[(etat.pers?PRO_DE_C[etat.pers]:etat.pro3)+'-wa']);
   const t=groupe(etat.temps,'t'); ajoute('temps',t.mots); if(t.err) err.push(t.err);
   const l=groupe(etat.lieu,etat.lieu.role); ajoute('lieu',l.mots); if(l.err) err.push(l.err);
   const o=groupe(etat.objet,'l'); ajoute('objet',o.mots); if(o.err) err.push(o.err);
@@ -348,7 +352,9 @@ function rendre(){
   const cases=[
     ['phrase','Type de phrase','particule en tête',boutons(TYPES,etat.type,'type')],
     ['sujet','Qui fait l\'action ?','la personne est portée par le verbe ; un nom prend -w',
-      boutons(PERSONNES.map(([l,c])=>[c??'',l]),etat.pers??'','pers')+(etat.pers==='NOM'?caseNom('sujet','Sujet','',etat.sujet):'')],
+      boutons(PERSONNES.map(([l,c])=>[c??'',l]),etat.pers??'','pers')+(etat.pers==='NOM'?caseNom('sujet','Sujet','',etat.sujet):
+      `<div class="rangee"><label><input type="checkbox" data-k="insiste" ${etat.insiste?'checked':''}> insister avec le pronom (moi, je… : r- + -wa)</label>
+       ${etat.insiste&&!etat.pers?boutons(PRO3,etat.pro3,'pro3'):''}</div>`)],
     ['temps','Quand ?','facultatif · nom de temps + -t',caseNom('temps','Moment','',etat.temps)],
     ['lieu','Où ?','facultatif · la consonne dit le genre d\'endroit et le mouvement',caseNom('lieu','Lieu','',etat.lieu,
       `<div class="grille" style="margin-top:6px"><span></span>${PLACE.map(p=>`<span>${p}</span>`).join('')}${MOUV.map((m,i)=>`<span>${m}</span>${LIEUX[i].map(c=>`<button type="button" data-k="role" data-v="${c}" aria-pressed="${etat.lieu.role===c}">-${c}</button>`).join('')}`).join('')}<span>avec</span><button type="button" data-k="role" data-v="j" aria-pressed="${etat.lieu.role==='j'}">-j</button></div>`)],

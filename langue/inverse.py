@@ -1014,6 +1014,11 @@ class Francais:
                 pers_g = pers
             pers = pers_g if C in (None, "ki", "xi", "ŋi", "ke", "ka", "xa") else pers
             sujet_txt = st
+            m_suj = sujet_g.get("m") or {}
+            if m_suj.get("type") == "pronom" and m_suj["base"] not in ("rexa", "rexi") and not relative:
+                # pronom sujet écrit alors que le verbe porte déjà la personne : insistance
+                p_suj = PRONOMS[m_suj["base"]]
+                sujet_txt = f"{p_suj[3][:1].upper()}{p_suj[3][1:]}, {p_suj[2]}" if p_suj[2] != "on" else st
         else:
             sujet_txt = pro
         if sujet_txt in ("ils", "elles") and pers < 3:
