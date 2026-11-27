@@ -73,6 +73,10 @@ padding:8px 10px;border-radius:10px;border-left:4px solid var(--c);background:co
 .rang .ex{grid-column:1/-1;color:var(--mute);font-size:14px}
 @media (max-width:640px){.rang{grid-template-columns:minmax(0,1fr)}.rang .ex{grid-column:auto}}
 
+details.sub{margin-top:8px;border:1px dashed var(--f-subordonnee);border-radius:12px;padding:8px 10px;background:var(--bg)}
+details.sub>summary{cursor:pointer;font-weight:700;color:var(--f-subordonnee);min-height:32px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+details.sub .apercu{font-weight:400;color:var(--mute);font-family:ui-monospace,Consolas,monospace}
+details.sub .case{background:transparent}
 /* onglets */
 .onglets{display:flex;gap:8px;margin:0 0 18px;border-bottom:1px solid var(--line)}
 .onglets button{background:transparent;color:var(--mute);border-radius:10px 10px 0 0;border-bottom:3px solid transparent}
@@ -246,7 +250,9 @@ const POSS=[['—',''],['mon / ma','ripa'],['ton / ta','ruta'],['son (à lui)','
 const NOMBRES=[['a','un seul'],['e','deux (duel)'],['i','plusieurs'],['o','non comptable'],['u','en général']];
 const PERSONNES=[['je','pa'],['tu','ta'],['il / elle / ça',null],['nous','pi'],['nous (avec toi)','po'],['vous','ti'],
   ['vous (politesse)','sa'],['ils','ki'],['elles','xi'],['on','ku'],['un nom…','NOM']];
-const ANT=[['avant','f s x'],['pile','p t k'],['après','m n ŋ']];
+const PRO_DE_C={pa:'ripa',ta:'ruta',pi:'ripi',po:'ripo',ti:'ruti',sa:'rusa',ki:'raki',xi:'rexi',ku:'raku'};
+const PRO3=[['raka','lui'],['rexa','elle'],['roŋa','ça']];
+const ANT=[['avant'],['pile'],['après']];
 const ASPECTS=[['a','neutre','·'],['i','perfectif (une fois, fini)','●'],['e','en cours','━━'],['o','accompli (résultat)','●→'],['u','habituel','· · ·']];
 const EVID=[['w','constaté (je l\'ai vu)'],['l','ouï-dire (paraît-il)'],['j','déduit (apparemment)']];
 const MODES=[['a','réel'],['e','hypothétique (si…)'],['i','souhaité'],['o','possible (pouvoir)'],['u','obligatoire (devoir)']];
@@ -256,13 +262,19 @@ const PARTS=[['','—'],['ǀa','se mettre à'],['ǀe','continuer à'],['ǀi','fi
 const TYPES=[['','affirmation'],['ha','question ?'],['he','ordre !'],['hi','exclamation !']];
 const LIEUX=[['p','t','k'],['f','s','x'],['m','n','ŋ']];
 const MOUV=['on y est','on y va','on en vient'], PLACE=['dedans','dessus / à','près de / chez'];
+// propositions enchâssées : comment on les ouvre et les ferme
+const SUBS={
+  quand:{titre:'« quand… »',ouvre:true,fin:['nipa-ta'],ex:'ʘ + proposition + nipa-ta (« au temps où »), placée en tête'},
+  si:{titre:'« si… »',ouvre:false,fin:[','],ex:'aucun mot : le verbe de la condition prend le mode hypothétique -we ; une virgule la sépare'},
+  que:{titre:'« que… »',ouvre:true,fin:['pali-la'],ex:'ʘ + proposition + pali-la (« la chose que… »), à la place de l\'objet'}};
+const PROF_MAX=2;   // une proposition peut en contenir une autre, pas plus (lisibilité)
 
-let LEX={}, etat={type:'',pers:'pa',sujet:nomVide(),temps:nomVide(),lieu:{...nomVide(),role:'p'},objet:nomVide(),
-  neg:'',adv:'',verbe:'',ref:1,ant:1,asp:'a',evid:'w',mode:'a',part:'',insiste:false,pro3:'raka'};
-// pronom d'insistance (« ripa-wa kaki-pa » = moi, je mange) : trame C -> pronom
-const PRO_DE_C={pa:'ripa',ta:'ruta',pi:'ripi',po:'ripo',ti:'ruti',sa:'rusa',ki:'raki',xi:'rexi',ku:'raku'};
-const PRO3=[['raka','lui'],['rexa','elle'],['roŋa','ça']];
 function nomVide(){return {mot:'',nb:'a',un:false,poss:'',epi:''};}
+function propVide(){return {type:'',pers:'pa',insiste:false,pro3:'raka',sujet:nomVide(),temps:nomVide(),
+  lieu:{...nomVide(),role:'p'},objet:nomVide(),neg:'',adv:'',verbe:'',ref:1,ant:1,asp:'a',evid:'w',mode:'a',part:'',
+  tempsMode:'nom',objetMode:'nom',sub:{},ferme:false};}
+let LEX={}, etat=propVide();
+function prop(chemin){ return chemin?chemin.split('.').reduce((p,k)=>p.sub[k]||(p.sub[k]=propVide()),etat):etat; }
 
 // ------------------------------------------------------------ fabrication des mots
 const acc=w=>w&&/^[a-zŋ]/.test(w)?w.slice(0,2).toUpperCase()+w.slice(2):w;
@@ -275,109 +287,135 @@ function groupe(n,role){
   let epi=[]; if(n.epi.trim()){ const q=entree(n.epi); if(q) epi=q.r; else return {mots:[],err:`« ${n.epi} » n'est pas dans le lexique`}; }
   mots.push(...epi);
   const suite=[]; if(n.un&&n.nb==='a') suite.push('ve');
-  const mods=e.r.slice(0,-1).filter(x=>!x.startsWith('ǁ')&&!x.startsWith('ǀ')), tete=e.r[e.r.length-1];
+  const mods=e.r.slice(0,-1).filter(x=>!/^[ǀǁ]/.test(x)), tete=e.r[e.r.length-1];
   suite.push(...mods, tete+'-'+role+n.nb);
-  if(epi.length) suite[0]=acc(suite[0]);                         // accent après une épithète
+  if(epi.length) suite[0]=acc(suite[0]);                           // accent après une épithète
   if(mods.length) suite[suite.length-1]=acc(suite[suite.length-1]); // tête d'un composé accentuée
   return {mots:mots.concat(suite),err:''};
 }
-function trameA(){ const c=[['p','t','k'],['f','s','x'],['m','n','ŋ']][[1,0,2][etat.ant]][etat.ref]; return c+etat.asp; }
-function personneC(){
-  if(etat.pers!=='NOM') return etat.pers;
-  const e=entree(etat.sujet.mot), nb=etat.sujet.nb;
+function trameA(P){ return [['p','t','k'],['f','s','x'],['m','n','ŋ']][[1,0,2][P.ant]][P.ref]+P.asp; }
+function personneC(P){
+  if(P.pers!=='NOM') return P.pers;
+  const e=entree(P.sujet.mot), nb=P.sujet.nb;
   if(nb==='a'||nb==='o') return null;
   if(nb==='u') return 'ku';
   return e&&e.g==='f'?'xi':'ki';
 }
-function construire(){
+const texte=out=>out.map(([w])=>w).join(' ').replace(/ ,/g,',');
+function construire(P,sorte){
   const out=[], err=[], ex=[];
-  const ajoute=(f,mots)=>mots.forEach(w=>out.push([w,f]));
-  if(etat.type) ajoute('phrase',[etat.type]);
-  if(etat.pers==='NOM'){ const g=groupe(etat.sujet,'w'); ajoute('sujet',g.mots); if(g.err) err.push(g.err); }
-  else if(etat.insiste) ajoute('sujet',[(etat.pers?PRO_DE_C[etat.pers]:etat.pro3)+'-wa']);
-  const t=groupe(etat.temps,'t'); ajoute('temps',t.mots); if(t.err) err.push(t.err);
-  const l=groupe(etat.lieu,etat.lieu.role); ajoute('lieu',l.mots); if(l.err) err.push(l.err);
-  const o=groupe(etat.objet,'l'); ajoute('objet',o.mots); if(o.err) err.push(o.err);
-  if(etat.neg) ajoute('négation',[etat.neg]);
-  let adv=[]; if(etat.adv.trim()){ const q=entree(etat.adv); if(q) adv=q.r; else err.push(`« ${etat.adv} » n'est pas dans le lexique`); }
-  ajoute('adverbe',adv);
-  const v=entree(etat.verbe);
-  if(!etat.verbe.trim()) err.push('choisis un verbe (case 7)');
-  else if(!v) err.push(`« ${etat.verbe} » n'est pas dans le lexique`);
+  const aj=(f,mots)=>mots.forEach(w=>out.push([w,f]));
+  const pre=sorte?`dans ${SUBS[sorte].titre} : `:'';
+  const fusion=r=>{ out.push(...r.out); err.push(...r.err); ex.push(...r.ex); };
+  if(!sorte&&P.type) aj('phrase',[P.type]);
+  if(P.tempsMode!=='nom') fusion(construire(P.sub[P.tempsMode]||(P.sub[P.tempsMode]=propVide()),P.tempsMode));
+  if(P.pers==='NOM'){ const g=groupe(P.sujet,'w'); aj('sujet',g.mots); if(g.err) err.push(pre+g.err); }
+  else if(P.insiste) aj('sujet',[(P.pers?PRO_DE_C[P.pers]:P.pro3)+'-wa']);
+  if(P.tempsMode==='nom'){ const t=groupe(P.temps,'t'); aj('temps',t.mots); if(t.err) err.push(pre+t.err); }
+  const l=groupe(P.lieu,P.lieu.role); aj('lieu',l.mots); if(l.err) err.push(pre+l.err);
+  if(P.objetMode==='que') fusion(construire(P.sub.que||(P.sub.que=propVide()),'que'));
+  else{ const o=groupe(P.objet,'l'); aj('objet',o.mots); if(o.err) err.push(pre+o.err); }
+  if(P.neg) aj('négation',[P.neg]);
+  let adv=[]; if(P.adv.trim()){ const q=entree(P.adv); if(q) adv=q.r; else err.push(pre+`« ${P.adv} » n'est pas dans le lexique`); }
+  aj('adverbe',adv);
+  const v=entree(P.verbe);
+  if(!P.verbe.trim()) err.push(pre+'choisis un verbe');
+  else if(!v) err.push(pre+`« ${P.verbe} » n'est pas dans le lexique`);
   else{
     const parts=v.r.filter(x=>/^[ǀǁ]/.test(x)), racs=v.r.filter(x=>!/^[ǀǁ]/.test(x));
     const mods=racs.slice(0,-1), rac=racs[racs.length-1];
-    const C=personneC(), A=trameA(), Bt=etat.evid+etat.mode;
+    const mode=sorte==='si'?'e':P.mode;
+    const C=personneC(P), A=trameA(P), Bt=P.evid+mode;
     let mot=rac+(C?'-'+C:'n')+(A!=='ta'?'-'+A:'')+(Bt!=='wa'?'-'+Bt:'');
     if(mods.length||adv.length) mot=acc(mot);
-    ajoute('verbe',mods); ajoute('verbe',[mot]);
-    const toutes=parts.concat(etat.part&&!parts.includes(etat.part)?[etat.part]:[]); ajoute('verbe',toutes);
-    ex.push(`${rac} « ${v.fr} »`);
-    ex.push(C?`-${C} : ${PERSONNES.find(p=>p[1]===C)?.[0]||C}`:'-n : 3e personne du singulier');
-    ex.push(A==='ta'?'trame A omise (présent, aucun décalage, aspect neutre)':`-${A} : ${['passé','présent','futur'][etat.ref]}, action ${ANT[etat.ant][0]==='pile'?'pile sur':ANT[etat.ant][0]} la référence, aspect ${ASPECTS.find(a=>a[0]===etat.asp)[1]}`);
-    ex.push(Bt==='wa'?'trame B omise (constaté, réel)':`-${Bt} : ${EVID.find(e=>e[0]===etat.evid)[1]}, ${MODES.find(m=>m[0]===etat.mode)[1]}`);
+    aj('verbe',mods); aj('verbe',[mot]);
+    aj('verbe',parts.concat(P.part&&!parts.includes(P.part)?[P.part]:[]));
+    const d=[`${rac} « ${v.fr} »`];
+    d.push(C?`-${C} : ${PERSONNES.find(p=>p[1]===C)?.[0]||C}`:'-n : 3e personne du singulier');
+    d.push(A==='ta'?'trame A omise (présent, aucun décalage, aspect neutre)':`-${A} : ${['passé','présent','futur'][P.ref]}, action ${P.ant===1?'pile sur':ANT[P.ant][0]} la référence, aspect ${ASPECTS.find(a=>a[0]===P.asp)[1]}`);
+    d.push(Bt==='wa'?'trame B omise (constaté, réel)':`-${Bt} : ${EVID.find(e=>e[0]===P.evid)[1]}, ${MODES.find(m=>m[0]===mode)[1]}`);
+    ex.push(pre+d.join(' · '));
   }
-  if(etat.type==='he'&&!['ta','ti','sa'].includes(personneC())) err.push('un ordre se donne à « tu » ou « vous » (case 2)');
+  if(!sorte&&P.type==='he'&&!['ta','ti','sa'].includes(personneC(P))) err.push('un ordre se donne à « tu » ou « vous » (case 2)');
+  if(sorte){
+    const s=SUBS[sorte];
+    out.unshift(...(s.ouvre?[['ʘ','subordonnée']]:[]));
+    out.push(...s.fin.map(w=>[w,'subordonnée']));
+  }
   return {out,err,ex};
 }
 
 // ------------------------------------------------------------ rendu des cases
 const C={phrase:'var(--f-phrase)',sujet:'var(--f-sujet)',temps:'var(--f-temps)',lieu:'var(--f-lieu)',objet:'var(--f-objet)',
-  négation:'var(--f-negation)',adverbe:'var(--f-adverbe)',verbe:'var(--f-verbe)'};
-function boutons(choix,val,cle,sous){
-  return `<div class="seg2">${choix.map(([v,l,p])=>`<button type="button" data-k="${cle}" ${sous?`data-sous="${sous}"`:''} data-v="${esc(v??'')}" aria-pressed="${(v??'')===(val??'')}" title="${esc(l)}">${p?`<span class="pict">${esc(p)}</span>&nbsp;`:''}${esc(l)}</button>`).join('')}</div>`;
+  négation:'var(--f-negation)',adverbe:'var(--f-adverbe)',verbe:'var(--f-verbe)',subordonnée:'var(--f-subordonnee)'};
+function boutons(ch,choix,val,cle,sous){
+  return `<div class="seg2">${choix.map(([v,l,p])=>`<button type="button" data-p="${ch}" data-k="${cle}" ${sous?`data-sous="${sous}"`:''} data-v="${esc(v??'')}" aria-pressed="${(v??'')===(val??'')}" title="${esc(l)}">${p?`<span class="pict">${esc(p)}</span>&nbsp;`:''}${esc(l)}</button>`).join('')}</div>`;
 }
-function caseNom(cle,titre,aide,n,extra=''){
+function caseNom(ch,cle,titre,n,extra=''){
   const pron=entree(n.mot)?.c==='pronom';
-  return `<div class="rangee"><input class="champ" list="dl-noms" data-k="mot" data-sous="${cle}" value="${esc(n.mot)}" placeholder="nom (ex. fruit, maison)" aria-label="${esc(titre)} : nom">
-    ${pron?'':`<label>possesseur <select class="champ" data-k="poss" data-sous="${cle}">${POSS.map(([l,v])=>`<option value="${v}" ${v===n.poss?'selected':''}>${esc(l)}</option>`).join('')}</select></label>
-    <input class="champ" list="dl-qual" data-k="epi" data-sous="${cle}" value="${esc(n.epi)}" placeholder="qualité (ex. rouge)" aria-label="${esc(titre)} : épithète">`}</div>
-    ${pron||!n.mot?'':`<div class="rangee">${boutons(NOMBRES,n.nb,'nb',cle)}
-      ${n.nb==='a'?`<label><input type="checkbox" data-k="un" data-sous="${cle}" ${n.un?'checked':''}> « un » (ve)</label>`:''}</div>`}${extra}`;
+  return `<div class="rangee"><input class="champ" list="dl-noms" data-p="${ch}" data-k="mot" data-sous="${cle}" value="${esc(n.mot)}" placeholder="nom (ex. fruit, maison)" aria-label="${esc(titre)} : nom">
+    ${pron?'':`<label>possesseur <select class="champ" data-p="${ch}" data-k="poss" data-sous="${cle}">${POSS.map(([l,v])=>`<option value="${v}" ${v===n.poss?'selected':''}>${esc(l)}</option>`).join('')}</select></label>
+    <input class="champ" list="dl-qual" data-p="${ch}" data-k="epi" data-sous="${cle}" value="${esc(n.epi)}" placeholder="qualité (ex. rouge)" aria-label="${esc(titre)} : épithète">`}</div>
+    ${pron||!n.mot?'':`<div class="rangee">${boutons(ch,NOMBRES,n.nb,'nb',cle)}
+      ${n.nb==='a'?`<label><input type="checkbox" data-p="${ch}" data-k="un" data-sous="${cle}" ${n.un?'checked':''}> « un » (ve)</label>`:''}</div>`}${extra}`;
 }
-function frise(){
-  const centre=[16.67,50,83.33][etat.ref], dec=[-11,0,11][etat.ant], act=centre+dec;
-  const g=Math.min(centre,act), lg=Math.abs(dec);
+function frise(P,ch){
+  const centre=[16.67,50,83.33][P.ref], dec=[-11,0,11][P.ant], act=centre+dec;
   return `<div class="frise" role="group" aria-label="Frise du temps">
     <div class="axe"></div>
-    ${['passé','présent','futur'].map((t,i)=>`<div class="zone ${i===etat.ref?'choisie':''}" style="left:${i*33.33}%" data-k="ref" data-v="${i}" title="Placer la référence dans le ${t}"><b>${t}</b></div>`).join('')}
-    <div class="fleche" style="left:${g}%;width:${lg}%"></div>
+    ${['passé','présent','futur'].map((t,i)=>`<div class="zone ${i===P.ref?'choisie':''}" style="left:${i*33.33}%" data-p="${ch}" data-k="ref" data-v="${i}" title="Placer la référence dans le ${t}"><b>${t}</b></div>`).join('')}
+    <div class="fleche" style="left:${Math.min(centre,act)}%;width:${Math.abs(dec)}%"></div>
     <div class="ref" style="left:${centre}%">référence<br>▼</div>
     <div class="act" style="left:${act}%" title="l'action"></div>
   </div>
-  <div class="rangee"><label>L'action est</label>${boutons(ANT.map(([l],i)=>[String(i),l+' la référence']),String(etat.ant),'ant')}</div>`;
+  <div class="rangee"><label>L'action est</label>${boutons(ch,ANT.map(([l],i)=>[String(i),l+' la référence']),String(P.ant),'ant')}</div>`;
 }
-function rendre(){
-  const v=entree(etat.verbe);
-  const cases=[
-    ['phrase','Type de phrase','particule en tête',boutons(TYPES,etat.type,'type')],
+function blocSub(P,ch,mode,prof){
+  const S=P.sub[mode]||(P.sub[mode]=propVide()), sc=(ch?ch+'.':'')+mode;
+  return `<details class="sub" data-p="${sc}" ${S.ferme?'':'open'}>
+    <summary>${esc(SUBS[mode].titre)} <span class="apercu">${esc(texte(construire(S,mode).out))}</span></summary>
+    <p class="hint">${esc(SUBS[mode].ex)}</p>${cases(S,sc,prof+1,mode)}</details>`;
+}
+function cases(P,ch,prof,sorte){
+  const choixTemps=[['nom','un moment']].concat(prof<PROF_MAX?[['quand','« quand… »'],['si','« si… »']]:[]);
+  const choixObjet=[['nom','un nom']].concat(prof<PROF_MAX?[['que','« que… »']]:[]);
+  const liste=[
+    ...(prof===0?[['phrase','Type de phrase','particule en tête',boutons(ch,TYPES,P.type,'type')]]:[]),
     ['sujet','Qui fait l\'action ?','la personne est portée par le verbe ; un nom prend -w',
-      boutons(PERSONNES.map(([l,c])=>[c??'',l]),etat.pers??'','pers')+(etat.pers==='NOM'?caseNom('sujet','Sujet','',etat.sujet):
-      `<div class="rangee"><label><input type="checkbox" data-k="insiste" ${etat.insiste?'checked':''}> insister avec le pronom (moi, je… : r- + -wa)</label>
-       ${etat.insiste&&!etat.pers?boutons(PRO3,etat.pro3,'pro3'):''}</div>`)],
-    ['temps','Quand ?','facultatif · nom de temps + -t',caseNom('temps','Moment','',etat.temps)],
-    ['lieu','Où ?','facultatif · la consonne dit le genre d\'endroit et le mouvement',caseNom('lieu','Lieu','',etat.lieu,
-      `<div class="grille" style="margin-top:6px"><span></span>${PLACE.map(p=>`<span>${p}</span>`).join('')}${MOUV.map((m,i)=>`<span>${m}</span>${LIEUX[i].map(c=>`<button type="button" data-k="role" data-v="${c}" aria-pressed="${etat.lieu.role===c}">-${c}</button>`).join('')}`).join('')}<span>avec</span><button type="button" data-k="role" data-v="j" aria-pressed="${etat.lieu.role==='j'}">-j</button></div>`)],
-    ['objet','Quoi ? (objet)','facultatif · -l, juste avant le verbe',caseNom('objet','Objet','',etat.objet)],
-    ['négation','Négation','juste devant le verbe',boutons(NEGS,etat.neg,'neg')],
+      boutons(ch,PERSONNES.map(([l,c])=>[c??'',l]),P.pers??'','pers')+(P.pers==='NOM'?caseNom(ch,'sujet','Sujet',P.sujet):
+      `<div class="rangee"><label><input type="checkbox" data-p="${ch}" data-k="insiste" ${P.insiste?'checked':''}> insister avec le pronom (moi, je… : r- + -wa)</label>
+       ${P.insiste&&!P.pers?boutons(ch,PRO3,P.pro3,'pro3'):''}</div>`)],
+    ['temps','Quand ?','facultatif · un nom de temps (-t), ou une proposition',
+      (choixTemps.length>1?`<div class="rangee">${boutons(ch,choixTemps,P.tempsMode,'tempsMode')}</div>`:'')+
+      (P.tempsMode==='nom'?caseNom(ch,'temps','Moment',P.temps):blocSub(P,ch,P.tempsMode,prof))],
+    ['lieu','Où ?','facultatif · la consonne dit le genre d\'endroit et le mouvement',caseNom(ch,'lieu','Lieu',P.lieu,
+      `<div class="grille" style="margin-top:6px"><span></span>${PLACE.map(p=>`<span>${p}</span>`).join('')}${MOUV.map((m,i)=>`<span>${m}</span>${LIEUX[i].map(c=>`<button type="button" data-p="${ch}" data-k="role" data-v="${c}" aria-pressed="${P.lieu.role===c}">-${c}</button>`).join('')}`).join('')}<span>avec</span><button type="button" data-p="${ch}" data-k="role" data-v="j" aria-pressed="${P.lieu.role==='j'}">-j</button></div>`)],
+    ['objet','Quoi ? (objet)','facultatif · -l, juste avant le verbe ; ou « que… »',
+      (choixObjet.length>1?`<div class="rangee">${boutons(ch,choixObjet,P.objetMode,'objetMode')}</div>`:'')+
+      (P.objetMode==='nom'?caseNom(ch,'objet','Objet',P.objet):blocSub(P,ch,'que',prof))],
+    ['négation','Négation','juste devant le verbe',boutons(ch,NEGS,P.neg,'neg')],
     ['verbe','Verbe','racine + personne + temps + attitude',
-      `<div class="rangee"><input class="champ" list="dl-verbes" data-k="verbe" value="${esc(etat.verbe)}" placeholder="verbe ou qualité (ex. manger, rouge)" aria-label="Verbe">
-        <input class="champ" list="dl-qual" data-k="adv" value="${esc(etat.adv)}" placeholder="manière (ex. vite)" aria-label="Adverbe"></div>
-      <h4 style="margin:10px 0 0;font-size:14px">Quand se passe l'action ? Clique sur la frise pour placer la référence.</h4>${frise()}
-      <div class="rangee"><label>Aspect</label>${boutons(ASPECTS,etat.asp,'asp')}</div>
-      <div class="rangee"><label>Source</label>${boutons(EVID,etat.evid,'evid')}</div>
-      <div class="rangee"><label>Mode</label>${boutons(MODES,etat.mode,'mode')}</div>
-      <div class="rangee"><label>Particule après le verbe</label>${boutons(PARTS,etat.part,'part')}</div>`],
+      `<div class="rangee"><input class="champ" list="dl-verbes" data-p="${ch}" data-k="verbe" value="${esc(P.verbe)}" placeholder="verbe ou qualité (ex. manger, rouge)" aria-label="Verbe">
+        <input class="champ" list="dl-qual" data-p="${ch}" data-k="adv" value="${esc(P.adv)}" placeholder="manière (ex. vite)" aria-label="Adverbe"></div>
+      <h4 style="margin:10px 0 0;font-size:14px">Quand se passe l'action ? Clique sur la frise pour placer la référence.</h4>${frise(P,ch)}
+      <div class="rangee"><label>Aspect</label>${boutons(ch,ASPECTS,P.asp,'asp')}</div>
+      <div class="rangee"><label>Source</label>${boutons(ch,EVID,P.evid,'evid')}</div>
+      ${sorte==='si'?'<p class="hint">Mode imposé : hypothétique (-e), c\'est ce qui fait la condition.</p>':`<div class="rangee"><label>Mode</label>${boutons(ch,MODES,P.mode,'mode')}</div>`}
+      <div class="rangee"><label>Particule après le verbe</label>${boutons(ch,PARTS,P.part,'part')}</div>`],
   ];
-  $('cases').innerHTML=cases.map(([f,t,a,html],i)=>`<div class="case" style="--c:${C[f]}"><h3><span class="n">${i+1}</span>${esc(t)}<small>${esc(a)}</small></h3>${html}</div>`).join('');
-  sortie();
+  return `<div class="cases">${liste.map(([f,t,a,html],i)=>`<div class="case" style="--c:${C[f]}"><h3>${prof===0?`<span class="n">${i+1}</span>`:''}${esc(t)}<small>${esc(a)}</small></h3>${html}</div>`).join('')}</div>`;
 }
+function rendre(){ $('cases').innerHTML=cases(etat,'',0,null); sortie(); }
 let minuteur=null, derniere='';
 function sortie(){
-  const {out,err,ex}=construire();
-  const phrase=out.map(([w])=>w).join(' ');
-  $('c-res').innerHTML=out.length?out.map(([w,f])=>`<mark class="seg" style="--c:${C[f]}" title="${esc(f)}">${esc(w)}</mark>`).join(' '):'—';
-  $('c-ex').innerHTML=(err.length?`<div class="err">${err.map(esc).join(' · ')}</div>`:'')+esc(ex.join(' · '));
+  const {out,err,ex}=construire(etat,null);
+  const phrase=texte(out);
+  $('c-res').innerHTML=out.length?out.map(([w,f])=>w===','?',':` <mark class="seg" style="--c:${C[f]}" title="${esc(f)}">${esc(w)}</mark>`).join('').trim():'—';
+  $('c-ex').innerHTML=(err.length?`<div class="err">${err.map(esc).join(' · ')}</div>`:'')+ex.map(esc).join('<br>');
+  document.querySelectorAll('#cases details.sub').forEach(d=>{   // aperçu des propositions repliées
+    const s=d.querySelector(':scope>summary .apercu'), sorte=d.dataset.p.split('.').pop();
+    if(s) s.textContent=texte(construire(prop(d.dataset.p),sorte).out);
+  });
   derniere=phrase;
   clearTimeout(minuteur);
   if(!phrase||err.length){ $('c-fr').textContent=''; return; }
@@ -389,21 +427,21 @@ function sortie(){
   },250);
 }
 // ------------------------------------------------------------ événements
-function cible(e){ const s=e.target.dataset.sous; return s?etat[s]:etat; }
 $('cases').addEventListener('click',e=>{
   const b=e.target.closest('[data-k]'); if(!b||b.tagName==='INPUT'||b.tagName==='SELECT') return;
-  const k=b.dataset.k, v=b.dataset.v, o=b.dataset.sous?etat[b.dataset.sous]:etat;
-  if(k==='ref'||k==='ant') o[k]=+v; else if(k==='role') etat.lieu.role=v; else o[k]=(k==='pers'&&v==='')?null:v;
+  const P=prop(b.dataset.p||''), k=b.dataset.k, v=b.dataset.v, o=b.dataset.sous?P[b.dataset.sous]:P;
+  if(k==='ref'||k==='ant') o[k]=+v; else if(k==='role') P.lieu.role=v; else o[k]=(k==='pers'&&v==='')?null:v;
   rendre();
 });
 $('cases').addEventListener('change',e=>{
-  const k=e.target.dataset.k; if(!k) return; const o=e.target.dataset.sous?etat[e.target.dataset.sous]:etat;
+  const k=e.target.dataset.k; if(!k) return; const P=prop(e.target.dataset.p||''), o=e.target.dataset.sous?P[e.target.dataset.sous]:P;
   o[k]=e.target.type==='checkbox'?e.target.checked:e.target.value; rendre();
 });
 $('cases').addEventListener('input',e=>{
   const k=e.target.dataset.k; if(!k||e.target.tagName!=='INPUT'||e.target.type==='checkbox') return;
-  const o=e.target.dataset.sous?etat[e.target.dataset.sous]:etat; o[k]=e.target.value; sortie();
+  const P=prop(e.target.dataset.p||''), o=e.target.dataset.sous?P[e.target.dataset.sous]:P; o[k]=e.target.value; sortie();
 });
+$('cases').addEventListener('toggle',e=>{ if(e.target.matches&&e.target.matches('details.sub')) prop(e.target.dataset.p).ferme=!e.target.open; },true);
 $('c-play').onclick=async()=>{
   if(!derniere) return; $('c-play').disabled=true;
   try{ const r=await fetch('/api/son?t='+encodeURIComponent(derniere)); if(!r.ok) throw new Error(await r.text());
