@@ -375,14 +375,14 @@ function boutons(ch,choix,val,cle,sous){
 function caseNom(ch,cle,titre,n,extra='',P=null,prof=0){
   const pron=!n.propre&&entree(n.mot)?.c==='pronom';
   const choix=`<div class="rangee">${boutons(ch,[['0','nom commun'],['1','nom propre']],n.propre?'1':'0','propre',cle)}</div>`;
-  const rel=P&&!pron&&(n.propre?n.nom:n.mot)&&prof<PROF_MAX?`<div class="rangee"><label><input type="checkbox" data-p="${ch}" data-k="rel" data-sous="${cle}" ${n.rel?'checked':''}> décrire avec une relative (qui… / que…)</label></div>${n.rel?blocSub(P,ch,'rel_'+cle,prof):''}`:'';
+  const rel=P&&!pron&&prof<PROF_MAX?`<div class="rangee"><label><input type="checkbox" data-p="${ch}" data-k="rel" data-sous="${cle}" ${n.rel?'checked':''}> décrire avec une relative (qui… / que…)</label></div>${n.rel?blocSub(P,ch,'rel_'+cle,prof):''}`:'';
   if(n.propre) return choix+`<div class="rangee"><input class="champ" data-p="${ch}" data-k="nom" data-sous="${cle}" value="${esc(n.nom)}" placeholder="le nom, écrit à ta façon (ex. matjø)" aria-label="${esc(titre)} : nom propre">
     <label>catégorie <select class="champ" data-p="${ch}" data-k="cat" data-sous="${cle}">${CATS.map(([v,l])=>`<option value="${v}" ${v===n.cat?'selected':''}>${esc(l)} (${v})</option>`).join('')}</select></label></div>
     <p class="hint">ǃ annonce le nom, puis le mot de catégorie porte la trame et l'accent.</p>${rel}${extra}`;
   return choix+`<div class="rangee"><input class="champ" list="dl-noms" data-p="${ch}" data-k="mot" data-sous="${cle}" value="${esc(n.mot)}" placeholder="nom (ex. fruit, maison)" aria-label="${esc(titre)} : nom">
     ${pron?'':`<label>possesseur <select class="champ" data-p="${ch}" data-k="poss" data-sous="${cle}">${POSS.map(([l,v])=>`<option value="${v}" ${v===n.poss?'selected':''}>${esc(l)}</option>`).join('')}</select></label>
     <input class="champ" list="dl-qual" data-p="${ch}" data-k="epi" data-sous="${cle}" value="${esc(n.epi)}" placeholder="qualité (ex. rouge)" aria-label="${esc(titre)} : épithète">`}</div>
-    ${pron||!n.mot?'':`<div class="rangee">${boutons(ch,NOMBRES,n.nb,'nb',cle)}
+    ${pron?'':`<div class="rangee">${boutons(ch,NOMBRES,n.nb,'nb',cle)}
       ${n.nb==='a'?`<label><input type="checkbox" data-p="${ch}" data-k="un" data-sous="${cle}" ${n.un?'checked':''}> « un » (ve)</label>`:''}</div>`}${rel}${extra}`;
 }
 function frise(P,ch){
