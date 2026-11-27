@@ -1,6 +1,8 @@
 [Accueil](Accueil.md) · [Phonologie](Phonologie.md) · [Le verbe](Le-verbe.md) · [Le nom](Le-nom.md) · [La phrase](La-phrase.md) · [Nombres](Nombres.md) · [Lexique](Lexique.md) · [Exemples](Exemples.md) · [Avantages](Avantages.md) · [Décisions](Decisions.md) · [Outils](Outils.md)
 
-# Hoffalanga
+# Huflanga
+
+*Huflanga* tient son nom de **David Huffman** : comme dans son codage, les fonctions les plus fréquentes reçoivent les marques les plus courtes, et la valeur la plus fréquente ne se prononce pas du tout (principe 3).
 
 Une langue construite où **chaque fonction grammaticale est un paramètre discret porté par un trait phonétique** :
 un mot se lit comme une trame de données, et chaque son y porte un champ. Le temps, l'aspect, le mode, la personne
@@ -17,7 +19,7 @@ comptant **une voix par langue**. Elle est SOV, sans articles, et sa grille de b
 Elle privilégie la **robustesse à l'oreille** : seuls les traits qu'on distingue bien dans le bruit portent du sens,
 et une erreur produit de préférence un mot impossible plutôt qu'un autre mot valide.
 
-> Hoffalanga · conçue par Keryan Taruffi · **v0.1**, en cours de conception. La grammaire de base est complète et testée à l'écoute. Le lexique compte
+> Huflanga · conçue par Keryan Taruffi · **v0.1**, en cours de conception. La grammaire de base est complète et testée à l'écoute. Le lexique compte
 > 500 racines et plus de 400 composés et synonymes.
 
 ## Principes de conception

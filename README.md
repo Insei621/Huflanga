@@ -1,4 +1,6 @@
-# Hoffalanga
+# Huflanga
+
+*Nommée d'après David Huffman, dont le codage inspire sa compression : les fonctions fréquentes ont les marques les plus courtes.*
 
 Une langue construite où **chaque fonction grammaticale est un paramètre discret porté par un trait phonétique** : un mot se lit comme une trame de données, et chaque son y porte un champ. Le temps, l'aspect, le mode, la personne et le rôle se décodent par des grilles, sans aucune forme irrégulière.
 
