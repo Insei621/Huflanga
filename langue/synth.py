@@ -14,7 +14,7 @@ import numpy as np
 from scipy.io import wavfile
 
 VOIX = "fi"
-VITESSE = 110      # mots/minute espeak
+VITESSE = 80       # mots/minute espeak (110 était trop rapide)
 HAUTEUR = 45       # hauteur normale (0-99)
 HAUTEUR_NEG = 85   # hauteur de la négation (ton haut)
 

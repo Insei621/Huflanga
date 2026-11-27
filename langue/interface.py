@@ -72,10 +72,64 @@ padding:8px 10px;border-radius:10px;border-left:4px solid var(--c);background:co
 .rang .fr{font-weight:600}.rang .lc{font-weight:700;font-family:ui-monospace,Consolas,monospace}
 .rang .ex{grid-column:1/-1;color:var(--mute);font-size:14px}
 @media (max-width:640px){.rang{grid-template-columns:minmax(0,1fr)}.rang .ex{grid-column:auto}}
+
+/* onglets */
+.onglets{display:flex;gap:8px;margin:0 0 18px;border-bottom:1px solid var(--line)}
+.onglets button{background:transparent;color:var(--mute);border-radius:10px 10px 0 0;border-bottom:3px solid transparent}
+.onglets button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--band)}
+/* constructeur */
+.cases{display:grid;gap:10px}
+.case{border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:12px 14px;background:color-mix(in srgb,var(--c) 5%,transparent)}
+.case>h3{margin:0 0 8px;font-size:15px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.case>h3 .n{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--c);color:#fff;font-size:12px}
+.case>h3 small{color:var(--mute);font-weight:400}
+.rangee{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:6px 0}
+.rangee label{font-size:13px;color:var(--mute)}
+.seg2{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg2 button{background:transparent;color:var(--ink);border-radius:0;min-height:38px;padding:0 12px;font-weight:500;border-right:1px solid var(--line)}
+.seg2 button:last-child{border-right:0}
+.seg2 button[aria-pressed="true"]{background:var(--c,var(--band));color:#fff}
+.champ{font:inherit;min-height:38px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-width:0;width:min(220px,100%)}
+.grille{display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:4px;max-width:520px;font-size:13px}
+.grille span{color:var(--mute);align-self:center}
+.grille button{min-height:36px;padding:0 6px;background:transparent;color:var(--ink);border:1px solid var(--line);font-weight:500}
+.grille button[aria-pressed="true"]{background:var(--c);color:#fff;border-color:var(--c)}
+.frise{position:relative;height:96px;margin:10px 4px 4px;user-select:none}
+.frise .axe{position:absolute;left:0;right:0;top:48px;height:3px;background:var(--line)}
+.frise .zone{position:absolute;top:0;bottom:0;width:33.33%;cursor:pointer;border-radius:10px}
+.frise .zone:hover{background:color-mix(in srgb,var(--c) 8%,transparent)}
+.frise .zone b{position:absolute;bottom:2px;left:0;right:0;text-align:center;font-size:13px;color:var(--mute);font-weight:600}
+.frise .zone.choisie b{color:var(--ink)}
+.frise .ref,.frise .act{position:absolute;transform:translateX(-50%);transition:left .2s}
+.frise .ref{top:2px;font-size:13px;color:var(--mute);text-align:center;white-space:nowrap}
+.frise .act{top:36px;width:26px;height:26px;border-radius:50%;background:var(--c);box-shadow:0 0 0 4px var(--bg)}
+.frise .fleche{position:absolute;top:49px;height:0;border-top:3px dashed var(--c);transition:all .2s}
+.pict{font-family:ui-monospace,Consolas,monospace;letter-spacing:-1px}
+.sortie{position:sticky;bottom:0;margin-top:16px;background:var(--card);border-radius:14px;padding:14px 16px;box-shadow:0 -6px 18px rgb(0 0 0/.08)}
+.sortie .res{font-size:clamp(20px,3vw,28px)}
+.sortie .fr{margin-top:4px;font-size:17px}
+.explique{color:var(--mute);font-size:14px;margin-top:6px}
+.err{color:var(--warn)}
 @media (prefers-color-scheme:dark){mark.seg{background:color-mix(in srgb,var(--c) 30%,transparent)}}
 </style></head><body>
 <header><h1>Traducteur</h1><p>Français ↔ langue construite. Le sens est détecté tout seul. Analyse du français par spaCy, traduction par les règles de la spécification, voix par espeak-ng. Tout tourne sur ton ordinateur.</p></header>
 <main>
+<nav class="onglets" role="tablist">
+  <button role="tab" id="o-trad" aria-selected="true">Traduire</button>
+  <button role="tab" id="o-cons" aria-selected="false">Construire</button>
+</nav>
+<section id="tab-cons" hidden>
+  <p class="hint">Les cases sont dans l'ordre de la langue : on ne peut pas se tromper d'ordre. Remplis celles dont tu as besoin, laisse les autres vides. La phrase se construit en bas au fur et à mesure.</p>
+  <div class="cases" id="cases"></div>
+  <div class="sortie" aria-live="polite">
+    <div class="res" id="c-res">—</div>
+    <div class="fr" id="c-fr"></div>
+    <div class="explique" id="c-ex"></div>
+    <div class="bar"><button class="play" id="c-play">▶ Écouter</button><button class="ghost" id="c-copy">Copier</button><button class="ghost" id="c-vers">Analyser dans Traduire</button></div>
+    <audio id="c-audio"></audio>
+  </div>
+</section>
+<section id="tab-trad">
 <label for="in" class="hint">Phrase en français ou dans la langue (Ctrl + Entrée pour traduire)</label>
 <textarea id="in">Mon frère mangera une pomme.</textarea>
 <div class="bar"><button id="go">Traduire</button><select id="sens" aria-label="Sens de traduction" class="ghost btn"><option value="auto">Sens : automatique</option><option value="fr">Français → langue</option><option value="inverse">Langue → français</option></select><span class="hint" id="etat"></span></div>
@@ -92,6 +146,7 @@ padding:8px 10px;border-radius:10px;border-left:4px solid var(--c);background:co
   <audio id="audio"></audio>
 </div>
 <h2>Historique</h2><div class="hist" id="hist"><span class="hint">Les traductions de la session s'affichent ici.</span></div>
+</section>
 </main>
 <script>
 {
@@ -169,6 +224,201 @@ $('play').addEventListener('click',async()=>{
 });
 $('copy').addEventListener('click',()=>navigator.clipboard?.writeText(cur?cur.traduction:'').catch(()=>{}));
 }
+</script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// ------------------------------------------------------------ onglets
+function onglet(cons){
+  $('o-trad').setAttribute('aria-selected',!cons); $('o-cons').setAttribute('aria-selected',cons);
+  $('tab-trad').hidden=cons; $('tab-cons').hidden=!cons;
+  try{localStorage.setItem('onglet',cons?'cons':'trad')}catch(e){}
+}
+$('o-trad').onclick=()=>onglet(false); $('o-cons').onclick=()=>onglet(true);
+try{ if(localStorage.getItem('onglet')==='cons') onglet(true); }catch(e){}
+
+// ------------------------------------------------------------ grilles de la spécification
+const PRONOMS=[['moi','ripa'],['toi','ruta'],['lui','raka'],['elle','rexa'],['ça','roŋa'],['nous','ripi'],
+  ['vous','ruti'],['eux','raki'],['elles','rexi'],['on','raku']];
+const POSS=[['—',''],['mon / ma','ripa'],['ton / ta','ruta'],['son (à lui)','raka'],['son (à elle)','rexa'],
+  ['notre','ripi'],['votre','ruti'],['leur','raki']];
+const NOMBRES=[['a','un seul'],['e','deux (duel)'],['i','plusieurs'],['o','non comptable'],['u','en général']];
+const PERSONNES=[['je','pa'],['tu','ta'],['il / elle / ça',null],['nous','pi'],['nous (avec toi)','po'],['vous','ti'],
+  ['vous (politesse)','sa'],['ils','ki'],['elles','xi'],['on','ku'],['un nom…','NOM']];
+const ANT=[['avant','f s x'],['pile','p t k'],['après','m n ŋ']];
+const ASPECTS=[['a','neutre','·'],['i','perfectif (une fois, fini)','●'],['e','en cours','━━'],['o','accompli (résultat)','●→'],['u','habituel','· · ·']];
+const EVID=[['w','constaté (je l\'ai vu)'],['l','ouï-dire (paraît-il)'],['j','déduit (apparemment)']];
+const MODES=[['a','réel'],['e','hypothétique (si…)'],['i','souhaité'],['o','possible (pouvoir)'],['u','obligatoire (devoir)']];
+const NEGS=[['','—'],['ʔa','pas'],['ʔe','pas encore'],['ʔi','pas du tout'],['ʔo','ne… plus'],['ʔu','jamais']];
+const PARTS=[['','—'],['ǀa','se mettre à'],['ǀe','continuer à'],['ǀi','finir de'],['ǀo','arrêter de'],['ǀu','recommencer à'],
+  ['ǁa','faire faire (causatif)'],['ǁe','l\'un l\'autre (réciproque)']];
+const TYPES=[['','affirmation'],['ha','question ?'],['he','ordre !'],['hi','exclamation !']];
+const LIEUX=[['p','t','k'],['f','s','x'],['m','n','ŋ']];
+const MOUV=['on y est','on y va','on en vient'], PLACE=['dedans','dessus / à','près de / chez'];
+
+let LEX={}, etat={type:'',pers:'pa',sujet:nomVide(),temps:nomVide(),lieu:{...nomVide(),role:'p'},objet:nomVide(),
+  neg:'',adv:'',verbe:'',ref:1,ant:1,asp:'a',evid:'w',mode:'a',part:''};
+function nomVide(){return {mot:'',nb:'a',un:false,poss:'',epi:''};}
+
+// ------------------------------------------------------------ fabrication des mots
+const acc=w=>w&&/^[a-zŋ]/.test(w)?w.slice(0,2).toUpperCase()+w.slice(2):w;
+function entree(mot){ return LEX[(mot||'').trim().toLowerCase()]; }
+function groupe(n,role){
+  if(!n.mot.trim()) return {mots:[],err:''};
+  const e=entree(n.mot); if(!e) return {mots:[],err:`« ${n.mot} » n'est pas dans le lexique`};
+  if(e.c==='pronom') return {mots:[e.r[0]+'-'+role+'a'],err:''};
+  const mots=[]; if(n.poss) mots.push(n.poss+'-ka');
+  let epi=[]; if(n.epi.trim()){ const q=entree(n.epi); if(q) epi=q.r; else return {mots:[],err:`« ${n.epi} » n'est pas dans le lexique`}; }
+  mots.push(...epi);
+  const suite=[]; if(n.un&&n.nb==='a') suite.push('ve');
+  const mods=e.r.slice(0,-1).filter(x=>!x.startsWith('ǁ')&&!x.startsWith('ǀ')), tete=e.r[e.r.length-1];
+  suite.push(...mods, tete+'-'+role+n.nb);
+  if(epi.length) suite[0]=acc(suite[0]);                         // accent après une épithète
+  if(mods.length) suite[suite.length-1]=acc(suite[suite.length-1]); // tête d'un composé accentuée
+  return {mots:mots.concat(suite),err:''};
+}
+function trameA(){ const c=[['p','t','k'],['f','s','x'],['m','n','ŋ']][[1,0,2][etat.ant]][etat.ref]; return c+etat.asp; }
+function personneC(){
+  if(etat.pers!=='NOM') return etat.pers;
+  const e=entree(etat.sujet.mot), nb=etat.sujet.nb;
+  if(nb==='a'||nb==='o') return null;
+  if(nb==='u') return 'ku';
+  return e&&e.g==='f'?'xi':'ki';
+}
+function construire(){
+  const out=[], err=[], ex=[];
+  const ajoute=(f,mots)=>mots.forEach(w=>out.push([w,f]));
+  if(etat.type) ajoute('phrase',[etat.type]);
+  if(etat.pers==='NOM'){ const g=groupe(etat.sujet,'w'); ajoute('sujet',g.mots); if(g.err) err.push(g.err); }
+  const t=groupe(etat.temps,'t'); ajoute('temps',t.mots); if(t.err) err.push(t.err);
+  const l=groupe(etat.lieu,etat.lieu.role); ajoute('lieu',l.mots); if(l.err) err.push(l.err);
+  const o=groupe(etat.objet,'l'); ajoute('objet',o.mots); if(o.err) err.push(o.err);
+  if(etat.neg) ajoute('négation',[etat.neg]);
+  let adv=[]; if(etat.adv.trim()){ const q=entree(etat.adv); if(q) adv=q.r; else err.push(`« ${etat.adv} » n'est pas dans le lexique`); }
+  ajoute('adverbe',adv);
+  const v=entree(etat.verbe);
+  if(!etat.verbe.trim()) err.push('choisis un verbe (case 7)');
+  else if(!v) err.push(`« ${etat.verbe} » n'est pas dans le lexique`);
+  else{
+    const parts=v.r.filter(x=>/^[ǀǁ]/.test(x)), racs=v.r.filter(x=>!/^[ǀǁ]/.test(x));
+    const mods=racs.slice(0,-1), rac=racs[racs.length-1];
+    const C=personneC(), A=trameA(), Bt=etat.evid+etat.mode;
+    let mot=rac+(C?'-'+C:'n')+(A!=='ta'?'-'+A:'')+(Bt!=='wa'?'-'+Bt:'');
+    if(mods.length||adv.length) mot=acc(mot);
+    ajoute('verbe',mods); ajoute('verbe',[mot]);
+    const toutes=parts.concat(etat.part&&!parts.includes(etat.part)?[etat.part]:[]); ajoute('verbe',toutes);
+    ex.push(`${rac} « ${v.fr} »`);
+    ex.push(C?`-${C} : ${PERSONNES.find(p=>p[1]===C)?.[0]||C}`:'-n : 3e personne du singulier');
+    ex.push(A==='ta'?'trame A omise (présent, aucun décalage, aspect neutre)':`-${A} : ${['passé','présent','futur'][etat.ref]}, action ${ANT[etat.ant][0]==='pile'?'pile sur':ANT[etat.ant][0]} la référence, aspect ${ASPECTS.find(a=>a[0]===etat.asp)[1]}`);
+    ex.push(Bt==='wa'?'trame B omise (constaté, réel)':`-${Bt} : ${EVID.find(e=>e[0]===etat.evid)[1]}, ${MODES.find(m=>m[0]===etat.mode)[1]}`);
+  }
+  if(etat.type==='he'&&!['ta','ti','sa'].includes(personneC())) err.push('un ordre se donne à « tu » ou « vous » (case 2)');
+  return {out,err,ex};
+}
+
+// ------------------------------------------------------------ rendu des cases
+const C={phrase:'var(--f-phrase)',sujet:'var(--f-sujet)',temps:'var(--f-temps)',lieu:'var(--f-lieu)',objet:'var(--f-objet)',
+  négation:'var(--f-negation)',adverbe:'var(--f-adverbe)',verbe:'var(--f-verbe)'};
+function boutons(choix,val,cle,sous){
+  return `<div class="seg2">${choix.map(([v,l,p])=>`<button type="button" data-k="${cle}" ${sous?`data-sous="${sous}"`:''} data-v="${esc(v??'')}" aria-pressed="${(v??'')===(val??'')}" title="${esc(l)}">${p?`<span class="pict">${esc(p)}</span>&nbsp;`:''}${esc(l)}</button>`).join('')}</div>`;
+}
+function caseNom(cle,titre,aide,n,extra=''){
+  const pron=entree(n.mot)?.c==='pronom';
+  return `<div class="rangee"><input class="champ" list="dl-noms" data-k="mot" data-sous="${cle}" value="${esc(n.mot)}" placeholder="nom (ex. fruit, maison)" aria-label="${esc(titre)} : nom">
+    ${pron?'':`<label>possesseur <select class="champ" data-k="poss" data-sous="${cle}">${POSS.map(([l,v])=>`<option value="${v}" ${v===n.poss?'selected':''}>${esc(l)}</option>`).join('')}</select></label>
+    <input class="champ" list="dl-qual" data-k="epi" data-sous="${cle}" value="${esc(n.epi)}" placeholder="qualité (ex. rouge)" aria-label="${esc(titre)} : épithète">`}</div>
+    ${pron||!n.mot?'':`<div class="rangee">${boutons(NOMBRES,n.nb,'nb',cle)}
+      ${n.nb==='a'?`<label><input type="checkbox" data-k="un" data-sous="${cle}" ${n.un?'checked':''}> « un » (ve)</label>`:''}</div>`}${extra}`;
+}
+function frise(){
+  const centre=[16.67,50,83.33][etat.ref], dec=[-11,0,11][etat.ant], act=centre+dec;
+  const g=Math.min(centre,act), lg=Math.abs(dec);
+  return `<div class="frise" role="group" aria-label="Frise du temps">
+    <div class="axe"></div>
+    ${['passé','présent','futur'].map((t,i)=>`<div class="zone ${i===etat.ref?'choisie':''}" style="left:${i*33.33}%" data-k="ref" data-v="${i}" title="Placer la référence dans le ${t}"><b>${t}</b></div>`).join('')}
+    <div class="fleche" style="left:${g}%;width:${lg}%"></div>
+    <div class="ref" style="left:${centre}%">référence<br>▼</div>
+    <div class="act" style="left:${act}%" title="l'action"></div>
+  </div>
+  <div class="rangee"><label>L'action est</label>${boutons(ANT.map(([l],i)=>[String(i),l+' la référence']),String(etat.ant),'ant')}</div>`;
+}
+function rendre(){
+  const v=entree(etat.verbe);
+  const cases=[
+    ['phrase','Type de phrase','particule en tête',boutons(TYPES,etat.type,'type')],
+    ['sujet','Qui fait l\'action ?','la personne est portée par le verbe ; un nom prend -w',
+      boutons(PERSONNES.map(([l,c])=>[c??'',l]),etat.pers??'','pers')+(etat.pers==='NOM'?caseNom('sujet','Sujet','',etat.sujet):'')],
+    ['temps','Quand ?','facultatif · nom de temps + -t',caseNom('temps','Moment','',etat.temps)],
+    ['lieu','Où ?','facultatif · la consonne dit le genre d\'endroit et le mouvement',caseNom('lieu','Lieu','',etat.lieu,
+      `<div class="grille" style="margin-top:6px"><span></span>${PLACE.map(p=>`<span>${p}</span>`).join('')}${MOUV.map((m,i)=>`<span>${m}</span>${LIEUX[i].map(c=>`<button type="button" data-k="role" data-v="${c}" aria-pressed="${etat.lieu.role===c}">-${c}</button>`).join('')}`).join('')}<span>avec</span><button type="button" data-k="role" data-v="j" aria-pressed="${etat.lieu.role==='j'}">-j</button></div>`)],
+    ['objet','Quoi ? (objet)','facultatif · -l, juste avant le verbe',caseNom('objet','Objet','',etat.objet)],
+    ['négation','Négation','juste devant le verbe',boutons(NEGS,etat.neg,'neg')],
+    ['verbe','Verbe','racine + personne + temps + attitude',
+      `<div class="rangee"><input class="champ" list="dl-verbes" data-k="verbe" value="${esc(etat.verbe)}" placeholder="verbe ou qualité (ex. manger, rouge)" aria-label="Verbe">
+        <input class="champ" list="dl-qual" data-k="adv" value="${esc(etat.adv)}" placeholder="manière (ex. vite)" aria-label="Adverbe"></div>
+      <h4 style="margin:10px 0 0;font-size:14px">Quand se passe l'action ? Clique sur la frise pour placer la référence.</h4>${frise()}
+      <div class="rangee"><label>Aspect</label>${boutons(ASPECTS,etat.asp,'asp')}</div>
+      <div class="rangee"><label>Source</label>${boutons(EVID,etat.evid,'evid')}</div>
+      <div class="rangee"><label>Mode</label>${boutons(MODES,etat.mode,'mode')}</div>
+      <div class="rangee"><label>Particule après le verbe</label>${boutons(PARTS,etat.part,'part')}</div>`],
+  ];
+  $('cases').innerHTML=cases.map(([f,t,a,html],i)=>`<div class="case" style="--c:${C[f]}"><h3><span class="n">${i+1}</span>${esc(t)}<small>${esc(a)}</small></h3>${html}</div>`).join('');
+  sortie();
+}
+let minuteur=null, derniere='';
+function sortie(){
+  const {out,err,ex}=construire();
+  const phrase=out.map(([w])=>w).join(' ');
+  $('c-res').innerHTML=out.length?out.map(([w,f])=>`<mark class="seg" style="--c:${C[f]}" title="${esc(f)}">${esc(w)}</mark>`).join(' '):'—';
+  $('c-ex').innerHTML=(err.length?`<div class="err">${err.map(esc).join(' · ')}</div>`:'')+esc(ex.join(' · '));
+  derniere=phrase;
+  clearTimeout(minuteur);
+  if(!phrase||err.length){ $('c-fr').textContent=''; return; }
+  minuteur=setTimeout(async()=>{
+    try{
+      const r=await fetch('/api/traduire',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({phrase,sens:'inverse'})}).then(x=>x.json());
+      if(phrase===derniere) $('c-fr').textContent=r.erreur?'':'→ '+r.traduction;
+    }catch(e){}
+  },250);
+}
+// ------------------------------------------------------------ événements
+function cible(e){ const s=e.target.dataset.sous; return s?etat[s]:etat; }
+$('cases').addEventListener('click',e=>{
+  const b=e.target.closest('[data-k]'); if(!b||b.tagName==='INPUT'||b.tagName==='SELECT') return;
+  const k=b.dataset.k, v=b.dataset.v, o=b.dataset.sous?etat[b.dataset.sous]:etat;
+  if(k==='ref'||k==='ant') o[k]=+v; else if(k==='role') etat.lieu.role=v; else o[k]=(k==='pers'&&v==='')?null:v;
+  rendre();
+});
+$('cases').addEventListener('change',e=>{
+  const k=e.target.dataset.k; if(!k) return; const o=e.target.dataset.sous?etat[e.target.dataset.sous]:etat;
+  o[k]=e.target.type==='checkbox'?e.target.checked:e.target.value; rendre();
+});
+$('cases').addEventListener('input',e=>{
+  const k=e.target.dataset.k; if(!k||e.target.tagName!=='INPUT'||e.target.type==='checkbox') return;
+  const o=e.target.dataset.sous?etat[e.target.dataset.sous]:etat; o[k]=e.target.value; sortie();
+});
+$('c-play').onclick=async()=>{
+  if(!derniere) return; $('c-play').disabled=true;
+  try{ const r=await fetch('/api/son?t='+encodeURIComponent(derniere)); if(!r.ok) throw new Error(await r.text());
+    $('c-audio').src=URL.createObjectURL(await r.blob()); await $('c-audio').play(); }
+  catch(e){ $('c-ex').insertAdjacentHTML('afterbegin',`<div class="err">Son indisponible : ${esc(e.message)}</div>`); }
+  $('c-play').disabled=false;
+};
+$('c-copy').onclick=()=>navigator.clipboard?.writeText(derniere).catch(()=>{});
+$('c-vers').onclick=()=>{ if(!derniere) return; $('in').value=derniere; onglet(false); $('go').click(); };
+// ------------------------------------------------------------ lexique
+fetch('/api/lexique').then(r=>r.json()).then(liste=>{
+  liste.forEach(e=>{ if(!LEX[e.fr]) LEX[e.fr]=e; });
+  PRONOMS.forEach(([fr,r])=>{ LEX[fr]={fr,r:[r],c:'pronom'}; });
+  const opt=f=>Object.values(LEX).filter(f).map(e=>`<option value="${esc(e.fr)}">`).join('');
+  document.body.insertAdjacentHTML('beforeend',
+    `<datalist id="dl-noms">${opt(e=>['nom','pronom','corrélatif'].includes(e.c))}</datalist>
+     <datalist id="dl-verbes">${opt(e=>['verbe','qualité'].includes(e.c))}</datalist>
+     <datalist id="dl-qual">${opt(e=>e.c==='qualité')}</datalist>`);
+  etat.verbe='manger'; etat.objet.mot='fruit'; rendre();
+}).catch(e=>{ $('cases').innerHTML='<p class="err">Lexique indisponible : '+esc(e.message)+'</p>'; });
+}
 </script></body></html>
 """
 
@@ -197,6 +447,11 @@ class Gestionnaire(BaseHTTPRequestHandler):
             if not os.path.exists(chemin):
                 return self._envoyer(404, "web/atelier.html introuvable : lance python outils/construire.py")
             return self._envoyer(200, open(chemin, encoding="utf-8").read())
+        if url.path == "/api/lexique":
+            from langue.lexique import RACINES, COMPOSES
+            liste = [{"fr": i["fr"], "r": [r], "c": i["classe"], "g": i.get("genre") or ""} for r, i in RACINES.items()]
+            liste += [{"fr": m, "r": c["parties"], "c": c["classe"], "g": c.get("genre") or ""} for m, c in COMPOSES.items()]
+            return self._envoyer(200, json.dumps(liste, ensure_ascii=False), "application/json; charset=utf-8")
         if url.path == "/api/son":
             texte = parse_qs(url.query).get("t", [""])[0].replace("«", "").replace("»", "")
             try:
