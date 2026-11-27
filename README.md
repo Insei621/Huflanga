@@ -59,6 +59,10 @@ Pour la voix, il faut **espeak-ng** :
 
 ### Utilisation
 
+**Raccourcis** : double-cliquer sur `Traducteur.bat` (onglet Traduire) ou `Construire.bat` (onglet Construire) à la racine du dossier. La fenêtre noire qui s'ouvre fait tourner le traducteur : la fermer l'arrête. Si le traducteur tourne déjà, le raccourci ouvre simplement la page.
+
+**Onglet Construire** : on fabrique une phrase case par case, dans l'ordre de la langue (sujet, moment, lieu, objet, négation, verbe), avec une frise pour placer la référence et l'action dans le temps. À l'inverse, « Décomposer une phrase » remplit les cases à partir d'une phrase de la langue, pour voir quels réglages l'ont produite ; « Ouvrir dans Construire », sous une traduction, fait la même chose. En ligne de commande : `python -m langue.decomposer "phrase"`.
+
 **Avec l'interface**, depuis la racine du dépôt :
 
 ```bash

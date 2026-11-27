@@ -11,6 +11,7 @@ import json
 import os
 import sys
 import threading
+import urllib.request
 import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, urlparse
@@ -20,6 +21,7 @@ from scipy.io import wavfile
 
 from langue.traducteur import Traducteur
 from langue import inverse
+from langue.decomposer import decomposer
 
 VERROU = threading.Lock()
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -124,6 +126,9 @@ details.sub .case{background:transparent}
 </nav>
 <section id="tab-cons" hidden>
   <p class="hint">Les cases sont dans l'ordre de la langue : on ne peut pas se tromper d'ordre. Remplis celles dont tu as besoin, laisse les autres vides. La phrase se construit en bas au fur et à mesure.</p>
+  <div class="case" style="--c:var(--f-phrase);margin-bottom:12px"><h3>Décomposer une phrase<small>colle une phrase de la langue : les cases se remplissent avec ses réglages</small></h3>
+    <div class="rangee"><input class="champ" id="c-import" style="flex:1;width:auto;min-width:200px" placeholder="ex. hi ǃ lermite KOwe-ka mami-fa losi SUje-pa-ni-wi" aria-label="Phrase à décomposer"><button type="button" class="ghost" id="c-decomp">Décomposer</button></div>
+    <div class="explique" id="c-notes"></div></div>
   <div class="cases" id="cases"></div>
   <div class="sortie" aria-live="polite">
     <div class="res" id="c-res">—</div>
@@ -146,7 +151,7 @@ details.sub .case{background:transparent}
     <div class="ligne" id="ana-fr"></div><div class="ligne" id="ana-lc"></div>
     <div class="rangs" id="ana-rangs"></div>
   </div>
-  <div class="bar"><button class="play" id="play">▶ Écouter</button><a class="btn ghost" id="dec" target="_blank">Décoder dans l'atelier</a><button class="ghost" id="copy">Copier</button></div>
+  <div class="bar"><button class="play" id="play">▶ Écouter</button><a class="btn ghost" id="dec" target="_blank">Décoder dans l'atelier</a><button class="ghost" id="copy">Copier</button><button class="ghost" id="vers-cons">Ouvrir dans Construire</button></div>
   <audio id="audio"></audio>
 </div>
 <h2>Historique</h2><div class="hist" id="hist"><span class="hint">Les traductions de la session s'affichent ici.</span></div>
@@ -162,6 +167,7 @@ function show(r){
   $('notes').innerHTML=r.notes.map(n=>`<li>${esc(n)}</li>`).join('');
   $('dec').href='/atelier?d='+encodeURIComponent(r.langue);
   analyse(r);
+  window.derniereLangue=r.langue;
 }
 const NOMS={sujet:'Sujet',objet:'Objet',verbe:'Verbe',lieu:'Lieu',temps:'Temps',négation:'Négation',
   possesseur:'Possesseur',avec:'Avec',destinataire:'Destinataire',subordonnée:'Subordonnée',adverbe:'Adverbe',
@@ -226,6 +232,7 @@ $('play').addEventListener('click',async()=>{
   }catch(e){ $('etat').innerHTML='<span class="err">Son indisponible : '+esc(e.message)+'</span>'; }
   $('play').disabled=false;
 });
+$('vers-cons').addEventListener('click',()=>{ if(window.derniereLangue&&window.ouvrirDansConstruire) window.ouvrirDansConstruire(window.derniereLangue); });
 $('copy').addEventListener('click',()=>navigator.clipboard?.writeText(cur?cur.traduction:'').catch(()=>{}));
 }
 </script>
@@ -241,6 +248,7 @@ function onglet(cons){
 }
 $('o-trad').onclick=()=>onglet(false); $('o-cons').onclick=()=>onglet(true);
 try{ if(localStorage.getItem('onglet')==='cons') onglet(true); }catch(e){}
+if(location.hash==='#construire') onglet(true);
 
 // ------------------------------------------------------------ grilles de la spécification
 const PRONOMS=[['moi','ripa'],['toi','ruta'],['lui','raka'],['elle','rexa'],['ça','roŋa'],['nous','ripi'],
@@ -486,6 +494,22 @@ $('c-play').onclick=async()=>{
   catch(e){ $('c-ex').insertAdjacentHTML('afterbegin',`<div class="err">Son indisponible : ${esc(e.message)}</div>`); }
   $('c-play').disabled=false;
 };
+// ------------------------------------------------------------ l'inverse : phrase -> réglages
+async function decomposer(phrase){
+  phrase=(phrase||'').trim(); if(!phrase) return;
+  $('c-import').value=phrase; $('c-notes').textContent='Décomposition…';
+  try{
+    const r=await fetch('/api/decomposer',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({phrase})}).then(x=>x.json());
+    if(r.erreur) throw new Error(r.erreur);
+    etat=r.etat; rendre();
+    $('c-notes').innerHTML=r.notes.length?r.notes.map(n=>'⚠ '+esc(n)).join('<br>'):'Réglages retrouvés : chaque case montre ce qui a produit la phrase.';
+    if(texte(construire(etat,null).out).replace(/\s+/g,' ')!==phrase.replace(/\s+/g,' '))
+      $('c-notes').insertAdjacentHTML('beforeend','<br>La phrase reconstruite diffère un peu de l\'originale : compare-les en bas.');
+  }catch(e){ $('c-notes').innerHTML='<span class="err">'+esc(e.message)+'</span>'; }
+}
+window.ouvrirDansConstruire=phrase=>{ onglet(true); if(Object.keys(LEX).length) decomposer(phrase); else window.phraseEnAttente=phrase; };
+$('c-decomp').onclick=()=>decomposer($('c-import').value);
+$('c-import').addEventListener('keydown',e=>{ if(e.key==='Enter'){ e.preventDefault(); decomposer($('c-import').value); } });
 $('c-copy').onclick=()=>navigator.clipboard?.writeText(derniere).catch(()=>{});
 $('c-vers').onclick=()=>{ if(!derniere) return; $('in').value=derniere; onglet(false); $('go').click(); };
 // ------------------------------------------------------------ lexique
@@ -498,6 +522,7 @@ fetch('/api/lexique').then(r=>r.json()).then(liste=>{
      <datalist id="dl-verbes">${opt(e=>['verbe','qualité'].includes(e.c))}</datalist>
      <datalist id="dl-qual">${opt(e=>e.c==='qualité')}</datalist>`);
   etat.verbe='manger'; etat.objet.mot='fruit'; rendre();
+  if(window.phraseEnAttente){ decomposer(window.phraseEnAttente); window.phraseEnAttente=null; }
 }).catch(e=>{ $('cases').innerHTML='<p class="err">Lexique indisponible : '+esc(e.message)+'</p>'; });
 }
 </script></body></html>
@@ -549,7 +574,17 @@ class Gestionnaire(BaseHTTPRequestHandler):
         self._envoyer(404, "introuvable")
 
     def do_POST(self):
-        if urlparse(self.path).path != "/api/traduire":
+        chemin = urlparse(self.path).path
+        if chemin == "/api/decomposer":
+            try:
+                n = int(self.headers.get("Content-Length", 0))
+                phrase = json.loads(self.rfile.read(n) or b"{}").get("phrase", "")
+                etat, notes = decomposer(phrase)
+                rep = {"etat": etat, "notes": notes}
+            except Exception as e:
+                rep = {"erreur": f"{type(e).__name__} : {e}"}
+            return self._envoyer(200, json.dumps(rep, ensure_ascii=False), "application/json; charset=utf-8")
+        if chemin != "/api/traduire":
             return self._envoyer(404, "introuvable")
         try:
             n = int(self.headers.get("Content-Length", 0))
@@ -573,10 +608,18 @@ class Gestionnaire(BaseHTTPRequestHandler):
 def main():
     args = sys.argv[1:]
     port = int(args[args.index("--port") + 1]) if "--port" in args else 8765
+    adresse = f"http://localhost:{port}" + ("/#construire" if "--construire" in args else "")
+    try:                                   # déjà lancé (double-clic sur le raccourci) : on ouvre la page
+        urllib.request.urlopen(f"http://localhost:{port}/api/lexique", timeout=1)
+        print(f"Le traducteur tourne déjà : {adresse}")
+        if "--pas-de-navigateur" not in args:
+            webbrowser.open(adresse)
+        return
+    except Exception:
+        pass
     print("Chargement du modèle français (quelques secondes)…")
     Gestionnaire.tr = Traducteur()
     serveur = ThreadingHTTPServer(("127.0.0.1", port), Gestionnaire)
-    adresse = f"http://localhost:{port}"
     print(f"Traducteur prêt : {adresse}   (Ctrl + C pour arrêter)")
     if "--pas-de-navigateur" not in args:
         threading.Timer(0.5, lambda: webbrowser.open(adresse)).start()
