@@ -1090,6 +1090,9 @@ class Traducteur:
     def corriger_lemmes(self, doc):
         """spaCy se trompe parfois de lemme (« donne » au lieu de « donner ») : on devine l'infinitif."""
         for t in doc:
+            # « il vit dans la maison » : vivre (un lieu, pas d'objet), pas voir
+            if t.text.lower() in ("vit", "vis", "vivent") and t.lemma_ == "voir"                     and not any(c.dep_ == "obj" for c in t.children)                     and any(c.dep_.startswith("obl") for c in t.children):
+                t.lemma_ = "vivre"
             # « je serai content » : spaCy lit « conter » ; avec une copule, c'est la qualité du lexique
             cop = next((c for c in t.children if c.dep_ in ("cop", "aux:pass") and c.lemma_ == "être"), None)
             qual = next((x for x in (t.text.lower(), t.lemma_) if classe(x) == "qualité"), None)
@@ -1264,6 +1267,11 @@ class Traducteur:
         for sent in doc.sents:
             racine_ph = sent.root
             if racine_ph.pos_ == "PUNCT":
+                continue
+            # groupe nominal seul (titre, réponse courte) : « La maison de l'ermite. »
+            if racine_ph.pos_ in ("NOUN", "PROPN") and not any(
+                    t.pos_ in ("VERB", "AUX") or t.dep_ == "cop" for t in sent):
+                sortie.append(" ".join(self.groupe_nominal(racine_ph, "w", notes)))
                 continue
             fin = sent.text.strip()[-1:] if sent.text.strip() else ""
             particule = []

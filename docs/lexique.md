@@ -478,7 +478,7 @@
 
 ## Composés
 
-244 mots formés de plusieurs racines, d'après `langue/data/composes.csv`. Les premières racines sont des épithètes (ou des adverbes devant un verbe), la dernière porte la trame et l'accent ; ǁa (causatif) et ǀ… (phase) se placent après le verbe.
+245 mots formés de plusieurs racines, d'après `langue/data/composes.csv`. Les premières racines sont des épithètes (ou des adverbes devant un verbe), la dernière porte la trame et l'accent ; ǁa (causatif) et ǀ… (phase) se placent après le verbe.
 
 | Mot | Composition | Forme | Classe |
 | --- | --- | --- | --- |
@@ -548,6 +548,7 @@
 | donnée | nombre + chose | ŋota PAli | nom |
 | désert | sec + terre | saja NUka | nom |
 | enseigner | apprendre + ǁa | jaji ǁa | verbe |
+| ermite | seul + personne | tufa KAtu | nom |
 | escalier | monter + chemin | jote NAlo | nom |
 | espace | vide + endroit | lofo JOma | nom |
 | espèce | vivre + famille | kumi FAme | nom |

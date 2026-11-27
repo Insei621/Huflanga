@@ -28,7 +28,7 @@ NEG = {"ʔa": "pas", "ʔe": "pas encore", "ʔi": "pas du tout", "ʔo": "plus", "
 PHASE = {"ǀa": ("se mettre", "à"), "ǀe": ("continuer", "à"), "ǀi": ("finir", "de"), "ǀo": ("arrêter", "de"),
          "ǀu": ("recommencer", "à")}
 PART = {"ha": "question", "he": "ordre", "hi": "exclamation", "ho": "topique"}
-CATS = {"lama": "personne", "nuka": "pays", "lomu": "ville", "kime": "rivière", "kisu": "montagne",
+CATS = {"lama": "personne", "nuka": "pays", "lomu": "ville", "kowe": "village", "kime": "rivière", "kisu": "montagne",
         "jimi": "animal", "pali": "chose"}
 ROLE_GLOSE = {"w": "sujet", "l": "objet", "j": "avec", "p": "dans", "f": "vers dans", "m": "hors de",
               "t": "sur/à", "s": "vers/à", "n": "depuis/que", "k": "chez/de", "x": "vers chez", "ŋ": "de chez"}
@@ -522,8 +522,10 @@ def grouper(items, verbe=None):
         if g["g"] == "np" and res and res[-1]["g"] == "np" and res[-1]["role"] == "k" \
                 and not res[-1].get("postpos") and (not avoir or g["role"] != "w"):
             poss = res.pop()
-            g["mods"] = poss["mods"] + g["mods"]   # « ʘ … RIpa-ka sapa-la » : la relative va au nom possédé
-            poss["mods"] = []
+            # « ʘ … RIpa-ka sapa-la » : la relative va au nom possédé ; les racines nues restent
+            # au possesseur (« tufa LAma-ka » = de l'ermite, composé seul + personne)
+            g["mods"] = [x for x in poss["mods"] if x[0] == "rel"] + g["mods"]
+            poss["mods"] = [x for x in poss["mods"] if x[0] != "rel"]
             g["possesseur"] = poss
         res.append(g)
     return res

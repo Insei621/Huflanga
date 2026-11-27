@@ -275,7 +275,7 @@ const PROF_MAX=2;   // une proposition peut en contenir une autre, pas plus (lis
 
 function nomVide(){return {mot:'',nb:'a',un:false,poss:'',epi:'',propre:false,nom:'',cat:'lama'};}
 // noms propres : ǃ + le nom tel qu'on l'écrit (en API) + un mot de catégorie qui porte la trame et l'accent
-const CATS=[['lama','personne'],['lomu','ville'],['nuka','pays, région'],['kime','rivière'],['kisu','montagne'],
+const CATS=[['lama','personne'],['lomu','ville'],['kowe','village'],['nuka','pays, région'],['kime','rivière'],['kisu','montagne'],
   ['jimi','animal'],['pali','autre chose']];
 function propVide(){return {type:'',pers:'pa',insiste:false,pro3:'raka',sujet:nomVide(),temps:nomVide(),
   lieu:{...nomVide(),role:'p'},objet:nomVide(),neg:'',adv:'',verbe:'',ref:1,ant:1,asp:'a',evid:'w',mode:'a',part:'',
