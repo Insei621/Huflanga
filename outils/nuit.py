@@ -131,7 +131,7 @@ def rapprocher(mot):
         import spacy
         from langue.lexique import Voisins
         _VOISINS = Voisins(spacy.load("fr_core_news_lg"))
-    v = _VOISINS.proche(m, seuil=0.4)
+    v = _VOISINS.proche(m, seuil=0.62)        # prudent : sinon « série » devient « saison »
     return v[0] if v and (v[0] in LEX or v[0] in COMPOSES) else m
 
 
