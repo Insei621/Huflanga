@@ -63,6 +63,7 @@ Un verbe s'écrit racine + trame C (personne, voir Pronoms) + **trame A + trame 
 - **Longueur fixe des racines** : on sait toujours où la racine s'arrête, sans marqueur supplémentaire. Les racines restent toutes à 2 syllabes : c'est ce qui permet de découper les noms en comptant. Huffman joue sur la facilité des sons, pas sur la longueur.
 - **Trames auto-identifiantes** : les consonnes de la trame A et celles de la trame B appartiennent à des séries disjointes. On sait donc laquelle on entend, même si l'autre est omise. La trame C réutilise les consonnes de la trame A, mais elle se reconnaît à sa place : toujours juste après la racine.
 - **Le défaut ne se prononce pas** : seules les trames A et B s'omettent. kakin = il mange (présent, aspect neutre, réel, constaté).
+- **Le -n de « il » reste devant les trames** : kakin-ka = il mangera, pas kaki-ka. Sans lui, la syllabe après la racine serait lue comme la personne (trame C) : kaki-pa serait à la fois « je mange » et « il mangea ».
 
 ## Trame verbale
 
