@@ -119,14 +119,15 @@ def demander(messages):
 
 
 _VOISINS = None
+RAPPROCHER = False      # charger spaCy (~1 Go) pour ramener les mots inventés à une racine : --rapprocher
 
 
 def rapprocher(mot):
     """Un mot hors du lexique -> la racine la plus proche par le sens (vecteurs spaCy), ou le mot tel quel."""
     global _VOISINS
     m = norm(mot.strip())
-    if m in PARTICULES or m in LEX or m in COMPOSES:
-        return m
+    if m in PARTICULES or m in LEX or m in COMPOSES or not RAPPROCHER:
+        return m                         # sans --rapprocher : le modèle se corrige lui-même (2e essai)
     if _VOISINS is None:
         import spacy
         from langue.lexique import Voisins
@@ -234,13 +235,16 @@ def ecrire(lignes):
 
 
 def main():
-    global MODELE
+    global MODELE, RAPPROCHER
     ap = argparse.ArgumentParser()
     ap.add_argument("--mot", action="append", help="tester sur ce mot (n'écrit rien)")
     ap.add_argument("--nombre", type=int, help="nombre de mots à traiter")
     ap.add_argument("--jusqua", help="heure d'arrêt, ex. 07:00")
     ap.add_argument("--modele", default=MODELE, help="modèle Ollama (défaut : qwen2.5:7b)")
+    ap.add_argument("--rapprocher", action="store_true",
+                    help="ramener les mots inventés à la racine la plus proche (charge spaCy, ~1 Go de plus)")
     a = ap.parse_args()
+    RAPPROCHER = a.rapprocher
     MODELE = a.modele
 
     if a.mot:                            # test : affiche, n'enregistre rien
