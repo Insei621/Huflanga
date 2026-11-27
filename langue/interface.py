@@ -273,7 +273,10 @@ const SUBS={
 const sorteDe=cle=>cle.startsWith('rel_')?'rel':cle;
 const PROF_MAX=2;   // une proposition peut en contenir une autre, pas plus (lisibilité)
 
-function nomVide(){return {mot:'',nb:'a',un:false,poss:'',epi:''};}
+function nomVide(){return {mot:'',nb:'a',un:false,poss:'',epi:'',propre:false,nom:'',cat:'lama'};}
+// noms propres : ǃ + le nom tel qu'on l'écrit (en API) + un mot de catégorie qui porte la trame et l'accent
+const CATS=[['lama','personne'],['lomu','ville'],['nuka','pays, région'],['kime','rivière'],['kisu','montagne'],
+  ['jimi','animal'],['pali','autre chose']];
 function propVide(){return {type:'',pers:'pa',insiste:false,pro3:'raka',sujet:nomVide(),temps:nomVide(),
   lieu:{...nomVide(),role:'p'},objet:nomVide(),neg:'',adv:'',verbe:'',ref:1,ant:1,asp:'a',evid:'w',mode:'a',part:'',
   tempsMode:'nom',objetMode:'nom',causeMode:'',sub:{},ferme:false};}
@@ -285,6 +288,11 @@ const acc=w=>w&&/^[a-zŋ]/.test(w)?w.slice(0,2).toUpperCase()+w.slice(2):w;
 function entree(mot){ return LEX[(mot||'').trim().toLowerCase()]; }
 // ordre devant le nom (spécification) : possesseur, relatives et épithètes, nombre, nom
 function groupe(n,role,f,rel){
+  if(n.propre){
+    const nom=n.nom.trim().toLowerCase(); if(!nom) return {out:[],err:''};
+    const out=[]; if(n.poss) out.push([n.poss+'-ka',f]); if(rel&&rel.length) out.push(...rel);
+    return {out:out.concat([['ǃ',f],...nom.split(/\s+/).map(w=>[w,f]),[acc(n.cat+'-'+role+'a'),f]]),err:''};
+  }
   if(!n.mot.trim()) return {out:[],err:''};
   const e=entree(n.mot); if(!e) return {out:[],err:`« ${n.mot} » n'est pas dans le lexique`};
   if(e.c==='pronom') return {out:[[e.r[0]+'-'+role+'a',f]],err:''};
@@ -365,9 +373,13 @@ function boutons(ch,choix,val,cle,sous){
   return `<div class="seg2">${choix.map(([v,l,p])=>`<button type="button" data-p="${ch}" data-k="${cle}" ${sous?`data-sous="${sous}"`:''} data-v="${esc(v??'')}" aria-pressed="${(v??'')===(val??'')}" title="${esc(l)}">${p?`<span class="pict">${esc(p)}</span>&nbsp;`:''}${esc(l)}</button>`).join('')}</div>`;
 }
 function caseNom(ch,cle,titre,n,extra='',P=null,prof=0){
-  const pron=entree(n.mot)?.c==='pronom';
-  const rel=P&&!pron&&n.mot&&prof<PROF_MAX?`<div class="rangee"><label><input type="checkbox" data-p="${ch}" data-k="rel" data-sous="${cle}" ${n.rel?'checked':''}> décrire avec une relative (qui… / que…)</label></div>${n.rel?blocSub(P,ch,'rel_'+cle,prof):''}`:'';
-  return `<div class="rangee"><input class="champ" list="dl-noms" data-p="${ch}" data-k="mot" data-sous="${cle}" value="${esc(n.mot)}" placeholder="nom (ex. fruit, maison)" aria-label="${esc(titre)} : nom">
+  const pron=!n.propre&&entree(n.mot)?.c==='pronom';
+  const choix=`<div class="rangee">${boutons(ch,[['0','nom commun'],['1','nom propre']],n.propre?'1':'0','propre',cle)}</div>`;
+  const rel=P&&!pron&&(n.propre?n.nom:n.mot)&&prof<PROF_MAX?`<div class="rangee"><label><input type="checkbox" data-p="${ch}" data-k="rel" data-sous="${cle}" ${n.rel?'checked':''}> décrire avec une relative (qui… / que…)</label></div>${n.rel?blocSub(P,ch,'rel_'+cle,prof):''}`:'';
+  if(n.propre) return choix+`<div class="rangee"><input class="champ" data-p="${ch}" data-k="nom" data-sous="${cle}" value="${esc(n.nom)}" placeholder="le nom, écrit à ta façon (ex. matjø)" aria-label="${esc(titre)} : nom propre">
+    <label>catégorie <select class="champ" data-p="${ch}" data-k="cat" data-sous="${cle}">${CATS.map(([v,l])=>`<option value="${v}" ${v===n.cat?'selected':''}>${esc(l)} (${v})</option>`).join('')}</select></label></div>
+    <p class="hint">ǃ annonce le nom, puis le mot de catégorie porte la trame et l'accent.</p>${rel}${extra}`;
+  return choix+`<div class="rangee"><input class="champ" list="dl-noms" data-p="${ch}" data-k="mot" data-sous="${cle}" value="${esc(n.mot)}" placeholder="nom (ex. fruit, maison)" aria-label="${esc(titre)} : nom">
     ${pron?'':`<label>possesseur <select class="champ" data-p="${ch}" data-k="poss" data-sous="${cle}">${POSS.map(([l,v])=>`<option value="${v}" ${v===n.poss?'selected':''}>${esc(l)}</option>`).join('')}</select></label>
     <input class="champ" list="dl-qual" data-p="${ch}" data-k="epi" data-sous="${cle}" value="${esc(n.epi)}" placeholder="qualité (ex. rouge)" aria-label="${esc(titre)} : épithète">`}</div>
     ${pron||!n.mot?'':`<div class="rangee">${boutons(ch,NOMBRES,n.nb,'nb',cle)}
@@ -447,7 +459,8 @@ function sortie(){
 $('cases').addEventListener('click',e=>{
   const b=e.target.closest('[data-k]'); if(!b||b.tagName==='INPUT'||b.tagName==='SELECT') return;
   const P=prop(b.dataset.p||''), k=b.dataset.k, v=b.dataset.v, o=b.dataset.sous?P[b.dataset.sous]:P;
-  if(k==='ref'||k==='ant') o[k]=+v; else if(k==='role') P.lieu.role=v; else o[k]=(k==='pers'&&v==='')?null:v;
+  if(k==='ref'||k==='ant') o[k]=+v; else if(k==='role') P.lieu.role=v; else if(k==='propre') o[k]=v==='1';
+  else o[k]=(k==='pers'&&v==='')?null:v;
   rendre();
 });
 $('cases').addEventListener('change',e=>{
