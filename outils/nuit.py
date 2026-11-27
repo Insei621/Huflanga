@@ -234,11 +234,14 @@ def ecrire(lignes):
 
 
 def main():
+    global MODELE
     ap = argparse.ArgumentParser()
     ap.add_argument("--mot", action="append", help="tester sur ce mot (n'écrit rien)")
     ap.add_argument("--nombre", type=int, help="nombre de mots à traiter")
     ap.add_argument("--jusqua", help="heure d'arrêt, ex. 07:00")
+    ap.add_argument("--modele", default=MODELE, help="modèle Ollama (défaut : qwen2.5:7b)")
     a = ap.parse_args()
+    MODELE = a.modele
 
     if a.mot:                            # test : affiche, n'enregistre rien
         lignes = lire()
