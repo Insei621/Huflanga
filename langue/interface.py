@@ -246,7 +246,9 @@ try{ if(localStorage.getItem('onglet')==='cons') onglet(true); }catch(e){}
 const PRONOMS=[['moi','ripa'],['toi','ruta'],['lui','raka'],['elle','rexa'],['ça','roŋa'],['nous','ripi'],
   ['vous','ruti'],['eux','raki'],['elles','rexi'],['on','raku']];
 const POSS=[['—',''],['mon / ma','ripa'],['ton / ta','ruta'],['son (à lui)','raka'],['son (à elle)','rexa'],
-  ['notre','ripi'],['votre','ruti'],['leur','raki']];
+  ['notre','ripi'],['votre','ruti'],['leur','raki'],['un nom… (de X)','NOM']];
+// chemin « lieu.possNom » -> l'objet correspondant dans la proposition
+const sousObjet=(P,s)=>s?s.split('.').reduce((o,k)=>o[k]||(o[k]=nomVide()),P):P;
 const NOMBRES=[['a','un seul'],['e','deux (duel)'],['i','plusieurs'],['o','non comptable'],['u','en général']];
 const PERSONNES=[['je','pa'],['tu','ta'],['il / elle / ça',null],['nous','pi'],['nous (avec toi)','po'],['vous','ti'],
   ['vous (politesse)','sa'],['ils','ki'],['elles','xi'],['on','ku'],['un nom…','NOM']];
@@ -287,16 +289,20 @@ function prop(chemin){ return chemin?chemin.split('.').reduce((p,k)=>p.sub[k]||(
 const acc=w=>w&&/^[a-zŋ]/.test(w)?w.slice(0,2).toUpperCase()+w.slice(2):w;
 function entree(mot){ return LEX[(mot||'').trim().toLowerCase()]; }
 // ordre devant le nom (spécification) : possesseur, relatives et épithètes, nombre, nom
+function possesseur(n,f){
+  if(n.poss==='NOM') return groupe(n.possNom||(n.possNom=nomVide()),'k',f).out;   // « ǃ lermite KOwe-ka mami »
+  return n.poss?[[n.poss+'-ka',f]]:[];
+}
 function groupe(n,role,f,rel){
   if(n.propre){
     const nom=n.nom.trim().toLowerCase(); if(!nom) return {out:[],err:''};
-    const out=[]; if(n.poss) out.push([n.poss+'-ka',f]); if(rel&&rel.length) out.push(...rel);
+    const out=possesseur(n,f); if(rel&&rel.length) out.push(...rel);
     return {out:out.concat([['ǃ',f],...nom.split(/\s+/).map(w=>[w,f]),[acc(n.cat+'-'+role+'a'),f]]),err:''};
   }
   if(!n.mot.trim()) return {out:[],err:''};
   const e=entree(n.mot); if(!e) return {out:[],err:`« ${n.mot} » n'est pas dans le lexique`};
   if(e.c==='pronom') return {out:[[e.r[0]+'-'+role+'a',f]],err:''};
-  const out=[]; if(n.poss) out.push([n.poss+'-ka',f]);
+  const out=possesseur(n,f);
   if(rel&&rel.length) out.push(...rel);
   let epi=[]; if(n.epi.trim()){ const q=entree(n.epi); if(q) epi=q.r; else return {out:[],err:`« ${n.epi} » n'est pas dans le lexique`}; }
   out.push(...epi.map(w=>[w,f]));
@@ -383,7 +389,8 @@ function caseNom(ch,cle,titre,n,extra='',P=null,prof=0){
     ${pron?'':`<label>possesseur <select class="champ" data-p="${ch}" data-k="poss" data-sous="${cle}">${POSS.map(([l,v])=>`<option value="${v}" ${v===n.poss?'selected':''}>${esc(l)}</option>`).join('')}</select></label>
     <input class="champ" list="dl-qual" data-p="${ch}" data-k="epi" data-sous="${cle}" value="${esc(n.epi)}" placeholder="qualité (ex. rouge)" aria-label="${esc(titre)} : épithète">`}</div>
     ${pron?'':`<div class="rangee">${boutons(ch,NOMBRES,n.nb,'nb',cle)}
-      ${n.nb==='a'?`<label><input type="checkbox" data-p="${ch}" data-k="un" data-sous="${cle}" ${n.un?'checked':''}> « un » (ve)</label>`:''}</div>`}${rel}${extra}`;
+      ${n.nb==='a'?`<label><input type="checkbox" data-p="${ch}" data-k="un" data-sous="${cle}" ${n.un?'checked':''}> « un » (ve)</label>`:''}</div>`}${n.poss==='NOM'?
+      `<div class="sub" style="padding:8px 10px;margin-top:6px"><p class="hint" style="margin:0 0 4px">Possesseur (de qui, de quoi ?) : il prend -k et se place devant.</p>${caseNom(ch,cle+'.possNom','Possesseur',n.possNom||(n.possNom=nomVide()))}</div>`:''}${rel}${extra}`;
 }
 function frise(P,ch){
   const centre=[16.67,50,83.33][P.ref], dec=[-11,0,11][P.ant], act=centre+dec;
@@ -458,18 +465,18 @@ function sortie(){
 // ------------------------------------------------------------ événements
 $('cases').addEventListener('click',e=>{
   const b=e.target.closest('[data-k]'); if(!b||b.tagName==='INPUT'||b.tagName==='SELECT') return;
-  const P=prop(b.dataset.p||''), k=b.dataset.k, v=b.dataset.v, o=b.dataset.sous?P[b.dataset.sous]:P;
+  const P=prop(b.dataset.p||''), k=b.dataset.k, v=b.dataset.v, o=sousObjet(P,b.dataset.sous);
   if(k==='ref'||k==='ant') o[k]=+v; else if(k==='role') P.lieu.role=v; else if(k==='propre') o[k]=v==='1';
   else o[k]=(k==='pers'&&v==='')?null:v;
   rendre();
 });
 $('cases').addEventListener('change',e=>{
-  const k=e.target.dataset.k; if(!k) return; const P=prop(e.target.dataset.p||''), o=e.target.dataset.sous?P[e.target.dataset.sous]:P;
+  const k=e.target.dataset.k; if(!k) return; const P=prop(e.target.dataset.p||''), o=sousObjet(P,e.target.dataset.sous);
   o[k]=e.target.type==='checkbox'?e.target.checked:e.target.value; rendre();
 });
 $('cases').addEventListener('input',e=>{
   const k=e.target.dataset.k; if(!k||e.target.tagName!=='INPUT'||e.target.type==='checkbox') return;
-  const P=prop(e.target.dataset.p||''), o=e.target.dataset.sous?P[e.target.dataset.sous]:P; o[k]=e.target.value; sortie();
+  const P=prop(e.target.dataset.p||''), o=sousObjet(P,e.target.dataset.sous); o[k]=e.target.value; sortie();
 });
 $('cases').addEventListener('toggle',e=>{ if(e.target.matches&&e.target.matches('details.sub')) prop(e.target.dataset.p).ferme=!e.target.open; },true);
 $('c-play').onclick=async()=>{
@@ -522,8 +529,11 @@ class Gestionnaire(BaseHTTPRequestHandler):
                 return self._envoyer(404, "web/atelier.html introuvable : lance python outils/construire.py")
             return self._envoyer(200, open(chemin, encoding="utf-8").read())
         if url.path == "/api/lexique":
-            from langue.lexique import RACINES, COMPOSES
+            from langue.lexique import RACINES, COMPOSES, LEX
             liste = [{"fr": i["fr"], "r": [r], "c": i["classe"], "g": i.get("genre") or ""} for r, i in RACINES.items()]
+            # tous les noms d'une racine (« rapide / vite », « route / rue ») sont utilisables
+            liste += [{"fr": m, "r": [r], "c": RACINES[r]["classe"], "g": RACINES[r].get("genre") or ""}
+                      for m, r in LEX.items() if m != RACINES[r]["fr"]]
             liste += [{"fr": m, "r": c["parties"], "c": c["classe"], "g": c.get("genre") or ""} for m, c in COMPOSES.items()]
             return self._envoyer(200, json.dumps(liste, ensure_ascii=False), "application/json; charset=utf-8")
         if url.path == "/api/son":
