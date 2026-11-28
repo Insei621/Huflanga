@@ -1,0 +1,67 @@
+{
+ "église": {
+  "ok": [],
+  "propose": [
+   "bâtiment+religion"
+  ]
+ },
+ "solide": {
+  "ok": []
+ },
+ "problème": {
+  "ok": [
+   "difficile+raison"
+  ]
+ },
+ "restaurant": {
+  "ok": [
+   "manger+endroit",
+   "endroit+nourriture",
+   "nourriture+endroit"
+  ]
+ },
+ "colline": {
+  "ok": [
+   "petit+montagne"
+  ]
+ },
+ "plage": {
+  "ok": [
+   "mer+terre",
+   "endroit+mer"
+  ]
+ },
+ "sourcil": {
+  "ok": [],
+  "propose": [
+   "œil+cheveu"
+  ]
+ },
+ "défendre": {
+  "ok": [
+   "protéger+combattre"
+  ]
+ },
+ "cerveau": {
+  "ok": [
+   "penser+tête"
+  ]
+ },
+ "cellule": {
+  "ok": [
+   "petit+corps",
+   "vie+corps"
+  ]
+ },
+ "magasin": {
+  "ok": [
+   "acheter+endroit",
+   "vendre+endroit"
+  ]
+ },
+ "ouvrier": {
+  "ok": [
+   "travail+personne"
+  ]
+ }
+}

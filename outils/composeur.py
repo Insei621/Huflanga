@@ -77,6 +77,50 @@ def decharger(modele, embed=False):
         pass
 
 
+# ---------------------------------------------------------------- 0. dérivation grammaticale
+AGENT = ("-eur", "-euse", "-ier", "-ière", "-iste", "-ien", "-ienne", "-ant")
+
+
+def connu(mot):
+    """La racine (forme française) d'un mot du lexique : racine elle-même, ou composé existant."""
+    l = norm(mot)
+    if l in LEX:
+        return RACINES[LEX[l]]["fr"]
+    if l in COMPOSES:
+        return l
+    return None
+
+
+def derivation(mot, cl, exclure=None):
+    """Étape 0 : le mot se forme-t-il par la grammaire à partir d'un mot qu'on a déjà ?
+    Toute racine peut être nom ou verbe (blanchir = blanc employé comme verbe, + ǀa « se mettre à ») ;
+    l'agent en -eur se compose avec « personne » (chasseur = chasser + personne) ; un mot composé en
+    français reprend ses deux parties (longtemps = long + temps). Renvoie (proposition, explication) ou None."""
+    from langue import dictionnaire as dico
+    ety = dico.etymologie(mot, cl)
+    if ety:
+        bases = [b for b in (connu(x) for x in ety["bases"]) if b and b != exclure and norm(b) != norm(mot)]
+        bases = list(dict.fromkeys(bases))
+        if ety["type"] == "composé" and len(bases) >= 2:
+            tete = next((b for b in reversed(bases) if classe(b) == cl), bases[-1])
+            prec = next(b for b in bases if b != tete)
+            return f"{prec}+{tete}", f"composé en français : {prec} + {tete}"
+        if bases:
+            b = bases[0]
+            if ety["suffixe"] in AGENT and cl == "nom" and classe(b) == "verbe":
+                return f"{b}+personne", f"agent (« {ety['suffixe']} ») : celui qui {b}"
+            if classe(b) != cl or cl == "verbe":
+                return b, f"dérivé de « {b} » : la racine employée comme {cl}" + \
+                    (" (ǀa = se mettre à, devenir)" if cl == "verbe" and classe(b) == "qualité" else "")
+    for b in (connu(x) for x in dico.apparentes(mot)):          # pleuvoir → pluie, sucré → sucre
+        n = 2 if len(norm(mot)) <= 8 else 3                      # pleuvoir/pluie ; président ≠ principal
+        if b and b != exclure and norm(b)[:n] == norm(mot)[:n] and norm(b) != norm(mot) and classe(b) != cl:
+            if cl == "nom" and classe(b) == "verbe" and norm(mot).endswith(tuple(s[1:] for s in AGENT)):
+                return f"{b}+personne", f"agent : celui qui {b}"
+            return b, f"apparenté à « {b} » : la racine employée comme {cl}"
+    return None
+
+
 # ---------------------------------------------------------------- 1. définition
 def choisir_sens(guide, sens):
     """Le sens du dictionnaire le plus proche du sens courant donné par le LLM (guide)."""
@@ -194,7 +238,7 @@ def prefiltrer(definition, opts, n):
     return [o for _, o in sorted(sc, reverse=True)[:n]]
 
 
-def noter(definition, opts, textes=None, K=0.05, cout=0.12, R=0.0, tete=None, prec=None, liens=()):
+def noter(definition, opts, textes=None, K=0.05, cout=0.06, R=0.0, tete=None, prec=None, liens=()):
     """textes : {option: [phrases]} (étape 4) ; sinon la lecture brute « tête — précision »."""
     vues = cites(definition, liens)
     if len(opts) > PREFILTRE:

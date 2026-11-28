@@ -41,7 +41,7 @@ def nettoyer(gloss):
 
 def construire():
     utiles = mots_utiles()
-    index = {}
+    index, inverse = {}, {}
     with gzip.open(SOURCE, "rt", encoding="utf-8") as f:
         for ligne in f:
             e = json.loads(ligne)
@@ -66,9 +66,43 @@ def construire():
                     d["sens"].append(x)
             d["synonymes"] += [x for x in dict.fromkeys(syn) if x not in d["synonymes"]][:12]
             d["hyperonymes"] += [x for x in dict.fromkeys(hyp) if x not in d["hyperonymes"]][:8]
+            # étymologie interne au français : « Dérivé de chasser, avec le suffixe -eur », « Formé à partir de
+            # blanc », « Composé de long et de temps » ; les emprunts (« Du latin… ») ne servent pas
+            texte = " ".join(e.get("etymology_texts", []))
+            m_ = ETYMO.match(texte)
+            if m_ and not d.get("etymologie"):
+                bases = [x[0] for x in (e.get("etymology_links") or [])
+                         if isinstance(x, list) and len(x) == 2 and ("#fr" in x[1] or "#" not in x[1])
+                         and not x[0].startswith("-") and not x[0].endswith("-") and " " not in x[0]]
+                d["etymologie"] = {"type": "composé" if m_.group(1).lower().startswith("composé") else "dérivé",
+                                   "bases": bases[:3], "suffixe": (re.findall(r"suffixe (-\w+)", texte) or [""])[0]}
+            # relation inverse : les mots apparentés et dérivés que cite l'entrée (pluie → pleuvoir)
+            for cle in ("derived", "related"):
+                for x in e.get(cle, []):
+                    w = x.get("word", "").lower()
+                    if w in utiles and w != mot:
+                        inverse.setdefault(w, [])
+                        if mot not in inverse[w]:
+                            inverse[w].append(mot)
+    for w, bases in inverse.items():
+        index.setdefault(w, {})["_apparente_a"] = bases[:6]
     with open(INDEX, "w", encoding="utf-8") as f:
         json.dump(index, f, ensure_ascii=False)
     return index
+
+
+ETYMO = re.compile(r"\s*(Dérivé d[eu']|Formé à partir d[eu']|Composé d[eu']|Déverbal d[eu']|Dénominal d[eu'])", re.I)
+
+
+def etymologie(mot, cl):
+    """{type: dérivé|composé, bases: [...], suffixe} si le mot est formé en français, sinon None."""
+    e = entree(mot, cl)
+    return e.get("etymologie") if e else None
+
+
+def apparentes(mot):
+    """Les mots dont l'entrée cite celui-ci comme dérivé ou apparenté (pleuvoir → pluie)."""
+    return index().get(mot.lower(), {}).get("_apparente_a", [])
 
 
 def index():

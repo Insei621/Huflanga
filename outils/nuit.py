@@ -419,7 +419,7 @@ def note_inverse(mot, devines):
 # ---------------------------------------------------------------- reranker par embeddings (bge-m3, via Ollama)
 EMBED = "http://localhost:11434/api/embed"
 MODELE_EMBED = "bge-m3"
-COUT_RACINE = 0.12         # chaque racine en plus doit rapporter du sens (Huffman : le plus court gagne à égalité)
+COUT_RACINE = 0.06         # chaque racine en plus doit rapporter du sens (Huffman : le plus court gagne à égalité)
 K_CONSENSUS = 0.05         # poids d'une racine citée par plusieurs options et par la définition
 INVERSE_LLM = False        # --inverse-llm : ancien reranker (le LLM devine le mot), lent
 
