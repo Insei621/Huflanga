@@ -92,6 +92,18 @@ def connu(mot):
     return None
 
 
+SEUIL_DERIVE = 0.66    # mesuré : pluie/pleuvoir 0,71, vendre/vente 0,86 ; souris/sourire 0,59, gens/gentil 0,65
+
+
+def proche_sens(a, b):
+    """Une dérivation doit aussi garder le sens (bge-m3) : écarte souris ← sourire, gentil ← gens."""
+    try:
+        E = emb([a, b])
+        return float(E[0] @ E[1]) >= SEUIL_DERIVE
+    except Exception:
+        return True
+
+
 def derivation(mot, cl, exclure=None):
     """Étape 0 : le mot se forme-t-il par la grammaire à partir d'un mot qu'on a déjà ?
     Toute racine peut être nom ou verbe (blanchir = blanc employé comme verbe, + ǀa « se mettre à ») ;
@@ -106,7 +118,7 @@ def derivation(mot, cl, exclure=None):
             tete = next((b for b in reversed(bases) if classe(b) == cl), bases[-1])
             prec = next(b for b in bases if b != tete)
             return f"{prec}+{tete}", f"composé en français : {prec} + {tete}"
-        if bases:
+        if bases and proche_sens(mot, bases[0]):
             b = bases[0]
             if ety["suffixe"] in AGENT and cl == "nom" and classe(b) == "verbe":
                 return f"{b}+personne", f"agent (« {ety['suffixe']} ») : celui qui {b}"
@@ -115,7 +127,8 @@ def derivation(mot, cl, exclure=None):
                     (" (ǀa = se mettre à, devenir)" if cl == "verbe" and classe(b) == "qualité" else "")
     for b in (connu(x) for x in dico.apparentes(mot)):          # pleuvoir → pluie, sucré → sucre
         n = 2 if len(norm(mot)) <= 8 else 3                      # pleuvoir/pluie ; président ≠ principal
-        if b and b != exclure and norm(b)[:n] == norm(mot)[:n] and norm(b) != norm(mot) and classe(b) != cl:
+        if b and b != exclure and norm(b)[:n] == norm(mot)[:n] and norm(b) != norm(mot) and classe(b) != cl \
+                and proche_sens(mot, b):
             if cl == "nom" and classe(b) == "verbe" and norm(mot).endswith(tuple(s[1:] for s in AGENT)):
                 return f"{b}+personne", f"agent : celui qui {b}"
             return b, f"apparenté à « {b} » : la racine employée comme {cl}"
@@ -150,7 +163,7 @@ def roles(exclure=None):
     return tete, prec
 
 
-def briques(cl, tete, prec, n_tete=15, n_prec=25):
+def briques(cl, tete, prec, n_tete=6, n_prec=25):
     tt = [r for r, _ in sorted(tete.items(), key=lambda x: -x[1]) if classe(r) == cl][:n_tete]
     pp = [r for r, _ in sorted(prec.items(), key=lambda x: -x[1])][:n_prec]
     return list(dict.fromkeys(tt + pp))
@@ -183,10 +196,12 @@ def racine_de(mot, vec, k_proches=2, exclure=None):
     l = norm(mot)
     if l == exclure:
         return []
-    if l in LEX:
-        return [RACINES[LEX[l]]["fr"]]
-    if l in COMPOSES:
-        return [connu(l)]
+    # spaCy écrit « oeil » là où le lexique écrit « œil » ; « au-dessus » se cherche aussi comme « dessus »
+    for v in dict.fromkeys([l, l.replace("oe", "œ"), l.replace("ae", "æ"), l.split("-")[-1]]):
+        if v in LEX:
+            return [RACINES[LEX[v]]["fr"]]
+        if v in COMPOSES:
+            return [connu(v)]
     return vec.proches(l, k_proches)
 
 
@@ -226,7 +241,7 @@ def cites(definition, liens=()):
 PREFILTRE = 60
 
 
-def prefiltrer(definition, opts, n):
+def prefiltrer(definition, opts, n, genre=None, Vg=None, G=0.0):
     """Préfiltre instantané : chaque racine encodée une fois ; une paire ≈ tête + 0,7 × précision."""
     racines = sorted({r for o in opts for r in o.split("+")})
     E = emb([definition] + racines)
@@ -235,15 +250,37 @@ def prefiltrer(definition, opts, n):
     for o in opts:
         rs = o.split("+")
         v = V[rs[-1]] + 0.7 * sum(V[r] for r in rs[:-1])
-        sc.append((float(v @ d) / (np.linalg.norm(v) + 1e-9) - 0.03 * (len(rs) - 1), o))
+        s = float(v @ d) / (np.linalg.norm(v) + 1e-9) - 0.03 * (len(rs) - 1)
+        if G and genre is not None and Vg and rs[-1] in Vg:
+            s += G * float(Vg[rs[-1]] @ genre)
+        sc.append((s, o))
     return [o for _, o in sorted(sc, reverse=True)[:n]]
 
 
-def noter(definition, opts, textes=None, K=0.05, cout=0.06, R=0.0, tete=None, prec=None, liens=()):
+GENRES_VIDES = {"chose", "fait", "sorte", "type", "ensemble", "quelque", "façon", "manière"}
+
+
+def genre_de(definition):
+    """Le genre de la définition (son premier nom : « une ACTION qui aide », « un CAS qui montre ») : c'est
+    d'ordinaire la tête de la composition. Renvoie son vecteur bge-m3, ou None."""
+    for t in nlp_fr()(definition):
+        if t.pos_ == "NOUN":
+            l = norm(t.lemma_)
+            if l in GENRES_VIDES:
+                continue
+            return emb([l])[0]
+    return None
+
+
+def noter(definition, opts, textes=None, K=0.05, cout=0.06, R=0.0, tete=None, prec=None, liens=(), G=0.0):
     """textes : {option: [phrases]} (étape 4) ; sinon la lecture brute « tête — précision »."""
     vues = cites(definition, liens)
+    genre, Vg = genre_de(definition), {}
+    if G and genre is not None:
+        tetes = sorted({o.split("+")[-1] for o in opts})
+        Vg = dict(zip(tetes, emb(tetes)))
     if len(opts) > PREFILTRE:
-        opts = prefiltrer(definition, opts, PREFILTRE)
+        opts = prefiltrer(definition, opts, PREFILTRE, genre, Vg, G)
     lect = {o: (textes.get(o) if textes and textes.get(o) else [lecture_brute(o)]) for o in opts}
     tous = [t for o in opts for t in lect[o]]
     E = emb([definition] + tous)
@@ -255,6 +292,8 @@ def noter(definition, opts, textes=None, K=0.05, cout=0.06, R=0.0, tete=None, pr
         s += K * sum(1 for r in rs if norm(r) in vues) / len(rs)
         if R and tete is not None:
             s += R * (np.log1p(tete.get(rs[-1], 0)) + sum(np.log1p(prec.get(r, 0)) for r in rs[:-1])) / len(rs)
+        if G and genre is not None and rs[-1] in Vg:          # la tête proche du genre de la définition
+            s += G * float(Vg[rs[-1]] @ genre)
         out.append((s - cout * (len(rs) - 1), o))
     return sorted(out, reverse=True)
 
@@ -316,3 +355,89 @@ def lectures(options, modele, par_appel=12, parallele=None):
 
 
 VERBEUX = False
+
+
+# ---------------------------------------------------------------- 1. définitions courtes (LLM, en parallèle)
+def definitions(lignes, modele, par_appel=10, parallele=None):
+    """Une définition très simple par mot, dans le sens le plus courant. {mot: définition}"""
+    from concurrent.futures import ThreadPoolExecutor
+    schema = {"type": "object", "properties": {"mots": {"type": "array", "items": {"type": "object",
+              "properties": {"mot": {"type": "string"}, "definition": {"type": "string"}},
+              "required": ["mot", "definition"]}}}, "required": ["mots"]}
+
+    def un_lot(lot):
+        demande = ("Pour chaque mot, donne une définition très simple, comme dans un dictionnaire pour enfants, en "
+                   "une phrase courte avec des mots de tous les jours. Prends le sens le plus courant.\n" +
+                   "\n".join(f"- {l['mot']} ({l['classe']})" for l in lot))
+        try:
+            rep = llm(demande, schema, modele)["mots"]
+        except Exception:
+            return {}
+        d = {norm(r.get("mot", "")): r.get("definition", "") for r in rep}
+        return {l["mot"]: d.get(norm(l["mot"]), "") for l in lot}
+
+    lots = [lignes[i:i + par_appel] for i in range(0, len(lignes), par_appel)]
+    out = {}
+    with ThreadPoolExecutor(max_workers=parallele or PARALLELE) as ex:
+        for res in ex.map(un_lot, lots):
+            out.update(res)
+    return out
+
+
+# ---------------------------------------------------------------- la méthode complète, sur un paquet de mots
+_VEC = None
+
+
+def composer_lot(lignes, modele_def, modele_lect, verifier, trace=print, top=6):
+    """Étapes 0 à 5 sur un paquet. verifier(mot, compo, classe) -> message d'erreur ou "".
+    Renvoie {mot: (composition, explication, erreur)}."""
+    global _VEC
+    import time as _t
+    res, reste = {}, []
+    t0 = _t.time()
+    for l in lignes:                                             # 0. dérivation grammaticale
+        d = derivation(l["mot"], l["classe"])
+        err = verifier(l["mot"], d[0], l["classe"]) if d else "?"
+        # une dérivation change de classe exprès (blanc → blanchir) : seules les autres règles comptent
+        if d and (not err or (("+" not in d[0]) and err.startswith("la tête"))
+                  or f"« {l['mot']} »" in err):
+            res[l["mot"]] = (d[0], "étape 0 : " + d[1], "")
+            trace(f"  {l['mot']:16} → {d[0]:22} (étape 0 : {d[1]})")
+        else:
+            reste.append(l)
+    if not reste:
+        return res
+    defs = definitions(reste, modele_def)                        # 1. définitions
+    trace(f"  définitions de {len(reste)} mots ({modele_def}) : {_t.time() - t0:.0f} s")
+    if modele_def != modele_lect:
+        decharger(modele_def)
+    if _VEC is None:
+        _VEC = Vecteurs()
+    tete, prec = roles()
+    tops, t1 = {}, _t.time()
+    for l in reste:                                              # 2-3. candidats, paires, préclassement
+        d = defs.get(l["mot"], "")
+        cands = candidats(l["mot"], l["classe"], d, _VEC, [], tete, prec)
+        opts = [o for o in options_paires(cands, l["classe"]) if not verifier(l["mot"], o, l["classe"])]
+        tops[l["mot"]] = [o for _, o in noter(d, opts)][:top] if opts and d else []
+    trace(f"  candidats et préclassement : {_t.time() - t1:.0f} s")
+    a_lire = sorted({o for v in tops.values() for o in v})       # 4. lectures en phrases
+    t2 = _t.time()
+    lect = lectures(a_lire, modele_lect) if a_lire else {}
+    trace(f"  {len(a_lire)} options dites en phrases ({modele_lect}) : {_t.time() - t2:.0f} s\n")
+    for l in reste:                                              # 5. reranker
+        m, d = l["mot"], defs.get(l["mot"], "")
+        if not tops[m]:
+            res[m] = ("", d, "aucune option" if d else "pas de définition")
+            trace(f"  {m:16} → —   ({res[m][2]})")
+            continue
+        notes = noter(d, tops[m], textes=lect)
+        trace(f"  {m}  —  {d}")
+        for n, o in notes:
+            trace(f"      {n:.2f}  {o:24} « {' | '.join(lect.get(o, [])[:2])} »")
+        meilleure = notes[0][1]
+        autres = " | ".join(f"{o} ({n:.2f})" for n, o in notes[1:3])
+        res[m] = (meilleure, f"{d} — « {(lect.get(meilleure) or [''])[0]} » ({notes[0][0]:.2f})"
+                             + (f" — autres : {autres}" if autres else ""), "")
+        trace(f"      ⇒ {meilleure}\n")
+    return res

@@ -550,6 +550,17 @@ def composer_rag(lignes):
     return res
 
 
+V2 = False
+
+
+def methode():
+    if V2:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import composeur
+        return lambda lignes: composeur.composer_lot(lignes, MODELE_DEF, MODELE, verifier)
+    return composer_rag if RAG_ACTIF else composer
+
+
 def garder_eveille(oui):
     """Empêche Windows de se mettre en veille pendant le travail."""
     try:
@@ -591,6 +602,8 @@ def main():
     ap.add_argument("--nombre", type=int, help="nombre de mots à traiter")
     ap.add_argument("--jusqua", help="heure d'arrêt, ex. 07:00")
     ap.add_argument("--modele", default=MODELE, help="modèle Ollama (défaut : qwen2.5:7b)")
+    ap.add_argument("--v2", action="store_true",
+                    help="méthode complète : dérivations, briques, toutes les paires, lectures en phrases, bge-m3")
     ap.add_argument("--rag", action="store_true", help="méthode RAG : définition, candidats, choix")
     ap.add_argument("--modele-inverse", help="modèle du reranker LLM (avec --inverse-llm), par défaut le même")
     ap.add_argument("--inverse-llm", action="store_true", help="reranker par LLM (lent) au lieu de bge-m3")
@@ -606,12 +619,17 @@ def main():
     if RAG_ACTIF and MODELE_DEF and MODELE_DEF != MODELE:
         PAQUET = 40            # deux modèles : de grands paquets, pour changer de modèle rarement
     MODELE = a.modele
+    global V2
+    V2 = a.v2
+    if V2:
+        MODELE_DEF = a.modele_definition or "qwen2.5:14b"
+        PAQUET = 40            # de grands paquets : un seul changement de modèle par paquet
 
     if a.mot:                            # test : affiche, n'enregistre rien
         lignes = lire()
         cibles = [next((l for l in lignes if l["mot"] == m), {"mot": m, "classe": classe(m) or "nom"}) for m in a.mot]
         t0 = time.time()
-        for mot, (compo, expl, err) in (composer_rag if RAG_ACTIF else composer)(cibles).items():
+        for mot, (compo, expl, err) in methode()(cibles).items():
             auto = next((l.get("proposition", "") for l in lignes if l["mot"] == mot), "")
             print(f"{mot:14} → {compo or '—':24} {expl}" + (f"  [refusé : {err}]" if err else "")
                   + (f"\n{'':14}   (piste automatique : {auto})" if auto else ""))
@@ -626,7 +644,7 @@ def main():
             fin += dt.timedelta(days=1)
     garder_eveille(True)
     fait = 0
-    journal(f"début ({MODELE})" + (f", arrêt prévu à {fin:%H:%M}" if fin else ""))
+    journal(f"début ({'v2, ' + MODELE_DEF + ' + ' if V2 else ''}{MODELE})" + (f", arrêt prévu à {fin:%H:%M}" if fin else ""))
     try:
         while True:
             lignes = lire()
@@ -639,7 +657,7 @@ def main():
                 break
             paquet = attente[:PAQUET if not a.nombre else min(PAQUET, a.nombre - fait)]
             t0 = time.time()
-            res = (composer_rag if RAG_ACTIF else composer)(paquet)
+            res = methode()(paquet)
             for l in lignes:
                 if l["mot"] in res:
                     compo, expl, err = res[l["mot"]]
