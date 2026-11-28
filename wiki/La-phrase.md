@@ -48,7 +48,17 @@ Règles tirées des premières traductions. Elles suivent toutes le principe SOV
 *ʘ mupu KAkin malu, ripa-ka wili-wa ripa-na tupun.* = Mon frère est plus grand que moi parce qu'il mange beaucoup.
 
 - **Proposition complément (« dire que », « savoir que »)** : proposition + pali (chose) avec sa trame, comme こと en japonais.
-- **Racines neutres** : toute racine peut être nom ou verbe ; ce sont la place et les trames qui décident. wuti-la = la pluie, wutin = il pleut.
+- **Racines neutres** : toute racine peut être nom ou verbe ; ce sont la place et les trames qui décident. wuti-la = la pluie, wutin = il pleut. Le sens d'un changement de classe suit toujours la même règle, si bien qu'on le devine sans dictionnaire :
+
+  | La racine est d'abord… | Employée comme… | Veut dire | Exemple |
+  | --- | --- | --- | --- |
+  | un nom (une chose) | verbe | s'en servir, agir avec, ou ce que la chose fait d'elle-même | ŋito (couteau) → *ŋiton* = il coupe au couteau ; wuti (pluie) → *wutin* = il pleut |
+  | un verbe (une action) | nom | l'action elle-même | naki (travailler) → *naki-la* = le travail ; pine (nager) → *pine-la* = la nage |
+  | une qualité | verbe | être ainsi | lepe (blanc) → *lepen* = il est blanc |
+  | une qualité | nom | la chose qui l'a, ou la qualité elle-même | lepe → *lepe-wa* = le blanc |
+  | une qualité, avec *ǀa* (se mettre à) | verbe | le devenir | *ǀa lepen* = il blanchit |
+
+  Ce qu'une conversion ne fait **jamais** : désigner celui qui agit, le lieu ou l'instrument. Pour ces sens, on compose avec *personne*, *maison* (ou *endroit*), *outil* : chasser + personne = le chasseur.
 - **Futur dans le passé** : déjà couvert par la trame A, passé + après la référence (ma).
 
 *rexa-wa ripa-sa ʘ nowa-ta wutin-ma pali-la talun-pi.* = Elle m'a dit qu'il pleuvrait demain.

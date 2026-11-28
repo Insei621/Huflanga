@@ -52,6 +52,24 @@ Décisions prises en traduisant et en construisant des phrases, avec leur raison
   *savoir* et *connaître* restent deux racines : savoir un fait n'est pas connaître une personne ou un lieu.
   Les cinq racines libérées rejoignent les places libres pour de nouveaux concepts.
 
+## Pistes pour la v0.2
+
+La v0.1 est gelée (étiquette git `v0.1`). Ces changements touchent la grammaire, le traducteur et une partie du
+lexique ; ils sont notés ici avec leurs mesures, pour décider plus tard. Le lexique continue de se remplir avec la
+grammaire v0.1 : les compositions concernées se réécriront automatiquement.
+
+- **Suffixes de dérivation** (comme -ist-, -ej-, -il- en espéranto) : une syllabe pour l'agent, le lieu,
+  l'instrument, la science, à la place des têtes *personne* (8 % des compositions), *maison* (6 %), *outil* (5 %),
+  *savoir* (4 %). Environ un quart des compositions perdrait une syllabe, et le sens deviendrait sans ambiguïté
+  (*chasser + personne* se lit aussi littéralement). « Devenir » n'en a pas besoin : la phase *ǀa* le fait déjà.
+  À trouver : des syllabes libres qui ne se confondent pas avec les trames, puisque le suffixe se place au même
+  endroit.
+- **Marqueur du contraire** (comme *mal-* en espéranto), pour créer des mots nouveaux (*honnête* → *malhonnête*).
+  35 paires de contraires sont aujourd'hui deux racines (*grand/petit*, *chaud/froid*, *ouvrir/fermer*…) ; les
+  remplacer libérerait 35 racines, mais allongerait des mots très fréquents (contre Huffman) et une syllabe mal
+  entendue inverserait le sens (contre la robustesse au bruit). Piste retenue : les contraires fréquents restent
+  des racines, le marqueur sert aux mots nouveaux.
+
 ## Questions ouvertes
 
 - **X-ka … tukin** veut dire à la fois « X a … » et « … est chez / sur X » : « Mes amis sont à la maison »
