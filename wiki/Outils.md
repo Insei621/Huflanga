@@ -54,7 +54,7 @@ Les racines de 2 syllabes plafonnent vers 540 et sont réservées aux concepts f
 **composition** : une ligne dans `langue/data/composes.csv` (`mot,composition,classe,genre`).
 
 ```
-aube,début+jour,nom,f           -> lajo PIti-ta = à l'aube
+aube,commencer+jour,nom,f           -> kosa PIti-ta = à l'aube
 enseigner,apprendre+ǁa,verbe,   -> jaji-pa ǁa = j'enseigne (je fais apprendre)
 regarder,voir,verbe,            -> simple synonyme de maka
 ```

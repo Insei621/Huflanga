@@ -68,7 +68,7 @@ défendre,garder,verbe,
 sauver,aider,verbe,
 attaquer,combattre,verbe,
 lutter,combattre,verbe,
-blesser,douleur+faire,verbe,
+blesser,souffrir+faire,verbe,
 soigner,guérir,verbe,
 grandir,grand+devenir,verbe,
 vieillir,vieux+devenir,verbe,
@@ -105,9 +105,9 @@ cuisiner,cuire,verbe,
 visiter,voir,verbe,
 fixer,voir,verbe,
 croiser,rencontrer,verbe,
-aube,début+jour,nom,f
-aurore,début+jour,nom,f
-crépuscule,fin+jour,nom,m
+aube,commencer+jour,nom,f
+aurore,commencer+jour,nom,f
+crépuscule,finir+jour,nom,m
 midi,milieu+jour,nom,m
 minuit,milieu+nuit,nom,m
 matinée,matin,nom,f
@@ -141,7 +141,7 @@ chasseur,chasser+personne,nom,m
 voleur,dérober+personne,nom,m
 marchand,vendre+personne,nom,m
 vendeur,vendre+personne,nom,m
-ouvrier,travail+personne,nom,m
+ouvrier,travailler+personne,nom,m
 écrivain,écrire+personne,nom,m
 chanteur,chanter+personne,nom,m
 foule,beaucoup+personne,nom,f
@@ -203,7 +203,7 @@ hôpital,guérir+maison,nom,m
 temple,dieu+maison,nom,m
 restaurant,manger+maison,nom,m
 hôtel,dormir+maison,nom,m
-bureau,travail+chambre,nom,m
+bureau,travailler+chambre,nom,m
 usine,fabriquer+maison,nom,f
 université,grand+école,nom,f
 bibliothèque,livre+maison,nom,f
@@ -308,7 +308,7 @@ mesurer,grand+compter,verbe,
 mesure,grand+compter,nom,f
 calculer,nombre+penser,verbe,
 calcul,nombre+penser,nom,m
-résultat,fin+chose,nom,m
+résultat,finir+chose,nom,m
 donnée,nombre+chose,nom,f
 information,savoir+chose,nom,f
 analyser,partie+voir,verbe,
@@ -332,7 +332,7 @@ ligne,mince+chemin,nom,f
 cercle,rond+chemin,nom,m
 point,petit+signe,nom,m
 surface,dessus,nom,f
-infini,sans+fin,qualité,
+infini,sans+finir,qualité,
 physique,chose+savoir,nom,f
 énergie,fort+chose,nom,f
 vitesse,rapide,nom,f
@@ -370,7 +370,7 @@ gène,graine+signe,nom,m
 évolution,lent+changer,nom,f
 évoluer,lent+changer,verbe,
 espèce,vivre+famille,nom,f
-virus,petit+maladie,nom,m
+virus,petit+malade,nom,m
 bactérie,petit+vivre,nom,f
 organe,corps+partie,nom,m
 muscle,fort+viande,nom,m
@@ -378,7 +378,7 @@ nerf,ressentir+corde,nom,m
 cerveau,penser+tête,nom,m
 médecine,guérir+savoir,nom,f
 médicament,guérir+chose,nom,m
-vaccin,contre+maladie,nom,m
+vaccin,contre+malade,nom,m
 santé,bon+corps,nom,f
 astronomie,étoile+savoir,nom,f
 planète,ciel+terre,nom,f
@@ -422,3 +422,8 @@ soupe,eau+nourriture,nom,f
 château,roi+maison,nom,m
 lettre,écrire+papier,nom,f
 ermite,seul+personne,nom,m
+travail,travailler,nom,m
+début,commencer,nom,m
+fin,finir,nom,f
+douleur,souffrir,nom,f
+maladie,malade,nom,f

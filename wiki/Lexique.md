@@ -6,17 +6,17 @@
 
 Les racines de 2 syllabes ne suffisent pas pour tout dire : avec la distance minimale de 2 traits, la grille n'en offre qu'environ 540, et le lexique en utilise 500. Les racines sont donc réservées aux concepts fréquents, et les autres mots se **composent** avec la grammaire déjà en place, sans règle nouvelle.
 
-- **Nom composé** : les premières racines se placent devant la tête comme des épithètes, et la tête porte la trame et l'accent. lajo PIti-ta = à l'aube (début + jour) ; tifi LAma-wa = le professeur (école + personne).
+- **Nom composé** : les premières racines se placent devant la tête comme des épithètes, et la tête porte la trame et l'accent. kosa PIti-ta = à l'aube (commencer + jour) ; tifi LAma-wa = le professeur (école + personne).
 - **Verbe composé** : la précision se place devant le verbe comme un adverbe, et le verbe prend l'accent. lepe PEsun = il blanchit (blanc + devenir).
 - **Avec une particule** : la valence ou la phase après le verbe. jaji-pa ǁa = j'enseigne (faire apprendre) ; chaud + ǁa = chauffer ; mawa-pa ǀo = je me réveille (arrêter de dormir).
 - **Synonyme** : un mot français rendu par une racine existante (regarder = maka, voir).
 - **Nom ou verbe** : comme toute racine, un composé peut servir de nom ou de verbe (calcul / calculer = nombre + penser).
 
-La liste vit dans `langue/data/composes.csv`. Une suite de racines peut toujours se lire littéralement : lajo PIti, c'est aussi « le début du jour ». Comme en chinois ou en toki pona, c'est le contexte qui tranche.
+La liste vit dans `langue/data/composes.csv`. Une suite de racines peut toujours se lire littéralement : kosa PIti, c'est aussi « le début du jour ». Comme en chinois ou en toki pona, c'est le contexte qui tranche.
 
 ## Les racines
 
-500 racines générées par `langue/generer_lexique.py` à partir de `langue/data/concepts.csv`. Racines de 2 syllabes prises dans la grille de base, au moins 2 traits de différence entre deux racines, sons les plus simples pour les concepts les plus fréquents, aucune racine commençant par x. Fichier généré par `outils/construire.py` : ne pas modifier à la main.
+495 racines générées par `langue/generer_lexique.py` à partir de `langue/data/concepts.csv`. Racines de 2 syllabes prises dans la grille de base, au moins 2 traits de différence entre deux racines, sons les plus simples pour les concepts les plus fréquents, aucune racine commençant par x. Fichier généré par `outils/construire.py` : ne pas modifier à la main.
 
 ## Tableau croisé (démonstratifs et interrogatifs)
 
@@ -308,11 +308,8 @@ La liste vit dans `langue/data/composes.csv`. Une suite de racines peut toujours
 | 273 | fois | nom | liso |
 | 274 | manière / façon | nom | jeli |
 | 275 | raison | nom | sulo |
-| 276 | début | nom | lajo |
-| 277 | fin | nom | sile |
 | 278 | porte | nom | luse |
 | 279 | route / rue | nom | lesa |
-| 280 | travail | nom | wema |
 | 281 | argent | nom | mejo |
 | 282 | famille | nom | fame |
 | 283 | roi / chef | nom | wuso |
@@ -469,10 +466,8 @@ La liste vit dans `langue/data/composes.csv`. Une suite de racines peut toujours
 | 434 | voisin | nom | fefi |
 | 435 | joie | nom | teŋu |
 | 436 | colère | nom | ŋulu |
-| 437 | douleur | nom | pexo |
 | 438 | faim | nom | waxo |
 | 439 | soif | nom | ŋuno |
-| 440 | maladie | nom | kiŋo |
 | 441 | guerre | nom | woxu |
 | 442 | paix | nom | kuŋe |
 | 443 | loi | nom | taŋe |
@@ -507,8 +502,8 @@ La liste vit dans `langue/data/composes.csv`. Une suite de racines peut toujours
 | approcher | près + aller | kiwa MUni | verbe |
 | astronomie | étoile + savoir | sita KUpa | nom |
 | atome | petit + partie | pupi ŊEti | nom |
-| aube | début + jour | lajo PIti | nom |
-| aurore | début + jour | lajo PIti | nom |
+| aube | commencer + jour | kosa PIti | nom |
+| aurore | commencer + jour | kosa PIti | nom |
 | automne | vieux + saison | taku NIxi | nom |
 | autour | tourner + bord | tepa WOwu | nom |
 | autrefois | vieux + temps | taku NIpa | nom |
@@ -521,13 +516,13 @@ La liste vit dans `langue/data/composes.csv`. Une suite de racines peut toujours
 | bientôt | près + temps | kiwa NIpa | nom |
 | biologie | vivre + savoir | kumi KUpa | nom |
 | blanchir | blanc + devenir | lepe PEsu | verbe |
-| blesser | douleur + faire | pexo PApu | verbe |
+| blesser | souffrir + faire | wafa PApu | verbe |
 | boue | mouillé + terre | jepi NUka | nom |
 | boutique | vendre + maison | joju MAmi | nom |
 | branche | arbre + bras | sana SAli | nom |
 | brise | petit + vent | pupi NOli | nom |
 | buisson | petit + arbre | pupi SAna | nom |
-| bureau | travail + chambre | wema PIso | nom |
+| bureau | travailler + chambre | naki PIso | nom |
 | bâtiment | grand + maison | tupu MAmi | nom |
 | caillou | petit + pierre | pupi PUwu | nom |
 | calcul | nombre + penser | ŋota TUni | nom |
@@ -555,7 +550,7 @@ La liste vit dans `langue/data/composes.csv`. Une suite de racines peut toujours
 | conception | penser + construire | tuni KOjo | nom |
 | concevoir | penser + construire | tuni KOjo | verbe |
 | continuer | faire + ǀe | papu ǀe | verbe |
-| crépuscule | fin + jour | sile PIti | nom |
+| crépuscule | finir + jour | meto PIti | nom |
 | cuillère | manger + outil | kaki ŊOni | nom |
 | cuisine | cuire + chambre | lufu PIso | nom |
 | côte | mer + bord | tuja WOwu | nom |
@@ -591,7 +586,7 @@ La liste vit dans `langue/data/composes.csv`. Une suite de racines peut toujours
 | hypothèse | essayer + idée | lafi FIto | nom |
 | hôpital | guérir + maison | sone MAmi | nom |
 | hôtel | dormir + maison | mawa MAmi | nom |
-| infini | sans + fin | loke SIle | qualité |
+| infini | sans + finir | loke MEto | qualité |
 | information | savoir + chose | kupa PAli | nom |
 | ingénierie | construire + savoir | kojo KUpa | nom |
 | ingénieur | construire + personne | kojo KAtu | nom |
@@ -645,7 +640,7 @@ La liste vit dans `langue/data/composes.csv`. Une suite de racines peut toujours
 | ordinateur | penser + boîte | tuni JAxa | nom |
 | organe | corps + partie | pata ŊEti | nom |
 | orteil | pied + doigt | leko WAje | nom |
-| ouvrier | travail + personne | wema KAtu | nom |
+| ouvrier | travailler + personne | naki KAtu | nom |
 | oxygène | vivre + air | kumi MEfa | nom |
 | pantalon | jambe + vêtement | wiko JOfe | nom |
 | paysan | champ + personne | fusi KAtu | nom |
@@ -679,7 +674,7 @@ La liste vit dans `langue/data/composes.csv`. Une suite de racines peut toujours
 | ruisseau | petit + rivière | pupi KIme | nom |
 | réchauffer | chaud + ǁa | kawi ǁa | verbe |
 | réseau | lier + corde | nupe KApe | nom |
-| résultat | fin + chose | sile PAli | nom |
+| résultat | finir + chose | meto PAli | nom |
 | réveiller | dormir + ǀo + ǁa | mawa ǀo ǁa | verbe |
 | s'approcher | près + aller | kiwa MUni | verbe |
 | s'assombrir | sombre + devenir | tefo PEsu | verbe |
@@ -720,14 +715,14 @@ La liste vit dans `langue/data/composes.csv`. Une suite de racines peut toujours
 | univers | tout + monde | kena JIle | nom |
 | université | grand + école | tupu TIfi | nom |
 | usine | fabriquer + maison | kojo MAmi | nom |
-| vaccin | contre + maladie | nefe KIŋo | nom |
+| vaccin | contre + malade | nefe SIfo | nom |
 | vallée | bas + terre | wene NUka | nom |
 | vendeur | vendre + personne | joju KAtu | nom |
 | verdir | vert + devenir | topo PEsu | verbe |
 | verre | boire + outil | nilu ŊOni | nom |
 | vider | vide + ǁa | lofo ǁa | verbe |
 | vieillir | vieux + devenir | taku PEsu | verbe |
-| virus | petit + maladie | pupi KIŋo | nom |
+| virus | petit + malade | pupi SIfo | nom |
 | volcan | feu + montagne | nimi KIsu | nom |
 | voleur | dérober + personne | noxa KAtu | nom |
 | éclair | ciel + feu | pako NImi | nom |
@@ -746,7 +741,7 @@ La liste vit dans `langue/data/composes.csv`. Une suite de racines peut toujours
 
 ## Synonymes
 
-178 mots français rendus par une racine existante.
+183 mots français rendus par une racine existante.
 
 | Mot | Rendu par | Racine |
 | --- | --- | --- |
@@ -797,6 +792,8 @@ La liste vit dans `langue/data/composes.csv`. Une suite de racines peut toujours
 | discuter | parler | lini |
 | diviser | partager | toso |
 | division | partager | toso |
+| douleur | souffrir | wafa |
+| début | commencer | kosa |
 | débuter | commencer | kosa |
 | décision | décider | juxu |
 | déclarer | dire | talu |
@@ -811,6 +808,7 @@ La liste vit dans `langue/data/composes.csv`. Une suite de racines peut toujours
 | estimer | penser | tuni |
 | estomac | ventre | fuku |
 | fatiguer | fatigué | telo |
+| fin | finir | meto |
 | fixer | voir | maka |
 | force | fort | lije |
 | frais | froid | pike |
@@ -837,6 +835,7 @@ La liste vit dans `langue/data/composes.csv`. Une suite de racines peut toujours
 | lutter | combattre | fepa |
 | là | ici | numu |
 | mal | mauvais | kuti |
+| maladie | malade | sifo |
 | maman | mère | kipi |
 | matinée | matin | june |
 | matière | chose | pali |
@@ -914,6 +913,7 @@ La liste vit dans `langue/data/composes.csv`. Une suite de racines peut toujours
 | taper | frapper | nuji |
 | terminer | finir | meto |
 | trancher | couper | tota |
+| travail | travailler | naki |
 | tristesse | triste | faki |
 | vaincre | gagner | jewa |
 | vie | vivre | kumi |

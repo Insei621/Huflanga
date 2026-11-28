@@ -274,11 +274,8 @@ rang,concept,classe,genre
 273,fois,nom,f
 274,manière / façon,nom,f
 275,raison,nom,f
-276,début,nom,m
-277,fin,nom,f
 278,porte,nom,f
 279,route / rue,nom,f
-280,travail,nom,m
 281,argent,nom,m
 282,famille,nom,f
 283,roi / chef,nom,m
@@ -435,10 +432,8 @@ rang,concept,classe,genre
 434,voisin,nom,m
 435,joie,nom,f
 436,colère,nom,f
-437,douleur,nom,f
 438,faim,nom,f
 439,soif,nom,f
-440,maladie,nom,f
 441,guerre,nom,f
 442,paix,nom,f
 443,loi,nom,f

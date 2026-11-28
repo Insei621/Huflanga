@@ -38,6 +38,19 @@ Décisions prises en traduisant et en construisant des phrases, avec leur raison
 - **Dixièmes, centièmes, millièmes** : *be* + puissance = puissance inverse (*vo be ga* = 0,3), comme le préfixe
   « milli » ; *be* + chiffre reste le moins (*be vo* = −3). La syllabe qui suit départage, sans ambiguïté.
 - **Fractions** : *bo*, la seule syllabe libre de la série *b*, veut dire « sur » (*ve bo di* = ½).
+- **Une racine par concept, nom et verbe à la fois** : cinq doublons fusionnés (28/11/2026). On garde la racine
+  la moins coûteuse à dire ; l'autre mot devient un alias, comme *aide* → *aider*.
+
+  | Racine gardée | Alias | Racine libérée |
+  | --- | --- | --- |
+  | *naki* (travailler) | travail | *wema* |
+  | *kosa* (commencer) | début | *lajo* |
+  | *meto* (finir) | fin | *sile* |
+  | *wafa* (souffrir) | douleur | *pexo* |
+  | *sifo* (malade) | maladie | *kiŋo* |
+
+  *savoir* et *connaître* restent deux racines : savoir un fait n'est pas connaître une personne ou un lieu.
+  Les cinq racines libérées rejoignent les places libres pour de nouveaux concepts.
 
 ## Questions ouvertes
 

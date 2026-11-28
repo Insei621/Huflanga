@@ -86,8 +86,9 @@ def connu(mot):
     l = norm(mot)
     if l in LEX:
         return RACINES[LEX[l]]["fr"]
-    if l in COMPOSES:
-        return l
+    if l in COMPOSES:                       # un alias d'une seule racine (travail → travailler) : sa racine
+        p = COMPOSES[l]["parties"]
+        return RACINES[p[0]]["fr"] if len(p) == 1 and p[0] in RACINES else l
     return None
 
 
@@ -185,7 +186,7 @@ def racine_de(mot, vec, k_proches=2, exclure=None):
     if l in LEX:
         return [RACINES[LEX[l]]["fr"]]
     if l in COMPOSES:
-        return [l]
+        return [connu(l)]
     return vec.proches(l, k_proches)
 
 
