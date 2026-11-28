@@ -216,7 +216,15 @@ def candidats(mot, cl, definition, vec, liens=(), tete=None, prec=None, k_mot=8,
     out += [r for r in vec.proches(mot, k_mot) if r not in out and r != norm(mot)]
     if avec_briques and tete is not None:
         out += [r for r in briques(cl, tete, prec) if r not in out]
+    # « personne », la brique la plus fréquente, envahit tout quand rien d'autre ne va (cas → personne) :
+    # elle ne reste candidate que si la définition parle d'une personne
+    if not PERSONNE_CITEE.search(definition) and "personne" in out and connu(mot) != "personne":
+        out.remove("personne")
     return [r for r in out if r != norm(mot)]
+
+
+import re as _re  # noqa: E402
+PERSONNE_CITEE = _re.compile(r"\b(personnes?|quelqu.un|celui|celle|ceux|gens|hommes?|femmes?|individus?)\b", _re.I)
 
 
 # ---------------------------------------------------------------- 3. options
