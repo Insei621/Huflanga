@@ -7,3 +7,4 @@ venv/
 .idea/
 langue/data/externe/
 langue/data/essai_rag.log
+_site/
