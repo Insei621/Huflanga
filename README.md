@@ -33,6 +33,8 @@ Toute la langue est décrite dans le dossier [`wiki/`](wiki/Accueil.md) :
 
 ## Démarrer
 
+**Sans rien installer :** [essayer Construire en ligne](https://insei621.github.io/Huflanga/) (fabriquer et décomposer des phrases ; le premier chargement peut prendre quelques minutes).
+
 Double-cliquer sur **`Traducteur.bat`** ou **`Construire.bat`** (il faut Python 3.13, spaCy et espeak-ng : voir [Outils](wiki/Outils.md#installation)). Les pages `web/exemples.html`, `web/atelier.html` et `web/ecoute.html` s'ouvrent directement dans un navigateur.
 
 ## Licence
