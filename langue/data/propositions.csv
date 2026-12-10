@@ -1056,60 +1056,60 @@
 2430,régner,verbe,,naître+combattre,composition proposée,0.62,naître,naître+chasser | tuer+naître,,roi+conduire,Gouverner en tant que roi ou reine — roi indique à quel titre on dirige. [codex]
 2431,exigence,nom,f,ensemble+raison,composition proposée,0.69,conception,travail+manière | raison+manière,,demander+fort+raison,Ce qu’on demande et dont on n’accepte pas de faire l’économie — fort indique le caractère impératif de la demande. [codex]
 2433,trafic,nom,m,marché+bruit,composition proposée,0.53,réseau,nombre+marché | marché+route,,route+passer+manière,La circulation des véhicules sur une route — passer indique le mouvement des véhicules. [codex]
-2435,solaire,qualité,,lumière+faible,composition proposée,0.66,électrique,lumière+important | lumière+ensemble,,,
+2435,solaire,qualité,,lumière+faible,composition proposée,0.66,électrique,lumière+important | lumière+ensemble,,soleil+propre,Qui vient du soleil ou l’utilise — soleil indique l’origine. [codex]
 2436,émotion,nom,f,tristesse,sens proche,0.71,tristesse,,,,
-2437,ski,nom,m,neige+montagne,composition proposée,0.44,neige,montagne+hiver | neige+chaussure,,,
-2439,mec,nom,m,sucer+homme,composition proposée,0.70,copain,sucer+ami | sucer+cochon,,,
-2442,front,nom,f,milieu+ennemi,composition proposée,0.56,mouvement,guerre+côté | ennemi+côté,,,
-2443,équiper,verbe,,construire+acheter,composition proposée,0.66,transporter,permettre+acheter | travailler+acheter,,,
+2437,ski,nom,m,neige+montagne,composition proposée,0.44,neige,montagne+hiver | neige+chaussure,,neige+passer+outil,Un patin long pour se déplacer sur la neige — neige précise le terrain d’usage. [codex]
+2439,mec,nom,m,sucer+homme,composition proposée,0.70,copain,sucer+ami | sucer+cochon,,homme,Un homme — homme donne le sens familier du mot. [codex]
+2442,front,nom,f,milieu+ennemi,composition proposée,0.56,mouvement,guerre+côté | ennemi+côté,,visage+haut+partie,La partie du visage au-dessus des yeux — haut situe cette partie. [codex]
+2443,équiper,verbe,,construire+acheter,composition proposée,0.66,transporter,permettre+acheter | travailler+acheter,,outil+donner,Fournir le matériel nécessaire — outil précise ce qu’on donne. [codex]
 2447,réparation,nom,f,réparer,dérivé,1.00,conception,,,,
-2448,signature,nom,f,signe+manière,composition proposée,0.58,addition,signe+feuille | ensemble+signe,,,
-2449,phrase,nom,f,voix+mot,composition proposée,0.57,mot,mot+fois | mot+idée,,,
-2453,rédaction,nom,f,travail+langue,composition proposée,0.70,information,travail+manière | travail+partie,,,
-2454,échec,nom,m,fin+ennemi,composition proposée,0.41,résultat,ennemi+début | difficile+fin,,,
+2448,signature,nom,f,signe+manière,composition proposée,0.58,addition,signe+feuille | ensemble+signe,,écrire+nom,Le nom qu’une personne écrit pour s’engager — écrire précise comment on appose son nom. [codex]
+2449,phrase,nom,f,voix+mot,composition proposée,0.57,mot,mot+fois | mot+idée,,lier+mot,Un ensemble de mots qui exprime une pensée complète — lier indique que les mots forment un tout. [codex]
+2453,rédaction,nom,f,travail+langue,composition proposée,0.70,information,travail+manière | travail+partie,,écrire+manière,Le travail qui consiste à écrire un texte — manière désigne la mise en forme par l’écriture. [codex]
+2454,échec,nom,m,fin+ennemi,composition proposée,0.41,résultat,ennemi+début | difficile+fin,,essayer+perdre+fois,Une tentative qui ne réussit pas — perdre précise l’issue de la tentative. [codex]
 2455,acquisition,nom,f,soustraction,sens proche,0.72,soustraction,,,,
-2460,traditionnel,qualité,,vêtement+important,composition proposée,0.60,conception,grand+ensemble | vêtement+grand,,,
+2460,traditionnel,qualité,,vêtement+important,composition proposée,0.60,conception,grand+ensemble | vêtement+grand,,vieux+suivre+même,Qui suit une façon de faire ancienne — suivre indique que la pratique se transmet. [codex]
 2464,modification,nom,f,soustraction,sens proche,0.74,soustraction,,,,
-2467,agricole,qualité,,village+important,composition proposée,0.52,paysan,forêt+important | marché+important,,,
-2468,évidence,nom,f,raison+lumière,composition proposée,0.62,équation,comprendre+lumière | important+lumière,,,
+2467,agricole,qualité,,village+important,composition proposée,0.52,paysan,forêt+important | marché+important,,champ+planter+propre,Qui se rapporte au travail de la terre — champ et planter indiquent le domaine. [codex]
+2468,évidence,nom,f,raison+lumière,composition proposée,0.62,équation,comprendre+lumière | important+lumière,,voir+clair+raison,Un fait si clair qu’on le reconnaît facilement — clair donne ce caractère au fait constaté. [codex]
 2470,montage,nom,m,monter,dérivé,1.00,conception,,,,
-2471,égalité,nom,f,ensemble+paix,composition proposée,0.60,équation,ensemble+loi | droit+paix,,,
+2471,égalité,nom,f,ensemble+paix,composition proposée,0.60,équation,ensemble+loi | droit+paix,,même+nombre,Le fait d’avoir la même valeur ou quantité — même précise le rapport entre les valeurs. [codex]
 2472,intelligence,nom,f,science,sens proche,0.74,science,,,,
 2473,identifier,verbe,,analyser,sens proche,0.80,analyser,,,,
-2475,convention,nom,f,ensemble+loi,composition proposée,0.67,décision,partie+loi | manière+loi,,,
-2477,rubrique,nom,f,livre+fenêtre,composition proposée,0.57,information,utiliser+livre | partie+livre,,,
-2478,remplacement,nom,m,réparer+partie,composition proposée,0.66,soustraction,utiliser+partie | construire+vêtement,,,
-2482,monument,nom,m,village+aujourd'hui,composition proposée,0.70,bâtiment,village+pierre | vêtement+village,,,
+2475,convention,nom,f,ensemble+loi,composition proposée,0.67,décision,partie+loi | manière+loi,,accepter+ensemble+loi,Une règle que les personnes ont acceptée ensemble — ensemble précise comment la règle s’établit. [codex]
+2477,rubrique,nom,f,livre+fenêtre,composition proposée,0.57,information,utiliser+livre | partie+livre,,nom+écrire+partie,Une section sous un titre dans une publication — nom indique le titre donné à la partie. [codex]
+2478,remplacement,nom,m,réparer+partie,composition proposée,0.66,soustraction,utiliser+partie | construire+vêtement,,enlever+autre+fois,Le fait de mettre une chose à la place d’une autre — autre indique qu’une nouvelle chose prend la place. [codex]
+2482,monument,nom,m,village+aujourd'hui,composition proposée,0.70,bâtiment,village+pierre | vêtement+village,,oublier+sans+maison,Une construction qui garde le souvenir d’un événement ou d’une personne — sans oublier indique qu’on construit pour garder un souvenir. [codex]
 2483,dépense,nom,f,dépenser,dérivé,1.00,dépenser,,,,
-2484,naturellement,qualité,,intestins+ensemble,composition proposée,0.78,seulement,intestins+propre | intestins+même,,,
-2488,sportif,qualité,,chaussure+nouveau,composition proposée,0.39,physique,saison+grand | nager+nouveau,,,
-2491,fondateur,nom,m,nom+histoire,composition proposée,0.57,professeur,premier+père | père+nom,,,
-2492,démocratie,nom,f,peuple+paix,composition proposée,0.64,liberté,peuple+manière | raison+peuple,,,
-2496,standard,nom,m,utiliser+métal,composition proposée,0.62,modèle,faible+outil | outil+métal,,,
-2498,progrès,nom,m,travail+aujourd'hui,composition proposée,0.63,évolution,travail+monde | important+travail,,,
-2499,don,nom,m,naître+argent,composition proposée,0.36,amour,guérir+argent | naître+dieu,,,
-2500,tome,nom,m,livre+mois,composition proposée,0.50,livre,livre+saison | livre+poule,,,
+2484,naturellement,qualité,,intestins+ensemble,composition proposée,0.78,seulement,intestins+propre | intestins+même,,terre+vivre+vrai,D’une façon spontanée ou propre à la nature — terre et vivre indiquent l’origine naturelle. [codex]
+2488,sportif,qualité,,chaussure+nouveau,composition proposée,0.39,physique,saison+grand | nager+nouveau,,corps+jouer+fort,Qui pratique une activité physique — corps donne le domaine de l’activité. [codex]
+2491,fondateur,nom,m,nom+histoire,composition proposée,0.57,professeur,premier+père | père+nom,,premier+construire+personne,La personne qui crée une organisation — premier situe son action au commencement. [codex]
+2492,démocratie,nom,f,peuple+paix,composition proposée,0.64,liberté,peuple+manière | raison+peuple,,peuple+choisir+loi,Un régime où les citoyens participent au choix de ceux qui gouvernent — peuple désigne les personnes qui détiennent le choix. [codex]
+2496,standard,nom,m,utiliser+métal,composition proposée,0.62,modèle,faible+outil | outil+métal,,suivre+même+loi,Une règle ou un modèle commun qu’on peut suivre — même indique que le modèle vaut pour plusieurs cas. [codex]
+2498,progrès,nom,m,travail+aujourd'hui,composition proposée,0.63,évolution,travail+monde | important+travail,,devenir+bon+fruit,Une amélioration par rapport à l’état précédent — fruit désigne le résultat du changement en mieux. [codex]
+2499,don,nom,m,naître+argent,composition proposée,0.36,amour,guérir+argent | naître+dieu,,donner+partie,Ce qu’on remet gratuitement à quelqu’un — donner indique comment cette part lui revient. [codex]
+2500,tome,nom,m,livre+mois,composition proposée,0.50,livre,livre+saison | livre+poule,,livre+partie,Un volume qui forme une partie d’un ouvrage — partie désigne la division de l’ouvrage. [codex]
 2504,tension,nom,f,pression,sens proche,0.82,pression,,,,
 2505,inviter,verbe,,amener,sens proche,0.70,amener,,,,
 2508,rénovation,nom,f,conception,sens proche,0.71,conception,,,,
-2509,galerie,nom,f,ville+jardin,composition proposée,0.59,bibliothèque,ville+maison | maison+jardin,,,
-2510,résolution,nom,f,manière+loi,composition proposée,0.70,conception,raison+manière | répondre+manière,,,
-2517,talent,nom,m,jeune+esprit,composition proposée,0.49,chanteur,chanter+esprit | réussir+esprit,,,
-2518,demi,nom,m,tard+poule,composition proposée,0.40,environ,tard+mois | tard+heure,,,
+2509,galerie,nom,f,ville+jardin,composition proposée,0.59,bibliothèque,ville+maison | maison+jardin,,marcher+long+chambre,Un long espace intérieur où l’on peut circuler — long précise la forme de la pièce. [codex]
+2510,résolution,nom,f,manière+loi,composition proposée,0.70,conception,raison+manière | répondre+manière,,décider+fort+idée,Une décision qu’on prend fermement — fort marque la fermeté de l’intention. [codex]
+2517,talent,nom,m,jeune+esprit,composition proposée,0.49,chanteur,chanter+esprit | réussir+esprit,,faire+facile+côté,Une aptitude particulière à bien faire quelque chose — facile indique l’aisance dans cette activité. [codex]
+2518,demi,nom,m,tard+poule,composition proposée,0.40,environ,tard+mois | tard+heure,,même+milieu+partie,L’une des deux parts égales d’un tout — milieu indique où couper pour obtenir cette partie. [codex]
 2519,paraître,verbe,,sembler,sens proche,0.75,sembler,,,,
 2520,inspiration,nom,f,conception,sens proche,0.74,conception,,,,
-2521,permanent,qualité,,travail+important,composition proposée,0.57,multiplication,important+ensemble | permettre+important,,,
-2523,biais,nom,m,permettre+langage,composition proposée,0.50,internet,permettre+nombre | permettre+champ,,,
-2524,magie,nom,f,lumière+arme,composition proposée,0.51,beauté,lumière+joie | lumière+chose,,,
+2521,permanent,qualité,,travail+important,composition proposée,0.57,multiplication,important+ensemble | permettre+important,,rester+même,Qui demeure au fil du temps — rester indique la continuité. [codex]
+2523,biais,nom,m,permettre+langage,composition proposée,0.50,internet,permettre+nombre | permettre+champ,,côté+courbe+manière,Une façon indirecte ou oblique de procéder — courbe indique que la voie s’écarte de la direction droite. [codex]
+2524,magie,nom,f,lumière+arme,composition proposée,0.51,beauté,lumière+joie | lumière+chose,,mot+changer+manière,Une pratique à laquelle on attribue des effets extraordinaires — mot désigne la formule censée provoquer un changement. [codex]
 2525,coté,nom,m,côté,sens proche,0.78,côté,,,,
-2527,opinion,nom,f,peuple+idée,composition proposée,0.57,pensée,personne+idée | peuple+manière,,,
-2528,visible,qualité,,poussière+clair,composition proposée,0.65,semblable,sombre+important | lisse+important,,,
-2529,bio,qualité,,légume+doux,composition proposée,0.47,légume,viande+doux | légume+vert,,,
-2530,féminin,qualité,,femme+premier,composition proposée,0.38,femme,femme+nouveau | femme+grand,,,
-2533,défi,nom,m,réussir+monde,composition proposée,0.44,problème,nouveau+monde | outil+monde,,,
-2536,appui,nom,m,ensemble+main,composition proposée,0.58,aide,ensemble+outil | ensemble+argent,,,
-2538,flux,nom,m,permettre+bruit,composition proposée,0.50,courant,ensemble+bruit | outil+bruit,,,
-2539,spécialisé,qualité,,travailler+important,composition proposée,0.63,ingénierie,travailler+premier | outil+premier,,,
+2527,opinion,nom,f,peuple+idée,composition proposée,0.57,pensée,personne+idée | peuple+manière,,croire+idée,Ce qu’une personne pense ou croit au sujet d’une chose — croire précise que cette idée exprime son jugement. [codex]
+2528,visible,qualité,,poussière+clair,composition proposée,0.65,semblable,sombre+important | lisse+important,,voir+clair,Qu’on peut voir — voir indique ce qu’on peut percevoir. [codex]
+2529,bio,qualité,,légume+doux,composition proposée,0.47,légume,viande+doux | légume+vert,,terre+planter+propre,Issu d’un mode de culture qui suit des règles écologiques — terre et planter indiquent le domaine de culture. [codex]
+2530,féminin,qualité,,femme+premier,composition proposée,0.38,femme,femme+nouveau | femme+grand,,femme+propre,Qui se rapporte aux femmes ou au genre féminin — femme indique le domaine. [codex]
+2533,défi,nom,m,réussir+monde,composition proposée,0.44,problème,nouveau+monde | outil+monde,,essayer+difficile+raison,Une difficulté qu’on décide d’affronter — raison désigne ce qui pousse à essayer. [codex]
+2536,appui,nom,m,ensemble+main,composition proposée,0.58,aide,ensemble+outil | ensemble+argent,,tenir+main,Une aide ou un soutien sur lequel on peut compter — main représente ce qui nous tient ou nous aide. [codex]
+2538,flux,nom,m,permettre+bruit,composition proposée,0.50,courant,ensemble+bruit | outil+bruit,,couler+fois,Un mouvement continu d’une quantité qui passe — couler indique la continuité du passage. [codex]
+2539,spécialisé,qualité,,travailler+important,composition proposée,0.63,ingénierie,travailler+premier | outil+premier,,savoir+seul+prêt,Préparé pour un domaine précis — seul indique que le savoir se concentre sur ce domaine. [codex]
 2540,relever,verbe,,trancher,sens proche,0.72,trancher,,,,
 2544,progressivement,qualité,,intestins+ensemble,composition proposée,0.73,mouvement,intestins+nouveau | raison+ensemble,,,
 2547,musical,qualité,,danser+premier,composition proposée,0.72,musique,chanter+premier | danser+nouveau,,,
