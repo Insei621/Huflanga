@@ -1641,56 +1641,56 @@
 3610,intellectuel,qualité,,esprit+important,composition proposée,0.71,scientifique,langage+important | langage+étranger,,penser+savoir+propre,Qui relève de la pensée et du savoir — penser précise l’activité concernée. [codex]
 3611,individuel,qualité,,travail+propre,composition proposée,0.52,physique,travail+important | travail+ensemble,,personne+seul,Qui concerne une seule personne — seul indique la portée personnelle. [codex]
 3613,susceptible,qualité,,manière+difficile,composition proposée,0.62,pour,permettre+difficile | manière+important,,colère+facile,Qui se vexe facilement — facile précise la rapidité de la réaction. [codex]
-3614,indice,nom,m,faible+outil,composition proposée,0.53,élément,faible+marché | faible+signe,,,
-3615,empire,nom,m,peuple+guerre,composition proposée,0.55,peuple,peuple+ennemi | pays+ennemi,,,
-3619,nord-est,nom,m,près+rivière,composition proposée,0.59,rivière,village+rivière | près+village,,,
-3621,digne,qualité,,vrai+propre,composition proposée,0.45,vrai,vrai+riche | propre+beau,,,
+3614,indice,nom,m,faible+outil,composition proposée,0.53,élément,faible+marché | faible+signe,,chercher+montrer+signe,Un signe qui aide à trouver ce qu’on cherche — montrer indique ce qu’apporte le signe. [codex]
+3615,empire,nom,m,peuple+guerre,composition proposée,0.55,peuple,peuple+ennemi | pays+ennemi,,roi+grand+pays,Un vaste État dirigé par un empereur — pays représente le territoire sous son pouvoir. [codex]
+3619,nord-est,nom,m,près+rivière,composition proposée,0.59,rivière,village+rivière | près+village,,?,« nord » n'est pas dans la liste — Ces directions manquent dans les racines. [codex]
+3621,digne,qualité,,vrai+propre,composition proposée,0.45,vrai,vrai+riche | propre+beau,,bon+recevoir+sûr,Qui mérite de recevoir quelque chose — bon indique le jugement favorable qui justifie de recevoir. [codex]
 3622,contribuer,verbe,,permettre,sens proche,0.76,permettre,,,,
 3623,infrastructure,nom,f,technologie,sens proche,0.70,technologie,,,,
-3625,nettement,qualité,,manière+faible,composition proposée,0.75,seulement,vêtement+faible | faible+ensemble,,,
-3626,excellence,nom,f,important+esprit,composition proposée,0.62,expérience,important+image | important+histoire,,,
-3627,géographique,qualité,,important+ensemble,composition proposée,0.65,évolution,partie+important | ville+ensemble,,,
-3631,colonne,nom,f,gauche+fenêtre,composition proposée,0.55,gauche,gauche+feuille | gauche+pierre,,,
-3640,balle,nom,f,jambe+arme,composition proposée,0.62,jambe,jambe+corde | corde+arme,,,
-3641,vis-à-vis,qualité,,raison+propre,composition proposée,0.50,contre,raison+étranger | devant+important,,,
-3643,lave,verbe,,glace+laver,composition proposée,0.59,laver,poussière+laver | nuage+laver,,,
-3645,conforme,qualité,,répondre+propre,composition proposée,0.59,conception,permettre+propre | utiliser+propre,,,
-3646,carbone,nom,m,faible+métal,composition proposée,0.54,gaz,métal+graisse | sucre+métal,,,
-3647,téléchargement,nom,m,utiliser+travail,composition proposée,0.70,internet,utiliser+partie | utiliser+vêtement,,,
+3625,nettement,qualité,,manière+faible,composition proposée,0.75,seulement,vêtement+faible | faible+ensemble,,voir+clair,D’une manière qu’on distingue facilement — clair précise la façon dont cela se voit. [codex]
+3626,excellence,nom,f,important+esprit,composition proposée,0.62,expérience,important+image | important+histoire,,premier+bon+côté,Une qualité portée au plus haut degré — premier situe la qualité au sommet. [codex]
+3627,géographique,qualité,,important+ensemble,composition proposée,0.65,évolution,partie+important | ville+ensemble,,terre+endroit+propre,Qui concerne les lieux et les territoires de la Terre — endroit précise ce qu’on étudie. [codex]
+3631,colonne,nom,f,gauche+fenêtre,composition proposée,0.55,gauche,gauche+feuille | gauche+pierre,,haut+droit+bâton,Un support vertical allongé — bâton représente la forme dressée. [codex]
+3640,balle,nom,f,jambe+arme,composition proposée,0.62,jambe,jambe+corde | corde+arme,,petit+rond+partie,Un petit objet rond qu’on lance — petit et rond précisent sa forme. [codex]
+3641,vis-à-vis,qualité,,raison+propre,composition proposée,0.50,contre,raison+étranger | devant+important,,côté+contre,Placé en face d’un autre — contre indique l’orientation opposée. [codex]
+3643,lave,verbe,,glace+laver,composition proposée,0.59,laver,poussière+laver | nuage+laver,,laver,Nettoie avec de l’eau ou un liquide — laver est l’infinitif de la forme. [codex]
+3645,conforme,qualité,,répondre+propre,composition proposée,0.59,conception,permettre+propre | utiliser+propre,,loi+suivre+même,Qui suit le modèle ou la règle attendue — même indique que la règle est respectée. [codex]
+3646,carbone,nom,m,faible+métal,composition proposée,0.54,gaz,métal+graisse | sucre+métal,,?,« carbone » n'est pas dans la liste — Les racines ne distinguent pas cet élément. [codex]
+3647,téléchargement,nom,m,utiliser+travail,composition proposée,0.70,internet,utiliser+partie | utiliser+vêtement,,recevoir+garder+fois,Le fait de recevoir un fichier et de le garder sur son appareil — garder indique le résultat de la réception. [codex]
 3651,flotte,nom,f,flotter,dérivé,1.00,flotter,,,,
-3652,merveilleux,qualité,,partager+beau,composition proposée,0.65,beauté,voyager+beau | heureux+beau,,,
+3652,merveilleux,qualité,,partager+beau,composition proposée,0.65,beauté,voyager+beau | heureux+beau,,très+beau,Qui suscite une forte admiration — très intensifie le jugement favorable. [codex]
 3657,détruire,verbe,,tuer,sens proche,0.77,tuer,,,,
-3660,bouteille,nom,f,boire+boîte,composition proposée,0.70,tasse,voiture+bouche | boîte+bouche,,,
-3661,stabilité,nom,f,faible+manière,composition proposée,0.69,pression,faible+paix | ensemble+raison,,,
+3660,bouteille,nom,f,boire+boîte,composition proposée,0.70,tasse,voiture+bouche | boîte+bouche,,eau+garder+boîte,Un récipient étroit qui sert à garder des liquides — eau indique ce qu’il peut contenir. [codex]
+3661,stabilité,nom,f,faible+manière,composition proposée,0.69,pression,faible+paix | ensemble+raison,,rester+tenir+manière,Le fait de tenir en place ou de rester dans le même état — rester indique l’absence de déplacement. [codex]
 3662,commander,verbe,,acheter,sens proche,0.76,acheter,,,,
 3665,dessinée,nom,f,dessiner,dérivé,1.00,dessin,,,,
-3667,habitat,nom,m,ensemble+village,composition proposée,0.61,bâtiment,village+insecte | village+animal,,,
-3668,ordonnance,nom,m,compter+loi,composition proposée,0.67,décision,raison+loi | permettre+loi,,,
-3669,terrible,qualité,,ennemi+triste,composition proposée,0.67,triste,combattre+triste | craindre+triste,,,
-3674,dame,nom,f,femme+épouse,composition proposée,0.65,fille,femme+mère | femme+vache,,,
-3675,lumineux,qualité,,lumière+bleu,composition proposée,0.66,lumière,lumière+doux | lumière+épais,,,
-3677,permanence,nom,f,ensemble+intestins,composition proposée,0.65,multiplication,ensemble+raison | ensemble+manière,,,
+3667,habitat,nom,m,ensemble+village,composition proposée,0.61,bâtiment,village+insecte | village+animal,,vivre+endroit,Le lieu où vit un être — vivre définit l’usage ou la fonction du lieu. [codex]
+3668,ordonnance,nom,m,compter+loi,composition proposée,0.67,décision,raison+loi | permettre+loi,,guérir+écrire+papier,Un document où un soignant prescrit un traitement — guérir indique le but du document. [codex]
+3669,terrible,qualité,,ennemi+triste,composition proposée,0.67,triste,combattre+triste | craindre+triste,,craindre+très+mauvais,Qui fait très peur ou a de très mauvais effets — craindre précise le type de réaction. [codex]
+3674,dame,nom,f,femme+épouse,composition proposée,0.65,fille,femme+mère | femme+vache,,femme,"Une femme, dite avec une marque de politesse — femme donne le sens principal. [codex]"
+3675,lumineux,qualité,,lumière+bleu,composition proposée,0.66,lumière,lumière+doux | lumière+épais,,lumière+plein,Qui contient ou donne beaucoup de lumière — plein indique l’abondance lumineuse. [codex]
+3677,permanence,nom,f,ensemble+intestins,composition proposée,0.65,multiplication,ensemble+raison | ensemble+manière,,rester+long+temps,Le fait de rester présent continûment — long précise la durée de cette présence. [codex]
 3680,surprendre,verbe,,montrer,sens proche,0.79,montrer,,,,
 3683,franchement,qualité,,vraiment,sens proche,0.85,vraiment,,,,
-3684,externe,qualité,,utiliser+étroit,composition proposée,0.53,technique,outil+faible | utiliser+faible,,,
-3687,monsieur,nom,m,dire+ami,composition proposée,0.51,ami,remercier+ami | saluer+ami,,,
-3689,complémentaire,qualité,,utiliser+ensemble,composition proposée,0.75,information,utiliser+important | permettre+ensemble,,,
+3684,externe,qualité,,utiliser+étroit,composition proposée,0.53,technique,outil+faible | utiliser+faible,,dehors+propre,Qui se rapporte à ce qui est dehors — dehors situe la partie considérée. [codex]
+3687,monsieur,nom,m,dire+ami,composition proposée,0.51,ami,remercier+ami | saluer+ami,,homme,"Un homme, désigné poliment — homme donne le sens principal. [codex]"
+3689,complémentaire,qualité,,utiliser+ensemble,composition proposée,0.75,information,utiliser+important | permettre+ensemble,,ajouter+partie+plein,Qui complète ce qui manque à un ensemble — plein indique l’effet de l’ajout. [codex]
 3691,motivation,nom,f,information,sens proche,0.72,information,,,,
-3692,touriste,nom,m,voyager+ville,composition proposée,0.53,restaurant,voyager+village | voyager+montagne,,,
-3696,canadien,qualité,,étranger+premier,composition proposée,0.41,principal,pays+premier | étranger+nouveau,,,
-3698,aire,nom,f,courbe+ville,composition proposée,0.54,espace,courbe+forêt | partie+forêt,,,
-3699,affichage,nom,m,utiliser+image,composition proposée,0.62,écran,utiliser+fenêtre | ajouter+outil,,,
-3700,mine,nom,f,route+pierre,composition proposée,0.46,charbon,rivière+arme | route+arme,,,
-3701,répertoire,nom,m,ensemble+langage,composition proposée,0.61,musique,ensemble+livre | ensemble+langue,,,
-3702,combinaison,nom,f,utiliser+couleur,composition proposée,0.66,addition,manière+couleur | manière+chaussure,,,
-3704,biologique,qualité,,graine+important,composition proposée,0.76,biologie,insecte+important | graine+ensemble,,,
+3692,touriste,nom,m,voyager+ville,composition proposée,0.53,restaurant,voyager+village | voyager+montagne,,voyager+voir+personne,Quelqu’un qui voyage pour visiter des lieux — voir précise le but de son voyage. [codex]
+3696,canadien,qualité,,étranger+premier,composition proposée,0.41,principal,pays+premier | étranger+nouveau,,?,« canadien » n'est pas dans la liste — Les racines ne désignent pas ce pays. [codex]
+3698,aire,nom,f,courbe+ville,composition proposée,0.54,espace,courbe+forêt | partie+forêt,,bord+large+endroit,Une étendue délimitée réservée à un usage — bord indique ses limites. [codex]
+3699,affichage,nom,m,utiliser+image,composition proposée,0.62,écran,utiliser+fenêtre | ajouter+outil,,montrer+papier+fois,Le fait d’exposer une annonce à la vue des gens — montrer indique l’action effectuée avec le support. [codex]
+3700,mine,nom,f,route+pierre,composition proposée,0.46,charbon,rivière+arme | route+arme,,terre+creuser+endroit,Un lieu creusé pour extraire des matières du sol — creuser précise comment on atteint les matières. [codex]
+3701,répertoire,nom,m,ensemble+langage,composition proposée,0.61,musique,ensemble+livre | ensemble+langue,,nom+ranger+livre,Un document qui rassemble des noms pour qu’on les retrouve — ranger indique l’ordre donné aux noms. [codex]
+3702,combinaison,nom,f,utiliser+couleur,composition proposée,0.66,addition,manière+couleur | manière+chaussure,,partie+mélanger+fruit,Le résultat de plusieurs éléments associés — fruit indique ce qui résulte de l’association. [codex]
+3704,biologique,qualité,,graine+important,composition proposée,0.76,biologie,insecte+important | graine+ensemble,,vivre+corps+propre,Qui concerne les êtres vivants et leur fonctionnement — vivre précise le domaine. [codex]
 3705,recommandation,nom,f,information,sens proche,0.81,information,,,,
-3709,réfugié,nom,m,étranger+roi,composition proposée,0.47,soldat,voisin+guerre | étranger+voisin,,,
-3711,initialement,qualité,,été+ensemble,composition proposée,0.74,seulement,partie+nouveau | premier+ensemble,,,
-3713,marge,nom,f,faible+partie,composition proposée,0.46,fraction,courbe+raison | courbe+partie,,,
-3716,trajet,nom,m,voyager+route,composition proposée,0.57,voyage,temps+route | voyager+chemin,,,
-3717,dégât,nom,m,réparer+bruit,composition proposée,0.42,orage,pluie+bruit | ennemi+bruit,,,
-3718,vapeur,nom,m,huile+fumée,composition proposée,0.59,charbon,fumée+eau | fumée+bateau,,,
+3709,réfugié,nom,m,étranger+roi,composition proposée,0.47,soldat,voisin+guerre | étranger+voisin,,craindre+partir+personne,Une personne partie de chez elle pour échapper à un danger — partir explique comment elle cherche à se mettre à l’abri. [codex]
+3711,initialement,qualité,,été+ensemble,composition proposée,0.74,seulement,partie+nouveau | premier+ensemble,,commencer+premier,Au tout début — premier situe le moment du commencement. [codex]
+3713,marge,nom,f,faible+partie,composition proposée,0.46,fraction,courbe+raison | courbe+partie,,papier+vide+bord,La bande laissée libre au bord d’une page — vide précise qu’on n’y écrit pas. [codex]
+3716,trajet,nom,m,voyager+route,composition proposée,0.57,voyage,temps+route | voyager+chemin,,aller+chemin,Le chemin parcouru pour aller d’un lieu à un autre — aller précise qu’il s’agit d’un déplacement. [codex]
+3717,dégât,nom,m,réparer+bruit,composition proposée,0.42,orage,pluie+bruit | ennemi+bruit,,casser+perdre+fruit,Un dommage produit par un accident ou une action — fruit décrit le résultat de la casse ou de la perte. [codex]
+3718,vapeur,nom,m,huile+fumée,composition proposée,0.59,charbon,fumée+eau | fumée+bateau,,eau+chaud+air,"L’eau sous forme de gaz, souvent après chauffage — air indique sa forme gazeuse. [codex]"
 3720,recueil,nom,m,livre+nombre,composition proposée,0.67,livre,livre+langue | livre+langage,,,
 3721,fabricant,nom,m,métal+marché,composition proposée,0.55,vendeur,acheter+marché | utiliser+marché,,,
 3723,interprèt,qualité,,,à composer,0.00,,,,,
