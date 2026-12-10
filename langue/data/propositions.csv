@@ -2689,59 +2689,59 @@
 5777,concession,nom,f,partie+marché,composition proposée,0.66,soustraction,conduire+partie | construire+partie,,accepter+donner+partie,Ce qu’on laisse à l’autre dans une négociation — donner précise le renoncement à cette part. [codex]
 5779,vocabulaire,nom,m,langage,sens proche,0.82,langage,,,,
 5780,méditation,nom,f,conception,sens proche,0.71,conception,,,,
-5781,détaillé,nom,m,clair+travail,composition proposée,0.46,analyser,clair+livre | important+livre,,,
-5782,grotte,nom,f,pierre+forêt,composition proposée,0.59,colline,montagne+forêt | rivière+forêt,,,
+5781,détaillé,nom,m,clair+travail,composition proposée,0.46,analyser,clair+livre | important+livre,,?,"la tête « clair » est un(e) qualité, il faut un(e) nom — Le CSV exige un nom et le contexte ne confirme pas d’emploi nominal. [codex]"
+5782,grotte,nom,f,pierre+forêt,composition proposée,0.59,colline,montagne+forêt | rivière+forêt,,montagne+grand+trou,Une grande cavité naturelle dans la roche — montagne précise le milieu rocheux. [codex]
 5784,indication,nom,f,information,sens proche,0.81,information,,,,
-5785,réglage,nom,m,utiliser+roue,composition proposée,0.67,capteur,rapide+roue | utiliser+bruit,,,
-5786,péché,nom,m,souffrir+dieu,composition proposée,0.60,mensonge,craindre+dieu | faim+dieu,,,
+5785,réglage,nom,m,utiliser+roue,composition proposée,0.67,capteur,rapide+roue | utiliser+bruit,,changer+bon+manière,La façon de régler une chose pour qu’elle fonctionne correctement — bon indique le fonctionnement recherché. [codex]
+5786,péché,nom,m,souffrir+dieu,composition proposée,0.60,mensonge,craindre+dieu | faim+dieu,,dieu+mauvais+fois,Un acte tenu pour contraire à une règle religieuse — dieu indique cette règle morale. [codex]
 5787,franchir,verbe,,atteindre,sens proche,0.71,atteindre,,,,
-5788,bracelet,nom,m,sac+métal,composition proposée,0.52,pantalon,sac+couleur | métal+chaussure,,,
-5789,polémique,nom,f,histoire+colère,composition proposée,0.63,réaction,colère+campagne | raison+campagne,,,
+5788,bracelet,nom,m,sac+métal,composition proposée,0.52,pantalon,sac+couleur | métal+chaussure,,bras+porter+corde,Un ornement qu’on porte autour du poignet — bras indique son emplacement. [codex]
+5789,polémique,nom,f,histoire+colère,composition proposée,0.63,réaction,colère+campagne | raison+campagne,,contre+parler+fois,Une discussion publique où les avis s’opposent vivement — contre indique la confrontation. [codex]
 5792,interroger,verbe,,expliquer,sens proche,0.79,expliquer,,,,
-5793,miracle,nom,m,guérir+dieu,composition proposée,0.47,bonheur,guérir+nuage | vrai+dieu,,,
-5794,maturité,nom,f,manière+graine,composition proposée,0.55,évolution,faible+manière | manière+fruit,,,
-5796,rapidité,qualité,,raison+rapide,composition proposée,0.66,rapide,rapide+beaucoup | rapide+même,,,
-5797,républicain,qualité,,peuple+premier,composition proposée,0.50,peuple,peuple+gauche | peuple+nouveau,,,
+5793,miracle,nom,m,guérir+dieu,composition proposée,0.47,bonheur,guérir+nuage | vrai+dieu,,dieu+arriver+fois,Un événement extraordinaire attribué à une intervention divine — dieu désigne la cause qu’on lui prête. [codex]
+5794,maturité,nom,f,manière+graine,composition proposée,0.55,évolution,faible+manière | manière+fruit,,grand+finir+temps,Le moment où la croissance est achevée — finir indique l’aboutissement. [codex]
+5796,rapidité,qualité,,raison+rapide,composition proposée,0.66,rapide,rapide+beaucoup | rapide+même,,?,"la tête « manière » est un(e) nom, il faut un(e) qualité — Le CSV classe ce nom comme qualité. [codex]"
+5797,républicain,qualité,,peuple+premier,composition proposée,0.50,peuple,peuple+gauche | peuple+nouveau,,peuple+loi+propre,Qui se rapporte à une république — peuple indique la place des citoyens. [codex]
 5800,écologie,nom,f,biologie,sens proche,0.72,biologie,,,,
-5803,bordure,nom,f,pierre+bord,composition proposée,0.57,bord,forêt+bord | bord+rivière,,,
-5804,mensuel,nom,m,mois+outil,composition proposée,0.37,mois,mois+livre | mois+jour,,,
+5803,bordure,nom,f,pierre+bord,composition proposée,0.57,bord,forêt+bord | bord+rivière,,long+bord,La partie qui suit le bord d’une chose — long indique sa disposition. [codex]
+5804,mensuel,nom,m,mois+outil,composition proposée,0.37,mois,mois+livre | mois+jour,,mois+nouveau+papier,Une publication qui paraît chaque mois — mois fixe sa fréquence. [codex]
 5808,détection,nom,f,multiplication,sens proche,0.72,multiplication,,,,
-5811,tactile,nom,f,outil+couleur,composition proposée,0.58,écran,rapide+couleur | lisse+outil,,,
-5814,champignon,nom,m,légume+insecte,composition proposée,0.68,insecte,poisson+insecte | insecte+graine,,,
-5815,veiller,verbe,,permettre+garder,composition proposée,0.70,promettre,promettre+garder | garder+décider,,,
-5817,creux,qualité,,cœur+épais,composition proposée,0.61,profond,épais+profond | ventre+profond,,,
-5822,honnête,qualité,,homme+sûr,composition proposée,0.55,vraiment,aimer+vrai | aimer+clair,,,
-5824,coco,qualité,,riz+chaud,composition proposée,0.50,sucré,riz+doux | riz+mouillé,,,
-5825,mutuel,qualité,,paix+important,composition proposée,0.37,personne,personne+important | personne+nouveau,,,
-5827,kilo,nom,m,lourd+légume,composition proposée,0.49,environ,lourd+riz | mois+légume,,,
-5828,géographie,nom,f,langue+histoire,composition proposée,0.70,mathématiques,histoire+partie | histoire+travail,,,
+5811,tactile,nom,f,outil+couleur,composition proposée,0.58,écran,rapide+couleur | lisse+outil,,?,"la tête « propre » est un(e) qualité, il faut un(e) nom — Le CSV exige un nom et le contexte ne confirme pas le sens nominal. [codex]"
+5814,champignon,nom,m,légume+insecte,composition proposée,0.68,insecte,poisson+insecte | insecte+graine,,?,« champignon » n'est pas dans la liste — Les racines ne nomment pas ce groupe. [codex]
+5815,veiller,verbe,,permettre+garder,composition proposée,0.70,promettre,promettre+garder | garder+décider,,nuit+garder,Rester éveillé pour surveiller — nuit indique le moment où on reste de garde. [codex]
+5817,creux,qualité,,cœur+épais,composition proposée,0.61,profond,épais+profond | ventre+profond,,trou+vide,Qui présente un espace intérieur vide — vide indique l’absence de matière. [codex]
+5822,honnête,qualité,,homme+sûr,composition proposée,0.55,vraiment,aimer+vrai | aimer+clair,,dire+vrai,Qui dit la vérité et ne trompe pas — vrai indique la qualité de la parole. [codex]
+5824,coco,qualité,,riz+chaud,composition proposée,0.50,sucré,riz+doux | riz+mouillé,,?,« coco » n'est pas dans la liste — La graphie isolée peut renvoyer à plusieurs emplois. [codex]
+5825,mutuel,qualité,,paix+important,composition proposée,0.37,personne,personne+important | personne+nouveau,,ensemble+même,Qui s’exerce de façon réciproque — même indique que chacun agit de la même façon envers l’autre. [codex]
+5827,kilo,nom,m,lourd+légume,composition proposée,0.49,environ,lourd+riz | mois+légume,,?,« kilo » n'est pas dans la liste — La quantité exacte et l’unité de base manquent. [codex]
+5828,géographie,nom,f,langue+histoire,composition proposée,0.70,mathématiques,histoire+partie | histoire+travail,,terre+endroit+idée,L’étude des lieux et territoires de la Terre — terre et endroit indiquent ce qu’on cherche à connaître. [codex]
 5829,grandement,qualité,,grand,dérivé,1.00,seulement,,,,
 5830,tomate,nom,f,pomme,sens proche,0.70,pomme,,,,
-5831,triple,nom,m,premier+corde,composition proposée,0.35,énorme,premier+étoile | faible+étoile,,,
-5840,mythique,qualité,,histoire+grand,composition proposée,0.60,histoire,histoire+sombre | histoire+nouveau,,,
-5843,rejet,nom,m,refuser+langage,composition proposée,0.52,réaction,refuser+raison | refuser+colère,,,
-5849,colloque,nom,m,travail+livre,composition proposée,0.48,scientifique,livre+campagne | ensemble+livre,,,
+5831,triple,nom,m,premier+corde,composition proposée,0.35,énorme,premier+étoile | faible+étoile,,?,« trois » n'est pas dans la liste — Il faut exprimer le nombre trois. [codex]
+5840,mythique,qualité,,histoire+grand,composition proposée,0.60,histoire,histoire+sombre | histoire+nouveau,,dieu+histoire+propre,Qui relève des grands récits transmis par une société — dieu évoque le cadre de ces récits. [codex]
+5843,rejet,nom,m,refuser+langage,composition proposée,0.52,réaction,refuser+raison | refuser+colère,,refuser+fois,Le fait de refuser ou de ne pas retenir quelque chose — fois désigne l’occasion du refus. [codex]
+5849,colloque,nom,m,travail+livre,composition proposée,0.48,scientifique,livre+campagne | ensemble+livre,,savoir+parler+fois,Une rencontre où plusieurs personnes discutent d’un sujet d’étude — savoir indique le but des échanges. [codex]
 5851,approvisionnement,nom,m,multiplication,sens proche,0.75,multiplication,,,,
 5855,résumer,verbe,,expliquer,sens proche,0.74,expliquer,,,,
-5857,inoubliable,qualité,,partager+beau,composition proposée,0.53,bonheur,riche+heureux | voyager+beau,,,
+5857,inoubliable,qualité,,partager+beau,composition proposée,0.53,bonheur,riche+heureux | voyager+beau,,oublier+difficile,Qui reste fortement en mémoire — difficile précise la résistance à l’oubli. [codex]
 5858,estimation,nom,f,estimer,dérivé,1.00,information,,,,
-5859,team,nom,f,remercier+saison,composition proposée,0.27,jeu,jouer+saison | dur+saison,,,
-5863,pavillon,nom,m,village+toit,composition proposée,0.64,bâtiment,jardin+aile | toit+bateau,,,
-5864,réputé,qualité,,riche+grand,composition proposée,0.48,ancien,voisin+riche | riche+premier,,,
+5859,team,nom,f,remercier+saison,composition proposée,0.27,jeu,jouer+saison | dur+saison,,travailler+ensemble+personne,Une équipe qui mène une activité commune — ensemble précise le caractère collectif. [codex]
+5863,pavillon,nom,m,village+toit,composition proposée,0.64,bâtiment,jardin+aile | toit+bateau,,petit+dehors+maison,Une petite maison indépendante — dehors indique l’espace autour du bâtiment. [codex]
+5864,réputé,qualité,,riche+grand,composition proposée,0.48,ancien,voisin+riche | riche+premier,,connaître+peuple+important,Connu du public pour une qualité ou un trait — peuple indique qui connaît sa réputation. [codex]
 5866,extraction,nom,f,soustraction,sens proche,0.76,soustraction,,,,
-5869,monétaire,qualité,,marché+important,composition proposée,0.57,soustraction,marché+étranger | marché+propre,,,
-5870,organique,qualité,,graine+ensemble,composition proposée,0.71,fraction,graine+important | intestins+ensemble,,,
-5872,sévère,qualité,,malade+faible,composition proposée,0.45,faible,mauvais+faible | colère+faible,,,
-5873,domestique,qualité,,nourriture+important,composition proposée,0.62,conception,nourriture+propre | animal+important,,,
+5869,monétaire,qualité,,marché+important,composition proposée,0.57,soustraction,marché+étranger | marché+propre,,argent+payer+propre,Qui se rapporte à la monnaie — payer indique la fonction de l’argent. [codex]
+5870,organique,qualité,,graine+ensemble,composition proposée,0.71,fraction,graine+important | intestins+ensemble,,corps+vivre+propre,Qui relève des êtres vivants ou de leur matière — corps précise l’origine vivante. [codex]
+5872,sévère,qualité,,malade+faible,composition proposée,0.45,faible,mauvais+faible | colère+faible,,loi+tenir+dur,Qui impose durement les règles — dur indique la rigueur du traitement. [codex]
+5873,domestique,qualité,,nourriture+important,composition proposée,0.62,conception,nourriture+propre | animal+important,,maison+propre,Qui relève de la maison ou de la vie du foyer — maison donne le domaine. [codex]
 5874,rayonnement,nom,m,mouvement,sens proche,0.72,mouvement,,,,
-5875,notice,nom,f,livre+feuille,composition proposée,0.49,lettre,livre+boîte | loi+feuille,,,
-5877,détriment,qualité,,raison+ensemble,composition proposée,0.68,seulement,raison+important | milieu+important,,,
-5878,essor,nom,m,marché+début,composition proposée,0.42,évolution,marché+histoire | outil+début,,,
-5885,quarantaine,nom,f,près+nombre,composition proposée,0.49,près,près+partie | ville+nombre,,,
-5886,ado,nom,m,femme+chat,composition proposée,0.45,chat,enfant+chat | jeune+chat,,,
+5875,notice,nom,f,livre+feuille,composition proposée,0.49,lettre,livre+boîte | loi+feuille,,utiliser+court+papier,Un court document qui dit comment utiliser quelque chose — utiliser précise la fonction de l’écrit. [codex]
+5877,détriment,qualité,,raison+ensemble,composition proposée,0.68,seulement,raison+important | milieu+important,,?,« détriment » n'est pas dans la liste — Le CSV exige une qualité pour ce fragment nominal. [codex]
+5878,essor,nom,m,marché+début,composition proposée,0.42,évolution,marché+histoire | outil+début,,haut+changer+fois,Une croissance rapide d’une activité — haut indique le sens du changement. [codex]
+5885,quarantaine,nom,f,près+nombre,composition proposée,0.49,près,près+partie | ville+nombre,,?,« quarante » n'est pas dans la liste — La valeur quarante manque. [codex]
+5886,ado,nom,m,femme+chat,composition proposée,0.45,chat,enfant+chat | jeune+chat,,jeune+grand+enfant,Une personne qui n’est plus un petit enfant et n’est pas encore adulte — grand indique son âge relatif. [codex]
 5888,croyance,nom,f,pensée,sens proche,0.77,pensée,,,,
-5893,simultanément,qualité,,intestins+ensemble,composition proposée,0.73,seulement,manière+ensemble | même+ensemble,,,
-5894,successivement,qualité,,intestins+ensemble,composition proposée,0.72,ensuite,raison+ensemble | partie+ensemble,,,
+5893,simultanément,qualité,,intestins+ensemble,composition proposée,0.73,seulement,manière+ensemble | même+ensemble,,temps+même,Au même moment — même indique la coïncidence. [codex]
+5894,successivement,qualité,,intestins+ensemble,composition proposée,0.72,ensuite,raison+ensemble | partie+ensemble,,fois+suivre+ensemble,L’un après l’autre dans une suite — suivre indique l’ordre des occurrences. [codex]
 5895,maîtresse,nom,f,apprendre+mère,composition proposée,0.69,grand-mère,vêtement+mère | entendre+mère,,,
 5897,campus,nom,m,école+ville,composition proposée,0.53,université,école+marché | école+village,,,
 5898,sublime,qualité,,fleur+beau,composition proposée,0.62,beauté,couleur+beau | beau+noir,,,
