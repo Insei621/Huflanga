@@ -2582,56 +2582,56 @@
 5543,regretter,verbe,,oublier+craindre,composition proposée,0.67,craindre,manquer+craindre | saluer+craindre,,passer+triste+penser,Penser avec tristesse à ce qui s’est passé — triste indique le sentiment. [codex]
 5547,cousin,nom,m,frère,sens proche,0.83,frère,,,,
 5549,asile,nom,m,étranger+paix,composition proposée,0.40,hôpital,étranger+loi | étranger+roi,,garder+endroit,Un lieu où l’on trouve une protection — endroit désigne le refuge. [codex]
-5550,affecter,verbe,,conduire+ajouter,composition proposée,0.63,expliquer,conduire+changer | souffrir+ajouter,,,
-5556,encadrement,nom,m,ensemble+travail,composition proposée,0.71,ensemble,ensemble+vêtement | vêtement+travail,,,
-5557,réservoir,nom,m,permettre+eau,composition proposée,0.62,transporter,vêtement+eau | utiliser+eau,,,
-5558,gîte,nom,m,calme+village,composition proposée,0.56,village,village+jardin | village+chambre,,,
-5560,rebelle,qualité,,ennemi+jeune,composition proposée,0.54,jeune,combattre+jeune | peuple+jeune,,,
+5550,affecter,verbe,,conduire+ajouter,composition proposée,0.63,expliquer,conduire+changer | souffrir+ajouter,,toucher+changer,Produire un changement sur quelqu’un ou quelque chose — changer indique l’effet. [codex]
+5556,encadrement,nom,m,ensemble+travail,composition proposée,0.71,ensemble,ensemble+vêtement | vêtement+travail,,garder+conduire+manière,La manière de guider et de surveiller un groupe — garder indique la surveillance. [codex]
+5557,réservoir,nom,m,permettre+eau,composition proposée,0.62,transporter,vêtement+eau | utiliser+eau,,eau+garder+boîte,Un récipient où l’on garde un liquide en réserve — garder donne la fonction. [codex]
+5558,gîte,nom,m,calme+village,composition proposée,0.56,village,village+jardin | village+chambre,,voyager+dormir+maison,Un logement pour dormir pendant un voyage — dormir précise l’usage du lieu. [codex]
+5560,rebelle,qualité,,ennemi+jeune,composition proposée,0.54,jeune,combattre+jeune | peuple+jeune,,loi+contre+libre,Qui refuse de se soumettre aux règles — contre indique l’opposition. [codex]
 5561,répression,nom,f,réaction,sens proche,0.72,réaction,,,,
-5562,carrelage,nom,m,mur+bois,composition proposée,0.53,cuisine,mur+couleur | ongle+bois,,,
-5563,animateur,nom,m,jeune+outil,composition proposée,0.55,chercheur,travail+ami | travailler+ami,,,
-5566,portugais,qualité,,langue+étranger,composition proposée,0.42,étranger,étranger+vieux | étranger+premier,,,
-5570,cycliste,nom,m,voiture+saison,composition proposée,0.36,division,saison+route | jeune+route,,,
+5562,carrelage,nom,m,mur+bois,composition proposée,0.53,cuisine,mur+couleur | ongle+bois,,pierre+dessous+partie,Un revêtement formé de pièces dures au sol — dessous situe le revêtement. [codex]
+5563,animateur,nom,m,jeune+outil,composition proposée,0.55,chercheur,travail+ami | travailler+ami,,ensemble+jouer+personne,Quelqu’un qui invite un groupe à participer à une activité — jouer indique la forme de participation. [codex]
+5566,portugais,qualité,,langue+étranger,composition proposée,0.42,étranger,étranger+vieux | étranger+premier,,?,« portugais » n'est pas dans la liste — Cette origine manque dans les racines. [codex]
+5570,cycliste,nom,m,voiture+saison,composition proposée,0.36,division,saison+route | jeune+route,,pied+roue+personne,Une personne qui roule à vélo — pied et roue évoquent le pédalage. [codex]
 5576,ignorer,verbe,,croire,sens proche,0.77,croire,,,,
-5577,plombier,nom,m,réparer+chien,composition proposée,0.36,réparer,réparer+chat | réparer+personne,,,
-5581,anti,qualité,,combattre+blanc,composition proposée,0.45,contre,combattre+noir | combattre+sale,,,
-5582,alternance,nom,f,ensemble+travail,composition proposée,0.68,évolution,travail+manière | ensemble+manière,,,
+5577,plombier,nom,m,réparer+chien,composition proposée,0.36,réparer,réparer+chat | réparer+personne,,eau+réparer+personne,Quelqu’un qui installe ou répare la circulation de l’eau dans un bâtiment — réparer indique son domaine de travail. [codex]
+5581,anti,qualité,,combattre+blanc,composition proposée,0.45,contre,combattre+noir | combattre+sale,,contre,Opposé à quelque chose — contre exprime ce sens. [codex]
+5582,alternance,nom,f,ensemble+travail,composition proposée,0.68,évolution,travail+manière | ensemble+manière,,autre+suivre+fois,"Le retour successif de plusieurs éléments, chacun à son tour — autre indique le changement d’un tour à l’autre. [codex]"
 5583,décevoir,verbe,,promettre,sens proche,0.74,promettre,,,,
 5590,préférable,qualité,,difficile,sens proche,0.72,difficile,,,,
-5594,poulet,nom,m,viande+cochon,composition proposée,0.70,canard,riz+cochon | riz+poule,,,
-5596,moine,qualité,,roi+pauvre,composition proposée,0.74,ermite,roi+vieux | roi+jeune,,,
-5597,messagerie,nom,f,rencontrer+boîte,composition proposée,0.63,internet,répondre+boîte | envoyer+boîte,,,
+5594,poulet,nom,m,viande+cochon,composition proposée,0.70,canard,riz+cochon | riz+poule,,jeune+poule,Une jeune poule ou un jeune coq — jeune précise l’âge de l’animal. [codex]
+5596,moine,qualité,,roi+pauvre,composition proposée,0.74,ermite,roi+vieux | roi+jeune,,?,« moine » n'est pas dans la liste — Le classer comme qualité empêche une composition nominale. [codex]
+5597,messagerie,nom,f,rencontrer+boîte,composition proposée,0.63,internet,répondre+boîte | envoyer+boîte,,envoyer+recevoir+manière,Un service permettant d’échanger des messages — les deux verbes précisent le service. [codex]
 5598,déploiement,nom,m,multiplication,sens proche,0.75,multiplication,,,,
-5599,solde,nom,m,payer+nombre,composition proposée,0.41,payer,payer+fin | payer+mois,,,
-5600,éclat,nom,m,visage+ombre,composition proposée,0.58,brillant,visage+lumière | ombre+cheveu,,,
+5599,solde,nom,m,payer+nombre,composition proposée,0.41,payer,payer+fin | payer+mois,,compter+garder+argent,La somme qui reste sur un compte — garder indique l’argent restant. [codex]
+5600,éclat,nom,m,visage+ombre,composition proposée,0.58,brillant,visage+lumière | ombre+cheveu,,fort+lumière,Une lumière vive et brève ou intense — fort indique son intensité. [codex]
 5601,préoccupation,nom,f,question,sens proche,0.75,question,,,,
-5602,spécifiquement,qualité,,important+ensemble,composition proposée,0.78,seulement,vêtement+ensemble | vêtement+important,,,
-5603,directive,nom,f,permettre+loi,composition proposée,0.62,décision,ensemble+loi | comprendre+loi,,,
-5605,porteur,nom,m,important+porte,composition proposée,0.55,élément,nouveau+porte | vêtement+porte,,,
-5606,exécuter,verbe,,utiliser+accepter,composition proposée,0.66,accepter,envoyer+accepter | réparer+accepter,,,
+5602,spécifiquement,qualité,,important+ensemble,composition proposée,0.78,seulement,vêtement+ensemble | vêtement+important,,seulement+propre,D’une façon propre à un cas précis — seulement restreint la portée. [codex]
+5603,directive,nom,f,permettre+loi,composition proposée,0.62,décision,ensemble+loi | comprendre+loi,,faire+dire+loi,Une règle qui indique ce qu’on doit faire — faire indique le contenu de l’instruction. [codex]
+5605,porteur,nom,m,important+porte,composition proposée,0.55,élément,nouveau+porte | vêtement+porte,,porter+personne,Quelqu’un qui transporte une chose — porter indique son action. [codex]
+5606,exécuter,verbe,,utiliser+accepter,composition proposée,0.66,accepter,envoyer+accepter | réparer+accepter,,loi+suivre,Mettre un ordre ou un plan en application — suivre indique qu’on applique ce qui a été prescrit. [codex]
 5607,détendre,verbe,,réveiller,sens proche,0.73,réveiller,,,,
-5612,broyeur,nom,m,acheter+sable,composition proposée,0.45,charbon,vendre+sable | sable+outil,,,
-5613,globalement,qualité,,faible+ensemble,composition proposée,0.80,seulement,raison+ensemble | même+ensemble,,,
-5615,leçon,nom,f,école+chose,composition proposée,0.47,parole,histoire+chose | joie+chose,,,
+5612,broyeur,nom,m,acheter+sable,composition proposée,0.45,charbon,vendre+sable | sable+outil,,petit+casser+outil,Un appareil qui réduit des matières en petits morceaux — petit indique le résultat de la casse. [codex]
+5613,globalement,qualité,,faible+ensemble,composition proposée,0.80,seulement,raison+ensemble | même+ensemble,,partie+ensemble,En considérant les parties dans leur ensemble — ensemble indique l’échelle du jugement. [codex]
+5615,leçon,nom,f,école+chose,composition proposée,0.47,parole,histoire+chose | joie+chose,,apprendre+savoir+partie,Une partie de l’enseignement qu’il faut apprendre — partie délimite le contenu à apprendre. [codex]
 5616,rajouter,verbe,,ajouter,sens proche,0.93,ajouter,,,,
-5621,informe,verbe,,demander+connaître,composition proposée,0.72,information,demander+répondre | demander+permettre,,,
-5622,souverain,qualité,,roi+propre,composition proposée,0.70,peuple,roi+même | roi+étranger,,,
-5625,relier,verbe,,lier+construire,composition proposée,0.68,construire,lier+couvrir | couvrir+construire,,,
-5627,spatial,qualité,,champ+premier,composition proposée,0.42,astronomie,champ+nouveau | nuage+nouveau,,,
+5621,informe,verbe,,demander+connaître,composition proposée,0.72,information,demander+répondre | demander+permettre,,savoir+dire,Dit quelque chose pour que quelqu’un le sache — savoir précise l’effet de la parole. [codex]
+5622,souverain,qualité,,roi+propre,composition proposée,0.70,peuple,roi+même | roi+étranger,,pays+seul+libre,Qui exerce son pouvoir de décision sans dépendre d’une autre autorité — libre indique l’indépendance. [codex]
+5625,relier,verbe,,lier+construire,composition proposée,0.68,construire,lier+couvrir | couvrir+construire,,entre+lier,Établir un lien entre deux choses — entre indique les éléments unis. [codex]
+5627,spatial,qualité,,champ+premier,composition proposée,0.42,astronomie,champ+nouveau | nuage+nouveau,,ciel+endroit+propre,"Qui concerne les lieux de l’espace, notamment au-delà de la Terre — ciel situe le domaine. [codex]"
 5628,librairie,nom,f,bibliothèque,sens proche,0.71,bibliothèque,,,,
-5629,pilotage,nom,m,travail+bord,composition proposée,0.56,technique,travail+outil | nouveau+travail,,,
-5631,divin,qualité,,dieu+propre,composition proposée,0.64,dieu,dieu+seul | dieu+profond,,,
-5633,messe,nom,f,personne+fête,composition proposée,0.59,fête,entendre+fête | voix+fête,,,
-5638,alarme,nom,f,bruit+arme,composition proposée,0.44,téléphone,fenêtre+bruit | voiture+bruit,,,
-5639,grise,nom,f,jaune+couleur,composition proposée,0.58,jaune,jaune+poussière | rouge+couleur,,,
+5629,pilotage,nom,m,travail+bord,composition proposée,0.56,technique,travail+outil | nouveau+travail,,voiture+conduire+manière,Le fait de guider un véhicule en mouvement — conduire précise l’action. [codex]
+5631,divin,qualité,,dieu+propre,composition proposée,0.64,dieu,dieu+seul | dieu+profond,,dieu+propre,Qui se rapporte à un dieu — dieu indique à quoi cela appartient. [codex]
+5633,messe,nom,f,personne+fête,composition proposée,0.59,fête,entendre+fête | voix+fête,,?,« messe » n'est pas dans la liste — Les racines ne distinguent pas cette célébration. [codex]
+5638,alarme,nom,f,bruit+arme,composition proposée,0.44,téléphone,fenêtre+bruit | voiture+bruit,,craindre+dire+bruit,Un bruit qui signale un danger — craindre indique ce que le bruit annonce. [codex]
+5639,grise,nom,f,jaune+couleur,composition proposée,0.58,jaune,jaune+poussière | rouge+couleur,,?,« gris » n'est pas dans la liste — Le contexte manque pour établir ce que le féminin désigne. [codex]
 5641,rassemblement,nom,m,mouvement,sens proche,0.76,mouvement,,,,
-5643,silhouette,nom,f,courbe+visage,composition proposée,0.60,visage,visage+couleur | visage+chaussure,,,
-5648,brune,nom,f,queue+femme,composition proposée,0.57,queue,rouge+femme | jaune+femme,,,
-5650,fiabilité,nom,f,faible+manière,composition proposée,0.67,conception,permettre+raison | ensemble+raison,,,
-5652,organisateur,nom,m,étranger+travail,composition proposée,0.58,information,étranger+personne | ensemble+personne,,,
-5653,propagande,nom,f,manière+guerre,composition proposée,0.57,réaction,manière+campagne | image+guerre,,,
-5654,filet,nom,m,poisson+corde,composition proposée,0.55,couteau,poisson+mur | trou+corde,,,
-5655,assiette,nom,f,viande+table,composition proposée,0.66,table,table+nourriture | table+feuille,,,
+5643,silhouette,nom,f,courbe+visage,composition proposée,0.60,visage,visage+couleur | visage+chaussure,,corps+ombre+image,L’image du contour d’une personne ou d’un objet — ombre représente la forme sans détails. [codex]
+5648,brune,nom,f,queue+femme,composition proposée,0.57,queue,rouge+femme | jaune+femme,,bois+cheveu+femme,Une femme aux cheveux bruns — bois fournit un repère de couleur. [codex]
+5650,fiabilité,nom,f,faible+manière,composition proposée,0.67,conception,permettre+raison | ensemble+raison,,croire+sûr+raison,Ce qui rend une chose digne de confiance — sûr indique qu’on peut compter dessus. [codex]
+5652,organisateur,nom,m,étranger+travail,composition proposée,0.58,information,étranger+personne | ensemble+personne,,préparer+ranger+personne,Quelqu’un qui met en place une activité — préparer indique son rôle avant l’activité. [codex]
+5653,propagande,nom,f,manière+guerre,composition proposée,0.57,réaction,manière+campagne | image+guerre,,croire+peuple+mot,Des messages destinés à faire adopter une idée au public — croire donne l’effet recherché. [codex]
+5654,filet,nom,m,poisson+corde,composition proposée,0.55,couteau,poisson+mur | trou+corde,,lier+trou+corde,Un ensemble de fils qui forment des mailles — trou indique les ouvertures entre les fils. [codex]
+5655,assiette,nom,f,viande+table,composition proposée,0.66,table,table+nourriture | table+feuille,,manger+lisse+outil,Un objet plat qui reçoit les aliments pendant le repas — lisse et manger indiquent sa forme et son emploi. [codex]
 5656,bandoulière,nom,f,sac+partie,composition proposée,0.49,sac,tranchant+sac | sac+couleur,,,
 5659,fesse,nom,f,jambe+femme,composition proposée,0.60,jambe,genou+femme | femme+doigt,,,
 5660,scénarist,qualité,,,à composer,0.00,,,,,
