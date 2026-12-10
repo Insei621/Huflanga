@@ -685,54 +685,54 @@
 1710,dispositif,nom,m,travail+outil,composition proposée,0.69,programme,permettre+outil | ensemble+outil,,lier+partie+outil,Un ensemble de pièces agencées pour un usage — lier indique que les pièces forment un appareil. [codex]
 1713,reprendre,verbe,,prendre,sens proche,0.84,prendre,,,,
 1716,secrétaire,nom,m,épouse+travail,composition proposée,0.61,chef,épouse+campagne | droit+épouse,,aider+écrire+personne,Quelqu’un qui organise les écrits et les rendez-vous d’un bureau — écrire précise une des tâches de cette personne. [codex]
-1718,altitude,nom,f,montagne+rivière,composition proposée,0.60,montagne,montagne+vent | montagne+route,,,
-1719,prison,nom,f,tard+famille,composition proposée,0.50,mort,tard+ville | tuer+ville,,,
-1727,reprise,nom,f,partie+début,composition proposée,0.54,évolution,raison+début | partie+fin,,,
+1718,altitude,nom,f,montagne+rivière,composition proposée,0.60,montagne,montagne+vent | montagne+route,,terre+haut+nombre,La hauteur d’un lieu mesurée à partir d’un niveau de référence — nombre mesure la hauteur du lieu. [codex]
+1719,prison,nom,f,tard+famille,composition proposée,0.50,mort,tard+ville | tuer+ville,,fermer+personne+maison,Un bâtiment où l’on enferme des personnes — fermer indique l’usage de la maison. [codex]
+1727,reprise,nom,f,partie+début,composition proposée,0.54,évolution,raison+début | partie+fin,,finir+commencer+fois,Le moment où quelque chose recommence après un arrêt — fois désigne le moment du retour de l’activité. [codex]
 1728,clairement,qualité,,clair,dérivé,1.00,seulement,,,,
-1729,convier,verbe,,remercier+partager,composition proposée,0.55,souhaiter,permettre+goûter | préparer+partager,,,
-1730,initiative,nom,f,idée+campagne,composition proposée,0.70,décision,travail+campagne | ensemble+campagne,,,
-1731,camp,nom,m,village+ennemi,composition proposée,0.49,village,combattre+village | village+guerre,,,
-1733,capital,nom,m,droit+marché,composition proposée,0.52,fraction,important+marché | marché+argent,,,
-1735,spécialiste,qualité,,livre+important,composition proposée,0.67,chercheur,histoire+important | travailler+important,,,
+1729,convier,verbe,,remercier+partager,composition proposée,0.55,souhaiter,permettre+goûter | préparer+partager,,venir+demander,Demander à quelqu’un de venir — venir précise ce qu’on lui demande. [codex]
+1730,initiative,nom,f,idée+campagne,composition proposée,0.70,décision,travail+campagne | ensemble+campagne,,premier+commencer+manière,La décision d’agir avant que d’autres ne le fassent — premier indique qui se met en action. [codex]
+1731,camp,nom,m,village+ennemi,composition proposée,0.49,village,combattre+village | village+guerre,,rester+dehors+endroit,Un lieu où des personnes s’installent dehors pour un temps — rester indique l’occupation temporaire du lieu. [codex]
+1733,capital,nom,m,droit+marché,composition proposée,0.52,fraction,important+marché | marché+argent,,travailler+garder+argent,L’argent ou les biens qu’on emploie pour faire fonctionner une activité — garder indique les moyens dont on dispose. [codex]
+1735,spécialiste,qualité,,livre+important,composition proposée,0.67,chercheur,histoire+important | travailler+important,,?,"la tête « personne » est un(e) nom, il faut un(e) qualité — Le CSV indique qualité pour ce nom de personne. [codex]"
 1736,diffusion,nom,f,multiplication,sens proche,0.73,multiplication,,,,
-1737,citoyen,nom,m,libre+peuple,composition proposée,0.62,peuple,droit+peuple | peuple+personne,,,
-1738,partenariat,nom,m,ensemble+campagne,composition proposée,0.62,programme,travail+campagne | partager+marché,,,
+1737,citoyen,nom,m,libre+peuple,composition proposée,0.62,peuple,droit+peuple | peuple+personne,,loi+peuple+personne,Quelqu’un qui a des droits et des devoirs dans un pays — loi indique les droits et devoirs qui l’unissent au peuple. [codex]
+1738,partenariat,nom,m,ensemble+campagne,composition proposée,0.62,programme,travail+campagne | partager+marché,,promettre+ensemble+manière,Une entente pour mener un projet ensemble — promettre précise l’engagement entre les partenaires. [codex]
 1739,dynamique,nom,f,évolution,sens proche,0.73,évolution,,,,
-1742,cadeau,nom,m,goûter+sac,composition proposée,0.43,goûter,recevoir+sac | remercier+sac,,,
-1743,au-delà,qualité,,loin+ensemble,composition proposée,0.55,seulement,dehors+loin | partir+loin,,,
-1745,robe,nom,f,femme+couleur,composition proposée,0.62,pantalon,bleu+femme | femme+chaussure,,,
-1746,visiteur,nom,m,voyager+personne,composition proposée,0.46,visiter,voyager+fenêtre | voyager+jour,,,
+1742,cadeau,nom,m,goûter+sac,composition proposée,0.43,goûter,recevoir+sac | remercier+sac,,aimer+donner+fruit,Ce qu’on donne à quelqu’un pour lui faire plaisir — donner indique qu’on lui offre la chose. [codex]
+1743,au-delà,qualité,,loin+ensemble,composition proposée,0.55,seulement,dehors+loin | partir+loin,,bord+loin,Plus loin que la limite indiquée — bord fournit la limite et loin la direction. [codex]
+1745,robe,nom,f,femme+couleur,composition proposée,0.62,pantalon,bleu+femme | femme+chaussure,,corps+long+vêtement,Un vêtement d’une seule pièce qui descend sur les jambes — long précise la forme du vêtement. [codex]
+1746,visiteur,nom,m,voyager+personne,composition proposée,0.46,visiter,voyager+fenêtre | voyager+jour,,venir+voir+personne,Quelqu’un qui vient voir un lieu ou une personne — venir et voir indiquent son but. [codex]
 1747,exception,nom,f,addition,sens proche,0.71,addition,,,,
-1748,séance,nom,f,semaine+manière,composition proposée,0.67,journée,semaine+travail | semaine+personne,,,
-1751,au-dessus,qualité,,dessus+près,composition proposée,0.69,dessous,dessous+près | derrière+haut,,,
+1748,séance,nom,f,semaine+manière,composition proposée,0.67,journée,semaine+travail | semaine+personne,,faire+heure,Un moment réservé à une activité — heure désigne la durée prévue pour la réaliser. [codex]
+1751,au-dessus,qualité,,dessus+près,composition proposée,0.69,dessous,dessous+près | derrière+haut,,endroit+haut,Plus haut que le point dont on parle — haut indique la position par rapport au lieu. [codex]
 1752,conséquence,nom,f,raison,sens proche,0.80,raison,,,,
-1753,réception,nom,f,recevoir+manière,composition proposée,0.65,conception,recevoir+partie | recevoir+lumière,,,
-1754,participant,nom,m,permettre+année,composition proposée,0.57,cours,étranger+partie | étranger+année,,,
+1753,réception,nom,f,recevoir+manière,composition proposée,0.65,conception,recevoir+partie | recevoir+lumière,,recevoir+fois,Le moment où l’on reçoit quelqu’un ou quelque chose — fois désigne l’occasion de recevoir. [codex]
+1754,participant,nom,m,permettre+année,composition proposée,0.57,cours,étranger+partie | étranger+année,,partie+prendre+personne,Quelqu’un qui prend part à une activité — prendre une partie indique sa participation. [codex]
 1758,destination,nom,f,information,sens proche,0.70,information,,,,
-1760,vis,nom,m,serrer+roue,composition proposée,0.35,serrer,serrer+trou | serrer+porte,,,
-1761,profit,nom,m,permettre+milieu,composition proposée,0.49,permettre,permettre+raison | permettre+partie,,,
-1763,gay,nom,m,sucer+chat,composition proposée,0.44,sucer,sucer+femme | sucer+homme,,,
-1765,sommet,nom,m,dernier+montagne,composition proposée,0.54,colline,haut+montagne | montagne+début,,,
+1760,vis,nom,m,serrer+roue,composition proposée,0.35,serrer,serrer+trou | serrer+porte,,tourner+lier+métal,Une pièce qu’on fait tourner pour assembler ou fixer — tourner précise la manière de fixer la pièce. [codex]
+1761,profit,nom,m,permettre+milieu,composition proposée,0.49,permettre,permettre+raison | permettre+partie,,vendre+gagner+argent,L’argent qui reste gagné après les dépenses — gagner qualifie la somme obtenue par l’activité. [codex]
+1763,gay,nom,m,sucer+chat,composition proposée,0.44,sucer,sucer+femme | sucer+homme,,?,« sexe » n'est pas dans la liste — La racine nécessaire pour préciser le sexe de l’autre personne manque. [codex]
+1765,sommet,nom,m,dernier+montagne,composition proposée,0.54,colline,haut+montagne | montagne+début,,haut+dernier+partie,La partie la plus haute — dernier place cette partie au bout de la montée. [codex]
 1767,tenter,verbe,,essayer,sens proche,0.82,essayer,,,,
-1768,crédit,nom,m,prêt+marché,composition proposée,0.53,prêt,prêt+argent | prêt+nombre,,,
-1771,quitte,verbe,,épouse+retourner,composition proposée,0.66,quitter,épouse+décider | frère+retourner,,,
-1772,journaliste,nom,m,jeune+livre,composition proposée,0.69,écrivain,jeune+histoire | père+livre,,,
-1773,axe,nom,m,courbe+endroit,composition proposée,0.48,élément,outil+aile | étroit+roue,,,
-1774,précédent,qualité,,premier+dernier,composition proposée,0.65,dernier,dernier+même | dernier+important,,,
-1778,grave,qualité,,malade+lourd,composition proposée,0.51,malade,triste+faible | triste+lourd,,,
-1780,effort,nom,m,vouloir+travail,composition proposée,0.56,travail,difficile+travail | travail+temps,,,
-1781,recours,nom,m,travail+raison,composition proposée,0.63,soustraction,droit+travail | droit+raison,,,
-1783,religion,nom,f,peuple+langue,composition proposée,0.65,vérité,peuple+histoire | raison+peuple,,,
-1784,logique,qualité,,manière+important,composition proposée,0.73,théorie,langage+important | manière+propre,,,
-1786,veille,nom,f,préparer+lumière,composition proposée,0.50,jour,préparer+jour | permettre+matin,,,
-1788,accessible,qualité,,utiliser+facile,composition proposée,0.54,internet,utiliser+important | construire+facile,,,
-1789,interne,qualité,,travail+important,composition proposée,0.70,information,intestins+ensemble | permettre+ensemble,,,
+1768,crédit,nom,m,prêt+marché,composition proposée,0.53,prêt,prêt+argent | prêt+nombre,,donner+retourner+argent,Une somme qu’on peut recevoir et qu’on devra rendre — retourner indique que l’argent donné doit être rendu. [codex]
+1771,quitte,verbe,,épouse+retourner,composition proposée,0.66,quitter,épouse+décider | frère+retourner,,partir,S’en va d’un endroit — partir donne directement le sens du verbe. [codex]
+1772,journaliste,nom,m,jeune+livre,composition proposée,0.69,écrivain,jeune+histoire | père+livre,,nouveau+écrire+personne,Quelqu’un qui recueille et publie des nouvelles — nouveau précise le sujet qu’il traite. [codex]
+1773,axe,nom,m,courbe+endroit,composition proposée,0.48,élément,outil+aile | étroit+roue,,tourner+milieu+bâton,Une ligne autour de laquelle quelque chose tourne — bâton représente la ligne autour de laquelle se fait la rotation. [codex]
+1774,précédent,qualité,,premier+dernier,composition proposée,0.65,dernier,dernier+même | dernier+important,,avant+premier,Qui vient juste avant dans une suite — avant fixe le sens et premier la proximité. [codex]
+1778,grave,qualité,,malade+lourd,composition proposée,0.51,malade,triste+faible | triste+lourd,,mauvais+important,Dont les conséquences négatives comptent beaucoup — important indique l’ampleur du mal. [codex]
+1780,effort,nom,m,vouloir+travail,composition proposée,0.56,travail,difficile+travail | travail+temps,,dur+essayer+fois,Une tentative qui demande de l’énergie — dur indique ce que coûte la tentative. [codex]
+1781,recours,nom,m,travail+raison,composition proposée,0.63,soustraction,droit+travail | droit+raison,,aider+chercher+manière,Un moyen de chercher de l’aide quand on en a besoin — manière indique la voie qu’on emprunte. [codex]
+1783,religion,nom,f,peuple+langue,composition proposée,0.65,vérité,peuple+histoire | raison+peuple,,dieu+croire+manière,Une façon de croire au sacré et d’organiser sa vie autour de cette croyance — dieu et croire précisent le domaine de cette pratique. [codex]
+1784,logique,qualité,,manière+important,composition proposée,0.73,théorie,langage+important | manière+propre,,penser+droit,Qui se tient quand on suit le raisonnement — droit indique que la pensée suit un chemin cohérent. [codex]
+1786,veille,nom,f,préparer+lumière,composition proposée,0.50,jour,préparer+jour | permettre+matin,,avant+jour,Le jour qui précède celui dont on parle — avant situe le jour dans le temps. [codex]
+1788,accessible,qualité,,utiliser+facile,composition proposée,0.54,internet,utiliser+important | construire+facile,,entrer+facile,Où l’on peut entrer ou qu’on peut atteindre facilement — facile qualifie l’accès. [codex]
+1789,interne,qualité,,travail+important,composition proposée,0.70,information,intestins+ensemble | permettre+ensemble,,milieu+propre,Qui appartient à l’intérieur d’un ensemble — milieu indique le côté intérieur. [codex]
 1798,organisme,nom,m,organe,sens proche,0.71,organe,,,,
-1799,couverture,nom,f,partie+couleur,composition proposée,0.62,conception,partie+feuille | vêtement+partie,,,
-1800,invite,verbe,,vouloir+remercier,composition proposée,0.45,souhaiter,heureux+permettre | prêt+partager,,,
-1801,conduite,nom,f,conduire+manière,composition proposée,0.66,conduire,conduire+partie | conduire+travail,,,
-1806,profil,nom,m,courbe+outil,composition proposée,0.49,internet,visage+outil | outil+dessous,,,
-1809,rare,qualité,,faible+beau,composition proposée,0.47,vrai,difficile+beau | vrai+faible,,,
+1799,couverture,nom,f,partie+couleur,composition proposée,0.62,conception,partie+feuille | vêtement+partie,,couvrir+lit+vêtement,Une pièce de tissu qu’on met sur soi au lit — lit précise l’usage de ce qui couvre. [codex]
+1800,invite,verbe,,vouloir+remercier,composition proposée,0.45,souhaiter,heureux+permettre | prêt+partager,,venir+demander,Demande à quelqu’un de venir — venir indique ce qu’on demande. [codex]
+1801,conduite,nom,f,conduire+manière,composition proposée,0.66,conduire,conduire+partie | conduire+travail,,conduire+manière,La manière de guider un véhicule — manière indique comment on le conduit. [codex]
+1806,profil,nom,m,courbe+outil,composition proposée,0.49,internet,visage+outil | outil+dessous,,visage+côté,La vue d’un visage prise sur le côté — côté indique l’angle sous lequel on voit le visage. [codex]
+1809,rare,qualité,,faible+beau,composition proposée,0.47,vrai,difficile+beau | vrai+faible,,trouver+difficile,Qu’on trouve peu souvent — difficile indique qu’il faut chercher pour en trouver. [codex]
 1810,lycée,nom,f,école+ami,composition proposée,0.62,école,école+milieu | école+frère,,,
 1811,actif,qualité,,important+libre,composition proposée,0.51,important,important+seul | important+prêt,,,
 1812,vaste,qualité,,riche+large,composition proposée,0.69,large,large+grand | large+étroit,,,
