@@ -257,57 +257,57 @@
 803,contact,nom,m,rencontrer+vêtement,composition proposée,0.52,téléphone,rencontrer+temps | envoyer+vêtement,,toucher+fois,Le fait de toucher quelque chose ou quelqu’un — fois désigne le moment du toucher. [codex]
 804,parc,nom,m,village+jardin,composition proposée,0.59,jardin,lac+jardin | jardin+forêt,,ensemble+jardin,Un jardin où les gens peuvent se promener — jardin désigne l’espace aménagé pour un usage partagé. [codex]
 805,tandis,qualité,,derrière+tranchant,composition proposée,0.64,alors,derrière+sombre | derrière+près,,temps+pendant,Pendant le temps où autre chose se passe — pendant indique que les faits ont lieu en même temps. [codex]
-807,siège,nom,m,ville+devant,composition proposée,0.46,bureau,ville+nom | près+nom,,,
+807,siège,nom,m,ville+devant,composition proposée,0.46,bureau,ville+nom | près+nom,,s'asseoir+endroit,Une place où l’on peut s’asseoir — endroit indique la place destinée à cet usage. [codex]
 811,laisse,verbe,,laisser,sens proche,0.77,laisser,,,,
-814,bain,nom,m,manger+lit,composition proposée,0.43,cuisine,lit+eau | lit+couleur,,,
+814,bain,nom,m,manger+lit,composition proposée,0.43,cuisine,lit+eau | lit+couleur,,laver+corps+eau,L’eau dans laquelle on se plonge pour se laver — corps précise ce qu’on met dans l’eau. [codex]
 815,roman,nom,m,récit,sens proche,0.78,récit,,,,
 817,samedi,nom,m,soir,sens proche,0.71,soir,,,,
 818,connaissance,nom,f,expérience,sens proche,0.72,expérience,,,,
-821,proximité,nom,f,près+ville,composition proposée,0.56,ville,ensemble+ville | important+ville,,,
-822,couple,nom,m,rencontrer+mari,composition proposée,0.58,mari,mari+famille | mari+enfant,,,
-826,européen,qualité,,pays+nouveau,composition proposée,0.46,scientifique,pays+premier | marché+nouveau,,,
-827,uniquement,qualité,,même+ensemble,composition proposée,0.86,seulement,vêtement+ensemble | personne+ensemble,,,
-828,soutien,nom,m,remercier+travail,composition proposée,0.53,aide,travail+campagne | aider+travail,,,
-829,usage,nom,m,utiliser+langage,composition proposée,0.60,élément,utiliser+vêtement | utiliser+travail,,,
+821,proximité,nom,f,près+ville,composition proposée,0.56,ville,ensemble+ville | important+ville,,près+endroit,Le fait d’être tout près — endroit situe les choses à faible distance l’une de l’autre. [codex]
+822,couple,nom,m,rencontrer+mari,composition proposée,0.58,mari,mari+famille | mari+enfant,,aimer+lier+personne,Deux personnes unies par une relation amoureuse — aimer précise le lien qui les réunit. [codex]
+826,européen,qualité,,pays+nouveau,composition proposée,0.46,scientifique,pays+premier | marché+nouveau,,?,« européen » n'est pas dans la liste — La composition exigerait un repère propre à l’Europe. [codex]
+827,uniquement,qualité,,même+ensemble,composition proposée,0.86,seulement,vêtement+ensemble | personne+ensemble,,seulement,Seulement cela — seulement exprime cette restriction. [codex]
+828,soutien,nom,m,remercier+travail,composition proposée,0.53,aide,travail+campagne | aider+travail,,aider+main,L’aide qui permet à quelqu’un de tenir bon — main représente celle qu’on prête pour aider. [codex]
+829,usage,nom,m,utiliser+langage,composition proposée,0.60,élément,utiliser+vêtement | utiliser+travail,,utiliser+manière,La manière dont on se sert d’une chose — manière indique comment on l’utilise. [codex]
 839,changement,nom,m,changer,dérivé,1.00,évolution,,,,
-841,accueil,nom,m,remercier+travail,composition proposée,0.50,restaurant,recevoir+travail | recevoir+école,,,
-842,extérieur,qualité,,poussière+ensemble,composition proposée,0.60,bâtiment,fenêtre+ensemble | dehors+ensemble,,,
-843,message,nom,m,envoyer+mot,composition proposée,0.52,mot,demander+mot | savoir+mot,,,
-846,contenu,nom,m,permettre+langage,composition proposée,0.64,information,utiliser+langage | outil+manière,,,
-848,total,nom,m,nombre+mois,composition proposée,0.59,environ,près+nombre | compter+nombre,,,
-851,économie,nom,f,marché+histoire,composition proposée,0.66,évolution,marché+manière | marché+langue,,,
+841,accueil,nom,m,remercier+travail,composition proposée,0.50,restaurant,recevoir+travail | recevoir+école,,arriver+recevoir+manière,La façon dont on reçoit quelqu’un qui arrive — manière désigne comment on reçoit la personne. [codex]
+842,extérieur,qualité,,poussière+ensemble,composition proposée,0.60,bâtiment,fenêtre+ensemble | dehors+ensemble,,dehors+libre,Qui se trouve en dehors des limites — dehors situe ce qui est hors de l’espace considéré. [codex]
+843,message,nom,m,envoyer+mot,composition proposée,0.52,mot,demander+mot | savoir+mot,,envoyer+mot,Ce qu’on dit ou écrit pour le transmettre à quelqu’un — envoyer précise le rôle des mots. [codex]
+846,contenu,nom,m,permettre+langage,composition proposée,0.64,information,utiliser+langage | outil+manière,,remplir+partie,Ce qui se trouve à l’intérieur de quelque chose — partie désigne ce qui remplit le contenant. [codex]
+848,total,nom,m,nombre+mois,composition proposée,0.59,environ,près+nombre | compter+nombre,,ajouter+nombre,Le nombre qu’on obtient en ajoutant toutes les quantités — ajouter indique l’opération. [codex]
+851,économie,nom,f,marché+histoire,composition proposée,0.66,évolution,marché+manière | marché+langue,,argent+marché+manière,"La façon dont les gens produisent, échangent et dépensent — marché et argent précisent les activités en jeu. [codex]"
 853,établissement,nom,m,bâtiment,sens proche,0.70,bâtiment,,,,
-854,collection,nom,f,histoire+couleur,composition proposée,0.64,boutique,maison+histoire | partie+histoire,,,
-855,capacité,nom,f,permettre+manière,composition proposée,0.61,force,important+manière | difficile+manière,,,
-859,personnage,nom,m,personne+histoire,composition proposée,0.62,univers,visage+histoire | personne+langage,,,
-861,caractère,nom,m,vêtement+langage,composition proposée,0.65,élément,tranchant+langage | raison+langage,,,
-864,impression,nom,f,raison+image,composition proposée,0.67,image,ressentir+image | beaucoup+image,,,
-866,chance,nom,f,heureux+idée,composition proposée,0.55,espoir,espérer+idée | réussir+idée,,,
-867,concours,nom,m,travail+année,composition proposée,0.58,programme,rencontrer+année | partager+année,,,
-871,design,nom,m,métal+chaussure,composition proposée,0.55,modèle,outil+couleur | métal+image,,,
-872,cinéma,nom,m,monde+livre,composition proposée,0.52,musique,monde+histoire | livre+histoire,,,
-874,historique,qualité,,histoire+important,composition proposée,0.67,histoire,histoire+ensemble | histoire+propre,,,
+854,collection,nom,f,histoire+couleur,composition proposée,0.64,boutique,maison+histoire | partie+histoire,,choisir+ranger+famille,Des objets semblables qu’on rassemble au fil du temps — famille indique que les objets vont ensemble. [codex]
+855,capacité,nom,f,permettre+manière,composition proposée,0.61,force,important+manière | difficile+manière,,faire+fort+côté,Ce que quelqu’un est capable de faire — fort désigne une aptitude à agir. [codex]
+859,personnage,nom,m,personne+histoire,composition proposée,0.62,univers,visage+histoire | personne+langage,,histoire+personne,Une personne dans un récit — histoire situe la personne dans ce qui est raconté. [codex]
+861,caractère,nom,m,vêtement+langage,composition proposée,0.65,élément,tranchant+langage | raison+langage,,personne+être+manière,La façon habituelle d’être d’une personne — manière décrit comment elle se comporte. [codex]
+864,impression,nom,f,raison+image,composition proposée,0.67,image,ressentir+image | beaucoup+image,,sembler+idée,Ce qu’une chose nous donne à penser d’emblée — sembler indique que cette idée vient d’une apparence. [codex]
+866,chance,nom,f,heureux+idée,composition proposée,0.55,espoir,espérer+idée | réussir+idée,,bon+arriver+fois,Un événement heureux qu’on ne contrôlait pas — bon qualifie ce qui arrive. [codex]
+867,concours,nom,m,travail+année,composition proposée,0.58,programme,rencontrer+année | partager+année,,choisir+gagner+fois,Une épreuve qui sert à choisir des gagnants — fois désigne l’épreuve. [codex]
+871,design,nom,m,métal+chaussure,composition proposée,0.55,modèle,outil+couleur | métal+image,,beau+utiliser+manière,La façon de donner à un objet une forme adaptée à son usage — beau et utiliser associent l’apparence et la fonction. [codex]
+872,cinéma,nom,m,monde+livre,composition proposée,0.52,musique,monde+histoire | livre+histoire,,changer+image+endroit,Le lieu où on va voir des films — endroit désigne le lieu des images animées. [codex]
+874,historique,qualité,,histoire+important,composition proposée,0.67,histoire,histoire+ensemble | histoire+propre,,histoire+important,Qui compte dans l’histoire — important précise ce qu’on retient dans l’histoire. [codex]
 878,marche,nom,f,marcher,dérivé,1.00,marcher,,,,
-881,parcours,nom,m,travail+chemin,composition proposée,0.56,programme,ensemble+chemin | histoire+chemin,,,
-883,thème,nom,m,livre+langage,composition proposée,0.44,livre,livre+fête | signe+livre,,,
-885,régime,nom,m,droit+peuple,composition proposée,0.54,mouvement,droit+pays | peuple+loi,,,
-888,sport,nom,m,travail+chaussure,composition proposée,0.41,physique,monde+chaussure | travailler+chaussure,,,
-895,cul,nom,m,sucer+chat,composition proposée,0.62,sucer,sucer+cochon | sucer+femme,,,
-897,exposition,nom,f,ensemble+campagne,composition proposée,0.63,évolution,ensemble+histoire | lumière+campagne,,,
+881,parcours,nom,m,travail+chemin,composition proposée,0.56,programme,ensemble+chemin | histoire+chemin,,passer+chemin,Le chemin que l’on suit d’un point à l’autre — passer indique qu’on le parcourt. [codex]
+883,thème,nom,m,livre+langage,composition proposée,0.44,livre,livre+fête | signe+livre,,parler+milieu+idée,L’idée centrale dont on parle — milieu donne à cette idée la place principale. [codex]
+885,régime,nom,m,droit+peuple,composition proposée,0.54,mouvement,droit+pays | peuple+loi,,manger+manière,La façon dont quelqu’un règle son alimentation — manger indique le domaine de cette règle. [codex]
+888,sport,nom,m,travail+chaussure,composition proposée,0.41,physique,monde+chaussure | travailler+chaussure,,corps+jouer+manière,Une activité physique qu’on pratique selon des règles — corps précise comment on prend part au jeu. [codex]
+895,cul,nom,m,sucer+chat,composition proposée,0.62,sucer,sucer+cochon | sucer+femme,,corps+derrière,La partie du corps sur laquelle on s’assoit — derrière donne sa position. [codex]
+897,exposition,nom,f,ensemble+campagne,composition proposée,0.63,évolution,ensemble+histoire | lumière+campagne,,montrer+image+endroit,Un lieu où des œuvres sont montrées au public — montrer et image indiquent ce qu’on y voit. [codex]
 899,disposer,verbe,,posséder,sens proche,0.79,posséder,,,,
-901,majorité,nom,f,nombre+partie,composition proposée,0.62,fraction,ensemble+partie | étranger+partie,,,
-902,peinture,nom,f,histoire+couleur,composition proposée,0.64,peindre,maison+couleur | pierre+couleur,,,
-903,victoire,nom,f,saison+guerre,composition proposée,0.53,saison,saison+paix | combattre+saison,,,
-906,commerce,nom,m,étranger+marché,composition proposée,0.61,marché,important+marché | construire+marché,,,
-908,règle,nom,f,manière+loi,composition proposée,0.54,loi,raison+loi | courbe+loi,,,
+901,majorité,nom,f,nombre+partie,composition proposée,0.62,fraction,ensemble+partie | étranger+partie,,nombre+grand+partie,La partie qui compte plus de la moitié des membres — nombre précise le critère de grandeur. [codex]
+902,peinture,nom,f,histoire+couleur,composition proposée,0.64,peindre,maison+couleur | pierre+couleur,,couleur+image,Une image réalisée avec des couleurs appliquées sur un support — couleur indique le matériau de l’image. [codex]
+903,victoire,nom,f,saison+guerre,composition proposée,0.53,saison,saison+paix | combattre+saison,,combattre+gagner+fois,Le fait de gagner un affrontement — gagner précise l’issue de la rencontre. [codex]
+906,commerce,nom,m,étranger+marché,composition proposée,0.61,marché,important+marché | construire+marché,,vendre+acheter+manière,L’activité d’acheter et de vendre — manière désigne l’activité structurée par ces échanges. [codex]
+908,règle,nom,f,manière+loi,composition proposée,0.54,loi,raison+loi | courbe+loi,,faire+loi,Une indication qui dit ce qu’il faut faire — loi désigne ce qui prescrit la conduite. [codex]
 911,administration,nom,f,information,sens proche,0.73,information,,,,
-912,complet,qualité,,rapide+ensemble,composition proposée,0.52,différent,rapide+important | rapide+nouveau,,,
-913,ressource,nom,f,outil+nourriture,composition proposée,0.67,information,permettre+nourriture | travail+nourriture,,,
+912,complet,qualité,,rapide+ensemble,composition proposée,0.52,différent,rapide+important | rapide+nouveau,,partie+plein,Qui contient toutes ses parties — plein indique qu’aucune partie ne manque. [codex]
+913,ressource,nom,f,outil+nourriture,composition proposée,0.67,information,permettre+nourriture | travail+nourriture,,utiliser+garder+partie,Ce dont on dispose et qu’on peut utiliser — garder précise que cette part est disponible en réserve. [codex]
 914,profiter,verbe,,offrir,sens proche,0.76,offrir,,,,
 915,principalement,qualité,,principal,dérivé,1.00,seulement,,,,
-918,matériel,nom,m,vêtement+outil,composition proposée,0.63,matériau,outil+nourriture | vêtement+travail,,,
-919,moderne,qualité,,histoire+propre,composition proposée,0.61,conception,riche+propre | histoire+large,,,
-922,super,qualité,,bon+beaucoup,composition proposée,0.61,vraiment,vrai+bon | bon+beau,,,
+918,matériel,nom,m,vêtement+outil,composition proposée,0.63,matériau,outil+nourriture | vêtement+travail,,préparer+travailler+outil,Les objets dont on se sert pour un travail — outil indique leur usage pratique. [codex]
+919,moderne,qualité,,histoire+propre,composition proposée,0.61,conception,riche+propre | histoire+large,,temps+nouveau,Qui appartient à l’époque récente — nouveau qualifie l’époque. [codex]
+922,super,qualité,,bon+beaucoup,composition proposée,0.61,vraiment,vrai+bon | bon+beau,,très+bon,Vraiment très bien — très renforce le jugement positif. [codex]
 925,sélection,nom,f,ensemble+saison,composition proposée,0.64,conception,choisir+partie | choisir+campagne,,,
 927,artiste,nom,m,homme+histoire,composition proposée,0.69,écrivain,jeune+histoire | jeune+image,,,
 928,hauteur,nom,f,large+dessous,composition proposée,0.58,surface,haut+lumière | large+lumière,,,
