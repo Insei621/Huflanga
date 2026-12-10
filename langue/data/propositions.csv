@@ -1111,56 +1111,56 @@
 2538,flux,nom,m,permettre+bruit,composition proposée,0.50,courant,ensemble+bruit | outil+bruit,,couler+fois,Un mouvement continu d’une quantité qui passe — couler indique la continuité du passage. [codex]
 2539,spécialisé,qualité,,travailler+important,composition proposée,0.63,ingénierie,travailler+premier | outil+premier,,savoir+seul+prêt,Préparé pour un domaine précis — seul indique que le savoir se concentre sur ce domaine. [codex]
 2540,relever,verbe,,trancher,sens proche,0.72,trancher,,,,
-2544,progressivement,qualité,,intestins+ensemble,composition proposée,0.73,mouvement,intestins+nouveau | raison+ensemble,,,
-2547,musical,qualité,,danser+premier,composition proposée,0.72,musique,chanter+premier | danser+nouveau,,,
-2548,calendrier,nom,m,jour+début,composition proposée,0.54,programme,premier+jour | outil+année,,,
-2551,réalisateur,nom,m,travailler+livre,composition proposée,0.65,chanteur,premier+livre | nouveau+livre,,,
-2553,dommage,nom,m,pourri+chose,composition proposée,0.51,pareil,pourri+raison | pourri+bruit,,,
+2544,progressivement,qualité,,intestins+ensemble,composition proposée,0.73,mouvement,intestins+nouveau | raison+ensemble,,partie+suivre+lent,"Peu à peu, par étapes — lent précise le changement d’une partie après l’autre. [codex]"
+2547,musical,qualité,,danser+premier,composition proposée,0.72,musique,chanter+premier | danser+nouveau,,chanter+bruit+beau,Qui a trait à la musique — chanter indique le domaine des sons organisés. [codex]
+2548,calendrier,nom,m,jour+début,composition proposée,0.54,programme,premier+jour | outil+année,,jour+ranger+papier,Un document où les jours de l’année sont rangés — ranger indique l’organisation des jours. [codex]
+2551,réalisateur,nom,m,travailler+livre,composition proposée,0.65,chanteur,premier+livre | nouveau+livre,,image+conduire+personne,La personne qui dirige la production d’un film — image désigne ce qu’elle aide à réaliser. [codex]
+2553,dommage,nom,m,pourri+chose,composition proposée,0.51,pareil,pourri+raison | pourri+bruit,,casser+mauvais+fruit,Le mal causé à une chose ou à une personne — fruit indique le résultat de l’action nuisible. [codex]
 2556,assistance,nom,f,information,sens proche,0.70,information,,,,
 2558,communiquer,verbe,,connaître,sens proche,0.77,connaître,,,,
 2559,expertise,nom,f,expérience,sens proche,0.75,expérience,,,,
-2560,alcool,nom,m,boire+sucre,composition proposée,0.54,sucre,sucre+nourriture | boire+graisse,,,
-2564,littéraire,qualité,,histoire+propre,composition proposée,0.67,écrivain,livre+propre | histoire+premier,,,
-2566,collectivité,nom,f,ensemble+personne,composition proposée,0.68,information,ensemble+travail | travail+partie,,,
+2560,alcool,nom,m,boire+sucre,composition proposée,0.54,sucre,sucre+nourriture | boire+graisse,,?,« alcool » n'est pas dans la liste — Les racines disponibles ne distinguent pas cette substance. [codex]
+2564,littéraire,qualité,,histoire+propre,composition proposée,0.67,écrivain,livre+propre | histoire+premier,,livre+écrire+propre,Qui relève des œuvres écrites — livre et écrire précisent le domaine. [codex]
+2566,collectivité,nom,f,ensemble+personne,composition proposée,0.68,information,ensemble+travail | travail+partie,,vivre+ensemble+peuple,Des personnes qui vivent ensemble et ont des intérêts communs — peuple indique le groupe. [codex]
 2567,spécialiser,verbe,,concevoir,sens proche,0.73,concevoir,,,,
-2569,consommateur,nom,m,personne+marché,composition proposée,0.62,médicament,utiliser+marché | accepter+marché,,,
-2572,maintien,qualité,,garder+ensemble,composition proposée,0.59,conserver,garder+important | travail+faible,,,
-2573,diamètre,nom,m,courbe+métal,composition proposée,0.57,surface,trou+métal | large+métal,,,
-2575,rarement,qualité,,intestins+beaucoup,composition proposée,0.79,seulement,intestins+même | vêtement+beaucoup,,,
+2569,consommateur,nom,m,personne+marché,composition proposée,0.62,médicament,utiliser+marché | accepter+marché,,acheter+utiliser+personne,Une personne qui utilise un bien ou un service acheté — utiliser indique ce qu’elle fait du bien acheté. [codex]
+2572,maintien,qualité,,garder+ensemble,composition proposée,0.59,conserver,garder+important | travail+faible,,?,"la tête « manière » est un(e) nom, il faut un(e) qualité — Le CSV demande une qualité pour ce nom. [codex]"
+2573,diamètre,nom,m,courbe+métal,composition proposée,0.57,surface,trou+métal | large+métal,,rond+milieu+nombre,La mesure de la largeur d’un cercle en passant par son centre — milieu indique par où passe la mesure. [codex]
+2575,rarement,qualité,,intestins+beaucoup,composition proposée,0.79,seulement,intestins+même | vêtement+beaucoup,,fois+peu,Peu souvent — peu indique le petit nombre d’occurrences. [codex]
 2580,transmission,nom,f,multiplication,sens proche,0.76,multiplication,,,,
-2581,esthétique,qualité,,image+important,composition proposée,0.75,conception,image+propre | image+profond,,,
-2582,dizaine,nom,f,semaine+nombre,composition proposée,0.44,moitié,près+nombre | près+semaine,,,
-2583,déplacement,nom,m,descendre+travail,composition proposée,0.70,transport,conduire+vêtement | conduire+partie,,,
-2586,définitivement,qualité,,raison+nouveau,composition proposée,0.74,seulement,intestins+nouveau | raison+ensemble,,,
-2588,diplôme,nom,m,droit+école,composition proposée,0.57,étudiant,école+travail | école+année,,,
-2592,bien-être,nom,m,travail+nourriture,composition proposée,0.62,santé,ressentir+travail | travail+animal,,,
-2594,producteur,nom,m,travailler+marché,composition proposée,0.58,chanteur,père+marché | premier+marché,,,
-2597,primaire,qualité,,école+faible,composition proposée,0.57,fraction,école+important | école+courbe,,,
+2581,esthétique,qualité,,image+important,composition proposée,0.75,conception,image+propre | image+profond,,image+beau,Qui concerne la beauté et l’apparence — image situe ce qui est beau dans ce qu’on perçoit. [codex]
+2582,dizaine,nom,f,semaine+nombre,composition proposée,0.44,moitié,près+nombre | près+semaine,,?,« dix » n'est pas dans la liste — Il faut distinguer précisément la quantité dix. [codex]
+2583,déplacement,nom,m,descendre+travail,composition proposée,0.70,transport,conduire+vêtement | conduire+partie,,aller+changer+endroit,Le fait d’aller d’un endroit à un autre — changer indique le passage à un autre lieu. [codex]
+2586,définitivement,qualité,,raison+nouveau,composition proposée,0.74,seulement,intestins+nouveau | raison+ensemble,,retourner+sans+dernier,"Pour de bon, sans retour à l’état précédent — dernier marque le terme irréversible. [codex]"
+2588,diplôme,nom,m,droit+école,composition proposée,0.57,étudiant,école+travail | école+année,,apprendre+réussir+papier,Un document qui atteste qu’on a réussi une formation — papier désigne l’attestation écrite. [codex]
+2592,bien-être,nom,m,travail+nourriture,composition proposée,0.62,santé,ressentir+travail | travail+animal,,être+bon+joie,L’état d’une personne qui se sent bien — joie désigne le sentiment agréable qui accompagne cet état. [codex]
+2594,producteur,nom,m,travailler+marché,composition proposée,0.58,chanteur,père+marché | premier+marché,,construire+vendre+personne,Une personne qui fabrique quelque chose pour le mettre en vente — construire indique l’activité qui produit le bien. [codex]
+2597,primaire,qualité,,école+faible,composition proposée,0.57,fraction,école+important | école+courbe,,apprendre+premier,Qui concerne les premières années d’école — premier situe le niveau d’apprentissage. [codex]
 2599,traduire,verbe,,expliquer,sens proche,0.75,expliquer,,,,
-2601,souci,nom,m,vouloir+travail,composition proposée,0.69,problème,vouloir+bruit | vouloir+temps,,,
-2602,massif,qualité,,montagne+blanc,composition proposée,0.53,montagne,bois+important | bois+profond,,,
+2601,souci,nom,m,vouloir+travail,composition proposée,0.69,problème,vouloir+bruit | vouloir+temps,,penser+craindre+raison,Ce qui préoccupe ou inquiète — craindre indique pourquoi on y pense. [codex]
+2602,massif,qualité,,montagne+blanc,composition proposée,0.53,montagne,bois+important | bois+profond,,grand+lourd,Qui paraît grand et lourd — lourd indique le poids associé au volume. [codex]
 2609,aliment,nom,m,nourriture,sens proche,0.73,nourriture,,,,
-2611,motif,nom,m,droit+couleur,composition proposée,0.52,élément,vêtement+signe | blanc+vêtement,,,
-2613,indépendant,qualité,,étranger+important,composition proposée,0.60,principal,étranger+propre | étranger+nouveau,,,
-2614,apparence,nom,f,vêtement+image,composition proposée,0.67,semblable,raison+image | manière+image,,,
-2615,fou,qualité,,rire+vrai,composition proposée,0.55,gamin,vrai+sale | rire+beau,,,
+2611,motif,nom,m,droit+couleur,composition proposée,0.52,élément,vêtement+signe | blanc+vêtement,,faire+raison,La raison pour laquelle quelqu’un agit — faire indique que la raison explique une action. [codex]
+2613,indépendant,qualité,,étranger+important,composition proposée,0.60,principal,étranger+propre | étranger+nouveau,,décider+seul+libre,Libre de décider par soi-même — seul indique qu’on décide sans dépendre d’autrui. [codex]
+2614,apparence,nom,f,vêtement+image,composition proposée,0.67,semblable,raison+image | manière+image,,sembler+image,L’aspect qu’une chose donne à voir — image désigne ce qu’on perçoit. [codex]
+2615,fou,qualité,,rire+vrai,composition proposée,0.55,gamin,vrai+sale | rire+beau,,esprit+malade,Dont l’esprit est profondément troublé — esprit précise le sens de malade. [codex]
 2616,définir,verbe,,considérer,sens proche,0.74,considérer,,,,
-2621,mécanique,qualité,,métal+important,composition proposée,0.77,technique,métal+rapide | métal+courbe,,,
-2624,camping,nom,m,jardin+bateau,composition proposée,0.57,restaurant,village+bateau | voiture+village,,,
-2625,titulaire,nom,m,droit+signe,composition proposée,0.54,professeur,droit+saison | droit+année,,,
-2626,incroyable,qualité,,ressentir+beau,composition proposée,0.65,énorme,vrai+riche | propre+beau,,,
-2630,douceur,nom,f,doux+joie,composition proposée,0.65,beauté,doux+lumière | lisse+joie,,,
-2632,photographie,nom,f,image+histoire,composition proposée,0.63,musique,livre+image | travail+image,,,
-2634,loisir,nom,m,partager+vêtement,composition proposée,0.45,expérimenter,partager+temps | voyager+vêtement,,,
-2635,stress,nom,m,travail+douleur,composition proposée,0.60,douleur,temps+douleur | douleur+bruit,,,
-2637,mairie,nom,f,école+ville,composition proposée,0.48,ville,ville+hier | ville+loi,,,
-2638,pape,nom,m,roi+loi,composition proposée,0.58,roi,roi+peuple | roi+paix,,,
+2621,mécanique,qualité,,métal+important,composition proposée,0.77,technique,métal+rapide | métal+courbe,,roue+faire+prêt,Qui relève de pièces qui se mettent en mouvement — roue évoque une pièce qui transmet le mouvement. [codex]
+2624,camping,nom,m,jardin+bateau,composition proposée,0.57,restaurant,village+bateau | voiture+village,,dehors+dormir+endroit,Un lieu aménagé pour dormir dehors sous un abri léger — dormir indique l’usage du lieu. [codex]
+2625,titulaire,nom,m,droit+signe,composition proposée,0.54,professeur,droit+saison | droit+année,,nom+garder+personne,La personne qui a officiellement une place ou un droit — nom indique que la place lui est attribuée. [codex]
+2626,incroyable,qualité,,ressentir+beau,composition proposée,0.65,énorme,vrai+riche | propre+beau,,croire+difficile,Difficile à croire — croire précise ce qui est difficile. [codex]
+2630,douceur,nom,f,doux+joie,composition proposée,0.65,beauté,doux+lumière | lisse+joie,,doux+ressentir+côté,La qualité d’une chose douce au toucher ou dans son effet — côté désigne la qualité ressentie. [codex]
+2632,photographie,nom,f,image+histoire,composition proposée,0.63,musique,livre+image | travail+image,,lumière+image,Une image produite en captant la lumière — lumière indique comment l’image est obtenue. [codex]
+2634,loisir,nom,m,partager+vêtement,composition proposée,0.45,expérimenter,partager+temps | voyager+vêtement,,libre+jouer+temps,Le temps libre consacré à ce qu’on aime faire — jouer donne un exemple d’usage de ce temps. [codex]
+2635,stress,nom,m,travail+douleur,composition proposée,0.60,douleur,temps+douleur | douleur+bruit,,craindre+serrer+esprit,Une tension ressentie quand on se sent sous pression — serrer représente la tension de l’esprit. [codex]
+2637,mairie,nom,f,école+ville,composition proposée,0.48,ville,ville+hier | ville+loi,,ville+loi+maison,Le bâtiment où se trouvent les services de la commune — ville indique le territoire administré. [codex]
+2638,pape,nom,m,roi+loi,composition proposée,0.58,roi,roi+peuple | roi+paix,,?,« pape » n'est pas dans la liste — La composition ne distingue pas la confession et son chef. [codex]
 2639,immeuble,nom,m,bâtiment,sens proche,0.71,bâtiment,,,,
-2640,cliquer,verbe,,utiliser+lire,composition proposée,0.59,ajouter,lire+ajouter | lire+choisir,,,
-2646,chantier,nom,m,travail+bateau,composition proposée,0.67,bâtiment,travail+route | travail+toit,,,
-2649,tâche,nom,f,travail+chose,composition proposée,0.46,manière,manière+chose | travail+manière,,,
+2640,cliquer,verbe,,utiliser+lire,composition proposée,0.59,ajouter,lire+ajouter | lire+choisir,,signe+pousser,Appuyer pour activer un bouton ou un signe à l’écran — pousser décrit le geste qui active le signe. [codex]
+2646,chantier,nom,m,travail+bateau,composition proposée,0.67,bâtiment,travail+route | travail+toit,,construire+travailler+endroit,Un lieu où des travaux de construction se déroulent — construire indique la nature du travail. [codex]
+2649,tâche,nom,f,travail+chose,composition proposée,0.46,manière,manière+chose | travail+manière,,faire+donner+partie,Ce qu’on donne à faire à quelqu’un — partie désigne la portion de travail attribuée. [codex]
 2650,orientation,nom,f,évolution,sens proche,0.80,évolution,,,,
-2651,coordonnée,nom,f,permettre+campagne,composition proposée,0.66,information,ensemble+campagne | permettre+partie,,,
+2651,coordonnée,nom,f,permettre+campagne,composition proposée,0.66,information,ensemble+campagne | permettre+partie,,endroit+montrer+nombre,Un nombre qui permet de repérer un point — nombre indique la valeur qui situe le point. [codex]
 2655,mérite,nom,m,vrai+idée,composition proposée,0.38,vrai,beau+raison | sûr+idée,,,
 2658,trace,nom,f,ombre+feuille,composition proposée,0.46,mémoire,histoire+feuille | poussière+feuille,,,
 2660,courrier,nom,m,envoyer+personne,composition proposée,0.63,lettre,envoyer+jour | demander+papier,,,
