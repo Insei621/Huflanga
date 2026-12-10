@@ -2047,62 +2047,62 @@
 4438,adhérent,nom,m,ensemble+personne,composition proposée,0.48,information,compter+personne | compter+intestins,,accepter+ensemble+personne,Quelqu’un qui a rejoint un groupe ou une association — accepter indique qu’il s’est rallié au groupe. [codex]
 4442,imprimer,verbe,,papier+utiliser,composition proposée,0.67,utiliser,papier+envoyer | papier+ajouter,,papier+écrire,Reproduire un texte ou une image sur le papier — papier indique le support. [codex]
 4443,gâteau,nom,m,goûter+pain,composition proposée,0.58,pain,goûter+couteau | goûter+œuf,,sucre+cuire+pain,Une préparation sucrée cuite au four — sucre précise ce qui distingue la préparation. [codex]
-4446,multitud,qualité,,,à composer,0.00,,,,,
-4448,volontaire,qualité,,travail+étranger,composition proposée,0.64,soustraction,raison+étranger | personne+étranger,,,
+4446,multitud,qualité,,,à composer,0.00,,,,?,« multitud » n'est pas dans la liste — La classe qualité ne correspond pas à ce nom. [codex]
+4448,volontaire,qualité,,travail+étranger,composition proposée,0.64,soustraction,raison+étranger | personne+étranger,,vouloir+libre,Qui agit de son plein gré — libre qualifie sa décision. [codex]
 4449,cuivre,nom,m,métal,sens proche,0.72,métal,,,,
 4450,confidentialité,nom,f,information,sens proche,0.72,information,,,,
 4451,gel,nom,m,geler,dérivé ?,1.00,liquide,,,,
 4453,planification,nom,f,conception,sens proche,0.80,conception,,,,
 4454,correspondance,nom,f,information,sens proche,0.71,information,,,,
-4455,boisson,nom,f,boire+nourriture,composition proposée,0.65,nourriture,boire+viande | nourriture+légume,,,
-4458,marin,qualité,,mer+vieux,composition proposée,0.68,pêcheur,mer+riche | mer+petit,,,
-4459,illustre,verbe,,histoire+montrer,composition proposée,0.51,écrit,histoire+connaître | livre+connaître,,,
-4464,curiosité,nom,f,soif+histoire,composition proposée,0.53,pensée,soif+esprit | comprendre+soif,,,
+4455,boisson,nom,f,boire+nourriture,composition proposée,0.65,nourriture,boire+viande | nourriture+légume,,boire+eau,Un liquide qu’on peut boire — boire précise l’usage du liquide. [codex]
+4458,marin,qualité,,mer+vieux,composition proposée,0.68,pêcheur,mer+riche | mer+petit,,mer+propre,Qui se rapporte à la mer — mer donne le milieu. [codex]
+4459,illustre,verbe,,histoire+montrer,composition proposée,0.51,écrit,histoire+connaître | livre+connaître,,image+montrer,Montre par un exemple ou une image — image précise le moyen. [codex]
+4464,curiosité,nom,f,soif+histoire,composition proposée,0.53,pensée,soif+esprit | comprendre+soif,,savoir+vouloir+esprit,L’envie de comprendre ce qu’on ignore — esprit porte le désir de savoir. [codex]
 4466,coordination,nom,f,information,sens proche,0.74,information,,,,
-4467,symbolique,qualité,,histoire+important,composition proposée,0.61,semblable,langage+important | histoire+propre,,,
-4472,continu,qualité,,rapide+ensemble,composition proposée,0.66,courant,permettre+lent | lent+ensemble,,,
-4475,enthousiasme,nom,m,joie+esprit,composition proposée,0.60,esprit,beaucoup+joie | heureux+esprit,,,
-4477,strictement,qualité,,personne+ensemble,composition proposée,0.77,seulement,raison+ensemble | même+ensemble,,,
-4481,shirt,nom,m,bleu+sac,composition proposée,0.60,pantalon,noir+sac | sac+chaussure,,,
-4483,mont,qualité,,montagne+près,composition proposée,0.66,colline,montagne+haut | lac+haut,,,
+4467,symbolique,qualité,,histoire+important,composition proposée,0.61,semblable,langage+important | histoire+propre,,signe+idée+propre,Qui exprime une idée par un signe — signe indique le moyen de représentation. [codex]
+4472,continu,qualité,,rapide+ensemble,composition proposée,0.66,courant,permettre+lent | lent+ensemble,,temps+rester+même,Qui se poursuit sans coupure — rester donne la continuité. [codex]
+4475,enthousiasme,nom,m,joie+esprit,composition proposée,0.60,esprit,beaucoup+joie | heureux+esprit,,fort+ressentir+joie,Une joie intense qui pousse à agir — fort renforce le sentiment. [codex]
+4477,strictement,qualité,,personne+ensemble,composition proposée,0.77,seulement,raison+ensemble | même+ensemble,,loi+suivre+même,En suivant exactement la règle — même précise la conformité. [codex]
+4481,shirt,nom,m,bleu+sac,composition proposée,0.60,pantalon,noir+sac | sac+chaussure,,bras+court+vêtement,Un vêtement du haut du corps à manches courtes — bras indique où le vêtement est court. [codex]
+4483,mont,qualité,,montagne+près,composition proposée,0.66,colline,montagne+haut | lac+haut,,?,"la tête « montagne » est un(e) nom, il faut un(e) qualité — La classe qualité du CSV empêche de reprendre la racine nominale. [codex]"
 4491,surement,qualité,,vraiment,sens proche,0.81,vraiment,,,,
-4493,constat,nom,m,travail+raison,composition proposée,0.60,considérer,croire+travail | craindre+travail,,,
+4493,constat,nom,m,travail+raison,composition proposée,0.60,considérer,croire+travail | craindre+travail,,voir+vrai+mot,Ce qu’on déclare après avoir observé un fait — voir indique d’où vient l’affirmation. [codex]
 4494,expansion,nom,f,évolution,sens proche,0.75,évolution,,,,
-4495,annexe,nom,f,loi+dessous,composition proposée,0.38,addition,partie+loi | partie+dessous,,,
-4497,refug,qualité,,,à composer,0.00,,,,,
-4500,déménagement,nom,m,vendre+travail,composition proposée,0.65,transport,voiture+travail | construire+travail,,,
-4502,usager,nom,m,utiliser+personne,composition proposée,0.62,information,personne+outil | conduire+outil,,,
-4503,emballage,nom,m,vêtement+boîte,composition proposée,0.55,papier,vêtement+papier | papier+boîte,,,
-4507,femelle,nom,f,insecte+femme,composition proposée,0.58,plante,queue+graine | graine+femme,,,
-4508,gueule,nom,f,rire+queue,composition proposée,0.55,queue,sale+tête | queue+colère,,,
-4511,génial,qualité,,vrai+beau,composition proposée,0.60,vrai,vrai+bon | bon+beau,,,
+4495,annexe,nom,f,loi+dessous,composition proposée,0.38,addition,partie+loi | partie+dessous,,ajouter+écrire+partie,Une partie ajoutée à un document — ajouter précise la relation au document. [codex]
+4497,refug,qualité,,,à composer,0.00,,,,?,« refug » n'est pas dans la liste — Le CSV exige une qualité et la graphie est ambiguë. [codex]
+4500,déménagement,nom,m,vendre+travail,composition proposée,0.65,transport,voiture+travail | construire+travail,,maison+changer+fois,Le fait de changer de logement — maison indique ce qui change. [codex]
+4502,usager,nom,m,utiliser+personne,composition proposée,0.62,information,personne+outil | conduire+outil,,utiliser+personne,Quelqu’un qui utilise un service — utiliser précise sa fonction. [codex]
+4503,emballage,nom,m,vêtement+boîte,composition proposée,0.55,papier,vêtement+papier | papier+boîte,,couvrir+garder+sac,Ce qui enveloppe un produit pour le protéger — couvrir indique son rôle. [codex]
+4507,femelle,nom,f,insecte+femme,composition proposée,0.58,plante,queue+graine | graine+femme,,femme+animal,Un animal du sexe féminin — femme précise le sexe. [codex]
+4508,gueule,nom,f,rire+queue,composition proposée,0.55,queue,sale+tête | queue+colère,,animal+bouche,La bouche d’un animal — animal indique à qui elle appartient. [codex]
+4511,génial,qualité,,vrai+beau,composition proposée,0.60,vrai,vrai+bon | bon+beau,,penser+très+bon,Très réussi ou particulièrement ingénieux — penser indique la qualité de l’idée. [codex]
 4513,juger,verbe,,prouver,sens proche,0.70,prouver,,,,
-4516,attaquant,qualité,,ennemi+dernier,composition proposée,0.60,attaquer,ennemi+premier | ennemi+nouveau,,,
-4518,conformité,nom,f,ensemble+raison,composition proposée,0.62,information,ensemble+personne | répondre+manière,,,
+4516,attaquant,qualité,,ennemi+dernier,composition proposée,0.60,attaquer,ennemi+premier | ennemi+nouveau,,combattre+prêt,Qui prend l’initiative de l’attaque — prêt marque la disposition à combattre. [codex]
+4518,conformité,nom,f,ensemble+raison,composition proposée,0.62,information,ensemble+personne | répondre+manière,,suivre+même+manière,Le fait de respecter un modèle ou une règle — même indique la correspondance. [codex]
 4519,allée,nom,f,aller,dérivé,1.00,rue,,,,
-4521,paradi,qualité,,monde+loin,composition proposée,0.56,monde,monde+profond | monde+sombre,,,
-4525,drapeau,nom,m,rouge+peuple,composition proposée,0.51,chapeau,bleu+peuple | jaune+peuple,,,
-4526,coach,nom,m,saison+ami,composition proposée,0.40,professeur,réussir+ami | jouer+ami,,,
+4521,paradi,qualité,,monde+loin,composition proposée,0.56,monde,monde+profond | monde+sombre,,?,« paradi » n'est pas dans la liste — Le CSV demande une qualité et le sens est incertain. [codex]
+4525,drapeau,nom,m,rouge+peuple,composition proposée,0.51,chapeau,bleu+peuple | jaune+peuple,,pays+vêtement+signe,Une pièce de tissu qui représente un pays ou un groupe — signe indique sa fonction. [codex]
+4526,coach,nom,m,saison+ami,composition proposée,0.40,professeur,réussir+ami | jouer+ami,,apprendre+aider+personne,Quelqu’un qui aide une personne à progresser — aider indique le rôle auprès de l’apprenant. [codex]
 4527,souhait,nom,m,souhaiter,dérivé ?,1.00,souhaiter,,,,
-4528,excès,nom,m,mauvais+intestins,composition proposée,0.49,autant,faible+intestins | mauvais+raison,,,
-4529,dépit,nom,m,raison+devant,composition proposée,0.55,raison,raison+dehors | raison+colère,,,
-4530,commissaire,nom,m,droit+campagne,composition proposée,0.54,professeur,conduire+épouse | étranger+épouse,,,
+4528,excès,nom,m,mauvais+intestins,composition proposée,0.49,autant,faible+intestins | mauvais+raison,,trop+grand+nombre,Une quantité qui dépasse la mesure — trop indique le dépassement. [codex]
+4529,dépit,nom,m,raison+devant,composition proposée,0.55,raison,raison+dehors | raison+colère,,vouloir+perdre+esprit,Une tristesse mêlée de contrariété — perdre indique la déception. [codex]
+4530,commissaire,nom,m,droit+campagne,composition proposée,0.54,professeur,conduire+épouse | étranger+épouse,,loi+conduire+personne,Quelqu’un chargé d’une mission officielle — loi indique le cadre de sa fonction. [codex]
 4531,nomination,nom,f,décision,sens proche,0.71,décision,,,,
-4537,forfait,nom,m,prêt+semaine,composition proposée,0.42,frais,payer+semaine | payer+mois,,,
-4541,élite,nom,f,école+peuple,composition proposée,0.51,division,école+arme | école+ennemi,,,
-4545,problématique,qualité,,manière+important,composition proposée,0.83,question,comprendre+important | histoire+important,,,
+4537,forfait,nom,m,prêt+semaine,composition proposée,0.42,frais,payer+semaine | payer+mois,,ensemble+payer+argent,Une somme fixée pour l’ensemble d’un service — ensemble indique la portée du paiement. [codex]
+4541,élite,nom,f,école+peuple,composition proposée,0.51,division,école+arme | école+ennemi,,premier+choisir+personne,Les personnes qui occupent le premier rang d’un groupe — premier indique leur place. [codex]
+4545,problématique,qualité,,manière+important,composition proposée,0.83,question,comprendre+important | histoire+important,,difficile+important,Qui présente une difficulté à résoudre — difficile donne la nature du problème. [codex]
 4547,récupération,nom,f,multiplication,sens proche,0.75,multiplication,,,,
-4548,tas,qualité,,dessus+plein,composition proposée,0.43,caillou,sac+plein | trou+plein,,,
+4548,tas,qualité,,dessus+plein,composition proposée,0.43,caillou,sac+plein | trou+plein,,?,« tas » n'est pas dans la liste — Le CSV exige une qualité. [codex]
 4549,entourer,verbe,,approcher,sens proche,0.74,approcher,,,,
-4551,chic,qualité,,chaussure+beau,composition proposée,0.56,joli,sac+beau | chaussure+doux,,,
+4551,chic,qualité,,chaussure+beau,composition proposée,0.56,joli,sac+beau | chaussure+doux,,vêtement+beau,Qui a une allure élégante — beau qualifie la tenue. [codex]
 4552,serrure,nom,f,serrer,dérivé,1.00,fenêtre,,,,
-4554,vivant,qualité,,étranger+pauvre,composition proposée,0.58,semblable,étranger+riche | aujourd'hui+pauvre,,,
-4555,golf,qualité,,lac+beau,composition proposée,0.43,plage,lac+plein | pied+beau,,,
-4556,clan,nom,m,famille+ennemi,composition proposée,0.48,peuple,peuple+frère | peuple+famille,,,
-4557,priori,qualité,,sembler+même,composition proposée,0.65,donc,sembler+beaucoup | sembler+autre,,,
+4554,vivant,qualité,,étranger+pauvre,composition proposée,0.58,semblable,étranger+riche | aujourd'hui+pauvre,,vivre+fort,Qui est plein de vie — vivre indique l’état et fort son intensité. [codex]
+4555,golf,qualité,,lac+beau,composition proposée,0.43,plage,lac+plein | pied+beau,,?,« golf » n'est pas dans la liste — La classe et le sens précis ne se laissent pas rendre par les racines. [codex]
+4556,clan,nom,m,famille+ennemi,composition proposée,0.48,peuple,peuple+frère | peuple+famille,,famille+ensemble+personne,Un groupe uni par des liens familiaux ou par un intérêt — famille précise la nature du lien. [codex]
+4557,priori,qualité,,sembler+même,composition proposée,0.65,donc,sembler+beaucoup | sembler+autre,,avant+penser+premier,"Formé avant examen des faits, dans « a priori » — avant indique que l’idée précède l’examen. [codex]"
 4563,considérable,qualité,,important,sens proche,0.78,important,,,,
-4564,administrateur,nom,m,droit+travail,composition proposée,0.58,information,demander+travail | étranger+travail,,,
-4565,perspectif,qualité,,travail+nouveau,composition proposée,0.61,évolution,travail+important | nouveau+ensemble,,,
+4564,administrateur,nom,m,droit+travail,composition proposée,0.58,information,demander+travail | étranger+travail,,ranger+conduire+personne,Quelqu’un qui organise le fonctionnement d’un service — ranger donne l’idée de gestion. [codex]
+4565,perspectif,qualité,,travail+nouveau,composition proposée,0.61,évolution,travail+important | nouveau+ensemble,,?,« perspectif » n'est pas dans la liste — Le contexte manque pour choisir la qualité visée. [codex]
 4566,balade,nom,f,goûter+route,composition proposée,0.57,soirée,voyager+fête | goûter+montagne,,,
 4569,voiler,verbe,,cacher,sens proche,0.71,cacher,,,,
 4574,témoigner,verbe,,reconnaître,sens proche,0.77,reconnaître,,,,
