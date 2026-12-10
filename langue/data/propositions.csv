@@ -2632,61 +2632,61 @@
 5653,propagande,nom,f,manière+guerre,composition proposée,0.57,réaction,manière+campagne | image+guerre,,croire+peuple+mot,Des messages destinés à faire adopter une idée au public — croire donne l’effet recherché. [codex]
 5654,filet,nom,m,poisson+corde,composition proposée,0.55,couteau,poisson+mur | trou+corde,,lier+trou+corde,Un ensemble de fils qui forment des mailles — trou indique les ouvertures entre les fils. [codex]
 5655,assiette,nom,f,viande+table,composition proposée,0.66,table,table+nourriture | table+feuille,,manger+lisse+outil,Un objet plat qui reçoit les aliments pendant le repas — lisse et manger indiquent sa forme et son emploi. [codex]
-5656,bandoulière,nom,f,sac+partie,composition proposée,0.49,sac,tranchant+sac | sac+couleur,,,
-5659,fesse,nom,f,jambe+femme,composition proposée,0.60,jambe,genou+femme | femme+doigt,,,
-5660,scénarist,qualité,,,à composer,0.00,,,,,
+5656,bandoulière,nom,f,sac+partie,composition proposée,0.49,sac,tranchant+sac | sac+couleur,,bras+porter+corde,Une sangle qui passe sur l’épaule pour porter un objet — bras situe son passage près de l’épaule. [codex]
+5659,fesse,nom,f,jambe+femme,composition proposée,0.60,jambe,genou+femme | femme+doigt,,corps+derrière+partie,L’une des parties charnues du bas du dos — derrière indique sa position. [codex]
+5660,scénarist,qualité,,,à composer,0.00,,,,?,« scénarist » n'est pas dans la liste — Le CSV attend une qualité et la forme reste à confirmer. [codex]
 5666,vérification,nom,f,information,sens proche,0.79,information,,,,
-5667,approprié,qualité,,utiliser+important,composition proposée,0.69,important,choisir+important | propre+important,,,
-5668,dégustation,nom,f,goûter+manière,composition proposée,0.58,addition,goûter+partie | goûter+table,,,
-5669,abonné,nom,m,envoyer+mois,composition proposée,0.39,téléphone,payer+mois | recevoir+mois,,,
-5671,cage,nom,f,queue+fenêtre,composition proposée,0.53,queue,queue+mur | queue+boîte,,,
-5675,prestigieux,qualité,,étranger+grand,composition proposée,0.50,grand,grand+ensemble | premier+grand,,,
+5667,approprié,qualité,,utiliser+important,composition proposée,0.69,important,choisir+important | propre+important,,utiliser+bon,Qui convient à l’usage prévu — utiliser indique à quoi il convient. [codex]
+5668,dégustation,nom,f,goûter+manière,composition proposée,0.58,addition,goûter+partie | goûter+table,,goûter+fois,Le fait de goûter pour apprécier une boisson ou un aliment — fois situe l’occasion. [codex]
+5669,abonné,nom,m,envoyer+mois,composition proposée,0.39,téléphone,payer+mois | recevoir+mois,,temps+payer+personne,Quelqu’un qui reçoit régulièrement un service par abonnement — temps précise la durée de l’engagement. [codex]
+5671,cage,nom,f,queue+fenêtre,composition proposée,0.53,queue,queue+mur | queue+boîte,,animal+fermer+boîte,Un espace clos où l’on peut enfermer un animal — fermer indique la fonction. [codex]
+5675,prestigieux,qualité,,étranger+grand,composition proposée,0.50,grand,grand+ensemble | premier+grand,,peuple+bon+important,Qui jouit d’une grande estime — peuple indique d’où vient cette estime. [codex]
 5676,infection,nom,f,bactérie,sens proche,0.75,bactérie,,,,
-5677,merde,nom,f,sale+chose,composition proposée,0.62,sale,sale+vache | sale+faim,,,
-5678,mythe,nom,m,histoire+dieu,composition proposée,0.62,récit,langage+dieu | livre+dieu,,,
+5677,merde,nom,f,sale+chose,composition proposée,0.62,sale,sale+vache | sale+faim,,?,« merde » n'est pas dans la liste — Les racines ne restituent pas ce sens ni son registre. [codex]
+5678,mythe,nom,m,histoire+dieu,composition proposée,0.62,récit,langage+dieu | livre+dieu,,dieu+vieux+histoire,Un récit ancien sur les dieux ou les origines — dieu indique une matière fréquente du récit. [codex]
 5679,rédiger,verbe,,écrire,sens proche,0.73,écrire,,,,
-5684,succéder,verbe,,répondre+naître,composition proposée,0.66,nommer,plier+naître | tenir+naître,,,
-5688,challenge,nom,m,réussir+saison,composition proposée,0.40,programme,saison+outil | réussir+semaine,,,
-5690,communal,qualité,,ville+ensemble,composition proposée,0.53,bâtiment,village+ensemble | village+important,,,
-5691,assainissement,nom,m,travail+eau,composition proposée,0.67,électricité,ensemble+eau | ensemble+travail,,,
-5694,anonyme,qualité,,nom+autre,composition proposée,0.42,lettre,nom+libre | nom+étranger,,,
+5684,succéder,verbe,,répondre+naître,composition proposée,0.66,nommer,plier+naître | tenir+naître,,après+suivre,Venir après quelqu’un ou quelque chose — après précise l’ordre. [codex]
+5688,challenge,nom,m,réussir+saison,composition proposée,0.40,programme,saison+outil | réussir+semaine,,difficile+essayer+fois,Une épreuve qui met au défi — essayer indique la tentative devant la difficulté. [codex]
+5690,communal,qualité,,ville+ensemble,composition proposée,0.53,bâtiment,village+ensemble | village+important,,village+loi+propre,Qui relève d’une commune — loi donne le cadre administratif. [codex]
+5691,assainissement,nom,m,travail+eau,composition proposée,0.67,électricité,ensemble+eau | ensemble+travail,,sale+enlever+manière,Ce qu’on fait pour retirer les éléments nuisibles et rendre un lieu sain — enlever indique l’action sur ce qui salit. [codex]
+5694,anonyme,qualité,,nom+autre,composition proposée,0.42,lettre,nom+libre | nom+étranger,,nom+sans+propre,Dont le nom n’est pas donné — sans nom indique l’absence d’identification. [codex]
 5696,indicateur,nom,m,élément,sens proche,0.71,élément,,,,
-5698,nef,nom,f,fenêtre+aile,composition proposée,0.56,église,pierre+aile | mur+aile,,,
-5699,toiture,nom,f,toit+maison,composition proposée,0.69,toit,toit+partie | toit+pierre,,,
-5701,invisible,qualité,,ombre+autre,composition proposée,0.63,semblable,ombre+propre | ombre+tranchant,,,
-5702,set,nom,m,saison+sac,composition proposée,0.39,jeu,saison+couteau | saison+métal,,,
+5698,nef,nom,f,fenêtre+aile,composition proposée,0.56,église,pierre+aile | mur+aile,,dieu+maison+partie,La partie centrale d’une église où se rassemblent les fidèles — maison représente le lieu de culte. [codex]
+5699,toiture,nom,f,toit+maison,composition proposée,0.69,toit,toit+partie | toit+pierre,,couvrir+toit,Le toit et les matériaux qui le couvrent — couvrir indique le rôle de cette partie. [codex]
+5701,invisible,qualité,,ombre+autre,composition proposée,0.63,semblable,ombre+propre | ombre+tranchant,,voir+difficile,Qu’on ne parvient pas à voir — difficile indique que la vue n’y accède pas. [codex]
+5702,set,nom,m,saison+sac,composition proposée,0.39,jeu,saison+couteau | saison+métal,,utiliser+ensemble+partie,Un groupe d’objets prévus pour être utilisés ensemble — ensemble indique leur regroupement. [codex]
 5703,générer,verbe,,produire,sens proche,0.80,produire,,,,
 5704,couloir,nom,m,escalier,sens proche,0.70,escalier,,,,
-5707,spectaculaire,qualité,,sombre+important,composition proposée,0.59,semblable,lumière+important | montagne+important,,,
-5713,assassinat,nom,m,guerre+frère,composition proposée,0.62,mort,père+guerre | épouse+guerre,,,
+5707,spectaculaire,qualité,,sombre+important,composition proposée,0.59,semblable,lumière+important | montagne+important,,voir+très+important,Qui frappe fortement l’attention — voir indique l’effet visuel. [codex]
+5713,assassinat,nom,m,guerre+frère,composition proposée,0.62,mort,père+guerre | épouse+guerre,,vouloir+tuer+fois,Le fait de tuer volontairement avec préméditation — vouloir indique l’intention antérieure. [codex]
 5714,valorisation,nom,f,conception,sens proche,0.78,conception,,,,
 5716,comporter,verbe,,considérer,sens proche,0.79,considérer,,,,
-5720,plomb,nom,m,métal+cendre,composition proposée,0.53,métal,poussière+métal | métal+fumée,,,
-5722,réaliste,qualité,,histoire+clair,composition proposée,0.56,scientifique,histoire+tranchant | histoire+propre,,,
+5720,plomb,nom,m,métal+cendre,composition proposée,0.53,métal,poussière+métal | métal+fumée,,?,« plomb » n'est pas dans la liste — Les racines ne distinguent pas cet élément chimique. [codex]
+5722,réaliste,qualité,,histoire+clair,composition proposée,0.56,scientifique,histoire+tranchant | histoire+propre,,voir+vrai,Qui tient compte des faits tels qu’ils sont — vrai précise l’attention aux faits. [codex]
 5726,détenir,verbe,,posséder,sens proche,0.76,posséder,,,,
 5727,suspendre,verbe,,retirer,sens proche,0.78,retirer,,,,
-5734,pile,nom,f,roue+boîte,composition proposée,0.56,batterie,dessus+boîte | corde+boîte,,,
-5737,aviation,nom,f,ensemble+guerre,composition proposée,0.64,conception,permettre+guerre | travail+guerre,,,
-5740,renovation,nom,f,construire+ville,composition proposée,0.53,conception,construire+travail | construire+intestins,,,
-5741,contraste,nom,m,tranchant+lumière,composition proposée,0.63,semblable,tranchant+image | faible+lumière,,,
+5734,pile,nom,f,roue+boîte,composition proposée,0.56,batterie,dessus+boîte | corde+boîte,,dessus+ranger+partie,Un empilement d’objets — dessus indique qu’on les range les uns sur les autres. [codex]
+5737,aviation,nom,f,ensemble+guerre,composition proposée,0.64,conception,permettre+guerre | travail+guerre,,air+voler+manière,L’activité de faire voler des appareils — air précise le milieu. [codex]
+5740,renovation,nom,f,construire+ville,composition proposée,0.53,conception,construire+travail | construire+intestins,,vieux+réparer+manière,Le travail qui rend neuf ou remet en état un bâtiment ancien — réparer indique ce qu’on fait de l’ancien. [codex]
+5741,contraste,nom,m,tranchant+lumière,composition proposée,0.63,semblable,tranchant+image | faible+lumière,,autre+fort+côté,Une forte différence perceptible entre deux choses — fort marque son intensité. [codex]
 5742,renvoyer,verbe,,envoyer,sens proche,0.86,envoyer,,,,
 5744,sensibilisation,nom,f,multiplication,sens proche,0.77,multiplication,,,,
-5745,notoriété,nom,f,manière+aujourd'hui,composition proposée,0.48,expérience,image+aujourd'hui | campagne+aujourd'hui,,,
-5747,sexualité,nom,f,personne+histoire,composition proposée,0.64,physique,personne+langage | personne+manière,,,
-5751,actionnaire,nom,m,étranger+travail,composition proposée,0.63,soustraction,étranger+marché | étranger+partie,,,
-5755,animé,qualité,,livre+beau,composition proposée,0.48,dessin,émoussé+beau | danser+émoussé,,,
-5758,modernité,qualité,,histoire+propre,composition proposée,0.65,pensée,histoire+nouveau | histoire+profond,,,
-5759,épice,nom,f,légume+fleur,composition proposée,0.56,légume,pain+fleur | écorce+légume,,,
-5760,syndrome,nom,m,maladie+douleur,composition proposée,0.59,maladie,maladie+langage | maladie+genou,,,
+5745,notoriété,nom,f,manière+aujourd'hui,composition proposée,0.48,expérience,image+aujourd'hui | campagne+aujourd'hui,,beaucoup+connaître+nom,Le fait d’être connu de beaucoup de monde — beaucoup indique l’étendue de la reconnaissance. [codex]
+5747,sexualité,nom,f,personne+histoire,composition proposée,0.64,physique,personne+langage | personne+manière,,?,« sexualité » n'est pas dans la liste — Il manque une racine qui précise ce domaine. [codex]
+5751,actionnaire,nom,m,étranger+travail,composition proposée,0.63,soustraction,étranger+marché | étranger+partie,,argent+partie+personne,Une personne qui détient une part d’une entreprise — partie indique la fraction possédée. [codex]
+5755,animé,qualité,,livre+beau,composition proposée,0.48,dessin,émoussé+beau | danser+émoussé,,vivre+rapide,Où il y a beaucoup d’activité et de mouvement — rapide indique l’animation du lieu. [codex]
+5758,modernité,qualité,,histoire+propre,composition proposée,0.65,pensée,histoire+nouveau | histoire+profond,,?,"la tête « manière » est un(e) nom, il faut un(e) qualité — Le CSV donne une classe qualité à ce nom. [codex]"
+5759,épice,nom,f,légume+fleur,composition proposée,0.56,légume,pain+fleur | écorce+légume,,goûter+fort+graine,Un produit végétal qui relève le goût d’un plat — fort indique l’effet sur le goût. [codex]
+5760,syndrome,nom,m,maladie+douleur,composition proposée,0.59,maladie,maladie+langage | maladie+genou,,malade+ensemble+signe,Un ensemble de signes qui apparaissent ensemble dans un trouble — ensemble précise l’association des signes. [codex]
 5763,optimisation,nom,f,conception,sens proche,0.79,conception,,,,
-5766,uniforme,qualité,,vêtement+blanc,composition proposée,0.64,vêtement,vêtement+lisse | vêtement+rouge,,,
-5769,congé,nom,m,droit+mois,composition proposée,0.38,mois,travail+mois | refuser+mois,,,
+5766,uniforme,qualité,,vêtement+blanc,composition proposée,0.64,vêtement,vêtement+lisse | vêtement+rouge,,vêtement+même,Qui a partout le même aspect — même indique l’absence de variation. [codex]
+5769,congé,nom,m,droit+mois,composition proposée,0.38,mois,travail+mois | refuser+mois,,travailler+sans+temps,Une période pendant laquelle on est dispensé de travailler — sans indique la suspension du travail. [codex]
 5770,transaction,nom,f,soustraction,sens proche,0.76,soustraction,,,,
-5771,céramique,qualité,,métal+important,composition proposée,0.63,métal,métal+ensemble | métal+large,,,
+5771,céramique,qualité,,métal+important,composition proposée,0.63,métal,métal+ensemble | métal+large,,terre+cuire+dur,Fait de terre durcie par cuisson — cuire indique le procédé. [codex]
 5773,levée,nom,f,lever,dérivé,1.00,lever,,,,
-5774,impulsion,nom,f,manière+aile,composition proposée,0.67,réaction,nouveau+manière | partir+idée,,,
-5776,data,nom,f,outil+marché,composition proposée,0.35,internet,outil+demain | outil+pou,,,
-5777,concession,nom,f,partie+marché,composition proposée,0.66,soustraction,conduire+partie | construire+partie,,,
+5774,impulsion,nom,f,manière+aile,composition proposée,0.67,réaction,nouveau+manière | partir+idée,,pousser+fort+fois,Une brève poussée qui lance un mouvement — pousser indique le geste initial. [codex]
+5776,data,nom,f,outil+marché,composition proposée,0.35,internet,outil+demain | outil+pou,,compter+écrire+nombre,Des valeurs qu’on recueille et conserve pour les traiter — nombre désigne les données chiffrées. [codex]
+5777,concession,nom,f,partie+marché,composition proposée,0.66,soustraction,conduire+partie | construire+partie,,accepter+donner+partie,Ce qu’on laisse à l’autre dans une négociation — donner précise le renoncement à cette part. [codex]
 5779,vocabulaire,nom,m,langage,sens proche,0.82,langage,,,,
 5780,méditation,nom,f,conception,sens proche,0.71,conception,,,,
 5781,détaillé,nom,m,clair+travail,composition proposée,0.46,analyser,clair+livre | important+livre,,,
