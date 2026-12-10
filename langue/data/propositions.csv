@@ -111,51 +111,51 @@
 452,carte,nom,f,feuille+boîte,composition proposée,0.49,feuille,image+feuille | voiture+feuille,,pays+image,Un dessin qui montre où se trouvent les lieux — image représente le territoire. [codex]
 454,charge,nom,f,permettre+maladie,composition proposée,0.58,décision,permettre+main | permettre+partie,,lourd+porter+partie,Ce qu’on doit porter ou supporter — partie désigne ce qui revient à la personne qui porte. [codex]
 455,âge,nom,m,nombre+enfant,composition proposée,0.50,enfant,enfant+année | enfant+mois,,vivre+année+nombre,Le nombre d’années qu’une personne a vécues — nombre compte les années vécues. [codex]
-457,objet,nom,m,partie+outil,composition proposée,0.62,élément,partie+animal | autre+outil,,,
-459,siècle,nom,m,village+histoire,composition proposée,0.45,histoire,milieu+histoire | histoire+guerre,,,
-464,album,nom,m,chanter+livre,composition proposée,0.63,chanson,livre+saison | livre+année,,,
-469,sexe,nom,m,sucer+chat,composition proposée,0.48,chat,femme+chat | sucer+femme,,,
-476,vente,nom,f,vendre+marché,composition proposée,0.59,boutique,acheter+marché | recevoir+marché,,,
-477,ministre,nom,m,roi+loi,composition proposée,0.46,chef,peuple+loi | épouse+loi,,,
-478,moyen,nom,m,difficile+outil,composition proposée,0.57,pour,facile+outil | facile+nombre,,,
-483,auprès,qualité,,remercier+étranger,composition proposée,0.49,sein,demander+étranger | devant+étranger,,,
+457,objet,nom,m,partie+outil,composition proposée,0.62,élément,partie+animal | autre+outil,,chose,Une chose matérielle qu’on peut saisir — chose désigne directement un objet dans son sens concret. [codex]
+459,siècle,nom,m,village+histoire,composition proposée,0.45,histoire,milieu+histoire | histoire+guerre,,?,« cent » n'est pas dans la liste — Il faut la valeur exacte de cent ans. [codex]
+464,album,nom,m,chanter+livre,composition proposée,0.63,chanson,livre+saison | livre+année,,image+livre,Un livre qui rassemble des images — livre désigne le support qui réunit les images. [codex]
+469,sexe,nom,m,sucer+chat,composition proposée,0.48,chat,femme+chat | sucer+femme,,homme+femme+famille,La catégorie mâle ou femelle — homme et femme distinguent les deux catégories évoquées. [codex]
+476,vente,nom,f,vendre+marché,composition proposée,0.59,boutique,acheter+marché | recevoir+marché,,vendre+fois,Le fait de vendre quelque chose — fois désigne l’occasion où l’on vend. [codex]
+477,ministre,nom,m,roi+loi,composition proposée,0.46,chef,peuple+loi | épouse+loi,,pays+travailler+personne,Une personne chargée d’une partie du gouvernement — personne désigne celle qui travaille à gouverner le pays. [codex]
+478,moyen,nom,m,difficile+outil,composition proposée,0.57,pour,facile+outil | facile+nombre,,réussir+manière,Ce qui permet de parvenir à un résultat — manière désigne la façon d’y parvenir. [codex]
+483,auprès,qualité,,remercier+étranger,composition proposée,0.49,sein,demander+étranger | devant+étranger,,personne+près,Tout près d’une personne — près indique la proximité et personne en donne le point de repère. [codex]
 486,construction,nom,f,conception,sens proche,0.82,conception,,,,
-487,taille,nom,f,partie+couleur,composition proposée,0.61,couleur,courbe+couleur | couleur+chaussure,,,
+487,taille,nom,f,partie+couleur,composition proposée,0.61,couleur,courbe+couleur | couleur+chaussure,,corps+haut+nombre,La hauteur d’une personne — nombre mesure la hauteur du corps. [codex]
 489,auteur,nom,m,écrivain,sens proche,0.78,écrivain,,,,
-490,habitant,nom,m,étranger+ville,composition proposée,0.59,habiter,étranger+village | voisin+ville,,,
-491,scène,nom,f,chanter+lumière,composition proposée,0.56,musique,danser+lumière | lumière+histoire,,,
-492,présent,qualité,,connaître+ensemble,composition proposée,0.62,différent,aujourd'hui+ensemble | exister+ensemble,,,
-493,valeur,nom,f,manière+couleur,composition proposée,0.62,fraction,manière+lumière | marché+manière,,,
-496,simplement,qualité,,vêtement+même,composition proposée,0.80,seulement,manière+même | vêtement+autre,,,
-500,succès,nom,m,premier+nombre,composition proposée,0.43,résultat,nouveau+nombre | nombre+début,,,
-502,unique,qualité,,propre+ensemble,composition proposée,0.64,conception,propre+large | propre+important,,,
-505,direction,nom,f,conduire+partie,composition proposée,0.61,conception,travailler+partie | permettre+partie,,,
-506,style,nom,m,langage+couleur,composition proposée,0.56,modèle,esprit+couleur | métal+langage,,,
-507,association,nom,f,ensemble+école,composition proposée,0.66,information,ensemble+campagne | ensemble+famille,,,
+490,habitant,nom,m,étranger+ville,composition proposée,0.59,habiter,étranger+village | voisin+ville,,vivre+endroit+personne,Quelqu’un qui vit dans un lieu — personne est précisée par son lieu de vie. [codex]
+491,scène,nom,f,chanter+lumière,composition proposée,0.56,musique,danser+lumière | lumière+histoire,,jouer+endroit,L’endroit où jouent les acteurs — endroit désigne l’espace où l’on joue. [codex]
+492,présent,qualité,,connaître+ensemble,composition proposée,0.62,différent,aujourd'hui+ensemble | exister+ensemble,,temps+même,Qui a lieu au moment où l’on parle — même indique la coïncidence avec le moment de parole. [codex]
+493,valeur,nom,f,manière+couleur,composition proposée,0.62,fraction,manière+lumière | marché+manière,,payer+nombre,Combien vaut une chose — nombre exprime ce qu’on serait prêt à payer. [codex]
+496,simplement,qualité,,vêtement+même,composition proposée,0.80,seulement,manière+même | vêtement+autre,,seulement,Rien de plus que ce qui est dit — seulement exprime directement ce sens. [codex]
+500,succès,nom,m,premier+nombre,composition proposée,0.43,résultat,nouveau+nombre | nombre+début,,réussir+fruit,Le bon résultat de ce qu’on a entrepris — fruit désigne le résultat et réussir indique qu’il est atteint. [codex]
+502,unique,qualité,,propre+ensemble,composition proposée,0.64,conception,propre+large | propre+important,,seul,Qui est le seul de son genre — seul indique qu’il n’y en a qu’un. [codex]
+505,direction,nom,f,conduire+partie,composition proposée,0.61,conception,travailler+partie | permettre+partie,,aller+côté,Le côté vers lequel on va — côté situe le mouvement. [codex]
+506,style,nom,m,langage+couleur,composition proposée,0.56,modèle,esprit+couleur | métal+langage,,ressembler+manière,Une façon reconnaissable de faire quelque chose — manière désigne la façon qu’on reconnaît d’une œuvre à l’autre. [codex]
+507,association,nom,f,ensemble+école,composition proposée,0.66,information,ensemble+campagne | ensemble+famille,,choisir+ensemble+personne,Des personnes qui choisissent de se réunir pour un projet commun — choisir indique qu’elles se rassemblent volontairement. [codex]
 511,traitement,nom,m,médicament,sens proche,0.77,médicament,,,,
-512,département,qualité,,ville+ensemble,composition proposée,0.63,bâtiment,village+ensemble | pays+ensemble,,,
-514,présence,nom,f,partie+manière,composition proposée,0.69,réaction,partie+lumière | important+manière,,,
+512,département,qualité,,ville+ensemble,composition proposée,0.63,bâtiment,village+ensemble | pays+ensemble,,?,"la tête « partie » est un(e) nom, il faut un(e) qualité — La classe fournie est qualité pour ce nom de division administrative. [codex]"
+514,présence,nom,f,partie+manière,composition proposée,0.69,réaction,partie+lumière | important+manière,,rester+endroit,Le fait d’être là — endroit indique le lieu où quelqu’un se trouve. [codex]
 518,entrée,nom,f,entrer,dérivé,1.00,entrer,,,,
-525,client,nom,m,personne+marché,composition proposée,0.60,vendeur,personne+outil | utiliser+personne,,,
-526,sortie,nom,f,sortir+semaine,composition proposée,0.56,sortir,sortir+saison | sortir+année,,,
-527,match,nom,m,soir+saison,composition proposée,0.56,saison,saison+poule | saison+hier,,,
-528,doute,nom,m,oublier+raison,composition proposée,0.63,autant,oublier+aujourd'hui | craindre+aujourd'hui,,,
+525,client,nom,m,personne+marché,composition proposée,0.60,vendeur,personne+outil | utiliser+personne,,acheter+personne,Quelqu’un qui achète quelque chose ou paie un service — acheter précise ce que fait cette personne. [codex]
+526,sortie,nom,f,sortir+semaine,composition proposée,0.56,sortir,sortir+saison | sortir+année,,sortir+porte,L’ouverture par laquelle on sort — porte désigne le passage vers l’extérieur. [codex]
+527,match,nom,m,soir+saison,composition proposée,0.56,saison,saison+poule | saison+hier,,combattre+jouer+fois,Une rencontre où des joueurs s’affrontent — fois désigne une rencontre et jouer indique le cadre de l’affrontement. [codex]
+528,doute,nom,m,oublier+raison,composition proposée,0.63,autant,oublier+aujourd'hui | craindre+aujourd'hui,,croire+faible+idée,L’incertitude sur ce qu’on doit croire — faible indique que la conviction manque de force. [codex]
 534,application,nom,f,information,sens proche,0.78,information,,,,
-535,plupart,nom,f,beaucoup+nombre,composition proposée,0.63,beaucoup,beaucoup+partie | même+nombre,,,
-538,territoire,nom,f,ensemble+pays,composition proposée,0.62,frontière,ensemble+village | ville+pays,,,
-541,accord,nom,m,accepter+loi,composition proposée,0.51,décision,accepter+travail | accepter+paix,,,
-542,envie,nom,f,joie+idée,composition proposée,0.63,peur,soif+idée | essayer+joie,,,
-544,fond,nom,m,profond+dessus,composition proposée,0.63,profond,profond+bord | profond+côté,,,
-549,risque,nom,m,difficile+raison,composition proposée,0.58,problème,difficile+maladie | difficile+bruit,,,
-550,départ,nom,m,arriver+début,composition proposée,0.54,début,route+début | retourner+début,,,
-551,protection,nom,f,permettre+partie,composition proposée,0.67,protéger,ensemble+raison | utiliser+partie,,,
-554,conseil,nom,m,droit+travail,composition proposée,0.53,bureau,décider+travail | demander+travail,,,
-557,particulièrement,qualité,,intestins+beaucoup,composition proposée,0.77,aussi,important+beaucoup | ensemble+beaucoup,,,
-560,cher,qualité,,acheter+facile,composition proposée,0.56,acheter,acheter+bon | acheter+vrai,,,
-562,sud,nom,m,village+rivière,composition proposée,0.56,vallée,près+village | près+rivière,,,
-563,édition,nom,f,livre+année,composition proposée,0.57,année,partie+année | histoire+année,,,
-564,emploi,nom,m,étranger+travail,composition proposée,0.57,travail,travail+marché | travail+argent,,,
-568,zone,nom,f,partie+forêt,composition proposée,0.57,surface,ville+forêt | ville+champ,,,
+535,plupart,nom,f,beaucoup+nombre,composition proposée,0.63,beaucoup,beaucoup+partie | même+nombre,,grand+partie,La plus grande partie d’un ensemble — grand précise la part considérée. [codex]
+538,territoire,nom,f,ensemble+pays,composition proposée,0.62,frontière,ensemble+village | ville+pays,,peuple+terre,Une étendue de terre occupée par un peuple ou placée sous son autorité — terre désigne l’étendue et peuple ceux qui l’occupent. [codex]
+541,accord,nom,m,accepter+loi,composition proposée,0.51,décision,accepter+travail | accepter+paix,,accepter+ensemble+idée,Ce sur quoi plusieurs personnes se mettent d’accord — idée désigne ce qu’on accepte ensemble. [codex]
+542,envie,nom,f,joie+idée,composition proposée,0.63,peur,soif+idée | essayer+joie,,vouloir+faim,Le désir de faire ou d’avoir quelque chose — faim évoque le besoin ressenti et vouloir le généralise. [codex]
+544,fond,nom,m,profond+dessus,composition proposée,0.63,profond,profond+bord | profond+côté,,profond+dessous,La partie la plus basse ou la plus profonde — dessous désigne la partie inférieure et profond précise sa position. [codex]
+549,risque,nom,m,difficile+raison,composition proposée,0.58,problème,difficile+maladie | difficile+bruit,,craindre+raison,La possibilité qu’il arrive quelque chose de mauvais — raison désigne ce qui donne lieu de craindre. [codex]
+550,départ,nom,m,arriver+début,composition proposée,0.54,début,route+début | retourner+début,,partir+fois,Le moment où l’on s’en va — fois désigne l’occasion où l’on part. [codex]
+551,protection,nom,f,permettre+partie,composition proposée,0.67,protéger,ensemble+raison | utiliser+partie,,garder+manière,Ce qui met à l’abri d’un danger — manière désigne une façon de garder en sécurité. [codex]
+554,conseil,nom,m,droit+travail,composition proposée,0.53,bureau,décider+travail | demander+travail,,aider+dire+idée,Une idée donnée à quelqu’un pour l’aider à décider — idée désigne la suggestion qu’on lui dit. [codex]
+557,particulièrement,qualité,,intestins+beaucoup,composition proposée,0.77,aussi,important+beaucoup | ensemble+beaucoup,,autre+important,Plus que les autres par un trait qui ressort — important indique l’accent mis sur ce qui se distingue. [codex]
+560,cher,qualité,,acheter+facile,composition proposée,0.56,acheter,acheter+bon | acheter+vrai,,argent+haut,Qui coûte beaucoup d’argent — haut indique le montant élevé. [codex]
+562,sud,nom,m,village+rivière,composition proposée,0.56,vallée,près+village | près+rivière,,soleil+haut+côté,La direction du soleil à midi dans l’hémisphère nord — haut évoque le soleil au plus haut et côté la direction correspondante. [codex]
+563,édition,nom,f,livre+année,composition proposée,0.57,année,partie+année | histoire+année,,écrire+sortir+livre,Une version d’un livre mise à la disposition du public — livre désigne l’ouvrage qui sort sous une forme donnée. [codex]
+564,emploi,nom,m,étranger+travail,composition proposée,0.57,travail,travail+marché | travail+argent,,payer+travailler+manière,Un travail qu’on fait pour gagner de l’argent — manière indique la forme du travail rémunéré. [codex]
+568,zone,nom,f,partie+forêt,composition proposée,0.57,surface,ville+forêt | ville+champ,,bord+endroit,Un espace dont on peut indiquer les limites — bord précise la délimitation de l’endroit. [codex]
 571,concerner,verbe,,considérer,sens proche,0.73,considérer,,,,
 573,texte,nom,m,livre+langage,composition proposée,0.62,récit,mot+livre | loi+livre,,,
 577,organisation,nom,f,information,sens proche,0.77,information,,,,
