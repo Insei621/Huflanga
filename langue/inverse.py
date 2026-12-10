@@ -15,10 +15,10 @@ import re
 
 try:
     from langue import conjugaison as cj
-    from langue.lexique import RACINES, COMPOSES, INVERSE_COMPOSES, INVERSE_CLASSE, PARTICULES, LEX, nom_lisible
+    from langue.lexique import RACINES, COMPOSES, INVERSE_COMPOSES, INVERSE_CLASSE, PARTICULES, LEX, nom_lisible, api, NOMS_DE_CATEGORIE, chercher
 except ImportError:
     import conjugaison as cj
-    from lexique import RACINES, COMPOSES, INVERSE_COMPOSES, INVERSE_CLASSE, PARTICULES, LEX, nom_lisible
+    from lexique import RACINES, COMPOSES, INVERSE_COMPOSES, INVERSE_CLASSE, PARTICULES, LEX, nom_lisible, api, NOMS_DE_CATEGORIE, chercher
 
 VOY = "aeiou"
 DIG = ["da", "ve", "di", "vo", "du", "va", "de", "vi", "do", "vu"]
@@ -29,7 +29,8 @@ PHASE = {"ǀa": ("se mettre", "à"), "ǀe": ("continuer", "à"), "ǀi": ("finir"
          "ǀu": ("recommencer", "à")}
 PART = {"ha": "question", "he": "ordre", "hi": "exclamation", "ho": "topique"}
 CATS = {"lama": "personne", "nuka": "pays", "lomu": "ville", "kowe": "village", "kime": "rivière", "kisu": "montagne",
-        "jimi": "animal", "pali": "chose"}
+        "jimi": "animal", "pali": "chose", "ŋepa": "langue", "mejo": "monnaie", "lajo": "unité de mesure"}
+NOMS_PAR_API = {(cat, api(nom)): nom for nom, cat in NOMS_DE_CATEGORIE.items()}
 ROLE_GLOSE = {"w": "sujet", "l": "objet", "j": "avec", "p": "dans", "f": "vers dans", "m": "hors de",
               "t": "sur/à", "s": "vers/à", "n": "depuis/que", "k": "chez/de", "x": "vers chez", "ŋ": "de chez"}
 NOMBRE_GLOSE = {"a": "sg", "e": "duel", "i": "pl", "o": "massif", "u": "générique"}
@@ -312,7 +313,7 @@ def glose_mot(m):
     if t == "nue":
         return fr
     if t == "nom":
-        return f"{fr}.{ROLE_GLOSE[m['role']]}.{NOMBRE_GLOSE.get(m['nombre'], '?')}"
+        return f"{fr}.{ROLE_GLOSE.get(m['role'], '?')}.{NOMBRE_GLOSE.get(m['nombre'], '?')}"
     if t in ("verbe", "ambigu_verbe"):
         c = "il" if m["C"] is None else PERS.get(m["C"], (0, "?", ""))[1]
         tps, ant = A_CONS[m["A"][0]]
@@ -321,13 +322,17 @@ def glose_mot(m):
             s += f".{B_CONS[m['B'][0]]}.{MODE[m['B'][1]]}"
         return s
     if t == "ambigu":
-        return f"{fr}.{ROLE_GLOSE[m['role']]}.{NOMBRE_GLOSE.get(m['nombre'], '?')}"
+        return f"{fr}.{ROLE_GLOSE.get(m['role'], '?')}.{NOMBRE_GLOSE.get(m['nombre'], '?')}"
     return fr
 
 
 # ================================================================ 2. la phrase
 def decouper(texte):
     t = texte.replace("’", "'")
+    # clics tapés au clavier : « ! » isolé suivi d'un mot = ǃ (nom propre), « || » = ǁ, « | » = ǀ
+    t = re.sub(r"(?:(?<=\s)|^)!(?=\s*\w)", "ǃ", t)
+    t = re.sub(r"(?:(?<=\s)|^)\|\|(?=\w)", "ǁ", t)
+    t = re.sub(r"(?:(?<=\s)|^)\|(?=\w)", "ǀ", t)
     t = re.sub(r"([,;:?.!])(?=\s|$)", r" \1 ", t)
     t = re.sub(r"([ʘǃ])", r" \1 ", t)
     return [x for x in t.split() if x]
@@ -382,6 +387,17 @@ class Analyse:
         if m["type"] == "verbe":
             return True
         if m["type"] != "ambigu" or m["C"] is None or m["C"][0] not in C_CONS:
+            return False
+        # « naki PIti-ta » (lundi), « … matin » après un jour : des moments, pas des verbes
+        if j and m["acc"]:
+            paire = (self.m[j - 1].get("racine"), m.get("racine"))
+            if SORTES_TEMPS.get(paire) in (*JOURS, "midi", "minuit"):
+                return False
+        if j and m.get("racine") in (LEX.get("matin"), LEX.get("soir")) and self.m[j - 1].get("racine") == LEX.get("jour"):
+            return False
+        if j and (self.m[j - 1]["type"] == "nombre"
+                  or self.m[j - 1].get("racine") in (LEX.get("demain"), LEX.get("hier"))) and m.get("racine") in (LEX.get("matin"), LEX.get("soir"),
+                                                                        LEX.get("nuit")):
             return False
         nxt = self.apres_particules(j + 1)
         if nxt is None or nxt["type"] in ("virgule", "fin", "particule") or est_connecteur(nxt):
@@ -477,6 +493,88 @@ class Analyse:
         return parts, props
 
 
+# ================================================================ heures, jours, dates
+JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
+# têtes dont le nombre placé après est toujours un rang (une heure, un jour, un mois, une année)
+TETES_A_RANG = {r for r in (LEX.get(x) for x in ("heure", "jour", "mois", "année")) if r}
+# composés du temps : (racine précisante..., tête) -> sorte
+SORTES_TEMPS = {tuple(chercher(a) + chercher(b)): sorte for a, b, sorte in
+                (("petit", "heure", "minute"), ("milieu", "jour", "midi"),
+                 ("milieu", "nuit", "minuit"), ("après", "midi", "après-midi"))
+                if chercher(a) and chercher(b)}
+SORTES_TEMPS.update({tuple(COMPOSES[j]["parties"]): j for j in JOURS if j in COMPOSES})
+SORTES_TEMPS.update({(LEX[m],): m for m in ("jour", "mois", "année", "heure", "matin", "soir", "nuit", "demain", "hier") if m in LEX})
+PERIODES = {"matin": "du matin", "soir": "du soir", "après-midi": "de l'après-midi", "nuit": "de la nuit"}
+
+
+def moment(g):
+    """(sorte, rang, mots précisants utilisés) si le groupe dit une heure, un jour ou une date."""
+    if g["g"] != "np" or g.get("propre") or g.get("role") not in ("t", "w") or g.get("coord") or g.get("postpos"):
+        return None
+    mods = [x for k, x in g["mods"] if k == "nue"]
+    if len(mods) != len(g["mods"]):
+        return None
+    parties = tuple(x["racine"] for x in mods) + (g["m"].get("racine"),)
+    sorte = SORTES_TEMPS.get(parties)
+    if not sorte:
+        return None
+    rang = int(g["rang"]) if str(g.get("rang") or "").isdigit() else None
+    return sorte, rang
+
+
+def texte_moment(m, role):
+    """Ensemble des éléments d'un moment -> français (« mercredi 2 octobre à 8 heures 45 du soir »)."""
+    d = dict(m)
+    date, heure = [x for x in ("demain", "hier") if x in d], []
+    date += [j for j in JOURS if j in d]
+    mois = MOIS[d["mois"] - 1] if d.get("mois") and 1 <= d["mois"] <= 12 else None
+    if d.get("jour"):
+        n = "1er" if d["jour"] == 1 else str(d["jour"])
+        date.append(n if date else f"le {n}")
+    if mois:
+        date.append(mois if date or role == "w" else f"en {mois}")
+    if d.get("année"):
+        date.append(str(d["année"]) if date or role == "w" else f"en {d['année']}")
+    if "midi" in d or "minuit" in d:
+        heure.append("midi" if "midi" in d else "minuit")
+    elif d.get("heure") is not None:
+        heure.append(f"{d['heure']} heure{'s' if d['heure'] > 1 else ''}")
+    minutes = d.get("minute")
+    if minutes is not None:
+        if heure:
+            heure.append("et quart" if minutes == 15 else "et demie" if minutes == 30 else str(minutes))
+        else:
+            heure.append(f"{minutes} minutes")
+    periode = next((x for x in PERIODES if x in d), None)
+    if periode:
+        if heure:
+            heure.append(PERIODES[periode])
+        else:
+            date.append(periode)
+    if heure and role == "t":
+        heure.insert(0, "à")
+    return " ".join(date + heure)
+
+
+def fusionner_moments(groupes):
+    """Réunit les groupes de temps qui se suivent en un seul, déjà écrit en français."""
+    out, i = [], 0
+    while i < len(groupes):
+        g = groupes[i]
+        suite = []
+        while i < len(groupes) and (x := moment(groupes[i])) and groupes[i].get("role") == g.get("role")                 and x[0] not in dict(suite):
+            suite.append(x)
+            i += 1
+        precis = any(r is not None or s in ("midi", "minuit", *JOURS) for s, r in suite)             or (len(suite) > 1 and suite[0][0] in ("demain", "hier"))
+        if precis:
+            out.append({"g": "np", "m": g["m"], "role": g["role"], "nombre": "a", "mods": [],
+                        "temps": texte_moment(suite, g["role"]), "sortes": [s for s, _ in suite]})
+        else:
+            out.append(g)
+            i += 1 if not suite else 1 - len(suite)
+    return out
+
+
 # ================================================================ groupes nominaux
 def grouper(items, verbe=None):
     """Éléments à plat -> groupes nominaux (avec leurs précisions) + reste (adverbes, négation…)."""
@@ -523,7 +621,8 @@ def grouper(items, verbe=None):
         if t == "nombre":
             # après un nom et sans nom derrière : rang (ordinal) ; sinon quantité du nom suivant
             suivant = nom_suit(items, idx)
-            if not suivant and out and out[-1]["g"] == "np" and not out[-1].get("propre"):
+            temporel = out and out[-1]["g"] == "np" and not out[-1].get("propre") and not attente                 and out[-1].get("role") in ("t", "w") and "rang" not in out[-1]                 and out[-1]["m"].get("racine") in TETES_A_RANG and (moment(out[-1]) or ("",))[0] not in JOURS
+            if (temporel or not suivant) and out and out[-1]["g"] == "np" and not out[-1].get("propre"):
                 out[-1]["rang"] = m["val"]
                 continue
             attente.append(("nombre", m))
@@ -562,7 +661,7 @@ def grouper(items, verbe=None):
             poss["mods"] = [x for x in poss["mods"] if x[0] != "rel"]
             g["possesseur"] = poss
         res.append(g)
-    return res
+    return fusionner_moments(res)
 
 
 def nom_suit(items, idx):
@@ -658,6 +757,10 @@ def gn_simple(g):
             reste = [x for x in g["mods"] if not (x[0] == "nue" and x[1] in mods[-n:])]
             return mot, info.get("genre") or "m", reste
     info = m["info"]
+    if info["classe"] == "verbe":
+        mot = INVERSE_CLASSE.get(((tete,), "nom"))
+        if mot:
+            return mot, COMPOSES[mot]["genre"] or "m", g["mods"]
     return info["fr"], info.get("genre") or "m", g["mods"]
 
 
@@ -675,8 +778,20 @@ class Francais:
     # ---------------------------------------------------------------- groupe nominal
     def gn(self, g, fonction="obj", avec_article=True):
         """Groupe nominal -> (texte, personne 0-5, genre, nombre 's'/'p', est_pronom)."""
-        if g.get("propre"):
-            nom = nom_lisible(g["propre"])
+        if g.get("temps"):
+            return g["temps"], 2, "m", "s", False
+        if "propre" in g:
+            cat = g["cat"]
+            nom = NOMS_PAR_API.get((cat, g["propre"])) or nom_lisible(g["propre"])
+            if cat in ("lajo", "mejo"):
+                nombre = next((x["val"] for k, x in g["mods"] if k == "nombre"), None)
+                pl = "p" if g["nombre"] in ("e", "i", "u") else "s"
+                nom = pluriel(nom) if pl == "p" else nom
+                if nombre is not None:
+                    nom = f"{nombre} {nom}"
+                elif avec_article:
+                    nom = f"{self.det('m', pl, g['nombre'], nom)} {nom}"
+                return nom, 5 if pl == "p" else 2, "m", pl, False
             if g["cat"] in ("nuka",) and fonction in ("p", "f"):
                 return "en " + nom, 2, "f", "s", False
             for lien, autre in g.get("coord", []):
@@ -823,6 +938,8 @@ class Francais:
     def complement(self, g, verbe_fr):
         """Groupe nominal non sujet -> (texte, place) ; place = 'clitique', 'objet' ou 'circ'."""
         role = g.get("role")
+        if g.get("temps"):
+            return g["temps"], "circ"
         if g.get("postpos"):
             t = self.gn(g, "ton")[0]
             return f"{g['postpos']} {t}", "circ"
@@ -1001,6 +1118,10 @@ class Francais:
         if v is None:
             # proposition sans verbe : on rend les groupes tels quels
             morceaux = []
+            if groupes and all(g.get("temps") and g.get("role") == "w" for g in groupes):
+                sortes = [x for g in groupes for x in g["sortes"]]
+                debut = "il est" if {"heure", "midi", "minuit"} & set(sortes) else "nous sommes"
+                return debut + " " + " ".join(g["temps"] for g in groupes)
             for g in groupes:
                 if g["g"] == "np":
                     morceaux.append(self.gn(g, "obj")[0])
@@ -1060,7 +1181,7 @@ class Francais:
             sujet_txt = st
             inf = "avoir"
             if sujet_g is not None:
-                nu = sujet_g.get("m") and sujet_g["m"]["info"]["fr"] in SANS_ARTICLE_AVOIR and not sujet_g["mods"]
+                nu = sujet_g.get("m") and sujet_g["m"].get("info", {}).get("fr") in SANS_ARTICLE_AVOIR and not sujet_g["mods"]
                 objets.append(self.gn(sujet_g, "avoir", avec_article=not nu)[0])   # « j'ai faim »
             sujet_g = None
         elif inf == "exister" and sujet_g is not None and not any(k == "nombre" for k, _ in sujet_g["mods"]) \

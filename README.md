@@ -10,7 +10,7 @@ kakin-xo        il aura mangé       (x = futur, avant la référence ; o = acco
 kakin-pi-le     il aurait mangé, paraît-il
 ```
 
-> Statut : **v0.1**, en cours de conception. La grammaire de base est complète et testée à l'écoute. Le lexique compte 500 racines et plus de 400 composés et synonymes.
+> Statut : **v0.1**, en cours de conception. La grammaire de base est complète et testée à l'écoute. Le lexique compte 489 racines et plus de 2400 composés et synonymes.
 
 ## Le wiki
 
@@ -35,7 +35,7 @@ Toute la langue est décrite dans le dossier [`wiki/`](wiki/Accueil.md) :
 
 **Sans rien installer :** [essayer Construire en ligne](https://insei621.github.io/Huflanga/) (fabriquer et décomposer des phrases ; le premier chargement peut prendre quelques minutes).
 
-Double-cliquer sur **`Traducteur.bat`** ou **`Construire.bat`** (il faut Python 3.13, spaCy et espeak-ng : voir [Outils](wiki/Outils.md#installation)). Les pages `web/exemples.html`, `web/atelier.html` et `web/ecoute.html` s'ouvrent directement dans un navigateur.
+Double-cliquer sur **`Traducteur.bat`** ou **`Construire.bat`** (il faut Python 3.13, spaCy et espeak-ng : voir [Outils](wiki/Outils.md#installation)). Les pages `web/exemples.html` et `web/ecoute.html` s'ouvrent directement dans un navigateur.
 
 ## Licence
 

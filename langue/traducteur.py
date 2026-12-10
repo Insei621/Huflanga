@@ -6,8 +6,9 @@
 
 L'analyse du français vient de spaCy (modèle fr_core_news_lg) : il ne traduit rien, il
 étiquette seulement les mots (nature, fonction, temps, personne). La traduction applique
-ensuite uniquement les règles de la spécification. Le son vient d'espeak-ng (synth.py).
+ensuite uniquement les règles de la spécification. Le son vient de Piper, ou d'espeak-ng en secours (synth.py).
 """
+import types
 import os
 import re
 import sys
@@ -19,11 +20,12 @@ MODELE = "fr_core_news_lg"
 
 # ---------------------------------------------------------------- lexique
 try:
-    from langue.lexique import norm, racine, chercher, classe, PARTICULES, COMPOSES, RACINES, Voisins, api
-    from langue import conjugaison as CJ
+    from langue.lexique import norm, racine, chercher, classe, PARTICULES, COMPOSES, RACINES, Voisins, api, NOMS_DE_CATEGORIE
+    from langue import conjugaison as CJ, horaires
 except ImportError:
-    from lexique import norm, racine, chercher, classe, PARTICULES, COMPOSES, RACINES, Voisins, api
+    from lexique import norm, racine, chercher, classe, PARTICULES, COMPOSES, RACINES, Voisins, api, NOMS_DE_CATEGORIE
     import conjugaison as CJ
+    import horaires
 
 CORREL = {"qui": "potu", "quoi": "pona", "que": "pona", "où": "pomu", "quand": "pola", "comment": "poma",
           "combien": "pomo", "pourquoi": "posi", "ici": "numu", "maintenant": "nula", "ainsi": "numa",
@@ -101,6 +103,9 @@ ARTICLE_IDIOME = {"du ": "le ", "de la ": "la ", "de l'": "l'", "de l’": "l'",
 PAIRES = {"main", "œil", "pied", "oreille", "jambe", "bras", "genou", "épaule", "aile", "joue", "lèvre", "sein"}
 HABITUEL = {"souvent", "habituellement", "généralement", "régulièrement", "fréquemment"}
 PARFAIT = {"déjà", "enfin", "récemment"}
+# « beaucoup de familles » : le mot de quantité devient une précision devant le nom
+QUANTITES = ("beaucoup", "peu", "trop", "assez")
+PRONOMS_TONIQUES = ("moi", "toi", "eux")     # spaCy les lit parfois comme des noms (« avec toi »)
 # verbe + infinitif -> particule de phase ou de valence (spécification : ǀ phase, ǁa causatif)
 PHASES = {"commencer": "ǀa", "mettre": "ǀa", "continuer": "ǀe", "finir": "ǀi", "terminer": "ǀi",
           "achever": "ǀi", "arrêter": "ǀo", "cesser": "ǀo", "recommencer": "ǀu", "faire": "ǁa"}
@@ -117,6 +122,69 @@ TEMPS_SIMPLES = ("présent", "imparfait", "futur", "conditionnel", "subjonctif",
 TEMPS_MORPH = {"présent": "Mood=Ind|Tense=Pres", "imparfait": "Mood=Ind|Tense=Imp", "futur": "Mood=Ind|Tense=Fut",
                "conditionnel": "Mood=Cnd|Tense=Pres", "subjonctif": "Mood=Sub|Tense=Pres",
                "passé simple": "Mood=Ind|Tense=Past"}
+
+
+# réponses et exclamations en tête de phrase : (motif, mot français rendu ; None = particule d'exclamation hi)
+INTERJECTIONS = {"oui": "oui", "non": "non", "merci beaucoup": "remercier", "merci": "remercier", "bien": "bon",
+                 "parfait": "bon", "certainement": "certain", "bonjour": "saluer", "bonsoir": "saluer",
+                 "eh bien": None, "eh": None, "ah": None, "oh": None, "hé": None}
+INTERJECTION_RE = re.compile(r"^(%s)\b\s*(?:[,.!;:…]+)\s*(.*)$" % "|".join(sorted(INTERJECTIONS, key=len,
+                                                                                reverse=True)), re.I)
+# « Oui, monsieur. », « Bien, monsieur Fix, dit-il » : la personne à qui l'on parle, entre virgules
+INTERPELLATION_RE = re.compile(r"^(.+?),\s*((?i:monsieur|madame|mademoiselle|messieurs|mesdames|mon maître|mon ami)"
+                               r"(?:\s+[A-ZÉ][\w-]+)*)\s*((?:,[^.!?…]*)?)([.!?…]*)$")
+# « dit-il », « s'écria-t-on » hors question : le sujet repasse devant
+INCISE_PRONOM_RE = re.compile(r"\b((?:s['’])?[^\W\d_]+)-(?:t-)?(il|elle|ils|elles|on)\b", re.I)
+# « dit simplement Phileas Fogg » -> « Phileas Fogg dit simplement »
+INCISE_NOM_RE = re.compile(r"^((?i:dit|répondit|reprit|demanda|répliqua|s['’]écria|ajouta|pensa|murmura|continua))\s+"
+                           r"(\w+ment\s+)?((?:(?i:le|la|les|un|une) |(?i:l['’])|[A-ZÉ])[^,.!?;:]*)(.*)$")
+# « il ne … que » = seulement, ce n'est pas une négation. Après savoir, croire, dire…, « que » introduit
+# au contraire une proposition (« il ne savait que faire », « je ne crois pas »)
+RESTRICTION_RE = re.compile(r"\b(?:ne\s+|n['’])((?:(?!(?:pas|plus|jamais|rien|personne|point|aucune?|ni|guère)\b)"
+                            r"[^\s,.;:!?'’]+(?:['’]|\s+)){1,5}?)(?:que\s+|qu['’])", re.I)
+VERBES_A_QUE = re.compile(r"\b(?:sais|sait|savons|savez|savent|savai\w+|saur\w+|su|dout\w+|croi\w*|croy\w+|pens\w+|"
+                          r"dis|dit|disai\w+|dire|veux|veut|voul\w+|ignor\w+|oubli\w+|voi[st]|voyai\w+)\b", re.I)
+
+
+def restriction(m):
+    return m[0] if VERBES_A_QUE.search(m[1]) else f"{m[1]}seulement "
+
+
+REECRITURES = [(re.compile(motif, re.I), par) for motif, par in (
+    # négation et inversion : « N'êtes-vous pas », « Ne pouvait-il » -> le sujet repasse devant
+    (r"\b(ne\s+|n['’])([^\W\d_]+)-(?:t-)?(je|tu|il|elle|on|nous|vous|ils|elles)\b", r"\3 \1\2"),
+    (r"\b((?:ne\s+|n['’])(?:[^\s,.;:!?]+\s+){0,2}?)point\b(?!\s+(?:de vue|du jour))", r"\1pas"),
+    (r"\bce (?=qui\b|que\b|qu['’])", "la chose "),            # « ce qu'il fait »
+    (r"\bc['’](?=est\b|était\b|étaient\b)", "cela "),
+    (r"\bce (?=n['’]|ne |sont\b|sera\b|serait\b)", "cela "),
+    # « il y a » : exister. Pas « il y a deux ans » (= avant), laissé tel quel
+    (r"\bil y en a\b", "il existe"),
+    (r"\bil (n['’])?y (a|avait|aura|eut)\b(?!\s+(?:\w+\s+(?:ans?|jours?|heures?|mois|semaines?|minutes?)\b|"
+     r"longtemps|quelque temps|peu\b))",
+     lambda m: f"il {m[1] or ''}" + {"a": "existe", "avait": "existait", "aura": "existera", "eut": "exista"}[m[2].lower()]),
+    (r"\b(\d+)\s*(?:heures?|h)\s+(\d+)\b(?!\s*minutes?)", r"\1 heures \2 minutes"),
+)]
+
+
+def lire_nombre(txt):
+    return nombre_fr(types.SimpleNamespace(text=txt))
+
+
+def nom_temps(mot, trame="ta"):
+    """« heure » -> ['tome-ta'] ; « lundi » -> ['naki', 'PIti-ta']."""
+    parties = chercher(mot) or (chercher("après") + chercher("midi") if mot == "après-midi" else [f"«{mot}»"])
+    tete = accentuer(parties[-1]) if len(parties) > 1 else parties[-1]
+    return parties[:-1] + [f"{tete}-{trame}"]
+
+
+def preparer(phrase):
+    """Réécrit les tournures que l'analyse perd, sans changer le sens."""
+    phrase = RESTRICTION_RE.sub(restriction, phrase.strip())     # avant « il y a », réécrit plus bas
+    for motif, par in REECRITURES:
+        phrase = motif.sub(par, phrase)
+    if not phrase.endswith("?"):
+        phrase = INCISE_PRONOM_RE.sub(lambda m: f"{m[2]} {m[1]}", phrase)
+    return phrase[:1].upper() + phrase[1:] if phrase else phrase
 
 
 def morph_verbe(temps, p):
@@ -180,16 +248,33 @@ SUBORDONNEES = {"si": "condition « si » : aucun mot, le verbe prend le mode hy
                 "que": "« que » : ʘ + proposition + pali-la (« la chose que… »)"}
 
 
+UN_PEU = re.compile(r"\bun peu\b(?!\s+(?:de\b|d['’]))", re.I)
 INVERSION = re.compile(r"\b([^\W\d_]+)-(?:t-)?(je|tu|il|elle|on|nous|vous|ils|elles)\b", re.I)
 
 
 ELISIONS = {"j": "je", "m": "me", "t": "te", "l": "le", "s": "se", "qu": "que", "d": "de", "n": "ne"}
 
 
+def quantifie(t):
+    """Le nom compté dans « beaucoup de X », ou None."""
+    if t is None or t.text.lower() not in QUANTITES:
+        return None
+    return next((c for c in t.children if c.dep_ in ("nmod", "obl:mod", "obl:arg", "obl")
+                 and any(x.text.lower() in ("de", "d'", "d’", "des") for x in c.children)), None)
+
+
 def cle(t):
     """Forme normalisée d'un mot (gère j', m', l'...)."""
     w = t.text.lower().replace("’", "'").rstrip("'")
     return ELISIONS.get(w, w)
+
+
+def categorie_nommee(t):
+    categorie = NOMS_DE_CATEGORIE.get(t.lemma_.lower())
+    if t.pos_ == "NOUN" or (categorie == "ŋepa" and t.dep_ in ("obj", "xcomp", "advmod")
+                            and t.head.lemma_ in ("parler", "comprendre", "apprendre")):
+        return categorie
+    return None
 
 
 def nombre_fr(t):
@@ -288,6 +373,8 @@ class Traducteur:
         self.originaux = {}  # mot de la phrase réécrite -> mot tapé (impératif : manger -> Mange)
         self.locutions = []  # pour chaque « devant » de la phrase analysée : la vraie locution, ou None
         self.substituts = {} # indice de jeton -> mot tapé, quand spaCy a analysé un mot de remplacement
+        self.un_peu = False  # la phrase disait « un peu » (réécrit « peu » pour l'analyse)
+        self.nlp.tokenizer.add_special_case("grands-parents", [{"ORTH": "grands-parents"}])
 
     # ---- analyse surlignée
     def texte_original(self, t):
@@ -415,10 +502,11 @@ class Traducteur:
             coupe = t.is_sent_start and prev is not None and prev.text not in ".!?;:"
             if w in F and (t.pos_ not in ("VERB", "AUX") or coupe
                            or t.dep_ in ("amod", "acl", "flat:name", "nmod", "appos")) \
-                    and prev is not None and (prev.pos_ not in ("DET", "ADP") or bas(prev) in SUJETS):
+                    and prev is not None and (prev.pos_ not in ("DET", "ADP") or bas(prev) in SUJETS
+                                              or (bas(prev) in CLITIQUES_AV and k > 1 and bas(toks[k - 2]) in SUJETS)):
                 j = k - 1
                 while j > 0 and bas(toks[j]) in CLITIQUES_AV and bas(toks[j]) not in SUJETS \
-                        and toks[j].pos_ != "DET":
+                        and (toks[j].pos_ != "DET" or bas(toks[j - 1]) in SUJETS):
                     j -= 1
                 s = toks[j]
                 if bas(s) in SUJETS or s.pos_ in ("NOUN", "PROPN") or j in noms:
@@ -429,8 +517,8 @@ class Traducteur:
                     cands = F[w]
                     inf, temps, p = next((c for c in cands if c[2] == p), cands[0])
                     nxt = toks[k + 1] if k + 1 < len(toks) else None
-                    transitif = nxt is not None and (nxt.pos_ in ("DET", "NOUN", "PROPN", "NUM")
-                                                     or bas(nxt) in POSSESSIFS)
+                    transitif = (nxt is not None and (nxt.pos_ in ("DET", "NOUN", "PROPN", "NUM")
+                                                      or bas(nxt) in POSSESSIFS))                         or bas(prev) in ("l'", "le", "la", "les")
                     # au présent : spaCy le connaît mieux ; le vrai temps est remis par set_morph
                     secours = SECOURS_TRANSITIFS if transitif else SECOURS_INTRANSITIFS
                     choix = [x for x in secours if CJ.conjuguer(x, "présent", p) != w]
@@ -495,6 +583,7 @@ class Traducteur:
         return {"m": "ki", "f": "xi", "n": "ŋi"}[g]
 
     def personne(self, verbe, sujet):
+        sujet = quantifie(sujet) or sujet
         if sujet is not None:
             if cle(sujet) in PRONOMS:
                 return PRONOMS[cle(sujet)][1]
@@ -525,6 +614,12 @@ class Traducteur:
         déterminants, épithètes, préposition) et ce qu'ils deviennent, moins les groupes
         imbriqués (possesseur, relative) qui sont relevés à part.
         """
+        compte = quantifie(t)
+        if compte is not None:
+            quantite = racine(t.text.lower())
+            nombre = None if "Plur" in compte.morph.get("Number") else "o"
+            self.noter(CATEGORIE_ROLE.get(role, "lieu"), [t], [quantite], "quantité : précision devant le nom")
+            return [quantite] + self.groupe_nominal(compte, role, notes, True, nombre)
         n0 = len(self.segments)
         res = self._groupe_nominal(t, role, notes, accent_tete, nombre_force)
         imbriques = self.segments[n0:]
@@ -541,9 +636,9 @@ class Traducteur:
         toks = [x for x in t.subtree if x.i not in deja and x.i not in hors and x.dep_ not in ("punct", "cc")]
         nb = next((re.match(rf".*-{role}([aeiou])$", w.lower()).group(1) for w in res
                    if re.match(rf".*-{role}([aeiou])$", w.lower())), "")
-        if "ǃ" in res and (t.i in self.noms or t.pos_ == "PROPN"):
-            ex = "nom propre : clic ǃ, le nom en API, puis un mot de catégorie (lama personne, lomu ville, " \
-                 "nuka pays) qui porte la trame et l'accent"
+        nom_seul = "ǃ" in res and (t.i in self.noms or t.pos_ == "PROPN" or categorie_nommee(t))
+        if nom_seul:
+            ex = "nom propre : clic ǃ, le nom en API, puis un mot de catégorie qui porte la trame et l'accent"
         elif t.pos_ == "PRON" and cle(t) in CORREL:
             ex = "mot du tableau croisé (qui, quoi, où, rien…) + trame"
         elif t.pos_ == "PRON":
@@ -555,7 +650,6 @@ class Traducteur:
                 ex += " · nom propre en apposition : ǃ + nom en API + lama"
         if nb:
             ex += f" · -{role}{nb} : {ROLE_TXT.get(role, role)}, {NOMBRE_TXT.get(nb, nb)}"
-        nom_seul = "ǃ" in res and (t.i in self.noms or t.pos_ == "PROPN")
         if not nom_seul and any(w[:2].isupper() and lc[max(i - 2, 0)] != "ǃ"
                                 for i, w in enumerate(lc) if i and w[:1].isalpha()):
             ex += " · accent sur le mot qui suit une épithète"
@@ -608,15 +702,21 @@ class Traducteur:
                            "relative : traitée comme une grande épithète, avant le nom, ouverte par ʘ ; "
                            "le mot qui suit est accentué")
         # tête
-        if t.i in self.noms or (t.pos_ == "PROPN" and t.text[:1].isupper()
+        categorie_empruntee = categorie_nommee(t)
+        if t.lemma_.lower().rstrip("s") in horaires.JOURS or t.text.lower().rstrip("s") in horaires.JOURS:
+            jour = next(j for j in horaires.JOURS if j in (t.lemma_.lower().rstrip("s"), t.text.lower().rstrip("s")))
+            return epithetes + nom_temps(jour, role + nombre)
+        if categorie_empruntee or t.i in self.noms or (t.pos_ == "PROPN" and t.text[:1].isupper()
                                 and not (t.i == t.sent.start and chercher(t.text))):
-            val = self.noms.get(t.i) or " ".join([t.text] + [c.text for c in t.children if c.dep_ == "flat:name"])
+            val = t.lemma_ if categorie_empruntee else self.noms.get(t.i) or " ".join(
+                [t.text] + [c.text for c in t.children if c.dep_ == "flat:name"])
             liste = val if isinstance(val, list) else [val]
             nb_nom = "a" if isinstance(val, list) else nombre
+            categorie = categorie_empruntee or self.categorie(t, role)
             tete = []
             for n_i, nom in enumerate(liste):     # plusieurs noms remplacés par « ils » : X tapi Y
                 tete += (["tapi"] if n_i else []) + ["ǃ", api(nom),
-                                                     accentuer(self.categorie(t, role) + "-" + role + nb_nom)]
+                                                     accentuer(categorie + "-" + role + nb_nom)]
             suite = []
             for cj in t.children:     # « Pierre et Marie »
                 if cj.dep_ == "conj" and cj.pos_ in ("NOUN", "PROPN", "PRON"):
@@ -627,8 +727,13 @@ class Traducteur:
             return [lc_n] if lc_n is not None else [f"«{t.text}»"]
         mot = cle(t)
         mods = []          # racines d'un composé, placées juste avant la tête
-        if t.pos_ == "PRON":
-            if mot in PRONOMS:
+        pronom_objet = t.dep_ in ("obj", "iobj") and mot in ("le", "la", "les", "lui")   # « je l'espère »
+        if t.pos_ == "PRON" or mot in PRONOMS_TONIQUES or pronom_objet:
+            if mot == "y":                        # « j'y vais » : là-bas
+                tete = CORREL["là-bas"]
+            elif mot == "en":                     # « il en parle » : de cela
+                tete, role = CORREL["cela"], "ŋ"
+            elif mot in PRONOMS:
                 tete = PRONOMS[mot][0]
             elif mot in CORREL:
                 tete = CORREL[mot]
@@ -783,6 +888,18 @@ class Traducteur:
             particules_v = ["ǁa"]
             v_temps = faire
             enfants = [c for c in enfants if c is not faire] + [c for c in faire.children if c.dep_ != "punct"]
+        if lemme_v == "devenir":
+            x = next((c for c in enfants if c.dep_ in ("xcomp", "obj", "advmod") and classe(c.lemma_) == "qualité"),
+                     None)
+            if x is not None:
+                lemme_v, particules_v = x.lemma_, ["ǀa"]
+                enfants = [c for c in enfants if c is not x]
+        if not chercher(lemme_v):
+            pronom = next((c for c in enfants if cle(c) in ("se", "me", "te", "nous", "vous")
+                           and c.dep_ in ("expl:comp", "expl:pv", "obj", "iobj")), None)
+            if pronom is not None and norm(f"se {lemme_v}") in COMPOSES:
+                lemme_v = f"se {lemme_v}"
+                enfants = [c for c in enfants if c is not pronom]
         aspect, parfait = None, False
         sujet = next((c for c in enfants if c.dep_ in ("nsubj", "nsubj:pass", "expl:subj")), None)
         if sujet is None:      # « Ça m'a fait pleurer » : sujet étiqueté dep
@@ -835,7 +952,9 @@ class Traducteur:
                 continue
             if predicat_nominal and d in ("det", "amod", "nmod", "nummod", "acl:relcl", "acl"):
                 continue          # précisions du nom de lieu, déjà rendues avec lui
-            if d == "advmod" and "Neg" in c.morph.get("Polarity"):
+            # devant un infinitif (« à ne plus comprendre »), spaCy ne marque pas la polarité
+            if d == "advmod" and ("Neg" in c.morph.get("Polarity") or low in ("ne", "n'", "n’")
+                                  or low in NEG and any(x.text.lower() in ("ne", "n'", "n’") for x in enfants)):
                 neg_toks.append(c)
                 if low in ("ne", "n'"):
                     neg_ne = True
@@ -843,6 +962,18 @@ class Traducteur:
                 elif low in NEG:
                     neg = [NEG[low]]
                     parfait = parfait or low in ("jamais", "encore")   # « je n'ai jamais vu »
+                continue
+            if d == "advmod" and low == "encore":
+                if any("Neg" in x.morph.get("Polarity") for x in enfants):
+                    neg = [NEG["encore"]]
+                else:
+                    passe = "Past" in v.morph.get("Tense") and "Part" in v.morph.get("VerbForm") and not cop
+                    particules_v = particules_v + ["ǀu" if passe else "ǀe"]
+                    self.noter("temps", [c], particules_v[-1:], "« encore » : particule de phase après le verbe")
+                continue
+            if d == "advmod" and low == "peu" and self.un_peu:
+                adverbes.append(racine("petit"))       # « un peu » : petit, placé devant le verbe
+                self.noter("adverbe", [c], adverbes[-1:], "« un peu » : la qualité « petit » devant le verbe")
                 continue
             if d == "advmod" and low in HABITUEL:
                 aspect = "u"                         # « souvent » : aspect habituel de la trame A
@@ -869,6 +1000,12 @@ class Traducteur:
                                                                      for y in x.children if y.dep_ == "case"):
                         du = any(y.text.lower() == "du" for y in x.children)
                         objets += self.groupe_nominal(x, "l", notes, nombre_force="o" if du else "i")
+                continue
+            if quantifie(c) is not None:             # « boire beaucoup d'eau »
+                objets += self.groupe_nominal(c, "l", notes)
+                continue
+            if d in ("xcomp", "advmod") and categorie_nommee(c) == "ŋepa":
+                objets += self.groupe_nominal(c, "l", notes)
                 continue
             if d == "advmod":
                 n_adv = len(adverbes)
@@ -1152,6 +1289,9 @@ class Traducteur:
                 t.lemma_ = "avoir"
                 if t.pos_ not in ("VERB", "AUX"):
                     t.pos_ = "VERB"
+            lus = formes().get(t.text.lower(), []) if t.pos_ == "VERB" and t.i not in self.substituts else []   # pas le mot de secours
+            if lus and t.lemma_ not in {x[0] for x in lus} | set(MODAUX) | {"avoir", "être"}:
+                t.lemma_ = next((x[0] for x in lus if x[1] == "présent"), lus[0][0])
             if t.pos_ in ("VERB", "AUX") and not chercher(t.lemma_) and t.lemma_ not in MODAUX                     and t.lemma_ not in ("avoir", "être"):
                 guess = self.infinitif(t.lemma_) or self.infinitif(t.text)
                 if guess and classe(guess) == "verbe":
@@ -1264,6 +1404,36 @@ class Traducteur:
     def traduire(self, phrase, _interne=False):
         if not _interne:
             self.segments, self.originaux = [], {}
+        phrase = preparer(phrase)
+        # heures, jours, dates : traduits à part, placés en tête (voir horaires.py)
+        morceaux = re.split(r"(?<=[.!?…])\s+(?=[A-ZÉÈÀÂ«])", phrase)
+        if len(morceaux) > 1 and any(horaires.extraire(x, lire_nombre)[1] for x in morceaux):
+            rendus = [self.traduire(x, _interne=True) for x in morceaux]
+            return " ".join(r[0].rstrip(".") + "." for r in rendus), [n for r in rendus for n in r[1]]
+        reste, moments, etat = horaires.extraire(phrase, lire_nombre)
+        if moments:
+            mots = horaires.ecrire(moments, nom_temps, nombre_puissances, "wa" if etat else "ta")
+            self.noter("temps", [], mots, "heure, jour ou date : le nombre après le nom donne le rang")
+            suite, notes = self.traduire(reste, _interne=True) if reste else ("", [])
+            tete = " ".join(mots)
+            if not suite:
+                return tete, notes
+            premier, _, apres = suite.partition(" ")
+            if premier in ("ha", "he", "hi", "ho"):      # la particule de phrase reste en tête
+                return f"{premier} {tete}, {apres}", notes
+            return f"{tete}, {suite}", notes
+        if m := INTERJECTION_RE.match(phrase):
+            mot = INTERJECTIONS[m[1].lower()]
+            tete = " ".join(chercher(mot)) if mot else "hi"
+            self.noter("autre", [m[1]], tete.split(), "réponse ou exclamation placée en tête")
+            suite, notes = self.traduire(m[2], _interne=True) if m[2] else ("", [])
+            return f"{tete}, {suite}" if suite else tete, notes
+        if m := INTERPELLATION_RE.match(phrase):
+            debut, notes = self.traduire(m[1] + m[3] + (m[4] or "."), _interne=True)
+            qui, autres = self.traduire(m[2][0].upper() + m[2][1:] + ".", _interne=True)
+            return f"{debut}, {qui}", notes + autres
+        # incise : « dit le juge » (spaCy attend le sujet avant le verbe)
+        phrase = INCISE_NOM_RE.sub(lambda m: f"{m[3].strip()} {m[1].lower()} {m[2] or ''}".strip() + m[4], phrase)
         # « Je pense donc je suis » : deux propositions, chacune avec son verbe
         une = len(re.findall(r"[.!?](?=\s|$)", phrase.strip())) <= 1 and not phrase.strip().endswith(("?", "!"))
         m = re.search(r",?\s+\b(donc|mais|puis|ensuite)\s+", phrase) if une else None
@@ -1283,6 +1453,8 @@ class Traducteur:
         phrase = phrase[:1].upper() + phrase[1:]
         if phrase.rstrip().endswith("?"):
             phrase = INVERSION.sub(lambda m: f"{m.group(2)} {m.group(1).lower()}", phrase)   # « vois-tu » -> « tu vois »
+        self.un_peu = bool(UN_PEU.search(phrase))
+        phrase = UN_PEU.sub("peu", phrase)        # spaCy coupe la phrase devant « un peu »
         phrase = self.idiomes(phrase)
         imp = self.imperatif(phrase) if len(re.findall(r"[.!?](?=\s|$)", phrase.strip())) <= 1 else None
         if imp:

@@ -152,7 +152,7 @@ details.sub .case{background:transparent}
     <div class="ligne" id="ana-fr"></div><div class="ligne" id="ana-lc"></div>
     <div class="rangs" id="ana-rangs"></div>
   </div>
-  <div class="bar"><button class="play" id="play">▶ Écouter</button><a class="btn ghost" id="dec" target="_blank">Décoder dans l'atelier</a><button class="ghost" id="copy">Copier</button><button class="ghost" id="vers-cons">Ouvrir dans Construire</button></div>
+  <div class="bar"><button class="play" id="play">▶ Écouter</button><button class="ghost" id="copy">Copier</button><button class="ghost" id="vers-cons">Ouvrir dans Construire</button></div>
   <audio id="audio"></audio>
 </div>
 <h2>Historique</h2><div class="hist" id="hist"><span class="hint">Les traductions de la session s'affichent ici.</span></div>
@@ -166,7 +166,6 @@ function show(r){
   cur=r; $('out').hidden=false; $('res').textContent=r.traduction; $('src').textContent=r.phrase;
   $('glose').textContent=r.glose?('Mot à mot : '+r.glose):'';
   $('notes').innerHTML=r.notes.map(n=>`<li>${esc(n)}</li>`).join('');
-  $('dec').href='/atelier?d='+encodeURIComponent(r.langue);
   analyse(r);
   window.derniereLangue=r.langue;
 }
@@ -553,11 +552,6 @@ class Gestionnaire(BaseHTTPRequestHandler):
             chemin = os.path.join(RACINE, "web", "exemples.html")
             if not os.path.exists(chemin):
                 return self._envoyer(404, "web/exemples.html introuvable : lance python outils/page_exemples.py")
-            return self._envoyer(200, open(chemin, encoding="utf-8").read())
-        if url.path == "/atelier":
-            chemin = os.path.join(RACINE, "web", "atelier.html")
-            if not os.path.exists(chemin):
-                return self._envoyer(404, "web/atelier.html introuvable : lance python outils/construire.py")
             return self._envoyer(200, open(chemin, encoding="utf-8").read())
         if url.path == "/api/lexique":
             from langue.lexique import RACINES, COMPOSES, LEX

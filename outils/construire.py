@@ -1,13 +1,11 @@
 """Reconstruit les fichiers dérivés du lexique.
 
-  web/atelier.html   l'atelier (construire et décoder des phrases), lexique intégré
   wiki/Lexique.md    le lexique en tableau lisible (page du wiki)
 
 Usage (depuis la racine du dépôt) : python outils/construire.py
 À relancer après chaque modification de langue/data/lexique.csv.
 """
 import csv
-import json
 import os
 
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -15,12 +13,6 @@ LEXIQUE = os.path.join(RACINE, "langue", "data", "lexique.csv")
 
 with open(LEXIQUE, encoding="utf-8") as f:
     lignes = list(csv.DictReader(f))
-
-# --- atelier
-lex = [{"r": l["racine"], "c": l["concept"], "k": l["classe"]} for l in lignes]
-modele = open(os.path.join(RACINE, "web", "src", "atelier_modele.html"), encoding="utf-8").read()
-page = modele.replace("/*LEX*/", json.dumps(lex, ensure_ascii=False, separators=(",", ":")))
-open(os.path.join(RACINE, "web", "atelier.html"), "w", encoding="utf-8").write(page)
 
 # --- wiki/Lexique.md
 TYPES = [("question", "po"), ("proche", "nu"), ("lointain", "mi"), ("quelque", "ne"), ("tout", "ke"), ("aucun", "ka")]
@@ -31,7 +23,7 @@ concepts = [l for l in lignes if l["classe"] != "corrélatif"]
 MENU = '[Accueil](Accueil.md) · [Prononciation](Prononciation.md) · [Phonologie](Phonologie.md) · [Le verbe](Le-verbe.md) · [Le nom](Le-nom.md) · [La phrase](La-phrase.md) · [Nombres](Nombres.md) · [Lexique](Lexique.md) · [Exemples](Exemples.md) · [Avantages](Avantages.md) · [Couverture](Couverture.md) · [Décisions](Decisions.md) · [Outils](Outils.md)'
 COMPOSITION = '''## Comment se forment les mots
 
-Les racines de 2 syllabes ne suffisent pas pour tout dire : avec la distance minimale de 2 traits, la grille n'en offre qu'environ 540, et le lexique en utilise 500. Les racines sont donc réservées aux concepts fréquents, et les autres mots se **composent** avec la grammaire déjà en place, sans règle nouvelle.
+Les racines de 2 syllabes ne suffisent pas pour tout dire : avec la distance minimale de 2 traits, la grille n'en offre qu'environ 540, et le lexique en utilise ''' + str(len(lignes)) + '''. Les racines sont donc réservées aux concepts fréquents, et les autres mots se **composent** avec la grammaire déjà en place, sans règle nouvelle.
 
 - **Nom composé** : les premières racines se placent devant la tête comme des épithètes, et la tête porte la trame et l'accent. kosa PIti-ta = à l'aube (commencer + jour) ; tifi LAma-wa = le professeur (école + personne).
 - **Verbe composé** : la précision se place devant le verbe comme un adverbe, et le verbe prend l'accent. lepe PEsun = il blanchit (blanc + devenir).
@@ -86,4 +78,4 @@ md += ["", "## Synonymes", "", f"{len(syn)} mots français rendus par une racine
        "| Mot | Rendu par | Racine |", "| --- | --- | --- |"]
 md += [f"| {c['mot']} | {c['composition']} | {forme(c)} |" for c in sorted(syn, key=lambda c: c["mot"])]
 open(os.path.join(RACINE, "wiki", "Lexique.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
-print(f"ok : web/atelier.html et wiki/Lexique.md ({len(lignes)} racines)")
+print(f"ok : wiki/Lexique.md ({len(lignes)} racines)")

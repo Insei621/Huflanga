@@ -278,7 +278,6 @@ rang,concept,classe,genre,racine,cout
 235,répondre,verbe,,jeta,0.9
 236,comprendre,verbe,,weka,0.9
 237,croire,verbe,,pele,1.1
-238,devenir,verbe,,pesu,0.9
 239,commencer,verbe,,kosa,0.9
 240,finir,verbe,,meto,0.8
 241,porter,verbe,,fika,1.0
@@ -287,7 +286,6 @@ rang,concept,classe,genre,racine,cout
 244,suivre,verbe,,pase,0.9
 245,aider,verbe,,lale,1.0
 246,perdre,verbe,,siji,1.0
-247,montrer,verbe,,jupo,0.9
 248,apprendre / étudier,verbe,,jaji,1.0
 249,oublier,verbe,,jasu,1.0
 250,sembler,verbe,,niwe,0.9
@@ -317,7 +315,6 @@ rang,concept,classe,genre,racine,cout
 274,manière / façon,nom,f,jeli,1.2
 275,raison,nom,f,sulo,1.2
 278,porte,nom,f,luse,1.2
-279,route / rue,nom,f,lesa,1.2
 281,argent,nom,m,mejo,1.3
 282,famille,nom,f,fame,1.4
 283,roi / chef,nom,m,wuso,1.4
@@ -327,8 +324,6 @@ rang,concept,classe,genre,racine,cout
 287,idée,nom,f,fito,1.4
 288,bruit / son,nom,m,fune,1.4
 289,voix,nom,f,kixi,1.5
-290,lumière,nom,f,foti,1.4
-291,ombre,nom,f,kuxa,1.5
 292,air,nom,m,mefa,1.4
 293,visage,nom,m,saso,1.4
 294,doigt,nom,m,waje,1.4
@@ -384,7 +379,6 @@ rang,concept,classe,genre,racine,cout
 344,espérer,verbe,,moso,1.3
 345,rêver,verbe,,somo,1.3
 346,combattre / se battre,verbe,,fepa,1.4
-347,remplir,verbe,,fasu,1.5
 348,couvrir,verbe,,wewi,1.4
 349,ajouter,verbe,,nuxu,1.5
 350,enlever / retirer,verbe,,paxu,1.5
@@ -405,7 +399,6 @@ rang,concept,classe,genre,racine,cout
 365,embrasser,verbe,,toxu,1.9
 366,danser,verbe,,naŋa,2.0
 367,sauter,verbe,,jefu,1.9
-368,lever,verbe,,sufe,1.9
 369,plier,verbe,,wufe,1.9
 370,mélanger,verbe,,felu,1.7
 371,verser,verbe,,luxa,1.8
@@ -469,10 +462,8 @@ rang,concept,classe,genre,racine,cout
 429,langage,nom,m,ŋepa,2.4
 430,nombre,nom,m,ŋota,2.4
 431,partie,nom,f,ŋeti,2.4
-432,bébé,nom,m,toŋa,2.4
 433,ennemi,nom,m,koŋu,2.4
 434,voisin,nom,m,fefi,2.4
-435,joie,nom,f,teŋu,2.4
 436,colère,nom,f,ŋulu,2.3
 438,faim,nom,f,waxo,2.4
 439,soif,nom,f,ŋuno,2.4
@@ -494,3 +485,6 @@ rang,concept,classe,genre,racine,cout
 456,trou,nom,m,siŋu,2.5
 457,été,nom,m,wiŋi,2.5
 458,hiver,nom,m,fuxa,2.5
+459,mesurer,verbe,,lajo,1.2
+460,dépendre,verbe,,sile,1.2
+461,causer,verbe,,wema,0.9

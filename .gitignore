@@ -8,3 +8,6 @@ venv/
 langue/data/externe/
 langue/data/essai_rag.log
 _site/
+textes/
+resultats/
+livres/

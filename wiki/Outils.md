@@ -8,7 +8,6 @@
 | Construire | `Construire.bat` (onglet de l'interface) | fabriquer une phrase case par case, dans l'ordre de la langue ; retrouver les réglages d'une phrase | idem |
 | Exemples | `web/exemples.html` | toutes les formulations, avec la nuance de sens | un navigateur |
 | Constellation | `web/constellation.html` | les 60 syllabes comme une constellation QAM, avec un curseur de bruit | un navigateur |
-| Atelier | `web/atelier.html` | construire un mot, décoder une phrase mot par mot | un navigateur |
 | Page d'écoute | `web/ecoute.html` | entendre les sons, tests d'écoute dans le bruit | un navigateur |
 | Générateur de lexique | `langue/generer_lexique.py` | attribuer les racines aux concepts | Python |
 
@@ -21,6 +20,18 @@ python -m spacy download fr_core_news_lg    # ~550 Mo ; version légère : fr_co
 
 Pour la voix, il faut **espeak-ng** : le `.msi` sur https://github.com/espeak-ng/espeak-ng/releases (Windows),
 `brew install espeak-ng` (macOS), `sudo apt install espeak-ng` (Linux).
+
+Voix naturelle (facultatif, recommandé) : **Piper**, une voix neuronale finnoise qui tourne hors ligne.
+
+```bash
+pip install piper-tts
+# la voix (~63 Mo), à mettre dans langue/data/externe/voix/ (dossier non versionné)
+curl -L -o langue/data/externe/voix/fi_FI-harri-medium.onnx https://huggingface.co/rhasspy/piper-voices/resolve/main/fi/fi_FI/harri/medium/fi_FI-harri-medium.onnx
+curl -L -o langue/data/externe/voix/fi_FI-harri-medium.onnx.json https://huggingface.co/rhasspy/piper-voices/resolve/main/fi/fi_FI/harri/medium/fi_FI-harri-medium.onnx.json
+```
+
+Si Piper ou la voix manque, `langue/synth.py` reprend espeak-ng tout seul. Pour forcer espeak :
+variable d'environnement `HUFLANGA_VOIX=espeak`.
 
 ## Le traducteur
 
@@ -59,7 +70,7 @@ enseigner,apprendre+ǁa,verbe,   -> jaji-pa ǁa = j'enseigne (je fais apprendre)
 regarder,voir,verbe,            -> simple synonyme de maka
 ```
 
-Puis `python outils/construire.py` (lexique et atelier) et `python outils/page_exemples.py` (exemples).
+Puis `python outils/construire.py` (lexique) et `python outils/page_exemples.py` (exemples).
 
 **Une nouvelle racine** (concept fréquent seulement) : une ligne à la fin de `langue/data/concepts.csv`, puis
 `python -m langue.generer_lexique` (incrémental : les racines existantes ne bougent pas ; ne jamais utiliser
@@ -87,7 +98,7 @@ Puis `python outils/construire.py` (lexique et atelier) et `python outils/page_e
 
 | Commande | Met à jour |
 | --- | --- |
-| `python outils/construire.py` | `wiki/Lexique.md`, `web/atelier.html` |
+| `python outils/construire.py` | `wiki/Lexique.md` |
 | `python outils/page_exemples.py` | `wiki/Exemples.md`, `wiki/Avantages.md`, `web/exemples.html` |
 | `python outils/page_ecoute.py` | `web/ecoute.html` (il faut espeak-ng et ffmpeg) |
 
@@ -100,13 +111,14 @@ langue/
   traducteur.py        français -> langue
   inverse.py           langue -> français
   decomposer.py        phrase -> réglages de Construire
+  horaires.py          heures, jours, dates, style télégraphique
   conjugaison.py       conjugueur français
   lexique.py           lexique partagé, noms propres en API
-  synth.py             synthèse vocale
+  synth.py             synthèse vocale (Piper, espeak-ng en secours)
   generer_lexique.py   attribution des racines
   data/                concepts, racines, composés
 outils/                générateurs de pages
-web/                   pages autonomes (atelier, écoute, exemples)
+web/                   pages autonomes (écoute, exemples)
 ```
 
 ## Limites connues
@@ -116,4 +128,20 @@ web/                   pages autonomes (atelier, écoute, exemples)
   phrases longues et les formes qui existent à deux temps (« il vit » : vivre ou voir).
 - **Noms propres** : la transcription en API suit les règles de lecture du français ; un nom étranger est approximatif.
 - **Sens inverse** : sans articles dans la langue, la relecture devine « des » / « les » / « de ».
-- **Voix** : espeak-ng avec une voix finnoise, robotique mais suffisante pour juger si les sons se distinguent.
+- **Voix** : Piper (voix neuronale finnoise). Le finnois n'a ni `w`, ni `x`, ni `ʔ` : ils sont rendus par `v`, `h` et
+  une attaque franche. Les clics sont synthétisés à part et collés entre les morceaux, ce qui coupe un peu la mélodie de
+  la phrase. La négation reste dans le fil de la phrase, accentuée : c'est l'accent qui la fait monter (le ton haut n'est pas réglable avec Piper). Secours : espeak-ng, robotique.
+
+## Tester la langue sur des textes (hors ligne)
+
+| Raccourci | Ce qu'il fait |
+| --- | --- |
+| `Analyser textes.bat` | traduit les textes du dossier `textes/` et écrit dans `resultats/` les mots manquants à décider |
+| `Ajouter mes choix.bat` | ajoute au lexique les mots acceptés dans `resultats/a_decider.csv` |
+| `Chercher les erreurs.bat` | aller-retour sur `textes/` et `livres/`, liste les phrases suspectes dans `resultats/erreurs.md` |
+
+- `python outils/audit_traduction.py --sans-racine MOT texte.txt` : retire une racine pour voir ce qui en dépend,
+  sans toucher au dictionnaire.
+- `python outils/obsidian.py` : régénère le graphe des mots pour Obsidian.
+- Vérifications : `python outils/test_traducteur.py`, `test_familles.py`, `test_horaires.py`,
+  `test_audit_traduction.py`, `test_analyser_textes.py`.

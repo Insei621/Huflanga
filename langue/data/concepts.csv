@@ -236,7 +236,6 @@ rang,concept,classe,genre
 235,répondre,verbe,
 236,comprendre,verbe,
 237,croire,verbe,
-238,devenir,verbe,
 239,commencer,verbe,
 240,finir,verbe,
 241,porter,verbe,
@@ -245,7 +244,6 @@ rang,concept,classe,genre
 244,suivre,verbe,
 245,aider,verbe,
 246,perdre,verbe,
-247,montrer,verbe,
 248,apprendre / étudier,verbe,
 249,oublier,verbe,
 250,sembler,verbe,
@@ -275,7 +273,6 @@ rang,concept,classe,genre
 274,manière / façon,nom,f
 275,raison,nom,f
 278,porte,nom,f
-279,route / rue,nom,f
 281,argent,nom,m
 282,famille,nom,f
 283,roi / chef,nom,m
@@ -285,8 +282,6 @@ rang,concept,classe,genre
 287,idée,nom,f
 288,bruit / son,nom,m
 289,voix,nom,f
-290,lumière,nom,f
-291,ombre,nom,f
 292,air,nom,m
 293,visage,nom,m
 294,doigt,nom,m
@@ -342,7 +337,6 @@ rang,concept,classe,genre
 344,espérer,verbe,
 345,rêver,verbe,
 346,combattre / se battre,verbe,
-347,remplir,verbe,
 348,couvrir,verbe,
 349,ajouter,verbe,
 350,enlever / retirer,verbe,
@@ -363,7 +357,6 @@ rang,concept,classe,genre
 365,embrasser,verbe,
 366,danser,verbe,
 367,sauter,verbe,
-368,lever,verbe,
 369,plier,verbe,
 370,mélanger,verbe,
 371,verser,verbe,
@@ -427,10 +420,8 @@ rang,concept,classe,genre
 429,langage,nom,m
 430,nombre,nom,m
 431,partie,nom,f
-432,bébé,nom,m
 433,ennemi,nom,m
 434,voisin,nom,m
-435,joie,nom,f
 436,colère,nom,f
 438,faim,nom,f
 439,soif,nom,f
@@ -452,3 +443,6 @@ rang,concept,classe,genre
 456,trou,nom,m
 457,été,nom,m
 458,hiver,nom,m
+459,mesurer,verbe,
+460,dépendre,verbe,
+461,causer,verbe,

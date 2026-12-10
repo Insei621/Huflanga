@@ -20,7 +20,7 @@ Elle privilégie la **robustesse à l'oreille** : seuls les traits qu'on disting
 et une erreur produit de préférence un mot impossible plutôt qu'un autre mot valide.
 
 > Huflanga · conçue par Keryan Taruffi · **v0.1**, en cours de conception. La grammaire de base est complète et testée à l'écoute. Le lexique compte
-> 500 racines et plus de 400 composés et synonymes.
+> 489 racines et plus de 2400 composés et synonymes.
 
 ## Principes de conception
 
@@ -68,11 +68,11 @@ Chaque fonction grammaticale est un paramètre discret, porté par un trait phon
 - [x] Nombres décimaux (chiffres + exposant, virgule bi)
 - [x] Tests d'écoute : chiffres dans le bruit, clics, accent après l'épithète
 - [ ] Lexique « une voix par langue » : vraies listes de fréquence dans plusieurs langues
-- [x] Lexique étendu à 500 racines (générateur incrémental : les racines existantes ne changent pas) et composition pour le reste
+- [x] Lexique étendu à environ 500 racines (générateur incrémental : les racines existantes ne changent pas) et composition pour le reste
 - [x] Traducteur dans les deux sens (langue -> français, avec conjugueur et glose)
 - [ ] Continuer les traductions pour trouver les trous restants
-- [ ] Meilleur synthé (voix plus naturelle)
+- [x] Meilleur synthé (voix neuronale Piper ; espeak-ng en secours)
 
 Lexique complet : [Lexique](Lexique.md).
 
-Outils : l'atelier (`web/atelier.html`, construire et décoder des phrases), la page d'écoute (`web/ecoute.html`, sons et tests) et le traducteur (`langue/traducteur.py`). Voir le [README](../README.md).
+Outils : l'interface (`Traducteur.bat` / `Construire.bat` : traduire, construire et décomposer des phrases), la page d'écoute (`web/ecoute.html`, sons et tests) et le traducteur (`langue/traducteur.py`). Voir le [README](../README.md).

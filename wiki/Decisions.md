@@ -52,6 +52,14 @@ Décisions prises en traduisant et en construisant des phrases, avec leur raison
   *savoir* et *connaître* restent deux racines : savoir un fait n'est pas connaître une personne ou un lieu.
   Les cinq racines libérées rejoignent les places libres pour de nouveaux concepts.
 
+## Composition et racines ajoutées après la v0.1
+
+- **Organisation.** *Nupe JAto* associe « lier » et « ranger » pour dire « organiser » au sens de mettre des parties en ordre et de les relier. Le même composé avec une trame nominale désigne l’organisation.
+- **Condition nécessaire.** *Sile* signifie « dépendre de » au sens où un élément est nécessaire à un autre. « A permet B » présente une possibilité, tandis que « B dépend de A » pose A comme condition. *Sile pali* désigne une condition et *avant + sile pali* un prérequis. Le mode *-we* continue de servir pour une proposition hypothétique (« si… »).
+- **Mesure.** *Lajo* signifie « mesurer selon une unité ou une échelle ». L’emploi nominal donne « mesure ». Une unité identifiée, comme le mètre, suit la règle des noms propres avec *lajo* comme mot de catégorie. Compter donne le nombre d’éléments. Mesurer donne une valeur sur une échelle.
+- **Cause.** *Wema* signifie « causer, produire un effet ». Son emploi nominal donne « cause ». *Wema meto pali* désigne l’effet obtenu. *Sulo* sert à donner une raison, comme le motif d’une décision.
+- **Dérivation productive.** Pour préciser l’action, le résultat, l’agent, le lieu, l’instrument ou le domaine de savoir, on emploie les têtes décrites dans [Le nom](Le-nom.md#noms-daction-de-résultat-et-de-fonction). Les langues, les monnaies et les unités nommées empruntent la construction des [noms propres](Le-nom.md#noms-propres).
+
 ## Pistes pour la v0.2
 
 La v0.1 est gelée (étiquette git `v0.1`). Ces changements touchent la grammaire, le traducteur et une partie du
@@ -77,3 +85,26 @@ grammaire v0.1 : les compositions concernées se réécriront automatiquement.
   « être (quelque part) » ?
 - **Aspect neutre ou perfectif** (*-a* / *-i*) : la différence est réelle dans la langue, mais le français ne la
   rend qu'au passé simple. À illustrer par plus d'exemples.
+
+## Racines fusionnées
+
+Neuf racines faisaient doublon avec une règle de la langue. Elles sont devenues des composés ou des synonymes
+(498 → 489 racines).
+
+| Ancienne racine | Se dit maintenant | Règle utilisée |
+| --- | --- | --- |
+| devenir | être + *ǀa* | phase « se mettre à » |
+| montrer | voir + *ǁa* | causatif (faire voir) |
+| remplir | plein + *ǁa* | causatif |
+| lever | monter + *ǁa* | causatif |
+| joie | heureux | qualité employée comme nom |
+| lumière | clair | idem |
+| ombre | sombre | idem |
+| route, rue | chemin | synonymes |
+| bébé | petit + enfant | composé |
+
+## Heures et jours
+
+Les heures et les dates réutilisent l'ordinal (nombre après le nom) : aucune règle ni racine nouvelle. Les jours
+de la semaine, eux, ont chacun un nom composé tiré de la vie ordinaire (travail, course, enfants, fête, fatigue,
+marché, calme) : plus vivant et plus court qu'un numéro. Ce choix reflète une semaine à la française.

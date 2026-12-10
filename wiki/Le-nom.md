@@ -124,6 +124,21 @@ Un tableau croisé inspiré de l'espéranto : une première syllabe donne le typ
 | Tout | tout le monde | tout | partout | toujours |  |  |  |
 | Aucun | personne | rien | nulle part | jamais |  |  |  |
 
+## Noms d’action, de résultat et de fonction
+
+Une racine verbale peut se lire comme un nom avec une trame nominale. Ainsi, *woni-la* désigne une rencontre employée comme objet. Pour préciser le sens d’un composé, on place la racine de l’activité devant une tête nominale. La tête porte l’accent et la trame du nom.
+
+| Sens voulu | Composition | Exemple à l’objet singulier |
+| --- | --- | --- |
+| Action, activité | verbe + *papu* (faire) | *kojo PApu-la* « la construction », l’action de construire |
+| Résultat ou produit | verbe + *meto pali* (finir + chose) | *kojo meto PAli-la* « le produit », la chose obtenue par fabrication |
+| Agent | verbe + *lama* (personne) | *naki LAma-la* « la personne qui travaille » |
+| Lieu dédié | verbe + *joma* (lieu) | *naki JOma-la* « le lieu de travail » |
+| Instrument | verbe + *ŋoni* (outil) | *lajo ŊOni-la* « l’instrument de mesure » |
+| Domaine de savoir | activité + *kupa* (savoir) | *lajo KUpa-la* « la science de la mesure » |
+
+La tête *mami* précise un bâtiment. On peut employer *joma* pour un lieu de travail en plein air et *mami* pour un bâtiment de travail. Une rencontre, une demande ou une mesure peuvent aussi employer la racine seule si le sens du nom est clair.
+
 ## Noms propres
 
 Un nom propre se prononce dans sa langue d'origine et s'écrit en API (ou comme on veut l'écrire). Le clic ǃ
@@ -135,8 +150,13 @@ l'annonce, puis un **mot de catégorie** porte la trame et l'accent : c'est cet 
 | Ville | lomu | ǃ ʂâŋxàɪ LOmu-pa = à Shanghai |
 | Village | kowe | ǃ lermite KOwe-ka mami = la maison de l'Hermite |
 | Pays, région | nuka | ǃ ʈʂʊ́ŋkwǒ NUka-fa = vers la Chine |
+| Langue | ŋepa | ǃ fʁɑ̃sɛ ŊEpa-la = le français (objet) |
+| Monnaie | mejo | ǃ øʁo MEjo-la = l’euro (objet) |
+| Unité de mesure | lajo | ǃ mɛtʁ LAjo-la = le mètre (unité, objet) |
 | Rivière, montagne, animal | kime, kisu, jimi | |
 | Autre | pali | |
+
+Pour nommer une langue, une monnaie ou une unité, on emprunte son nom avec le clic ǃ et on ajoute le mot de catégorie. *Ŋepa* seul désigne le langage, *mejo* l’argent et *lajo* une mesure. Pour préciser une quantité, on conserve la notation des nombres et on indique le nom de l’unité.
 
 ## Prépositions de lieu
 

@@ -74,3 +74,42 @@ Le nombre se place **juste devant ce qu'il compte**, après un éventuel possess
 
 **Ordinal** : le nombre *après* le nom donne le rang ; *avant*, la quantité. *wuji-ta vu* = au 9e mois
 (septembre) ; *vu wuji* = 9 mois. **Superlatif** : qualité + 1, *tupu ve TIju-la* = le plus grand fruit.
+
+## Les jours de la semaine
+
+Chaque jour a son nom : ce qu'on y vit, suivi de *piti* (jour).
+
+| Jour | Huflanga | Le jour de… |
+| --- | --- | --- |
+| lundi | *naki PIti* | travail |
+| mardi | *wupa PIti* | la course |
+| mercredi | *laka PIti* | les enfants |
+| jeudi | *ŋume PIti* | la fête |
+| vendredi | *telo PIti* | la fatigue |
+| samedi | *ŋomu PIti* | marché |
+| dimanche | *ŋika PIti* | calme, repos |
+
+## Heures et dates
+
+Pour les heures et les dates, une seule règle, celle de l'ordinal : **le nombre après le nom donne le rang**. Avant le nom, il compte
+(une durée).
+
+| Sens | Huflanga | Mot à mot |
+| --- | --- | --- |
+| à 8 heures | *tome-ta do* | heure, la 8e |
+| à 8 heures 45 | *tome-ta do pupi TOme-ta du-ga va* | heure 8, minute 45 |
+| il est 8 heures | *tome-wa do* | l'heure (sujet) est la 8e |
+| à 8 heures du soir | *tome-ta do luwa-ta* | heure 8, au soir |
+| à midi | *jeno PIti-ta* | au milieu du jour |
+| lundi | *naki PIti-ta* | jour du travail |
+| nous sommes mercredi | *laka PIti-wa* | jour des enfants (sujet) |
+| en octobre | *wuji-ta ve-ga* | mois n° 10 |
+| le 2 octobre | *wuji-ta ve-ga piti-ta di* | mois 10, jour 2 |
+| en 1872 | *wuna-ta ve gi do-ge vi-ga di* | année 1872 |
+| 8 heures (de marche) | *do tome* | huit heures (durée) |
+
+- **Ordre** : du plus large au plus précis (jour de la semaine, mois, jour, année, heure, minute, moment).
+- **« Et quart », « et demie », « moins le quart »** n'ont pas de mot : on dit les minutes (15, 30, 45).
+- **Style télégraphique** : « Quitté Londres, mercredi 2 octobre, 8 heures 45 soir. » se dit en plaçant le moment
+  en tête, puis la phrase avec « on » : *laka PIti-ta wuji-ta ve-ga piti-ta di tome-ta do pupi TOme-ta du-ga va
+  luwa-ta, ǃ lɔ̃dʁ LAma-la tiwo-ku-pi.*

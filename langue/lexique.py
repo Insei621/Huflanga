@@ -76,9 +76,9 @@ with open(os.path.join(DATA, "composes.csv"), encoding="utf-8") as f:
         if mot in LEX:
             continue  # une racine du lexique a priorité sur un composé
         COMPOSES[mot] = {"parties": parties, "classe": r["classe"], "genre": r.get("genre", "")}
+        INVERSE_CLASSE.setdefault((tuple(parties), r["classe"]), r["mot"])
         if len(parties) > 1:
             INVERSE_COMPOSES.setdefault(tuple(parties), r["mot"])
-            INVERSE_CLASSE.setdefault((tuple(parties), r["classe"]), r["mot"])
 
 
 def chercher(lemme):
@@ -160,6 +160,13 @@ class Voisins:
 # Le traducteur ne connaît pas la langue d'origine : il applique les règles de lecture du français,
 # ce qui convient aux noms français et donne une approximation pour les autres.
 NOMS_PROPRES = {}      # API -> graphie d'origine (mémoire de la session, pour la relecture)
+NOMS_DE_CATEGORIE = {
+    "français": "ŋepa", "anglais": "ŋepa", "espagnol": "ŋepa", "allemand": "ŋepa",
+    "italien": "ŋepa", "chinois": "ŋepa", "japonais": "ŋepa",
+    "euro": "mejo", "dollar": "mejo", "yen": "mejo", "yuan": "mejo",
+    "mètre": "lajo", "kilomètre": "lajo", "centimètre": "lajo", "millimètre": "lajo",
+    "gramme": "lajo", "kilogramme": "lajo", "litre": "lajo", "millilitre": "lajo",
+}
 
 _VOY_FR = "aeiouyéèêëàâîïôöûùü"
 _NASALES = [("ain", "ɛ̃"), ("aim", "ɛ̃"), ("ein", "ɛ̃"), ("oin", "wɛ̃"), ("ien", "jɛ̃"), ("ean", "ɑ̃"),

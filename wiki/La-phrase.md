@@ -131,3 +131,17 @@ fermeture est un mot fixe (*nipa-ta*, *miki*) ou un accent, et que « ʘ ʘ ʘ �
 | Ville | lomu | ǃ ʂâŋxàɪ LOmu-pa = à Shanghai |
 | Rivière, montagne, animal | kime, kisu, jimi |  |
 | Autre | pali (chose) |  |
+
+## Tournures françaises courantes
+
+| En français | En Huflanga | Remarque |
+| --- | --- | --- |
+| ne… que | « seulement » | je n'ai qu'un chat = j'ai seulement un chat |
+| il y a (une chose) | exister | « il y a deux ans » (= avant) est une autre tournure |
+| encore | phase *ǀe* (continuer) ou *ǀu* (reprendre) | pas de mot à part |
+| un peu | petit | |
+| ce qui, ce que | la chose qui, la chose que | |
+| ne… point | ne… pas | |
+| y (j'y vais) | là-bas | |
+| en (il en parle) | de cela | |
+| « Oui, monsieur. » | réponse, virgule, puis le nom appelé | sans verbe |
