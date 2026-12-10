@@ -2892,57 +2892,57 @@
 6204,gestionnaire,qualité,,travail+important,composition proposée,0.70,information,travail+ensemble | outil+important,,ranger+travailler+prêt,Qui organise ou administre une activité — ranger indique la gestion. [codex]
 6205,faille,nom,f,difficile+fenêtre,composition proposée,0.49,force,trou+raison | difficile+partie,,casser+mince+trou,Une fente dans une matière ou un terrain — trou indique l’ouverture créée par la rupture. [codex]
 6206,humanitaire,qualité,,travail+étranger,composition proposée,0.63,scientifique,paix+étranger | guerre+étranger,,aider+personne+propre,Qui vise à aider des personnes en difficulté — aider précise le but. [codex]
-6207,indemnité,nom,f,verser+maladie,composition proposée,0.47,fraction,verser+raison | verser+personne,,,
+6207,indemnité,nom,f,verser+maladie,composition proposée,0.47,fraction,verser+raison | verser+personne,,perdre+retourner+argent,Une somme versée pour compenser une perte — retourner indique la compensation. [codex]
 6208,chauffe,verbe,,chauffer,sens proche,0.77,chauffer,,,,
 6210,répétition,nom,f,multiplication,sens proche,0.75,multiplication,,,,
-6215,ose,verbe,,vouloir+aimer,composition proposée,0.32,peur,pourri+aimer | facile+aimer,,,
-6218,châssis,nom,m,toit+métal,composition proposée,0.65,moteur,toit+roue | voiture+toit,,,
-6219,accroître,verbe,,permettre+gagner,composition proposée,0.70,mesurer,promettre+couvrir | promettre+gagner,,,
-6223,frein,nom,m,faible+roue,composition proposée,0.66,levier,important+roue | rapide+roue,,,
-6224,vigne,nom,m,terre+fruit,composition proposée,0.58,plante,fruit+forêt | montagne+graine,,,
-6228,périmètre,nom,m,ensemble+champ,composition proposée,0.62,champ,près+champ | nombre+champ,,,
-6231,calcaire,qualité,,sable+important,composition proposée,0.69,sable,sable+faible | sable+lisse,,,
-6233,capitalisme,nom,m,peuple+marché,composition proposée,0.65,mouvement,monde+guerre | peuple+monde,,,
-6236,renouvelable,qualité,,compter+nouveau,composition proposée,0.66,électricité,compter+important | compter+propre,,,
-6237,entente,nom,f,paix+manière,composition proposée,0.59,promesse,paix+idée | accepter+paix,,,
-6238,tete,nom,f,tête+pou,composition proposée,0.51,tête,tête+lit | tête+queue,,,
-6240,piège,nom,m,trou+ennemi,composition proposée,0.48,ennemi,ennemi+bras | main+ennemi,,,
+6215,ose,verbe,,vouloir+aimer,composition proposée,0.32,peur,pourri+aimer | facile+aimer,,craindre+sans+essayer,Essaie malgré la peur ou la difficulté — sans craindre indique l’audace de l’essai. [codex]
+6218,châssis,nom,m,toit+métal,composition proposée,0.65,moteur,toit+roue | voiture+toit,,partie+tenir+bois,Une structure rigide qui tient les pièces d’un ensemble — tenir indique le rôle du cadre. [codex]
+6219,accroître,verbe,,permettre+gagner,composition proposée,0.70,mesurer,promettre+couvrir | promettre+gagner,,grand+devenir+ǁa,Rendre plus grand — ǁa transforme le changement en action causée. [codex]
+6223,frein,nom,m,faible+roue,composition proposée,0.66,levier,important+roue | rapide+roue,,roue+lent+outil,Un dispositif qui ralentit une roue — lent indique le résultat voulu. [codex]
+6224,vigne,nom,m,terre+fruit,composition proposée,0.58,plante,fruit+forêt | montagne+graine,,monter+fruit+arbre,La plante grimpante qui produit le raisin — monter décrit la façon dont pousse la plante. [codex]
+6228,périmètre,nom,m,ensemble+champ,composition proposée,0.62,champ,près+champ | nombre+champ,,bord+long+nombre,La longueur mesurée tout autour d’une figure ou d’un lieu — bord indique la ligne à mesurer. [codex]
+6231,calcaire,qualité,,sable+important,composition proposée,0.69,sable,sable+faible | sable+lisse,,?,« calcaire » n'est pas dans la liste — Les racines ne distinguent pas cette roche. [codex]
+6233,capitalisme,nom,m,peuple+marché,composition proposée,0.65,mouvement,monde+guerre | peuple+monde,,argent+garder+manière,Un système où les moyens de production sont principalement privés — garder évoque la possession de moyens. [codex]
+6236,renouvelable,qualité,,compter+nouveau,composition proposée,0.66,électricité,compter+important | compter+propre,,nouveau+devenir+facile,Qui peut se refaire ou se reconstituer — devenir indique le renouvellement. [codex]
+6237,entente,nom,f,paix+manière,composition proposée,0.59,promesse,paix+idée | accepter+paix,,ensemble+accepter+idée,Un accord entre plusieurs personnes — ensemble indique l’acceptation commune. [codex]
+6238,tete,nom,f,tête+pou,composition proposée,0.51,tête,tête+lit | tête+queue,,tête,La partie supérieure du corps qui contient le cerveau — tête est la même forme avec son accent. [codex]
+6240,piège,nom,m,trou+ennemi,composition proposée,0.48,ennemi,ennemi+bras | main+ennemi,,cacher+prendre+outil,Un dispositif caché qui sert à capturer — cacher indique la façon de surprendre. [codex]
 6242,entreprendre,verbe,,expérimenter,sens proche,0.79,expérimenter,,,,
-6245,ascenseur,nom,m,toit+chambre,composition proposée,0.69,escalier,voiture+toit | toit+endroit,,,
+6245,ascenseur,nom,m,toit+chambre,composition proposée,0.69,escalier,voiture+toit | toit+endroit,,monter+personne+boîte,Une cabine qui transporte des personnes vers un autre étage — monter indique son mouvement. [codex]
 6249,anciennement,nom,m,autrefois,sens proche,0.70,autrefois,,,,
 6252,visualiser,verbe,,utiliser,sens proche,0.76,utiliser,,,,
-6253,athlète,nom,m,jeune+saison,composition proposée,0.33,chanteur,saison+homme | jeune+année,,,
-6255,grain,nom,m,sel+graine,composition proposée,0.61,sel,sel+cheveu | lisse+sel,,,
-6257,rétablir,verbe,,garder+construire,composition proposée,0.68,conserver,construire+combattre | promettre+construire,,,
-6258,incarner,verbe,,jouer+devenir,composition proposée,0.64,devenir,montrer+devenir | devenir+chanter,,,
+6253,athlète,nom,m,jeune+saison,composition proposée,0.33,chanteur,saison+homme | jeune+année,,corps+jouer+personne,Une personne entraînée pour pratiquer un sport — corps indique l’activité physique. [codex]
+6255,grain,nom,m,sel+graine,composition proposée,0.61,sel,sel+cheveu | lisse+sel,,petit+graine,Un petit élément végétal qu’on peut semer ou manger — graine donne le sens principal. [codex]
+6257,rétablir,verbe,,garder+construire,composition proposée,0.68,conserver,construire+combattre | promettre+construire,,bon+retourner,Ramener à un bon état antérieur — retourner indique le retour. [codex]
+6258,incarner,verbe,,jouer+devenir,composition proposée,0.64,devenir,montrer+devenir | devenir+chanter,,idée+corps+montrer,Donner une forme concrète et visible à une idée — corps indique sa forme concrète. [codex]
 6260,transférer,verbe,,conserver,sens proche,0.76,conserver,,,,
-6262,sénateur,nom,m,loi+ami,composition proposée,0.52,professeur,père+loi | premier+homme,,,
-6264,new,qualité,,chaussure+sale,composition proposée,0.19,chaussure,chaussure+noir | chaussure+bleu,,,
-6265,baptême,nom,m,père+fête,composition proposée,0.38,fête,roi+fête | fête+enfant,,,
-6267,racisme,nom,m,peuple+langage,composition proposée,0.55,mensonge,langage+guerre | combattre+langage,,,
-6270,pédagogie,nom,f,école+langage,composition proposée,0.58,science,école+travail | école+manière,,,
-6271,moule,nom,m,lisse+trou,composition proposée,0.57,four,cuire+trou | lisse+couteau,,,
+6262,sénateur,nom,m,loi+ami,composition proposée,0.52,professeur,père+loi | premier+homme,,?,« sénateur » n'est pas dans la liste — Il manque le repère propre à cette assemblée. [codex]
+6264,new,qualité,,chaussure+sale,composition proposée,0.19,chaussure,chaussure+noir | chaussure+bleu,,nouveau,"Nouveau, si l’adjectif anglais est visé — nouveau traduit directement cet emploi. [codex]"
+6265,baptême,nom,m,père+fête,composition proposée,0.38,fête,roi+fête | fête+enfant,,dieu+eau+fête,Une cérémonie où l’on utilise de l’eau pour accueillir dans une communauté chrétienne — eau indique le geste caractéristique. [codex]
+6267,racisme,nom,m,peuple+langage,composition proposée,0.55,mensonge,langage+guerre | combattre+langage,,peuple+détester+manière,Le rejet de personnes à cause de leur origine réelle ou supposée — peuple désigne l’origine attribuée aux personnes visées. [codex]
+6270,pédagogie,nom,f,école+langage,composition proposée,0.58,science,école+travail | école+manière,,apprendre+aider+manière,La façon dont on aide des personnes à apprendre — aider indique la fonction. [codex]
+6271,moule,nom,m,lisse+trou,composition proposée,0.57,four,cuire+trou | lisse+couteau,,remplir+tenir+boîte,Un récipient qui donne sa forme à une matière — tenir indique que le récipient maintient la matière en forme. [codex]
 6272,croître,verbe,,grandir,sens proche,0.74,grandir,,,,
-6275,coffret,nom,m,livre+boîte,composition proposée,0.49,boîte,métal+livre | sac+boîte,,,
-6276,best,nom,m,chat+chambre,composition proposée,0.27,chaise,lit+chat | table+chat,,,
+6275,coffret,nom,m,livre+boîte,composition proposée,0.49,boîte,métal+livre | sac+boîte,,petit+fermer+boîte,Une petite caisse qu’on peut fermer — petit indique le format. [codex]
+6276,best,nom,m,chat+chambre,composition proposée,0.27,chaise,lit+chat | table+chat,,premier+personne,"La meilleure personne dans un groupe, pour l’emploi nominal anglais — premier indique la place supérieure. [codex]"
 6278,certitude,nom,f,vérité,sens proche,0.73,vérité,,,,
-6281,teneur,nom,f,sucre+manière,composition proposée,0.52,température,sucre+raison | riche+raison,,,
+6281,teneur,nom,f,sucre+manière,composition proposée,0.52,température,sucre+raison | riche+raison,,mélanger+partie+nombre,La proportion d’une substance contenue dans un mélange — nombre indique la part mesurée. [codex]
 6282,jupe,nom,f,pantalon,sens proche,0.71,pantalon,,,,
-6283,thérapeutique,qualité,,travail+important,composition proposée,0.69,technique,maladie+important | travail+autre,,,
-6284,complicité,nom,f,manière+famille,composition proposée,0.66,vérité,personne+histoire | personne+manière,,,
-6288,entrainement,nom,m,apprendre+travail,composition proposée,0.70,seulement,commencer+travail | apprendre+vêtement,,,
-6289,inaugurer,verbe,,saluer+ouvrir,composition proposée,0.63,débuter,ouvrir+construire | saluer+construire,,,
-6294,oral,qualité,,langage+ensemble,composition proposée,0.47,langage,langage+étranger | langage+libre,,,
-6299,bulletin,nom,m,livre+jour,composition proposée,0.42,lettre,livre+feuille | loi+livre,,,
-6301,dentelle,nom,f,vêtement+fleur,composition proposée,0.61,vêtement,vêtement+couleur | lisse+vêtement,,,
-6302,assemblage,nom,m,ensemble+métal,composition proposée,0.64,conception,construire+métal | ensemble+couleur,,,
-6303,surprenant,qualité,,sombre+important,composition proposée,0.62,semblable,riche+même | vrai+sombre,,,
-6306,préjudice,nom,m,droit+personne,composition proposée,0.49,droit,droit+raison | droit+maladie,,,
+6283,thérapeutique,qualité,,travail+important,composition proposée,0.69,technique,maladie+important | travail+autre,,guérir+propre,Qui concerne le traitement d’une maladie — guérir précise le domaine. [codex]
+6284,complicité,nom,f,manière+famille,composition proposée,0.66,vérité,personne+histoire | personne+manière,,cacher+ensemble+manière,"Un accord qui pousse des gens à agir de concert, parfois en secret — cacher indique le caractère discret. [codex]"
+6288,entrainement,nom,m,apprendre+travail,composition proposée,0.70,seulement,commencer+travail | apprendre+vêtement,,même+essayer+manière,Une pratique répétée pour progresser — même indique le retour de l’essai. [codex]
+6289,inaugurer,verbe,,saluer+ouvrir,composition proposée,0.63,débuter,ouvrir+construire | saluer+construire,,ouvrir+commencer,Ouvrir officiellement un lieu ou une activité — commencer indique le début marqué par l’ouverture. [codex]
+6294,oral,qualité,,langage+ensemble,composition proposée,0.47,langage,langage+étranger | langage+libre,,bouche+dire+propre,Qui passe par la parole — bouche précise le moyen. [codex]
+6299,bulletin,nom,m,livre+jour,composition proposée,0.42,lettre,livre+feuille | loi+livre,,dire+court+papier,Un court document qui communique une information — court précise son format. [codex]
+6301,dentelle,nom,f,vêtement+fleur,composition proposée,0.61,vêtement,vêtement+couleur | lisse+vêtement,,corde+trou+vêtement,Un tissu léger où les fils laissent des ouvertures — trou indique la structure ajourée. [codex]
+6302,assemblage,nom,m,ensemble+métal,composition proposée,0.64,conception,construire+métal | ensemble+couleur,,lier+ensemble+fruit,Le résultat de plusieurs pièces liées entre elles — fruit désigne ce qu’on a obtenu. [codex]
+6303,surprenant,qualité,,sombre+important,composition proposée,0.62,semblable,riche+même | vrai+sombre,,penser+autre,Qui arrive autrement qu’on l’imaginait — autre indique l’écart avec ce qu’on attendait. [codex]
+6306,préjudice,nom,m,droit+personne,composition proposée,0.49,droit,droit+raison | droit+maladie,,perdre+mauvais+fruit,Le dommage subi en raison d’un fait ou d’un acte — fruit indique le résultat nuisible. [codex]
 6307,examiner,verbe,,analyser,sens proche,0.76,analyser,,,,
-6308,anneau,nom,m,métal+arbre,composition proposée,0.53,métal,étoile+métal | étoile+ongle,,,
+6308,anneau,nom,m,métal+arbre,composition proposée,0.53,métal,étoile+métal | étoile+ongle,,rond+trou+partie,Une pièce ronde ouverte au milieu — trou précise le creux central. [codex]
 6309,carrément,qualité,,vraiment,sens proche,0.78,vraiment,,,,
-6310,caoutchouc,nom,m,métal+chaussure,composition proposée,0.69,métal,métal+graisse | métal+sable,,,
-6311,auteure,nom,f,livre+histoire,composition proposée,0.64,écrivain,plume+histoire | plume+livre,,,
+6310,caoutchouc,nom,m,métal+chaussure,composition proposée,0.69,métal,métal+graisse | métal+sable,,?,« caoutchouc » n'est pas dans la liste — Les racines ne distinguent pas cette matière précise. [codex]
+6311,auteure,nom,f,livre+histoire,composition proposée,0.64,écrivain,plume+histoire | plume+livre,,femme+écrire+personne,Une femme qui a créé ou écrit une œuvre — écrire indique l’activité. [codex]
 6312,diable,nom,m,serpent+personne,composition proposée,0.59,méchant,comprendre+serpent | croire+serpent,,,
 6314,terroir,nom,m,village+fruit,composition proposée,0.53,paysan,riche+village | goûter+village,,,
 6316,hautement,qualité,,haut,dérivé,1.00,seulement,,,,
