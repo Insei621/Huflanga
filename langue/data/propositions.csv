@@ -1161,56 +1161,56 @@
 2649,tâche,nom,f,travail+chose,composition proposée,0.46,manière,manière+chose | travail+manière,,faire+donner+partie,Ce qu’on donne à faire à quelqu’un — partie désigne la portion de travail attribuée. [codex]
 2650,orientation,nom,f,évolution,sens proche,0.80,évolution,,,,
 2651,coordonnée,nom,f,permettre+campagne,composition proposée,0.66,information,ensemble+campagne | permettre+partie,,endroit+montrer+nombre,Un nombre qui permet de repérer un point — nombre indique la valeur qui situe le point. [codex]
-2655,mérite,nom,m,vrai+idée,composition proposée,0.38,vrai,beau+raison | sûr+idée,,,
-2658,trace,nom,f,ombre+feuille,composition proposée,0.46,mémoire,histoire+feuille | poussière+feuille,,,
-2660,courrier,nom,m,envoyer+personne,composition proposée,0.63,lettre,envoyer+jour | demander+papier,,,
-2662,coton,qualité,,coudre+blanc,composition proposée,0.51,pantalon,vêtement+blanc | coudre+doux,,,
+2655,mérite,nom,m,vrai+idée,composition proposée,0.38,vrai,beau+raison | sûr+idée,,bon+faire+raison,Ce qui rend quelqu’un digne d’être reconnu — raison désigne le bon acte qui justifie la reconnaissance. [codex]
+2658,trace,nom,f,ombre+feuille,composition proposée,0.46,mémoire,histoire+feuille | poussière+feuille,,passer+signe,Une marque laissée par un passage — passer indique l’origine du signe. [codex]
+2660,courrier,nom,m,envoyer+personne,composition proposée,0.63,lettre,envoyer+jour | demander+papier,,envoyer+écrire+papier,Les écrits envoyés à un destinataire — envoyer et écrire précisent la fonction du papier. [codex]
+2662,coton,qualité,,coudre+blanc,composition proposée,0.51,pantalon,vêtement+blanc | coudre+doux,,?,« coton » n'est pas dans la liste — Le CSV indique une qualité et les racines ne distinguent pas cette fibre. [codex]
 2664,empereur,nom,m,roi,sens proche,0.72,roi,,,,
-2665,fameux,qualité,,vieux+premier,composition proposée,0.48,vieux,vieux+dernier | vieux+petit,,,
-2666,municipal,qualité,,ville+dernier,composition proposée,0.44,ville,ville+premier | ville+nouveau,,,
-2669,variété,nom,f,partie+couleur,composition proposée,0.55,multiplication,large+nourriture | ensemble+couleur,,,
+2665,fameux,qualité,,vieux+premier,composition proposée,0.48,vieux,vieux+dernier | vieux+petit,,beaucoup+connaître+important,Que beaucoup de gens connaissent — beaucoup indique l’étendue de la renommée. [codex]
+2666,municipal,qualité,,ville+dernier,composition proposée,0.44,ville,ville+premier | ville+nouveau,,ville+loi+propre,Qui se rapporte à l’administration d’une commune — ville précise de quelle collectivité relèvent les règles. [codex]
+2669,variété,nom,f,partie+couleur,composition proposée,0.55,multiplication,large+nourriture | ensemble+couleur,,ressembler+autre+famille,Une forme distincte au sein d’un même type — autre distingue la famille au sein du groupe. [codex]
 2675,transformer,verbe,,concevoir,sens proche,0.78,concevoir,,,,
-2676,manifestation,nom,f,raison+campagne,composition proposée,0.68,réaction,manière+campagne | intestins+campagne,,,
-2678,entraîneur,nom,m,saison+père,composition proposée,0.52,professeur,saison+ami | saison+frère,,,
-2679,industriel,qualité,,marché+important,composition proposée,0.64,ingénierie,marché+nouveau | marché+ensemble,,,
-2688,judiciaire,qualité,,conduire+droit,composition proposée,0.60,décision,compter+droit | personne+droit,,,
-2689,chômage,nom,m,marché+maladie,composition proposée,0.42,maladie,travail+maladie | nombre+maladie,,,
-2690,nucléaire,qualité,,arme+important,composition proposée,0.53,scientifique,guerre+important | guerre+faible,,,
+2676,manifestation,nom,f,raison+campagne,composition proposée,0.68,réaction,manière+campagne | intestins+campagne,,peuple+montrer+fois,Un rassemblement public pour montrer une opinion — montrer indique la raison du rassemblement. [codex]
+2678,entraîneur,nom,m,saison+père,composition proposée,0.52,professeur,saison+ami | saison+frère,,jouer+apprendre+personne,Quelqu’un qui prépare des joueurs à leur sport — apprendre indique ce qu’il leur fait faire. [codex]
+2679,industriel,qualité,,marché+important,composition proposée,0.64,ingénierie,marché+nouveau | marché+ensemble,,beaucoup+construire+propre,Qui relève de la fabrication de produits en grande quantité — beaucoup indique l’échelle de fabrication. [codex]
+2688,judiciaire,qualité,,conduire+droit,composition proposée,0.60,décision,compter+droit | personne+droit,,loi+décider+propre,Qui concerne les décisions prises par les tribunaux — loi et décider indiquent ce domaine. [codex]
+2689,chômage,nom,m,marché+maladie,composition proposée,0.42,maladie,travail+maladie | nombre+maladie,,sans+travailler+temps,Une période où l’on est sans emploi — temps désigne la période sans travail. [codex]
+2690,nucléaire,qualité,,arme+important,composition proposée,0.53,scientifique,guerre+important | guerre+faible,,?,« nucléaire » n'est pas dans la liste — Le noyau atomique ne se distingue pas avec les racines disponibles. [codex]
 2692,consultation,nom,f,information,sens proche,0.82,information,,,,
-2693,post,nom,m,mot+livre,composition proposée,0.37,ici,essayer+livre | livre+jour,,,
-2694,décor,nom,m,métal+jardin,composition proposée,0.55,jardin,sombre+jardin | jardin+couleur,,,
-2696,médaille,nom,f,étoile+argent,composition proposée,0.38,étoile,étoile+épouse | étoile+année,,,
-2697,col,nom,m,route+cou,composition proposée,0.46,manteau,montagne+cou | cou+chemin,,,
-2699,dépôt,nom,m,verser+nombre,composition proposée,0.44,transport,remplir+marché | verser+marché,,,
+2693,post,nom,m,mot+livre,composition proposée,0.37,ici,essayer+livre | livre+jour,,envoyer+nouveau+mot,Un texte qu’on vient de publier en ligne — envoyer indique que le texte est diffusé. [codex]
+2694,décor,nom,m,métal+jardin,composition proposée,0.55,jardin,sombre+jardin | jardin+couleur,,jouer+endroit+image,Ce qui représente le lieu où se passe une scène — image donne à voir le lieu de l’action. [codex]
+2696,médaille,nom,f,étoile+argent,composition proposée,0.38,étoile,étoile+épouse | étoile+année,,gagner+signe+métal,Une pièce de métal donnée en récompense — gagner indique la raison pour laquelle on la reçoit. [codex]
+2697,col,nom,m,route+cou,composition proposée,0.46,manteau,montagne+cou | cou+chemin,,cou+vêtement+partie,Le bord d’un vêtement autour du cou — cou indique l’emplacement de cette partie. [codex]
+2699,dépôt,nom,m,verser+nombre,composition proposée,0.44,transport,remplir+marché | verser+marché,,garder+mettre+endroit,Un lieu où on laisse des choses en garde — mettre précise qu’on y dépose ce qu’on veut garder. [codex]
 2702,inclure,verbe,,ajouter,sens proche,0.78,ajouter,,,,
-2703,jugement,nom,m,raison+langage,composition proposée,0.69,décision,raison+esprit | droit+raison,,,
-2707,voyageur,nom,m,voyager+oiseau,composition proposée,0.69,voyage,voyager+bateau | voyager+homme,,,
-2708,étrange,qualité,,sombre+autre,composition proposée,0.67,inconnu,triste+autre | étranger+sombre,,,
-2709,contrairement,qualité,,intestins+même,composition proposée,0.82,seulement,raison+même | raison+ensemble,,,
-2714,coucher,verbe,,manger+lever,composition proposée,0.68,manger,soleil+manger | lever+dormir,,,
+2703,jugement,nom,m,raison+langage,composition proposée,0.69,décision,raison+esprit | droit+raison,,loi+décider+mot,La décision rendue par un juge — mot exprime la décision prise selon la loi. [codex]
+2707,voyageur,nom,m,voyager+oiseau,composition proposée,0.69,voyage,voyager+bateau | voyager+homme,,voyager+personne,Une personne en déplacement loin de chez elle — voyager indique son activité. [codex]
+2708,étrange,qualité,,sombre+autre,composition proposée,0.67,inconnu,triste+autre | étranger+sombre,,sembler+autre,Qui surprend parce qu’il diffère de ce qu’on connaît — autre indique l’écart avec l’habituel. [codex]
+2709,contrairement,qualité,,intestins+même,composition proposée,0.82,seulement,raison+même | raison+ensemble,,contre+autre,D’une façon opposée à une autre — contre indique le sens de la différence. [codex]
+2714,coucher,verbe,,manger+lever,composition proposée,0.68,manger,soleil+manger | lever+dormir,,lit+mettre,Mettre quelqu’un au lit — lit indique où on le place. [codex]
 2715,chant,nom,m,chanter,dérivé ?,1.00,chanter,,,,
 2716,navire,nom,m,bateau,sens proche,0.78,bateau,,,,
 2718,boite,nom,f,boîte,sens proche,0.91,boîte,,,,
-2720,duc,nom,m,roi+épouse,composition proposée,0.69,roi,roi+frère | roi+père,,,
-2723,richesse,nom,f,riche+manière,composition proposée,0.63,beauté,riche+lumière | riche+nourriture,,,
-2725,éclairage,nom,m,outil+lumière,composition proposée,0.60,lumière,ensemble+lumière | vêtement+lumière,,,
-2727,communiqué,nom,m,dernier+travail,composition proposée,0.56,information,demander+livre | demander+travail,,,
-2728,entraînement,nom,m,travail+intestins,composition proposée,0.67,seulement,vêtement+travail | combattre+travail,,,
-2729,intégré,qualité,,utiliser+nouveau,composition proposée,0.53,électrique,utiliser+ensemble | utiliser+important,,,
-2730,exclusivement,qualité,,partie+ensemble,composition proposée,0.75,seulement,vêtement+ensemble | étranger+ensemble,,,
-2731,cible,nom,f,important+arme,composition proposée,0.55,réaction,faible+arme | personne+arme,,,
-2732,inverse,qualité,,courbe+autre,composition proposée,0.60,semblable,même+courbe | étranger+courbe,,,
-2733,repose,verbe,,porte+construire,composition proposée,0.45,porte,porte+permettre | porte+mettre,,,
-2734,poésie,nom,f,plume+histoire,composition proposée,0.67,musique,langue+histoire | plume+langue,,,
-2737,plaque,nom,f,métal+feuille,composition proposée,0.62,feuille,roue+feuille | voiture+feuille,,,
-2738,métro,nom,m,voiture+chemin,composition proposée,0.47,tunnel,ville+pied | ville+chemin,,,
+2720,duc,nom,m,roi+épouse,composition proposée,0.69,roi,roi+frère | roi+père,,?,« duc » n'est pas dans la liste — Il faut distinguer ce rang précis dans la noblesse. [codex]
+2723,richesse,nom,f,riche+manière,composition proposée,0.63,beauté,riche+lumière | riche+nourriture,,beaucoup+garder+argent,L’ensemble des biens ou de l’argent qu’on possède en abondance — beaucoup précise l’ampleur de ce qu’on garde. [codex]
+2725,éclairage,nom,m,outil+lumière,composition proposée,0.60,lumière,ensemble+lumière | vêtement+lumière,,voir+lumière,La lumière qui rend un lieu visible — voir indique à quoi elle sert. [codex]
+2727,communiqué,nom,m,dernier+travail,composition proposée,0.56,information,demander+livre | demander+travail,,peuple+envoyer+papier,Un texte officiel transmis au public — envoyer et peuple désignent la diffusion du document. [codex]
+2728,entraînement,nom,m,travail+intestins,composition proposée,0.67,seulement,vêtement+travail | combattre+travail,,même+essayer+manière,Une pratique répétée pour acquérir une capacité — même indique la répétition et précise comment on s’exerce. [codex]
+2729,intégré,qualité,,utiliser+nouveau,composition proposée,0.53,électrique,utiliser+ensemble | utiliser+important,,lier+ensemble+propre,Fait partie d’un ensemble auquel il est relié — ensemble indique où s’intègre l’élément. [codex]
+2730,exclusivement,qualité,,partie+ensemble,composition proposée,0.75,seulement,vêtement+ensemble | étranger+ensemble,,seulement,Pour une seule chose ou personne — seulement exprime directement l’exclusion des autres. [codex]
+2731,cible,nom,f,important+arme,composition proposée,0.55,réaction,faible+arme | personne+arme,,tirer+signe,Ce sur quoi on dirige un tir ou un effort — signe désigne le repère qu’on vise. [codex]
+2732,inverse,qualité,,courbe+autre,composition proposée,0.60,semblable,même+courbe | étranger+courbe,,contre+même,Qui suit le sens opposé d’une même direction — contre indique le renversement. [codex]
+2733,repose,verbe,,porte+construire,composition proposée,0.45,porte,porte+permettre | porte+mettre,,fatigué+calme+rester,Reste sans effort pour récupérer — calme précise l’état où la personne reste. [codex]
+2734,poésie,nom,f,plume+histoire,composition proposée,0.67,musique,langue+histoire | plume+langue,,beau+chanter+mot,Des mots qui travaillent le rythme et les images pour émouvoir — beau et chanter précisent le travail sur les mots. [codex]
+2737,plaque,nom,f,métal+feuille,composition proposée,0.62,feuille,roue+feuille | voiture+feuille,,mince+lisse+partie,Une pièce plate et peu épaisse — mince et lisse précisent sa forme. [codex]
+2738,métro,nom,m,voiture+chemin,composition proposée,0.47,tunnel,ville+pied | ville+chemin,,ville+dessous+voiture,Un transport public urbain qui passe souvent sous terre — dessous indique son trajet habituel. [codex]
 2739,disparaître,verbe,,naître,sens proche,0.71,naître,,,,
-2740,statistique,qualité,,travail+courbe,composition proposée,0.70,information,important+courbe | manière+important,,,
+2740,statistique,qualité,,travail+courbe,composition proposée,0.70,information,important+courbe | manière+important,,compter+nombre+clair,Qui relève d’observations présentées en nombres — compter et nombre indiquent le mode d’analyse. [codex]
 2741,garantir,verbe,,conserver,sens proche,0.71,conserver,,,,
-2743,archive,nom,f,outil+histoire,composition proposée,0.63,bibliothèque,image+histoire | livre+image,,,
+2743,archive,nom,f,outil+histoire,composition proposée,0.63,bibliothèque,image+histoire | livre+image,,vieux+garder+papier,Un document conservé comme trace du passé — garder indique pourquoi le papier reste disponible. [codex]
 2745,fiction,nom,f,science,sens proche,0.74,science,,,,
-2746,expédition,nom,f,partir+campagne,composition proposée,0.56,addition,partir+guerre | étranger+campagne,,,
-2747,solidarité,nom,f,travail+paix,composition proposée,0.58,liberté,ensemble+paix | paix+manière,,,
+2746,expédition,nom,f,partir+campagne,composition proposée,0.56,addition,partir+guerre | étranger+campagne,,loin+voyager+fois,Un voyage organisé vers un lieu lointain — loin précise le caractère du déplacement. [codex]
+2747,solidarité,nom,f,travail+paix,composition proposée,0.58,liberté,ensemble+paix | paix+manière,,ensemble+aider+cœur,Le lien qui pousse les gens à s’aider — ensemble indique la réciprocité de l’aide. [codex]
 2749,croix,nom,f,étoile+pierre,composition proposée,0.51,pierre,rouge+pierre | gauche+pierre,,,
 2751,sensible,qualité,,profond+faible,composition proposée,0.68,semblable,ressentir+faible | profond+difficile,,,
 2752,quête,nom,f,soif+histoire,composition proposée,0.52,recherche,soif+campagne | chercher+histoire,,,
