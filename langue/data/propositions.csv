@@ -1264,60 +1264,60 @@
 2860,socialiste,qualité,,peuple+gauche,composition proposée,0.60,mouvement,travail+gauche | étranger+gauche,,?,« socialiste » n'est pas dans la liste — Les racines disponibles ne distinguent pas cette doctrine politique. [codex]
 2861,massage,nom,m,rencontrer+corps,composition proposée,0.42,vêtement,vêtement+chat | rencontrer+huile,,main+serrer+manière,Le fait de presser et frotter le corps avec les mains — main précise le moyen et serrer la pression exercée. [codex]
 2862,info,nom,f,lire+idée,composition proposée,0.51,information,image+hier | image+demain,,savoir+envoyer+mot,Un renseignement qu’on transmet à quelqu’un — savoir indique le contenu des mots transmis. [codex]
-2865,promouvoir,verbe,,permettre+connaître,composition proposée,0.68,concevoir,permettre+partager | travailler+permettre,,,
-2866,essence,nom,f,propre+huile,composition proposée,0.64,énergie,manière+huile | huile+esprit,,,
+2865,promouvoir,verbe,,permettre+connaître,composition proposée,0.68,concevoir,permettre+partager | travailler+permettre,,haut+lever,Aider quelqu’un ou quelque chose à prendre plus de place — haut indique l’élévation recherchée. [codex]
+2866,essence,nom,f,propre+huile,composition proposée,0.64,énergie,manière+huile | huile+esprit,,brûler+voiture+huile,Un liquide que les moteurs de voiture brûlent pour fonctionner — huile représente le carburant liquide. [codex]
 2867,totalité,nom,f,fraction,sens proche,0.74,fraction,,,,
-2871,exemplaire,qualité,,livre+important,composition proposée,0.55,élément,livre+propre | livre+ensemble,,,
+2871,exemplaire,qualité,,livre+important,composition proposée,0.55,élément,livre+propre | livre+ensemble,,suivre+beau,Qui mérite d’être pris comme modèle — suivre précise ce qu’on peut faire de ce modèle. [codex]
 2873,apprécier,verbe,,connaître,sens proche,0.77,connaître,,,,
-2876,volet,nom,m,toit+outil,composition proposée,0.46,plan,toit+livre | outil+livre,,,
-2877,documentaire,qualité,,livre+ensemble,composition proposée,0.65,scientifique,livre+étranger | livre+important,,,
+2876,volet,nom,m,toit+outil,composition proposée,0.46,plan,toit+livre | outil+livre,,fenêtre+couvrir+bois,Un panneau qu’on ferme devant une fenêtre — couvrir indique la fonction du panneau. [codex]
+2877,documentaire,qualité,,livre+ensemble,composition proposée,0.65,scientifique,livre+étranger | livre+important,,vrai+image+propre,Qui montre des faits réels avec des images — vrai distingue les faits représentés. [codex]
 2878,transition,nom,f,évolution,sens proche,0.79,évolution,,,,
-2880,originaire,qualité,,famille+riche,composition proposée,0.53,famille,épouse+riche | nom+riche,,,
-2882,exercer,verbe,,travailler+refuser,composition proposée,0.67,reconnaître,travailler+accepter | travailler+conduire,,,
-2883,culte,nom,m,dieu+aujourd'hui,composition proposée,0.60,temple,esprit+dieu | peuple+dieu,,,
+2880,originaire,qualité,,famille+riche,composition proposée,0.53,famille,épouse+riche | nom+riche,,naître+endroit+propre,Qui vient d’un lieu donné — naître indique le lien avec le lieu d’origine. [codex]
+2882,exercer,verbe,,travailler+refuser,composition proposée,0.67,reconnaître,travailler+accepter | travailler+conduire,,travailler+utiliser,"Mettre en pratique un métier, un droit ou une capacité — utiliser indique qu’on emploie effectivement ce qu’on possède. [codex]"
+2883,culte,nom,m,dieu+aujourd'hui,composition proposée,0.60,temple,esprit+dieu | peuple+dieu,,dieu+saluer+manière,La pratique des gestes et cérémonies rendus à une divinité — saluer indique les marques de respect. [codex]
 2886,fonctionnalité,nom,f,conception,sens proche,0.76,conception,,,,
-2888,conformément,qualité,,raison+ensemble,composition proposée,0.66,soustraction,répondre+ensemble | compter+ensemble,,,
-2891,hébergement,nom,m,ensemble+nourriture,composition proposée,0.63,transport,ensemble+travail | ensemble+endroit,,,
-2892,clientèle,nom,f,personne+marché,composition proposée,0.52,boutique,marché+famille | répondre+marché,,,
+2888,conformément,qualité,,raison+ensemble,composition proposée,0.66,soustraction,répondre+ensemble | compter+ensemble,,loi+suivre+même,De la façon prescrite par une règle — suivre indique qu’on respecte la règle. [codex]
+2891,hébergement,nom,m,ensemble+nourriture,composition proposée,0.63,transport,ensemble+travail | ensemble+endroit,,dormir+recevoir+maison,Un lieu qu’on met à disposition pour loger quelqu’un — recevoir indique l’accueil dans la maison. [codex]
+2892,clientèle,nom,f,personne+marché,composition proposée,0.52,boutique,marché+famille | répondre+marché,,acheter+ensemble+personne,Les clients d’un commerce pris ensemble — acheter indique ce que font les personnes. [codex]
 2893,parvenir,verbe,,promettre,sens proche,0.78,promettre,,,,
 2899,procéder,verbe,,demander,sens proche,0.71,demander,,,,
-2901,moral,qualité,,esprit+mauvais,composition proposée,0.48,physique,profond+mauvais | travail+mauvais,,,
-2902,urbain,qualité,,ville+nouveau,composition proposée,0.47,ville,ville+ensemble | ville+important,,,
+2901,moral,qualité,,esprit+mauvais,composition proposée,0.48,physique,profond+mauvais | travail+mauvais,,faire+bon,Qui concerne ce qu’il est bien ou mal de faire — bon porte le jugement sur l’acte. [codex]
+2902,urbain,qualité,,ville+nouveau,composition proposée,0.47,ville,ville+ensemble | ville+important,,ville+propre,Qui relève de la ville — ville précise le lieu concerné. [codex]
 2903,contrôler,verbe,,mesurer,sens proche,0.78,mesurer,,,,
-2907,médical,nom,m,travail+maladie,composition proposée,0.61,médecin,malade+travail | important+maladie,,,
+2907,médical,nom,m,travail+maladie,composition proposée,0.61,médecin,malade+travail | important+maladie,,guérir+manière,Les soins ou le suivi qui relèvent de la médecine — guérir indique le but des soins. [codex]
 2909,souffle,nom,m,souffler,dérivé,1.00,souffler,,,,
 2910,collègue,nom,m,camarade,sens proche,0.74,camarade,,,,
-2912,mobilité,nom,f,permettre+travail,composition proposée,0.68,évolution,travail+manière | ensemble+travail,,,
-2913,quasiment,qualité,,aujourd'hui+même,composition proposée,0.88,presque,aujourd'hui+tranchant | partie+même,,,
+2912,mobilité,nom,f,permettre+travail,composition proposée,0.68,évolution,travail+manière | ensemble+travail,,endroit+changer+manière,La possibilité de se déplacer ou de changer de lieu — changer indique le déplacement. [codex]
+2913,quasiment,qualité,,aujourd'hui+même,composition proposée,0.88,presque,aujourd'hui+tranchant | partie+même,,presque,"Pas tout à fait, mais très près de l’être — presque exprime cette proximité. [codex]"
 2915,programmation,nom,f,programmer,dérivé,1.00,conception,,,,
-2917,marine,nom,f,mer+guerre,composition proposée,0.46,mer,bleu+guerre | guerre+bateau,,,
+2917,marine,nom,f,mer+guerre,composition proposée,0.46,mer,bleu+guerre | guerre+bateau,,mer+combattre+peuple,L’ensemble des forces d’un pays qui agissent en mer — combattre et mer indiquent leur fonction. [codex]
 2918,évident,qualité,,difficile,sens proche,0.75,difficile,,,,
-2919,piano,nom,m,chanter+corde,composition proposée,0.54,musique,danser+voix | chanter+livre,,,
-2920,salaire,nom,m,payer+travail,composition proposée,0.53,travail,verser+travail | travail+argent,,,
-2921,démocratique,qualité,,peuple+important,composition proposée,0.70,mouvement,peuple+ensemble | peuple+libre,,,
-2922,sommeil,nom,m,malade+temps,composition proposée,0.57,temps,temps+douleur | dormir+temps,,,
+2919,piano,nom,m,chanter+corde,composition proposée,0.54,musique,danser+voix | chanter+livre,,?,« piano » n'est pas dans la liste — Les racines disponibles ne distinguent pas cet instrument. [codex]
+2920,salaire,nom,m,payer+travail,composition proposée,0.53,travail,verser+travail | travail+argent,,travailler+recevoir+argent,L’argent reçu en échange d’un travail — travailler indique la raison du paiement. [codex]
+2921,démocratique,qualité,,peuple+important,composition proposée,0.70,mouvement,peuple+ensemble | peuple+libre,,peuple+choisir+libre,Qui laisse les citoyens choisir ceux qui les gouvernent — libre qualifie le choix du peuple. [codex]
+2922,sommeil,nom,m,malade+temps,composition proposée,0.57,temps,temps+douleur | dormir+temps,,dormir+temps,Le temps ou l’état où l’on dort — dormir indique ce qui caractérise ce temps. [codex]
 2925,limiter,verbe,,mesurer,sens proche,0.74,mesurer,,,,
-2926,façade,nom,f,pierre+fenêtre,composition proposée,0.58,mur,mur+fenêtre | pierre+mur,,,
-2928,cuisson,nom,m,cuire+graisse,composition proposée,0.66,cuire,cuire+viande | cuire+table,,,
-2930,symbole,nom,m,signe+serpent,composition proposée,0.54,signe,signe+dieu | signe+peuple,,,
-2931,sexuel,qualité,,femme+mauvais,composition proposée,0.45,femme,femme+autre | femme+même,,,
-2932,portail,nom,m,outil+porte,composition proposée,0.53,bâtiment,outil+fenêtre | marché+fenêtre,,,
+2926,façade,nom,f,pierre+fenêtre,composition proposée,0.58,mur,mur+fenêtre | pierre+mur,,maison+devant+mur,Le côté visible à l’avant d’un bâtiment — devant situe le mur. [codex]
+2928,cuisson,nom,m,cuire+graisse,composition proposée,0.66,cuire,cuire+viande | cuire+table,,chaud+cuire+temps,Le temps pendant lequel un aliment cuit — chaud précise comment l’aliment cuit. [codex]
+2930,symbole,nom,m,signe+serpent,composition proposée,0.54,signe,signe+dieu | signe+peuple,,idée+montrer+signe,"Un signe qui représente autre chose, souvent une idée — idée précise ce que le signe peut rendre visible. [codex]"
+2931,sexuel,qualité,,femme+mauvais,composition proposée,0.45,femme,femme+autre | femme+même,,?,« sexuel » n'est pas dans la liste — Les racines disponibles ne nomment pas précisément ce domaine. [codex]
+2932,portail,nom,m,outil+porte,composition proposée,0.53,bâtiment,outil+fenêtre | marché+fenêtre,,grand+entrer+porte,Une grande porte par laquelle on entre dans un espace — grand décrit l’accès. [codex]
 2934,recommander,verbe,,demander,sens proche,0.74,demander,,,,
-2937,union,nom,f,paix+histoire,composition proposée,0.47,paix,paix+famille | paix+idée,,,
-2938,monte,verbe,,monter+descendre,composition proposée,0.66,monter,monter+sauter | monter+tourner,,,
-2940,enregistrer,verbe,,utiliser+envoyer,composition proposée,0.64,utiliser,utiliser+suivre | suivre+ajouter,,,
-2941,cache,verbe,,porte+cacher,composition proposée,0.65,cacher,cacher+oublier | cacher+enlever,,,
-2943,annuel,qualité,,année+premier,composition proposée,0.42,année,année+dernier | année+important,,,
-2945,fédéral,qualité,,loi+premier,composition proposée,0.49,décision,loi+nouveau | loi+étranger,,,
-2949,modalité,nom,f,manière+loi,composition proposée,0.67,soustraction,travail+manière | permettre+manière,,,
-2951,pompe,nom,f,roue+huile,composition proposée,0.51,tuyau,roue+eau | chaud+roue,,,
+2937,union,nom,f,paix+histoire,composition proposée,0.47,paix,paix+famille | paix+idée,,lier+ensemble+partie,Le fait de réunir plusieurs parties en un tout — ensemble indique ce que produit leur lien. [codex]
+2938,monte,verbe,,monter+descendre,composition proposée,0.66,monter,monter+sauter | monter+tourner,,monter,Se déplace vers le haut — monter est l’infinitif de la forme. [codex]
+2940,enregistrer,verbe,,utiliser+envoyer,composition proposée,0.64,utiliser,utiliser+suivre | suivre+ajouter,,écrire+garder,Garder une information sur un support — écrire indique le moyen par lequel on la conserve. [codex]
+2941,cache,verbe,,porte+cacher,composition proposée,0.65,cacher,cacher+oublier | cacher+enlever,,cacher,Met hors de vue — cacher est l’infinitif de la forme. [codex]
+2943,annuel,qualité,,année+premier,composition proposée,0.42,année,année+dernier | année+important,,année+même,Qui se produit une fois par an ou revient chaque année — même indique la répétition d’une année à l’autre. [codex]
+2945,fédéral,qualité,,loi+premier,composition proposée,0.49,décision,loi+nouveau | loi+étranger,,pays+lier+ensemble,Qui relève d’un État formé de plusieurs territoires associés — ensemble indique l’association des territoires. [codex]
+2949,modalité,nom,f,manière+loi,composition proposée,0.67,soustraction,travail+manière | permettre+manière,,choisir+faire+manière,Une façon précise d’appliquer ou de faire quelque chose — manière désigne l’option retenue pour agir. [codex]
+2951,pompe,nom,f,roue+huile,composition proposée,0.51,tuyau,roue+eau | chaud+roue,,eau+pousser+outil,Un appareil qui fait circuler un liquide — pousser indique l’effet de l’appareil sur l’eau. [codex]
 2952,avouer,verbe,,dire,sens proche,0.71,dire,,,,
-2955,guitare,nom,f,chanter+corde,composition proposée,0.58,chanteur,voix+corde | chanter+voix,,,
-2956,bancaire,qualité,,marché+étranger,composition proposée,0.51,information,étranger+prêt | demander+étranger,,,
-2957,plafond,nom,m,toit+mur,composition proposée,0.59,mur,mur+chambre | mur+dessous,,,
-2961,magique,qualité,,fleur+autre,composition proposée,0.57,semblable,fleur+propre | lumière+autre,,,
-2962,pur,qualité,,vrai+doux,composition proposée,0.44,doux,bon+blanc | doux+bon,,,
-2963,envoi,nom,m,envoyer+semaine,composition proposée,0.65,envoyer,envoyer+jour | envoyer+heure,,,
+2955,guitare,nom,f,chanter+corde,composition proposée,0.58,chanteur,voix+corde | chanter+voix,,corde+chanter+outil,Un instrument à cordes que l’on pince pour faire de la musique — corde indique ce qui produit le son. [codex]
+2956,bancaire,qualité,,marché+étranger,composition proposée,0.51,information,étranger+prêt | demander+étranger,,argent+garder+propre,Qui se rapporte aux établissements qui gardent et prêtent de l’argent — argent précise le domaine. [codex]
+2957,plafond,nom,m,toit+mur,composition proposée,0.59,mur,mur+chambre | mur+dessous,,chambre+dessus+mur,La surface qui ferme une pièce par le haut — dessus indique l’emplacement de cette surface. [codex]
+2961,magique,qualité,,fleur+autre,composition proposée,0.57,semblable,fleur+propre | lumière+autre,,mot+changer+autre,Qui semble produire des effets par un pouvoir extraordinaire — mot évoque la formule qui est censée agir. [codex]
+2962,pur,qualité,,vrai+doux,composition proposée,0.44,doux,bon+blanc | doux+bon,,sans+mélanger+propre,Qui ne contient rien d’étranger à sa matière — sans mélanger indique l’absence de mélange. [codex]
+2963,envoi,nom,m,envoyer+semaine,composition proposée,0.65,envoyer,envoyer+jour | envoyer+heure,,envoyer+fois,Le fait d’expédier quelque chose — fois désigne l’occasion de l’expédition. [codex]
 2964,geste,nom,m,visage+langage,composition proposée,0.57,sourire,visage+mot | tranchant+mot,,,
 2966,fusion,nom,f,mélanger+partie,composition proposée,0.64,fraction,mélanger+loi | ensemble+guerre,,,
 2967,circonstance,nom,f,raison+manière,composition proposée,0.68,raison,raison+personne | personne+manière,,,
