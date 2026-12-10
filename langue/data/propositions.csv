@@ -412,62 +412,62 @@
 1141,existence,nom,f,évolution,sens proche,0.71,évolution,,,,
 1144,perte,nom,f,perdre+maladie,composition proposée,0.53,faible,faible+maladie | perdre+douleur,,perdre+fois,Le fait de ne plus avoir quelque chose — fois indique l’occasion où l’on perd la chose. [codex]
 1145,repas,nom,m,goûter+nourriture,composition proposée,0.62,goûter,goûter+soir | goûter+semaine,,manger+fois,Un moment où l’on mange — fois désigne le moment consacré à manger. [codex]
-1147,classement,nom,m,ensemble+saison,composition proposée,0.60,division,saison+nombre | nombre+partie,,,
-1148,enquête,nom,f,histoire+campagne,composition proposée,0.59,analyse,travail+campagne | campagne+manière,,,
+1147,classement,nom,m,ensemble+saison,composition proposée,0.60,division,saison+nombre | nombre+partie,,ranger+suivre+nombre,La place donnée à chacun dans une liste ordonnée — nombre indique la position après le rangement. [codex]
+1148,enquête,nom,f,histoire+campagne,composition proposée,0.59,analyse,travail+campagne | campagne+manière,,demander+chercher+manière,Une recherche menée pour savoir ce qui s’est passé — demander indique une façon de chercher les faits. [codex]
 1150,attaque,nom,f,attaquer,dérivé,1.00,attaquer,,,,
-1151,émission,nom,f,manière+année,composition proposée,0.66,télévision,semaine+histoire | semaine+manière,,,
-1152,réserve,nom,f,refuser+partie,composition proposée,0.46,addition,compter+partie | demander+partie,,,
+1151,émission,nom,f,manière+année,composition proposée,0.66,télévision,semaine+histoire | semaine+manière,,envoyer+voix+fois,Un programme diffusé à la radio ou à la télévision — envoyer précise que les paroles sont transmises au public. [codex]
+1152,réserve,nom,f,refuser+partie,composition proposée,0.46,addition,compter+partie | demander+partie,,garder+partie,La part qu’on garde pour plus tard — garder précise pourquoi on met cette partie de côté. [codex]
 1159,participation,nom,f,information,sens proche,0.71,information,,,,
-1160,inscrire,verbe,,suivre+ajouter,composition proposée,0.66,suivre,suivre+ouvrir | rencontrer+ajouter,,,
-1161,maître,nom,m,construire+père,composition proposée,0.57,professeur,apprendre+père | entrer+père,,,
-1162,industrie,nom,f,marché+histoire,composition proposée,0.66,ingénierie,ensemble+marché | important+marché,,,
-1163,responsabilité,nom,f,ensemble+raison,composition proposée,0.69,information,travail+raison | droit+raison,,,
-1166,populaire,qualité,,peuple+important,composition proposée,0.56,mouvement,campagne+important | histoire+important,,,
+1160,inscrire,verbe,,suivre+ajouter,composition proposée,0.66,suivre,suivre+ouvrir | rencontrer+ajouter,,ranger+nom+écrire,Ajouter un nom à une liste — écrire exprime l’ajout du nom à un ensemble ordonné. [codex]
+1161,maître,nom,m,construire+père,composition proposée,0.57,professeur,apprendre+père | entrer+père,,apprendre+donner+personne,Une personne qui enseigne à des élèves — donner indique que cette personne transmet ce qu’il faut apprendre. [codex]
+1162,industrie,nom,f,marché+histoire,composition proposée,0.66,ingénierie,ensemble+marché | important+marché,,beaucoup+construire+manière,L’activité de fabriquer beaucoup de produits — beaucoup indique l’échelle de fabrication. [codex]
+1163,responsabilité,nom,f,ensemble+raison,composition proposée,0.69,information,travail+raison | droit+raison,,garder+faire+partie,Ce dont une personne doit s’occuper — partie désigne la tâche qu’elle a charge de garder. [codex]
+1166,populaire,qualité,,peuple+important,composition proposée,0.56,mouvement,campagne+important | histoire+important,,peuple+aimer+beau,Qui plaît à beaucoup de gens — peuple indique que l’appréciation est largement partagée. [codex]
 1169,goût,nom,m,goûter,dérivé ?,1.00,sucré,,,,
-1170,bataille,nom,f,guerre+campagne,composition proposée,0.66,guerre,guerre+rivière | guerre+ennemi,,,
-1171,patrimoine,nom,m,ensemble+village,composition proposée,0.48,ensemble,village+travail | ensemble+ville,,,
-1173,spectacle,nom,m,danser+livre,composition proposée,0.58,danse,danser+monde | danser+histoire,,,
-1174,complètement,qualité,,vêtement+même,composition proposée,0.76,seulement,intestins+même | manière+même,,,
-1175,réel,qualité,,outil+même,composition proposée,0.50,certain,langage+important | langage+même,,,
+1170,bataille,nom,f,guerre+campagne,composition proposée,0.66,guerre,guerre+rivière | guerre+ennemi,,guerre+combattre+fois,Un affrontement entre groupes armés pendant une guerre — guerre précise le cadre du combat. [codex]
+1171,patrimoine,nom,m,ensemble+village,composition proposée,0.48,ensemble,village+travail | ensemble+ville,,vieux+garder+partie,Ce qu’on reçoit des générations passées et qu’on conserve — partie désigne ce qu’on garde de ce qui nous a été transmis. [codex]
+1173,spectacle,nom,m,danser+livre,composition proposée,0.58,danse,danser+monde | danser+histoire,,voir+jouer+fois,Une représentation où des gens regardent d’autres jouer — fois désigne le moment où se tient la représentation. [codex]
+1174,complètement,qualité,,vêtement+même,composition proposée,0.76,seulement,intestins+même | manière+même,,sans+manquer+plein,Avec toutes ses parties et jusqu’au bout — plein indique qu’il ne manque rien. [codex]
+1175,réel,qualité,,outil+même,composition proposée,0.50,certain,langage+important | langage+même,,vrai,Qui existe vraiment — vrai exprime ce sens directement. [codex]
 1176,exploitation,nom,f,multiplication,sens proche,0.74,multiplication,,,,
-1178,probablement,qualité,,partie+même,composition proposée,0.82,seulement,intestins+même | raison+même,,,
-1180,format,nom,m,papier+outil,composition proposée,0.53,modèle,outil+couleur | papier+nombre,,,
+1178,probablement,qualité,,partie+même,composition proposée,0.82,seulement,intestins+même | raison+même,,croire+presque+sûr,D’une façon qui paraît presque certaine — presque garde une marge de doute. [codex]
+1180,format,nom,m,papier+outil,composition proposée,0.53,modèle,outil+couleur | papier+nombre,,haut+large+nombre,Les dimensions d’un objet ou d’un support — nombre mesure la hauteur et la largeur. [codex]
 1181,conscience,nom,f,pensée,sens proche,0.72,pensée,,,,
-1184,confort,nom,m,calme+vêtement,composition proposée,0.55,vêtement,calme+chaussure | vêtement+chaussure,,,
-1187,section,nom,f,école+partie,composition proposée,0.66,fraction,partie+manière | partie+feuille,,,
-1188,jeudi,nom,m,matin+hier,composition proposée,0.69,hier,soir+hier | hier+mois,,,
-1199,toutefois,qualité,,raison+même,composition proposée,0.75,seulement,même+important | raison+important,,,
-1200,humain,qualité,,animal+profond,composition proposée,0.66,animal,animal+propre | animal+autre,,,
+1184,confort,nom,m,calme+vêtement,composition proposée,0.55,vêtement,calme+chaussure | vêtement+chaussure,,corps+doux+manière,Un état où le corps se sent à l’aise — doux indique la sensation agréable. [codex]
+1187,section,nom,f,école+partie,composition proposée,0.66,fraction,partie+manière | partie+feuille,,couper+partie,Une partie distinguée dans un ensemble — couper indique la division de l’ensemble. [codex]
+1188,jeudi,nom,m,matin+hier,composition proposée,0.69,hier,soir+hier | hier+mois,,?,« jeudi » n'est pas dans la liste — Les racines disponibles ne repèrent pas ce jour dans la semaine. [codex]
+1199,toutefois,qualité,,raison+même,composition proposée,0.75,seulement,même+important | raison+important,,contre+même,Malgré ce qui vient d’être dit — contre marque l’opposition à l’idée précédente. [codex]
+1200,humain,qualité,,animal+profond,composition proposée,0.66,animal,animal+propre | animal+autre,,personne+propre,Qui appartient à l’être humain ou lui est propre — personne précise de quel être il s’agit. [codex]
 1201,logiciel,nom,m,outil,sens proche,0.70,outil,,,,
-1207,acte,nom,m,droit+homme,composition proposée,0.45,élément,loi+homme | loi+animal,,,
-1210,journal,nom,m,dernier+livre,composition proposée,0.52,livre,matin+livre | livre+campagne,,,
-1213,chaîne,nom,f,corde+campagne,composition proposée,0.62,télévision,courbe+campagne | chaussure+campagne,,,
-1215,note,nom,f,voix+feuille,composition proposée,0.48,réponse,image+feuille | courbe+voix,,,
+1207,acte,nom,m,droit+homme,composition proposée,0.45,élément,loi+homme | loi+animal,,faire+fois,Une action accomplie par quelqu’un — fois indique l’occasion où l’action se produit. [codex]
+1210,journal,nom,m,dernier+livre,composition proposée,0.52,livre,matin+livre | livre+campagne,,jour+nouveau+papier,Une publication qui donne les nouvelles du jour — papier est le support de ces nouvelles. [codex]
+1213,chaîne,nom,f,corde+campagne,composition proposée,0.62,télévision,courbe+campagne | chaussure+campagne,,lier+suivre+corde,Une suite de maillons reliés — corde représente la forme allongée faite de parties qui se suivent. [codex]
+1215,note,nom,f,voix+feuille,composition proposée,0.48,réponse,image+feuille | courbe+voix,,court+écrire+mot,Un court écrit qui sert de rappel — court précise la longueur de ce qu’on écrit. [codex]
 1216,expression,nom,f,équation,sens proche,0.72,équation,,,,
-1217,allemand,nom,m,premier+guerre,composition proposée,0.43,ancien,premier+langue | étranger+guerre,,,
-1218,central,qualité,,étroit+important,composition proposée,0.69,principal,important+gauche | étroit+premier,,,
-1220,parfait,qualité,,lisse+bon,composition proposée,0.65,bon,vêtement+bon | facile+bon,,,
-1223,ministère,nom,m,travail+loi,composition proposée,0.46,information,étranger+loi | peuple+loi,,,
+1217,allemand,nom,m,premier+guerre,composition proposée,0.43,ancien,premier+langue | étranger+guerre,,?,« allemand » n'est pas dans la liste — La composition exigerait un repère propre à l’Allemagne. [codex]
+1218,central,qualité,,étroit+important,composition proposée,0.69,principal,important+gauche | étroit+premier,,milieu+près,Qui se trouve vers le milieu — près situe la chose par rapport au centre. [codex]
+1220,parfait,qualité,,lisse+bon,composition proposée,0.65,bon,vêtement+bon | facile+bon,,sans+mauvais+bon,Qui ne présente aucun défaut — sans mauvais précise que la qualité est sans défaut. [codex]
+1223,ministère,nom,m,travail+loi,composition proposée,0.46,information,étranger+loi | peuple+loi,,loi+travailler+maison,Le service public chargé d’un domaine du gouvernement — maison représente l’établissement qui exerce cette charge. [codex]
 1224,véhicule,nom,m,voiture,sens proche,0.73,voiture,,,,
-1225,kilomètre,nom,m,près+route,composition proposée,0.60,environ,près+heure | près+mois,,,
+1225,kilomètre,nom,m,près+route,composition proposée,0.60,environ,près+heure | près+mois,,?,« kilomètre » n'est pas dans la liste — Il faut identifier cette unité et sa valeur exacte. [codex]
 1227,vision,nom,f,pensée,sens proche,0.73,pensée,,,,
-1230,contexte,nom,m,marché+langage,composition proposée,0.66,mouvement,important+langage | pays+langage,,,
+1230,contexte,nom,m,marché+langage,composition proposée,0.66,mouvement,important+langage | pays+langage,,près+temps+endroit,Les circonstances autour d’un fait — temps et endroit désignent ce qui situe le fait. [codex]
 1232,vol,nom,m,voler,dérivé ?,1.00,avion,,,,
-1233,mercredi,nom,m,matin+hier,composition proposée,0.68,hier,mois+hier | soir+hier,,,
+1233,mercredi,nom,m,matin+hier,composition proposée,0.68,hier,mois+hier | soir+hier,,?,« mercredi » n'est pas dans la liste — Les racines disponibles ne repèrent pas ce jour dans la semaine. [codex]
 1234,présentation,nom,f,conception,sens proche,0.79,conception,,,,
 1235,intervention,nom,f,information,sens proche,0.75,information,,,,
 1239,annonce,nom,f,annoncer,dérivé,1.00,annoncer,,,,
-1243,fichier,nom,m,outil+fenêtre,composition proposée,0.60,ordinateur,outil+mot | outil+feuille,,,
+1243,fichier,nom,m,outil+fenêtre,composition proposée,0.60,ordinateur,outil+mot | outil+feuille,,garder+écrire+partie,Une unité d’information enregistrée — partie désigne le bloc qu’on conserve. [codex]
 1249,constituer,verbe,,considérer,sens proche,0.77,considérer,,,,
-1251,livraison,nom,f,acheter+raison,composition proposée,0.56,transport,recevoir+marché | acheter+semaine,,,
-1256,gare,nom,f,ville+route,composition proposée,0.55,ville,ville+voiture | route+maison,,,
-1258,priver,qualité,,,à composer,0.69,promettre,,,,
-1259,propriétaire,nom,m,construire+famille,composition proposée,0.58,bâtiment,vendre+famille | construire+voisin,,,
+1251,livraison,nom,f,acheter+raison,composition proposée,0.56,transport,recevoir+marché | acheter+semaine,,porter+donner+fois,Le fait d’apporter quelque chose à son destinataire — porter et donner indiquent les deux étapes. [codex]
+1256,gare,nom,f,ville+route,composition proposée,0.55,ville,ville+voiture | route+maison,,arriver+voiture+endroit,Un lieu où les voyageurs montent dans un train ou en descendent — endroit désigne le point d’arrivée des véhicules. [codex]
+1258,priver,qualité,,,à composer,0.69,promettre,,,?,"la tête « prendre » est un(e) verbe, il faut un(e) qualité — Le CSV demande une qualité pour ce verbe. [codex]"
+1259,propriétaire,nom,m,construire+famille,composition proposée,0.58,bâtiment,vendre+famille | construire+voisin,,garder+maison+personne,La personne à qui appartient un bien — maison représente le bien dont elle a la garde. [codex]
 1261,caractéristique,nom,f,conception,sens proche,0.74,conception,,,,
-1263,capable,qualité,,vouloir+facile,composition proposée,0.68,difficile,prêt+difficile | vouloir+difficile,,,
-1264,week,nom,m,soir+semaine,composition proposée,0.47,journée,soir+hiver | soir+mois,,,
+1263,capable,qualité,,vouloir+facile,composition proposée,0.68,difficile,prêt+difficile | vouloir+difficile,,faire+prêt,Qui sait ou peut faire quelque chose — prêt indique qu’on est en mesure d’agir. [codex]
+1264,week,nom,m,soir+semaine,composition proposée,0.47,journée,soir+hiver | soir+mois,,?,« week » n'est pas dans la liste — Le fragment ne permet pas d’isoler un sens autonome dans ce contexte. [codex]
 1265,signifier,verbe,,considérer,sens proche,0.78,considérer,,,,
-1267,end,nom,m,soir+semaine,composition proposée,0.38,soir,soir+mois | soir+hiver,,,
+1267,end,nom,m,soir+semaine,composition proposée,0.38,soir,soir+mois | soir+hiver,,?,« end » n'est pas dans la liste — Le fragment ne permet pas d’isoler un sens autonome dans ce contexte. [codex]
 1273,rejoindre,verbe,,quitter,sens proche,0.81,quitter,,,,
 1276,davantage,qualité,,permettre+beaucoup,composition proposée,0.76,autant,ensemble+beaucoup | manière+beaucoup,,,
 1277,station,nom,f,permettre+ville,composition proposée,0.62,fraction,ville+partie | partir+ville,,,
