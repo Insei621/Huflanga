@@ -2787,60 +2787,60 @@
 6000,enceinte,qualité,,mur+malade,composition proposée,0.45,femme,aile+malade | maison+malade,,bébé+ventre+plein,Qui porte un enfant dans le ventre — ventre indique où se trouve le bébé. [codex]
 6001,souveraineté,nom,f,droit+paix,composition proposée,0.67,liberté,droit+peuple | partie+paix,,pays+décider+manière,Le pouvoir de prendre ses propres décisions sans autorité supérieure — décider indique ce pouvoir. [codex]
 6002,plonger,verbe,,voyager+jeter,composition proposée,0.70,sortir,voyager+sortir | vivre+jeter,,eau+descendre,Descendre rapidement sous la surface de l’eau — eau précise le milieu. [codex]
-6003,amusant,qualité,,rire+facile,composition proposée,0.55,facile,facile+beau | apprendre+beau,,,
-6004,suédois,qualité,,vieux+premier,composition proposée,0.34,premier,premier+étranger | premier+nouveau,,,
+6003,amusant,qualité,,rire+facile,composition proposée,0.55,facile,facile+beau | apprendre+beau,,rire+facile,Qui fait facilement rire — facile exprime la réaction que la chose provoque. [codex]
+6004,suédois,qualité,,vieux+premier,composition proposée,0.34,premier,premier+étranger | premier+nouveau,,?,« suédois » n'est pas dans la liste — Les racines ne désignent pas ce pays. [codex]
 6006,interaction,nom,f,évolution,sens proche,0.79,évolution,,,,
 6007,veuve,nom,f,épouse,sens proche,0.77,épouse,,,,
-6008,rumeur,nom,f,idée+colère,composition proposée,0.40,mensonge,idée+bruit | colère+bruit,,,
-6009,réveil,nom,m,matin+douleur,composition proposée,0.63,réveiller,matin+bruit | pleurer+matin,,,
-6010,poêle,nom,f,cuire+fenêtre,composition proposée,0.63,four,cuire+bois | cuire+fumée,,,
-6012,quotidiennement,qualité,,intestins+ensemble,composition proposée,0.72,multiplication,nourriture+ensemble | manière+ensemble,,,
+6008,rumeur,nom,f,idée+colère,composition proposée,0.40,mensonge,idée+bruit | colère+bruit,,croire+peuple+mot,Un propos qui circule sans avoir été vérifié — croire indique que les gens peuvent le tenir pour vrai. [codex]
+6009,réveil,nom,m,matin+douleur,composition proposée,0.63,réveiller,matin+bruit | pleurer+matin,,dormir+finir+fois,Le moment où l’on cesse de dormir — finir indique la fin du sommeil. [codex]
+6010,poêle,nom,f,cuire+fenêtre,composition proposée,0.63,four,cuire+bois | cuire+fumée,,cuire+lisse+outil,Un ustensile à fond plat qui sert à cuire — lisse décrit sa surface de cuisson. [codex]
+6012,quotidiennement,qualité,,intestins+ensemble,composition proposée,0.72,multiplication,nourriture+ensemble | manière+ensemble,,jour+même,Chaque jour — même indique la répétition d’un jour à l’autre. [codex]
 6013,salade,nom,f,soupe,sens proche,0.72,soupe,,,,
-6015,routier,nom,m,important+route,composition proposée,0.63,transport,route+marché | travail+route,,,
+6015,routier,nom,m,important+route,composition proposée,0.63,transport,route+marché | travail+route,,route+conduire+personne,Une personne qui conduit un camion comme métier — route précise le lieu de son activité. [codex]
 6016,copine,nom,f,amie,sens proche,0.82,amie,,,,
 6020,climatisation,nom,f,conception,sens proche,0.72,conception,,,,
-6022,détour,nom,m,oublier+chemin,composition proposée,0.44,tour,loin+chemin | manquer+chemin,,,
+6022,détour,nom,m,oublier+chemin,composition proposée,0.44,tour,loin+chemin | manquer+chemin,,côté+tourner+chemin,Un chemin indirect qu’on prend pour éviter de passer tout droit — tourner indique le changement de direction. [codex]
 6025,assumer,verbe,,accepter,sens proche,0.75,accepter,,,,
-6028,empreinte,nom,f,poussière+image,composition proposée,0.54,image,profond+image | propre+image,,,
-6031,natal,qualité,,épouse+premier,composition proposée,0.33,épouse,épouse+tard | père+premier,,,
-6033,vedette,nom,f,jeune+saison,composition proposée,0.49,chanteur,chanter+étoile | chanter+saison,,,
-6034,vitre,nom,f,voiture+fenêtre,composition proposée,0.63,fenêtre,glace+fenêtre | fenêtre+toit,,,
-6036,master,qualité,,école+nouveau,composition proposée,0.54,étudiant,école+premier | travailler+premier,,,
-6037,envergure,nom,f,nouveau+partie,composition proposée,0.47,partie,partie+campagne | important+campagne,,,
-6041,yoga,nom,m,danser+bébé,composition proposée,0.49,danse,apprendre+bébé | danser+travail,,,
-6043,hall,nom,m,mur+chambre,composition proposée,0.48,escalier,mur+jardin | toit+chambre,,,
-6044,légèreté,nom,m,lisse+joie,composition proposée,0.53,beauté,joie+couleur | tranchant+joie,,,
-6046,péninsule,nom,f,île+rivière,composition proposée,0.63,côte,île+ville | île+pays,,,
-6047,soigneusement,qualité,,vêtement+ensemble,composition proposée,0.71,vêtement,vêtement+tranchant | vêtement+propre,,,
+6028,empreinte,nom,f,poussière+image,composition proposée,0.54,image,profond+image | propre+image,,toucher+laisser+signe,Une marque laissée par un contact — laisser indique ce qu’il reste du contact. [codex]
+6031,natal,qualité,,épouse+premier,composition proposée,0.33,épouse,épouse+tard | père+premier,,naître+endroit+propre,Qui se rapporte au lieu où l’on est né — naître indique le lien au lieu. [codex]
+6033,vedette,nom,f,jeune+saison,composition proposée,0.49,chanteur,chanter+étoile | chanter+saison,,voir+premier+personne,Une personne particulièrement en vue dans un spectacle ou un domaine — premier indique la place qu’elle occupe. [codex]
+6034,vitre,nom,f,voiture+fenêtre,composition proposée,0.63,fenêtre,glace+fenêtre | fenêtre+toit,,fenêtre+clair+partie,La plaque transparente qui forme une partie d’une fenêtre — clair indique qu’elle laisse passer la lumière. [codex]
+6036,master,qualité,,école+nouveau,composition proposée,0.54,étudiant,école+premier | travailler+premier,,?,« master » n'est pas dans la liste — Il manque un repère pour ce niveau et le CSV exige une qualité. [codex]
+6037,envergure,nom,f,nouveau+partie,composition proposée,0.47,partie,partie+campagne | important+campagne,,bras+large+nombre,La largeur mesurée entre deux extrémités — large indique la dimension concernée. [codex]
+6041,yoga,nom,m,danser+bébé,composition proposée,0.49,danse,apprendre+bébé | danser+travail,,?,« yoga » n'est pas dans la liste — Les racines ne distinguent pas cette pratique particulière. [codex]
+6043,hall,nom,m,mur+chambre,composition proposée,0.48,escalier,mur+jardin | toit+chambre,,entrer+grand+chambre,Une grande pièce où l’on arrive en entrant — entrer précise son emplacement. [codex]
+6044,légèreté,nom,m,lisse+joie,composition proposée,0.53,beauté,joie+couleur | tranchant+joie,,peu+lourd+côté,La qualité de ce qui pèse peu — peu indique le faible poids. [codex]
+6046,péninsule,nom,f,île+rivière,composition proposée,0.63,côte,île+ville | île+pays,,mer+bord+terre,Une terre presque entourée par la mer et reliée au continent — bord indique la disposition de l’eau. [codex]
+6047,soigneusement,qualité,,vêtement+ensemble,composition proposée,0.71,vêtement,vêtement+tranchant | vêtement+propre,,faire+penser+sûr,Avec beaucoup d’attention à ce qu’on fait — penser précise la manière d’agir. [codex]
 6049,détailler,verbe,,comprendre,sens proche,0.75,comprendre,,,,
-6050,fontaine,nom,f,rivière+pierre,composition proposée,0.59,pierre,pierre+maison | ville+pierre,,,
+6050,fontaine,nom,f,rivière+pierre,composition proposée,0.59,pierre,pierre+maison | ville+pierre,,sortir+eau+endroit,Un endroit aménagé d’où sort de l’eau — sortir indique le mouvement de l’eau. [codex]
 6052,bâtir,verbe,,construire,sens proche,0.82,construire,,,,
-6055,armé,qualité,,ennemi+lourd,composition proposée,0.51,soldat,arme+lourd | ennemi+tranchant,,,
-6056,attraction,nom,f,ensemble+raison,composition proposée,0.68,équation,partie+manière | important+manière,,,
-6058,forteresse,nom,f,fort+ville,composition proposée,0.64,colline,combattre+ville | ville+ennemi,,,
+6055,armé,qualité,,ennemi+lourd,composition proposée,0.51,soldat,arme+lourd | ennemi+tranchant,,arme+porter+prêt,Qui est muni d’une arme — porter indique ce que la personne a avec elle. [codex]
+6056,attraction,nom,f,ensemble+raison,composition proposée,0.68,équation,partie+manière | important+manière,,près+tirer+raison,La force ou la raison qui fait venir plus près — tirer exprime cet effet. [codex]
+6058,forteresse,nom,f,fort+ville,composition proposée,0.64,colline,combattre+ville | ville+ennemi,,garder+fort+maison,Une construction fortifiée qui protège un lieu — fort qualifie la protection. [codex]
 6059,dénoncer,verbe,,défendre,sens proche,0.72,défendre,,,,
 6061,cotisation,nom,f,fraction,sens proche,0.72,fraction,,,,
-6064,magnétique,qualité,,métal+faible,composition proposée,0.70,électrique,métal+courbe | lumière+faible,,,
-6066,guitarist,qualité,,chanter+premier,composition proposée,0.67,chanteur,chanter+tranchant | chanter+vrai,,,
-6069,dominer,verbe,,montrer+chasser,composition proposée,0.70,diviser,exister+chasser | percer+combattre,,,
-6070,généreux,qualité,,doux+beaucoup,composition proposée,0.56,aussi,grand+doux | riche+doux,,,
-6071,notaire,nom,m,droit+épouse,composition proposée,0.51,médecin,droit+famille | épouse+travail,,,
+6064,magnétique,qualité,,métal+faible,composition proposée,0.70,électrique,métal+courbe | lumière+faible,,?,« magnétique » n'est pas dans la liste — Les racines ne désignent pas précisément ce phénomène. [codex]
+6066,guitarist,qualité,,chanter+premier,composition proposée,0.67,chanteur,chanter+tranchant | chanter+vrai,,?,« guitarist » n'est pas dans la liste — Le sens adjectival demandé et la forme restent à confirmer. [codex]
+6069,dominer,verbe,,montrer+chasser,composition proposée,0.70,diviser,exister+chasser | percer+combattre,,haut+conduire,Exercer un pouvoir supérieur sur d’autres — haut indique la position de celui qui dirige. [codex]
+6070,généreux,qualité,,doux+beaucoup,composition proposée,0.56,aussi,grand+doux | riche+doux,,donner+beaucoup,Qui donne volontiers et en quantité — beaucoup qualifie l’abondance du don. [codex]
+6071,notaire,nom,m,droit+épouse,composition proposée,0.51,médecin,droit+famille | épouse+travail,,loi+écrire+personne,Un officier qui rédige et authentifie des actes — loi indique le cadre de l’écriture. [codex]
 6072,commercialisation,nom,f,conception,sens proche,0.80,conception,,,,
-6073,hiérarchie,nom,f,raison+manière,composition proposée,0.54,pensée,manière+famille | peuple+manière,,,
-6075,trompe,verbe,,vrai+jeter,composition proposée,0.48,mauvais,mauvais+jeter | mauvais+dire,,,
-6078,barrière,nom,f,poussière+partie,composition proposée,0.65,frontière,poussière+porte | partie+mur,,,
-6082,teint,nom,m,visage+couleur,composition proposée,0.57,couleur,couleur+cheveu | peau+couleur,,,
-6086,physiquement,qualité,,intestins+même,composition proposée,0.77,seulement,être+difficile | intestins+beaucoup,,,
-6087,fierté,nom,f,joie+peuple,composition proposée,0.67,joie,joie+colère | joie+soif,,,
-6090,flore,nom,f,riche+montagne,composition proposée,0.66,plante,nourriture+montagne | riche+insecte,,,
+6073,hiérarchie,nom,f,raison+manière,composition proposée,0.54,pensée,manière+famille | peuple+manière,,haut+ranger+manière,Un ordre dans lequel certains rangs sont au-dessus d’autres — haut indique le principe du classement. [codex]
+6075,trompe,verbe,,vrai+jeter,composition proposée,0.48,mauvais,mauvais+jeter | mauvais+dire,,mentir,Fait croire quelque chose de faux — mentir exprime le sens de tromper par la parole. [codex]
+6078,barrière,nom,f,poussière+partie,composition proposée,0.65,frontière,poussière+porte | partie+mur,,passer+fermer+mur,Ce qui ferme ou empêche un passage — fermer indique son effet. [codex]
+6082,teint,nom,m,visage+couleur,composition proposée,0.57,couleur,couleur+cheveu | peau+couleur,,visage+peau+couleur,La couleur de la peau du visage — visage situe la peau considérée. [codex]
+6086,physiquement,qualité,,intestins+même,composition proposée,0.77,seulement,être+difficile | intestins+beaucoup,,corps+faire+propre,Par le corps ou du point de vue du corps — corps indique le domaine. [codex]
+6087,fierté,nom,f,joie+peuple,composition proposée,0.67,joie,joie+colère | joie+soif,,réussir+joie,Le plaisir qu’on éprouve à propos d’une réussite — réussir indique l’origine de ce plaisir. [codex]
+6090,flore,nom,f,riche+montagne,composition proposée,0.66,plante,nourriture+montagne | riche+insecte,,endroit+vivre+herbe,L’ensemble des plantes d’un lieu — endroit limite la répartition de cette végétation. [codex]
 6091,jet,nom,m,jeter,dérivé ?,1.00,tuyau,,,,
 6094,renoncer,verbe,,accepter,sens proche,0.81,accepter,,,,
 6095,classification,nom,f,conception,sens proche,0.77,conception,,,,
-6096,supplément,nom,m,compter+vêtement,composition proposée,0.71,seulement,compter+nourriture | ajouter+vêtement,,,
-6097,ancêtre,nom,m,père+aujourd'hui,composition proposée,0.60,grand-père,père+animal | nom+homme,,,
-6098,existant,qualité,,construire+important,composition proposée,0.67,différent,exister+important | exister+ensemble,,,
-6101,livret,nom,m,livre+papier,composition proposée,0.63,livre,livre+feuille | livre+enfant,,,
-6102,intimité,nom,f,propre+ombre,composition proposée,0.55,beauté,personne+ombre | profond+personne,,,
+6096,supplément,nom,m,compter+vêtement,composition proposée,0.71,seulement,compter+nourriture | ajouter+vêtement,,ajouter+partie,Ce qu’on met en plus — ajouter précise le rapport à l’ensemble. [codex]
+6097,ancêtre,nom,m,père+aujourd'hui,composition proposée,0.60,grand-père,père+animal | nom+homme,,famille+avant+personne,Une personne de la famille dont on descend — avant situe cette personne dans les générations. [codex]
+6098,existant,qualité,,construire+important,composition proposée,0.67,différent,exister+important | exister+ensemble,,être+vrai,Qui existe effectivement — vrai indique la réalité. [codex]
+6101,livret,nom,m,livre+papier,composition proposée,0.63,livre,livre+feuille | livre+enfant,,petit+livre,Un livre de petit format — petit indique sa taille. [codex]
+6102,intimité,nom,f,propre+ombre,composition proposée,0.55,beauté,personne+ombre | profond+personne,,seul+garder+partie,La part de sa vie qu’une personne garde pour elle — seul précise l’accès à cette part. [codex]
 6103,accélérer,verbe,,permettre+attendre,composition proposée,0.67,continuer,permettre+changer | suivre+permettre,,,
 6104,éventuel,qualité,,refuser+important,composition proposée,0.45,permettre,demander+important | permettre+autre,,,
 6108,sphère,nom,f,manière+champ,composition proposée,0.58,pensée,lumière+champ | personne+champ,,,
