@@ -2317,66 +2317,66 @@
 5007,sagesse,nom,f,vérité,sens proche,0.72,vérité,,,,
 5008,créature,nom,f,serpent+personne,composition proposée,0.59,plante,serpent+manière | lumière+animal,,naître+vivre+animal,"Un être vivant, souvent un animal — vivre indique qu’il s’agit d’un être vivant. [codex]"
 5009,épée,nom,f,bâton+arme,composition proposée,0.69,arme,corne+arme | serpent+arme,,métal+tranchant+arme,Une arme à longue lame coupante — tranchant indique la propriété de la lame. [codex]
-5010,gminer,verbe,,,à composer,0.00,,,,,
-5011,attache,verbe,,histoire+ajouter,composition proposée,0.51,approcher,histoire+permettre | porte+apprendre,,,
-5015,résistant,qualité,,combattre+lisse,composition proposée,0.57,matériau,vêtement+faible | métal+faible,,,
-5018,partiel,qualité,,travail+important,composition proposée,0.58,soustraction,travail+faible | travail+droit,,,
+5010,gminer,verbe,,,à composer,0.00,,,,?,« gminer » n'est pas dans la liste — Le contexte manque pour identifier le verbe. [codex]
+5011,attache,verbe,,histoire+ajouter,composition proposée,0.51,approcher,histoire+permettre | porte+apprendre,,lier,Relie une chose à une autre — lier exprime l’action. [codex]
+5015,résistant,qualité,,combattre+lisse,composition proposée,0.57,matériau,vêtement+faible | métal+faible,,casser+difficile,Qui ne se casse ou ne cède pas facilement — difficile indique qu’il faut un effort pour le casser. [codex]
+5018,partiel,qualité,,travail+important,composition proposée,0.58,soustraction,travail+faible | travail+droit,,partie+seul,Qui ne concerne qu’une partie — seul indique la portée restreinte. [codex]
 5019,maîtriser,verbe,,comprendre,sens proche,0.80,comprendre,,,,
-5020,coiffure,nom,f,cheveu+chaussure,composition proposée,0.48,barbe,cheveu+chambre | maison+cheveu,,,
-5021,fluide,qualité,,rapide+lisse,composition proposée,0.62,liquide,nuage+rapide | corps+rapide,,,
-5024,chaine,nom,f,semaine+chaussure,composition proposée,0.55,télévision,semaine+corde | chaussure+campagne,,,
-5026,rachat,nom,m,vendre+marché,composition proposée,0.47,vendre,acheter+marché | verser+marché,,,
-5028,retenue,nom,f,raison+porte,composition proposée,0.60,donnée,compter+porte | verser+raison,,,
-5031,parquet,nom,m,chambre+bois,composition proposée,0.43,bureau,dernier+bois | couteau+chambre,,,
-5033,prochainement,qualité,,demain+ensemble,composition proposée,0.65,maintenant,demain+nouveau | demain+important,,,
+5020,coiffure,nom,f,cheveu+chaussure,composition proposée,0.48,barbe,cheveu+chambre | maison+cheveu,,cheveu+ranger+manière,La façon de disposer les cheveux — ranger indique qu’on leur donne une forme. [codex]
+5021,fluide,qualité,,rapide+lisse,composition proposée,0.62,liquide,nuage+rapide | corps+rapide,,couler+facile,Qui s’écoule facilement — facile décrit l’écoulement. [codex]
+5024,chaine,nom,f,semaine+chaussure,composition proposée,0.55,télévision,semaine+corde | chaussure+campagne,,lier+suivre+corde,Une suite d’éléments reliés — suivre indique leur enchaînement. [codex]
+5026,rachat,nom,m,vendre+marché,composition proposée,0.47,vendre,acheter+marché | verser+marché,,retourner+acheter+fois,Le fait d’acheter à nouveau ou de reprendre par achat — retourner indique la reprise. [codex]
+5028,retenue,nom,f,raison+porte,composition proposée,0.60,donnée,compter+porte | verser+raison,,tenir+refuser+manière,La manière de limiter ou de retenir ce qu’on exprime — tenir donne l’idée de contrôle. [codex]
+5031,parquet,nom,m,chambre+bois,composition proposée,0.43,bureau,dernier+bois | couteau+chambre,,bois+dessous+partie,Un sol constitué de pièces de bois — dessous indique la position du revêtement. [codex]
+5033,prochainement,qualité,,demain+ensemble,composition proposée,0.65,maintenant,demain+nouveau | demain+important,,venir+temps+près,Dans peu de temps — près situe ce qui arrive dans l’avenir proche. [codex]
 5034,texture,nom,f,couleur,sens proche,0.73,couleur,,,,
 5035,serre,nom,f,serrer,dérivé,1.00,serrer,,,,
-5037,spécialité,nom,f,ensemble+langue,composition proposée,0.70,technique,travail+langue | partie+langue,,,
+5037,spécialité,nom,f,ensemble+langue,composition proposée,0.70,technique,travail+langue | partie+langue,,savoir+faire+côté,Un domaine dans lequel on est particulièrement compétent — savoir indique la compétence qui distingue ce domaine. [codex]
 5041,conte,nom,m,récit,sens proche,0.72,récit,,,,
-5043,fondamental,qualité,,langage+important,composition proposée,0.68,important,important+propre | important+droit,,,
-5044,révolte,verbe,,colère+combattre,composition proposée,0.64,guerre,guerre+combattre | guerre+mourir,,,
+5043,fondamental,qualité,,langage+important,composition proposée,0.68,important,important+propre | important+droit,,commencer+dessous+important,Qui sert de base au reste — dessous représente l’appui. [codex]
+5044,révolte,verbe,,colère+combattre,composition proposée,0.64,guerre,guerre+combattre | guerre+mourir,,loi+refuser,S’oppose ouvertement à une autorité — refuser indique le rejet de ses règles. [codex]
 5045,veste,nom,f,pantalon,sens proche,0.77,pantalon,,,,
-5046,couture,nom,f,coudre+vêtement,composition proposée,0.62,coudre,coudre+chaussure | coudre+couleur,,,
-5048,modeste,qualité,,riche+faible,composition proposée,0.56,faible,grand+faible | jeune+faible,,,
-5052,clore,verbe,,ouvrir+finir,composition proposée,0.64,terminer,finir+saluer | finir+couvrir,,,
+5046,couture,nom,f,coudre+vêtement,composition proposée,0.62,coudre,coudre+chaussure | coudre+couleur,,coudre+manière,L’activité qui consiste à assembler du tissu avec du fil — coudre indique le geste principal. [codex]
+5048,modeste,qualité,,riche+faible,composition proposée,0.56,faible,grand+faible | jeune+faible,,sans+montrer+important,Qui ne cherche pas à faire valoir son importance — sans montrer indique la réserve. [codex]
+5052,clore,verbe,,ouvrir+finir,composition proposée,0.64,terminer,finir+saluer | finir+couvrir,,finir+fermer,Fermer ou mettre un terme à quelque chose — finir indique que la chose est terminée. [codex]
 5053,reconstruction,nom,f,conception,sens proche,0.75,conception,,,,
 5056,pourcentage,nom,m,nombre,sens proche,0.73,nombre,,,,
-5058,compromis,nom,m,accepter+travail,composition proposée,0.63,seulement,accepter+vêtement | promettre+raison,,,
+5058,compromis,nom,m,accepter+travail,composition proposée,0.63,seulement,accepter+vêtement | promettre+raison,,partager+accepter+idée,Un accord qui retient une partie de chaque position — partager indique que chacun accepte une part. [codex]
 5060,admirer,verbe,,découvrir,sens proche,0.71,découvrir,,,,
 5062,validation,nom,f,information,sens proche,0.75,information,,,,
 5063,cesser,verbe,,continuer,sens proche,0.78,continuer,,,,
-5064,prévision,nom,f,permettre+raison,composition proposée,0.68,évolution,ensemble+raison | raison+marché,,,
-5066,coupable,qualité,,personne+mauvais,composition proposée,0.56,mensonge,homme+mauvais | homme+difficile,,,
-5068,requête,nom,f,demander+loi,composition proposée,0.62,décision,demander+manière | demander+fenêtre,,,
+5064,prévision,nom,f,permettre+raison,composition proposée,0.68,évolution,ensemble+raison | raison+marché,,avant+voir+idée,Une idée de ce qui se produira plus tard — avant indique qu’on se le représente à l’avance. [codex]
+5066,coupable,qualité,,personne+mauvais,composition proposée,0.56,mensonge,homme+mauvais | homme+difficile,,faire+mauvais+vrai,Qui a effectivement commis une faute — vrai affirme la réalité de l’acte. [codex]
+5068,requête,nom,f,demander+loi,composition proposée,0.62,décision,demander+manière | demander+fenêtre,,demander+écrire+mot,Une demande adressée à quelqu’un ou à un service — écrire indique comment on la formule. [codex]
 5070,projection,nom,f,conception,sens proche,0.74,conception,,,,
 5071,démarrage,nom,m,démarrer,dérivé,1.00,démarrer,,,,
-5072,gré,nom,m,temps+cœur,composition proposée,0.45,fil,libre+cœur | refuser+cœur,,,
+5072,gré,nom,m,temps+cœur,composition proposée,0.45,fil,libre+cœur | refuser+cœur,,vouloir+accepter+raison,"La volonté ou l’accord, dans « de son gré » — vouloir indique que la personne y consent. [codex]"
 5080,teinte,nom,f,couleur,sens proche,0.80,couleur,,,,
 5083,académie,nom,f,école,sens proche,0.73,école,,,,
-5086,artillerie,nom,f,campagne+arme,composition proposée,0.50,division,ville+arme | montagne+arme,,,
+5086,artillerie,nom,f,campagne+arme,composition proposée,0.50,division,ville+arme | montagne+arme,,loin+tirer+arme,Les grandes armes qui tirent à distance — loin précise la portée. [codex]
 5087,contraindre,verbe,,accepter,sens proche,0.76,accepter,,,,
-5088,reportage,nom,m,travail+livre,composition proposée,0.50,livre,livre+campagne | semaine+livre,,,
+5088,reportage,nom,m,travail+livre,composition proposée,0.50,livre,livre+campagne | semaine+livre,,voir+dire+histoire,Un récit qui présente des faits observés — voir indique l’origine des faits racontés. [codex]
 5089,fixation,nom,f,fixer,dérivé,1.00,conception,,,,
-5090,invasion,nom,f,guerre+campagne,composition proposée,0.68,guerre,guerre+ennemi | guerre+île,,,
+5090,invasion,nom,f,guerre+campagne,composition proposée,0.68,guerre,guerre+ennemi | guerre+île,,guerre+entrer+fois,L’entrée en force dans le territoire d’autrui — guerre indique le caractère hostile de l’entrée. [codex]
 5092,aîné,nom,m,frère,sens proche,0.72,frère,,,,
-5095,courriel,nom,m,envoyer+personne,composition proposée,0.63,téléphone,envoyer+mot | recevoir+mot,,,
-5097,obstacle,nom,m,difficile+ennemi,composition proposée,0.58,élément,craindre+champ | important+ennemi,,,
-5098,poétique,qualité,,langage+profond,composition proposée,0.64,pensée,histoire+propre | histoire+profond,,,
-5101,baignoire,nom,f,sable+chambre,composition proposée,0.61,chambre,eau+chambre | chambre+bouche,,,
+5095,courriel,nom,m,envoyer+personne,composition proposée,0.63,téléphone,envoyer+mot | recevoir+mot,,envoyer+écrire+mot,Un message écrit envoyé par voie électronique — envoyer précise la fonction du texte. [codex]
+5097,obstacle,nom,m,difficile+ennemi,composition proposée,0.58,élément,craindre+champ | important+ennemi,,aller+contre+mur,Ce qui bloque un passage ou une action — mur représente ce qui s’oppose au mouvement. [codex]
+5098,poétique,qualité,,langage+profond,composition proposée,0.64,pensée,histoire+propre | histoire+profond,,mot+chanter+beau,Qui relève d’une expression imagée et travaillée — chanter évoque le rythme des mots. [codex]
+5101,baignoire,nom,f,sable+chambre,composition proposée,0.61,chambre,eau+chambre | chambre+bouche,,laver+eau+boîte,Un récipient où on se plonge pour se laver — laver donne l’usage. [codex]
 5102,coller,verbe,,placer,sens proche,0.72,placer,,,,
-5103,incident,nom,m,raison+bruit,composition proposée,0.56,problème,dernier+raison | étranger+bruit,,,
-5105,entité,nom,f,personne+partie,composition proposée,0.62,fraction,personne+manière | partie+manière,,,
+5103,incident,nom,m,raison+bruit,composition proposée,0.56,problème,dernier+raison | étranger+bruit,,mauvais+petit+fois,Un événement imprévu de gravité limitée — petit indique l’ampleur du problème. [codex]
+5105,entité,nom,f,personne+partie,composition proposée,0.62,fraction,personne+manière | partie+manière,,exister+seul+partie,Un être ou un ensemble considéré séparément — seul indique qu’il forme une unité. [codex]
 5106,implantation,nom,f,évolution,sens proche,0.77,évolution,,,,
 5107,implication,nom,f,évolution,sens proche,0.79,évolution,,,,
-5113,suicide,nom,m,tuer+maladie,composition proposée,0.56,mort,mourir+maladie | mari+maladie,,,
-5114,endémique,qualité,,rivière+important,composition proposée,0.59,espèce,pays+faible | île+important,,,
-5115,merveill,qualité,,rêver+riche,composition proposée,0.60,beauté,voyager+beau | joie+beau,,,
-5116,doctorat,nom,m,droit+école,composition proposée,0.67,université,école+travail | premier+école,,,
-5119,technicien,nom,m,réparer+travail,composition proposée,0.63,ingénieur,travail+outil | réparer+outil,,,
-5123,itinéraire,nom,m,route+outil,composition proposée,0.56,chemin,outil+chemin | route+endroit,,,
-5128,enveloppe,nom,f,lumière+feuille,composition proposée,0.57,feuille,vêtement+feuille | ensemble+feuille,,,
-5129,doubler,verbe,,geler+gagner,composition proposée,0.66,monter,gonfler+gagner | gagner+couvrir,,,
-5132,lame,nom,f,tranchant+jambe,composition proposée,0.65,couteau,jambe+couteau | tranchant+roue,,,
+5113,suicide,nom,m,tuer+maladie,composition proposée,0.56,mort,mourir+maladie | mari+maladie,,?,« suicide » n'est pas dans la liste — Les racines ne marquent pas sans ambiguïté l’action retournée vers soi. [codex]
+5114,endémique,qualité,,rivière+important,composition proposée,0.59,espèce,pays+faible | île+important,,endroit+vivre+propre,Qui n’existe naturellement que dans un lieu donné — endroit limite la répartition. [codex]
+5115,merveill,qualité,,rêver+riche,composition proposée,0.60,beauté,voyager+beau | joie+beau,,?,« merveill » n'est pas dans la liste — La forme exacte reste à confirmer. [codex]
+5116,doctorat,nom,m,droit+école,composition proposée,0.67,université,école+travail | premier+école,,?,« doctorat » n'est pas dans la liste — Les racines ne distinguent pas le niveau de ce diplôme. [codex]
+5119,technicien,nom,m,réparer+travail,composition proposée,0.63,ingénieur,travail+outil | réparer+outil,,outil+savoir+personne,Quelqu’un qui maîtrise des procédés pratiques — savoir précise sa compétence technique. [codex]
+5123,itinéraire,nom,m,route+outil,composition proposée,0.56,chemin,outil+chemin | route+endroit,,choisir+aller+chemin,Le chemin prévu pour aller quelque part — choisir indique que le trajet est déterminé. [codex]
+5128,enveloppe,nom,f,lumière+feuille,composition proposée,0.57,feuille,vêtement+feuille | ensemble+feuille,,papier+couvrir+sac,Une pochette de papier qui couvre ce qu’on envoie — couvrir indique sa fonction. [codex]
+5129,doubler,verbe,,geler+gagner,composition proposée,0.66,monter,gonfler+gagner | gagner+couvrir,,?,« deux » n'est pas dans la liste — Il faut la quantité exacte deux. [codex]
+5132,lame,nom,f,tranchant+jambe,composition proposée,0.65,couteau,jambe+couteau | tranchant+roue,,mince+tranchant+métal,Une pièce mince de métal qui coupe — tranchant indique son usage. [codex]
 5133,sage,qualité,,dieu+jeune,composition proposée,0.48,homme,esprit+jeune | homme+jeune,,,
 5134,inventaire,nom,m,ensemble+travail,composition proposée,0.60,ensemble,ensemble+histoire | ensemble+outil,,,
 5137,camion,nom,m,voiture+bateau,composition proposée,0.61,voiture,voiture+toit | voiture+sac,,,
