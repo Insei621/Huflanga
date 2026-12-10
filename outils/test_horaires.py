@@ -39,6 +39,14 @@ class Horaires(unittest.TestCase):
             with self.subTest(jour):
                 self.assertEqual(aller_retour(f"Nous sommes {jour}.")[1], f"Nous sommes {jour}.")
 
+    def test_adverbes_de_temps(self):
+        for mot, fr in (("nula", "Maintenant"), ("nowa", "Demain"), ("kela", "Toujours")):
+            for lc in (f"{mot}, kakin", f"{mot}-ta, kakin"):
+                with self.subTest(lc):
+                    self.assertEqual(inverse.traduire(lc)[0], f"{fr}, il mange.")
+        self.assertNotIn("sur", inverse.traduire("raka-wa nula-ta kakin")[0])
+        self.assertEqual(inverse.traduire("kiwa nipa-ta, kakin")[0], "Bientôt, il mange.")
+
     def test_telegraphique(self):
         lc, fr = aller_retour("Quitté Londres, mercredi 2 octobre, 8 heures 45 soir.")
         self.assertEqual(fr, "Mercredi 2 octobre à 8 heures 45 du soir, on est parti Londres.")

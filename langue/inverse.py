@@ -90,7 +90,10 @@ PARTIES_CORPS = {"main", "œil", "pied", "oreille", "jambe", "bras", "genou", "d
 VERBES_CORPS = {"laver", "brosser", "sécher", "essuyer", "frotter", "couper", "peigner", "gratter", "casser",
                 "blesser"}
 PAIRES_PL = {"mains", "yeux", "pieds", "oreilles", "jambes", "bras", "genoux", "seins", "ailes", "épaules"}
-TEMPS_NUS = {"demain", "hier", "aujourd'hui"}
+# moments qui se disent seuls : jamais « sur maintenant », jamais un verbe
+TEMPS_NUS = {"demain", "hier", "aujourd'hui", "maintenant", "alors", "toujours", "jamais", "un jour"}
+# adverbes de temps composés (près + temps…) : leur tête avec -ta n'est pas un verbe non plus
+TEMPS_COMPOSES = {tuple(COMPOSES[m]["parties"]) for m in ("bientôt", "longtemps", "autrefois") if m in COMPOSES}
 NOMS_TEMPS = {"jour", "nuit", "matin", "soir", "heure", "semaine", "mois", "année", "saison", "été", "hiver",
               "temps"}
 MOUVEMENT = {"aller", "venir", "arriver", "entrer", "sortir", "partir", "courir", "marcher", "voler", "nager",
@@ -390,6 +393,10 @@ class Analyse:
         if m["type"] == "verbe":
             return True
         if m["type"] != "ambigu" or m["C"] is None or m["C"][0] not in C_CONS:
+            return False
+        if m.get("racine") in {LEX.get(x) for x in TEMPS_NUS} - {None}:
+            return False
+        if j and (self.m[j - 1].get("racine"), m.get("racine")) in TEMPS_COMPOSES:
             return False
         # « naki PIti-ta » (lundi), « … matin » après un jour : des moments, pas des verbes
         if j and m["acc"]:
@@ -783,6 +790,8 @@ class Francais:
         """Groupe nominal -> (texte, personne 0-5, genre, nombre 's'/'p', est_pronom)."""
         if g.get("temps"):
             return g["temps"], 2, "m", "s", False
+        if g.get("role") == "t" and g.get("m") and g["m"].get("type") != "pronom" and not g.get("propre")                 and gn_simple(g)[0] in ("bientôt", "longtemps", "autrefois"):
+            return gn_simple(g)[0], 2, "m", "s", False
         if "propre" in g:
             cat = g["cat"]
             nom = NOMS_PAR_API.get((cat, g["propre"])) or nom_lisible(g["propre"])
