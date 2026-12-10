@@ -157,57 +157,57 @@
 564,emploi,nom,m,étranger+travail,composition proposée,0.57,travail,travail+marché | travail+argent,,payer+travailler+manière,Un travail qu’on fait pour gagner de l’argent — manière indique la forme du travail rémunéré. [codex]
 568,zone,nom,f,partie+forêt,composition proposée,0.57,surface,ville+forêt | ville+champ,,bord+endroit,Un espace dont on peut indiquer les limites — bord précise la délimitation de l’endroit. [codex]
 571,concerner,verbe,,considérer,sens proche,0.73,considérer,,,,
-573,texte,nom,m,livre+langage,composition proposée,0.62,récit,mot+livre | loi+livre,,,
+573,texte,nom,m,livre+langage,composition proposée,0.62,récit,mot+livre | loi+livre,,écrire+mot,Des mots écrits qui forment un tout — mot désigne les éléments du texte et écrire leur forme. [codex]
 577,organisation,nom,f,information,sens proche,0.77,information,,,,
-579,lien,nom,m,savoir+outil,composition proposée,0.43,internet,savoir+langage | savoir+mot,,,
-580,économique,qualité,,marché+important,composition proposée,0.70,évolution,pays+important | travail+important,,,
-581,secteur,nom,m,milieu+marché,composition proposée,0.67,marché,marché+travail | marché+pays,,,
-586,culture,nom,f,langue+histoire,composition proposée,0.67,science,travail+langue | ensemble+langue,,,
-588,taux,nom,m,faible+nombre,composition proposée,0.48,résultat,nombre+marché | faible+marché,,,
-590,poste,nom,m,envoyer+travail,composition proposée,0.55,bureau,nouveau+travail | demander+aile,,,
-591,anglais,qualité,,langue+premier,composition proposée,0.48,langue,langue+étranger | langue+nouveau,,,
-598,contrôle,nom,m,conduire+travail,composition proposée,0.64,pression,important+travail | conduire+champ,,,
+579,lien,nom,m,savoir+outil,composition proposée,0.43,internet,savoir+langage | savoir+mot,,tenir+corde,Ce qui attache deux choses ensemble — corde représente ce qui les relie. [codex]
+580,économique,qualité,,marché+important,composition proposée,0.70,évolution,pays+important | travail+important,,argent+marché+important,Qui concerne les échanges et l’argent — argent et marché désignent ce qui compte dans la vie économique. [codex]
+581,secteur,nom,m,milieu+marché,composition proposée,0.67,marché,marché+travail | marché+pays,,couper+partie,Une portion délimitée d’un ensemble — partie désigne le morceau que l’on découpe. [codex]
+586,culture,nom,f,langue+histoire,composition proposée,0.67,science,travail+langue | ensemble+langue,,peuple+vivre+manière,Les habitudes et pratiques d’un peuple — manière désigne sa façon de vivre. [codex]
+588,taux,nom,m,faible+nombre,composition proposée,0.48,résultat,nombre+marché | faible+marché,,partager+nombre,Un nombre qui rapporte une quantité à une autre — nombre exprime le rapport obtenu en divisant. [codex]
+590,poste,nom,m,envoyer+travail,composition proposée,0.55,bureau,nouveau+travail | demander+aile,,travailler+endroit,Une place ou une fonction dans un travail — endroit représente la place occupée au travail. [codex]
+591,anglais,qualité,,langue+premier,composition proposée,0.48,langue,langue+étranger | langue+nouveau,,?,« anglais » n'est pas dans la liste — L’adjectif est à revoir si sa forme d’origine doit être conservée. [codex]
+598,contrôle,nom,m,conduire+travail,composition proposée,0.64,pression,important+travail | conduire+champ,,voir+vrai+manière,Une vérification destinée à savoir si tout est en règle — manière désigne l’opération de vérification. [codex]
 599,environnement,nom,m,évolution,sens proche,0.71,évolution,,,,
 601,nécessaire,qualité,,important,sens proche,0.74,important,,,,
-602,droite,nom,f,gauche+dessus,composition proposée,0.94,gauche,gauche+dessous | gauche+côté,,,
-604,objectif,nom,m,permettre+outil,composition proposée,0.57,permettre,permettre+idée | difficile+outil,,,
-606,nord,nom,m,village+rivière,composition proposée,0.57,vallée,près+rivière | ville+rivière,,,
-607,adresse,nom,f,envoyer+image,composition proposée,0.58,information,demander+image | envoyer+personne,,,
-608,intérêt,nom,m,important+esprit,composition proposée,0.58,important,ensemble+esprit | important+nombre,,,
-610,terrain,nom,m,village+champ,composition proposée,0.56,bâtiment,montagne+champ | milieu+champ,,,
-612,vacance,nom,f,semaine+famille,composition proposée,0.54,semaine,voyager+semaine | semaine+maison,,,
+602,droite,nom,f,gauche+dessus,composition proposée,0.94,gauche,gauche+dessous | gauche+côté,,droit+côté,Le côté opposé à la gauche — côté donne le sens spatial de droit. [codex]
+604,objectif,nom,m,permettre+outil,composition proposée,0.57,permettre,permettre+idée | difficile+outil,,vouloir+réussir+fruit,Le résultat qu’on veut obtenir — fruit désigne le résultat visé. [codex]
+606,nord,nom,m,village+rivière,composition proposée,0.57,vallée,près+rivière | ville+rivière,,soleil+ombre+côté,La direction opposée au sud — ombre indique le côté opposé au soleil de midi dans l’hémisphère nord. [codex]
+607,adresse,nom,f,envoyer+image,composition proposée,0.58,information,demander+image | envoyer+personne,,maison+écrire+signe,Les indications écrites qui permettent de trouver un lieu — signe désigne ce qui identifie l’emplacement. [codex]
+608,intérêt,nom,m,important+esprit,composition proposée,0.58,important,ensemble+esprit | important+nombre,,vouloir+savoir+idée,Ce qui retient notre attention et nous donne envie d’en savoir plus — vouloir et savoir précisent ce qui rend l’idée attirante. [codex]
+610,terrain,nom,m,village+champ,composition proposée,0.56,bâtiment,montagne+champ | milieu+champ,,bord+terre,Une étendue délimitée de terre — bord marque ses limites. [codex]
+612,vacance,nom,f,semaine+famille,composition proposée,0.54,semaine,voyager+semaine | semaine+maison,,sans+tenir+endroit,Une place qui se trouve libre — endroit désigne la place que personne n’occupe. [codex]
 617,appel,nom,m,appeler,dérivé ?,1.00,appeler,,,,
-623,personnel,qualité,,travail+propre,composition proposée,0.65,personne,personne+propre | personne+important,,,
+623,personnel,qualité,,travail+propre,composition proposée,0.65,personne,personne+propre | personne+important,,personne+seul,Qui appartient à une seule personne ou la concerne — seul précise que la chose est propre à cette personne. [codex]
 624,relation,nom,f,équation,sens proche,0.71,équation,,,,
-625,source,nom,f,raison+racine,composition proposée,0.50,racine,racine+manière | racine+nourriture,,,
-629,communauté,nom,f,ensemble+famille,composition proposée,0.61,famille,partie+famille | manière+famille,,,
-633,professionnel,qualité,,travail+important,composition proposée,0.64,technique,travail+étranger | travail+nouveau,,,
-639,mariage,nom,m,mari+fête,composition proposée,0.53,mari,rencontrer+mari | rencontrer+épouse,,,
-641,affaire,nom,f,raison+histoire,composition proposée,0.61,question,personne+histoire | demander+histoire,,,
-644,armée,nom,f,guerre+ennemi,composition proposée,0.58,guerre,guerre+arme | guerre+aile,,,
-651,social,qualité,,travail+important,composition proposée,0.48,scientifique,travail+droit | travail+étranger,,,
-653,publier,verbe,,écrire+recevoir,composition proposée,0.67,écrire,écrire+connaître | écrire+vendre,,,
-655,contrat,nom,m,droit+travail,composition proposée,0.49,décision,compter+travail | travail+loi,,,
-656,carrière,nom,f,saison+histoire,composition proposée,0.53,saison,travailler+saison | travail+saison,,,
+625,source,nom,f,raison+racine,composition proposée,0.50,racine,racine+manière | racine+nourriture,,eau+commencer+endroit,Le point d’où l’eau sort de terre — endroit désigne le point où l’eau prend naissance. [codex]
+629,communauté,nom,f,ensemble+famille,composition proposée,0.61,famille,partie+famille | manière+famille,,vivre+ensemble+personne,Des personnes qui partagent une vie ou des intérêts — vivre et ensemble indiquent ce qui les unit. [codex]
+633,professionnel,qualité,,travail+important,composition proposée,0.64,technique,travail+étranger | travail+nouveau,,payer+travailler+sûr,Qui concerne un métier rémunéré — travailler évoque l’activité exercée comme métier. [codex]
+639,mariage,nom,m,mari+fête,composition proposée,0.53,mari,rencontrer+mari | rencontrer+épouse,,mari+épouse+fête,L’union de deux personnes reconnue publiquement — fête désigne la cérémonie où le couple s’unit. [codex]
+641,affaire,nom,f,raison+histoire,composition proposée,0.61,question,personne+histoire | demander+histoire,,faire+idée,Ce dont quelqu’un doit s’occuper — idée désigne le sujet sur lequel il faut agir. [codex]
+644,armée,nom,f,guerre+ennemi,composition proposée,0.58,guerre,guerre+arme | guerre+aile,,guerre+ensemble+personne,Les personnes organisées pour combattre — guerre indique la fonction du groupe. [codex]
+651,social,qualité,,travail+important,composition proposée,0.48,scientifique,travail+droit | travail+étranger,,personne+ensemble,Qui concerne la vie des gens en groupe — ensemble indique les relations entre les personnes. [codex]
+653,publier,verbe,,écrire+recevoir,composition proposée,0.67,écrire,écrire+connaître | écrire+vendre,,peuple+montrer,Rendre un texte ou une information accessible à tous — montrer exprime la mise à disposition du public. [codex]
+655,contrat,nom,m,droit+travail,composition proposée,0.49,décision,compter+travail | travail+loi,,promettre+écrire+papier,Un document où des personnes fixent ce qu’elles promettent de faire — papier désigne l’engagement mis par écrit. [codex]
+656,carrière,nom,f,saison+histoire,composition proposée,0.53,saison,travailler+saison | travail+saison,,travailler+chemin,La suite des emplois et des activités d’une personne — chemin représente le parcours de travail. [codex]
 657,passage,nom,m,passer,dérivé,1.00,descendre,,,,
-660,joueur,nom,m,jouer+saison,composition proposée,0.59,jeu,jouer+ennemi | jouer+homme,,,
-661,durée,nom,f,compter+heure,composition proposée,0.46,fraction,nombre+heure | mois+manière,,,
-667,bout,nom,m,long+doigt,composition proposée,0.49,couper,couper+nez | couper+pied,,,
-668,solution,nom,f,outil+manière,composition proposée,0.70,méthode,permettre+manière | utiliser+manière,,,
+660,joueur,nom,m,jouer+saison,composition proposée,0.59,jeu,jouer+ennemi | jouer+homme,,jouer+personne,Quelqu’un qui prend part à un jeu — jouer indique l’activité de cette personne. [codex]
+661,durée,nom,f,compter+heure,composition proposée,0.46,fraction,nombre+heure | mois+manière,,passer+temps,Le temps que quelque chose prend — temps désigne ce qui s’écoule pendant l’activité. [codex]
+667,bout,nom,m,long+doigt,composition proposée,0.49,couper,couper+nez | couper+pied,,dernier+partie,La partie où quelque chose se termine — dernier situe cette partie à l’extrémité. [codex]
+668,solution,nom,f,outil+manière,composition proposée,0.70,méthode,permettre+manière | utiliser+manière,,réussir+idée,Ce qui permet de régler un problème — idée désigne le moyen trouvé. [codex]
 669,arrivée,nom,f,arriver,dérivé,1.00,arriver,,,,
-670,mondial,qualité,,pays+premier,composition proposée,0.41,pays,marché+premier | monde+premier,,,
-675,blog,nom,m,lire+livre,composition proposée,0.49,livre,livre+chat | remercier+livre,,,
+670,mondial,qualité,,pays+premier,composition proposée,0.41,pays,marché+premier | monde+premier,,monde+ensemble,Qui s’étend au monde entier — ensemble indique que le monde est pris dans sa totalité. [codex]
+675,blog,nom,m,lire+livre,composition proposée,0.49,livre,livre+chat | remercier+livre,,nouveau+écrire+livre,Un site où quelqu’un publie régulièrement des textes — livre représente le recueil où paraissent les nouveaux écrits. [codex]
 676,second,qualité,,premier,sens proche,0.85,premier,,,,
 681,réalité,nom,f,vérité,sens proche,0.76,vérité,,,,
-682,américain,qualité,,pays+premier,composition proposée,0.42,premier,guerre+premier | étranger+premier,,,
-684,pourtant,qualité,,aujourd'hui+même,composition proposée,0.88,toujours,aujourd'hui+beaucoup | raison+même,,,
-686,propos,nom,m,comprendre+livre,composition proposée,0.55,question,entendre+livre | répondre+livre,,,
-688,attention,nom,f,important+oreille,composition proposée,0.64,seulement,comprendre+vêtement | savoir+intestins,,,
+682,américain,qualité,,pays+premier,composition proposée,0.42,premier,guerre+premier | étranger+premier,,?,« américain » n'est pas dans la liste — L’adjectif est à revoir si sa forme d’origine doit être conservée. [codex]
+684,pourtant,qualité,,aujourd'hui+même,composition proposée,0.88,toujours,aujourd'hui+beaucoup | raison+même,,contre+même,Malgré ce qui vient d’être dit — contre exprime l’opposition à ce qu’on attendait. [codex]
+686,propos,nom,m,comprendre+livre,composition proposée,0.55,question,entendre+livre | répondre+livre,,dire+mot,Ce que quelqu’un dit au sujet de quelque chose — mot désigne les paroles prononcées. [codex]
+688,attention,nom,f,important+oreille,composition proposée,0.64,seulement,comprendre+vêtement | savoir+intestins,,voir+esprit,Le fait de concentrer son esprit sur quelque chose — esprit désigne ce qu’on dirige vers ce qu’on observe. [codex]
 690,communication,nom,f,information,sens proche,0.84,information,,,,
-692,éviter,verbe,,enlever+craindre,composition proposée,0.66,protéger,enlever+conduire | réparer+craindre,,,
+692,éviter,verbe,,enlever+craindre,composition proposée,0.66,protéger,enlever+conduire | réparer+craindre,,sans+rencontrer+passer,Faire en sorte de ne pas rencontrer quelqu’un ou quelque chose — contre marque l’opposition à la rencontre. [codex]
 693,réaliser,verbe,,concevoir,sens proche,0.84,concevoir,,,,
-697,position,nom,f,partie+manière,composition proposée,0.68,pression,gauche+manière | raison+manière,,,
-699,directeur,nom,m,travailler+père,composition proposée,0.65,professeur,travailler+nom | travail+père,,,
+697,position,nom,f,partie+manière,composition proposée,0.68,pression,gauche+manière | raison+manière,,rester+côté,L’endroit où se trouve quelqu’un ou quelque chose — côté situe ce qui se tient là. [codex]
+699,directeur,nom,m,travailler+père,composition proposée,0.65,professeur,travailler+nom | travail+père,,conduire+personne,Quelqu’un qui dirige un groupe ou un établissement — conduire indique qu’il guide les autres. [codex]
 700,référence,nom,f,connaître+partie,composition proposée,0.63,conception,utiliser+partie | partie+langage,,,
 701,double,qualité,,tranchant+premier,composition proposée,0.46,tranchant,tranchant+faible | métal+faible,,,
 705,visite,nom,f,visiter,dérivé,1.00,visiter,,,,
