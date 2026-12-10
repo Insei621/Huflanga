@@ -1211,59 +1211,59 @@
 2745,fiction,nom,f,science,sens proche,0.74,science,,,,
 2746,expédition,nom,f,partir+campagne,composition proposée,0.56,addition,partir+guerre | étranger+campagne,,loin+voyager+fois,Un voyage organisé vers un lieu lointain — loin précise le caractère du déplacement. [codex]
 2747,solidarité,nom,f,travail+paix,composition proposée,0.58,liberté,ensemble+paix | paix+manière,,ensemble+aider+cœur,Le lien qui pousse les gens à s’aider — ensemble indique la réciprocité de l’aide. [codex]
-2749,croix,nom,f,étoile+pierre,composition proposée,0.51,pierre,rouge+pierre | gauche+pierre,,,
-2751,sensible,qualité,,profond+faible,composition proposée,0.68,semblable,ressentir+faible | profond+difficile,,,
-2752,quête,nom,f,soif+histoire,composition proposée,0.52,recherche,soif+campagne | chercher+histoire,,,
-2753,dangereux,qualité,,mauvais+important,composition proposée,0.61,mauvais,intestins+mauvais | mauvais+difficile,,,
-2757,office,nom,m,droit+partie,composition proposée,0.41,bureau,recevoir+partie | premier+partie,,,
+2749,croix,nom,f,étoile+pierre,composition proposée,0.51,pierre,rouge+pierre | gauche+pierre,,entre+bâton+signe,Une figure faite de deux traits qui se croisent — bâton représente chaque trait du signe. [codex]
+2751,sensible,qualité,,profond+faible,composition proposée,0.68,semblable,ressentir+faible | profond+difficile,,ressentir+facile,Qui ressent facilement un effet ou une émotion — facile précise la facilité à ressentir. [codex]
+2752,quête,nom,f,soif+histoire,composition proposée,0.52,recherche,soif+campagne | chercher+histoire,,chercher+long+chemin,Une longue recherche de quelque chose — chemin représente le parcours de recherche. [codex]
+2753,dangereux,qualité,,mauvais+important,composition proposée,0.61,mauvais,intestins+mauvais | mauvais+difficile,,craindre+arriver+mauvais,Qui risque de causer du mal — arriver indique l’éventualité d’un mauvais effet. [codex]
+2757,office,nom,m,droit+partie,composition proposée,0.41,bureau,recevoir+partie | premier+partie,,travailler+loi+endroit,Un établissement qui assure un service déterminé — loi indique que le travail y relève d’une fonction reconnue. [codex]
 2759,revoir,verbe,,revenir,sens proche,0.76,revenir,,,,
-2761,thé,nom,m,goûter+riz,composition proposée,0.57,tasse,boire+riz | riz+jardin,,,
-2762,applique,verbe,,droit+utiliser,composition proposée,0.67,soustraction,important+utiliser | ensemble+utiliser,,,
-2765,enseigne,verbe,,école+connaître,composition proposée,0.69,enseigner,école+apprendre | école+travailler,,,
-2767,atmosphère,nom,f,lumière+air,composition proposée,0.63,lumière,lumière+histoire | lumière+endroit,,,
-2768,canal,nom,m,rivière+bateau,composition proposée,0.62,pont,chemin+rivière | lac+chemin,,,
+2761,thé,nom,m,goûter+riz,composition proposée,0.57,tasse,boire+riz | riz+jardin,,feuille+chaud+eau,Une boisson préparée en laissant des feuilles dans l’eau chaude — feuille indique ce qu’on met à infuser. [codex]
+2762,applique,verbe,,droit+utiliser,composition proposée,0.67,soustraction,important+utiliser | ensemble+utiliser,,dessus+mettre,Met quelque chose sur une surface — dessus indique où se fait l’application. [codex]
+2765,enseigne,verbe,,école+connaître,composition proposée,0.69,enseigner,école+apprendre | école+travailler,,école+apprendre+ǁa,Fait apprendre à quelqu’un — ǁa marque le fait de faire apprendre et école donne le cadre habituel. [codex]
+2767,atmosphère,nom,f,lumière+air,composition proposée,0.63,lumière,lumière+histoire | lumière+endroit,,terre+dehors+air,L’air qui enveloppe la Terre — terre indique ce qu’enveloppe cet air. [codex]
+2768,canal,nom,m,rivière+bateau,composition proposée,0.62,pont,chemin+rivière | lac+chemin,,couler+eau+chemin,Une voie creusée pour faire passer l’eau — chemin désigne la voie où l’eau coule. [codex]
 2772,pleinement,qualité,,plein,dérivé,1.00,seulement,,,,
-2774,tentative,nom,f,difficile+campagne,composition proposée,0.59,décision,manière+campagne | manière+guerre,,,
+2774,tentative,nom,f,difficile+campagne,composition proposée,0.59,décision,manière+campagne | manière+guerre,,vouloir+essayer+fois,Une occasion où l’on essaie d’obtenir un résultat — essayer indique qu’on entreprend l’action. [codex]
 2775,nécessiter,verbe,,permettre,sens proche,0.72,permettre,,,,
 2776,rangement,nom,m,ranger,dérivé,1.00,conception,,,,
-2777,auto,nom,m,voiture+outil,composition proposée,0.63,voiture,voiture+vêtement | voiture+roue,,,
-2781,latin,qualité,,langue+vieux,composition proposée,0.44,langue,mot+vieux | mot+riche,,,
-2782,secours,nom,m,combattre+vêtement,composition proposée,0.51,aide,conduire+devant | réparer+devant,,,
-2785,musulman,nom,m,étranger+peuple,composition proposée,0.57,peuple,peuple+homme | peuple+pays,,,
-2788,universitaire,qualité,,école+étranger,composition proposée,0.81,université,école+important | école+ensemble,,,
-2789,contemporain,qualité,,histoire+propre,composition proposée,0.59,conception,histoire+grand | histoire+nouveau,,,
-2790,e-mail,nom,f,envoyer+mot,composition proposée,0.56,téléphone,envoyer+boîte | envoyer+outil,,,
-2795,rupture,nom,f,raison+manière,composition proposée,0.63,réaction,manière+fin | raison+fin,,,
-2796,jus,nom,m,légume+lait,composition proposée,0.56,lait,sucre+légume | lait+fruit,,,
+2777,auto,nom,m,voiture+outil,composition proposée,0.63,voiture,voiture+vêtement | voiture+roue,,voiture,Une voiture — voiture donne le sens courant de l’abréviation. [codex]
+2781,latin,qualité,,langue+vieux,composition proposée,0.44,langue,mot+vieux | mot+riche,,?,« latin » n'est pas dans la liste — Il faut distinguer cette langue précisément. [codex]
+2782,secours,nom,m,combattre+vêtement,composition proposée,0.51,aide,conduire+devant | réparer+devant,,craindre+aider+fois,L’aide qu’on apporte à quelqu’un en difficulté — aider indique l’action faite face au danger. [codex]
+2785,musulman,nom,m,étranger+peuple,composition proposée,0.57,peuple,peuple+homme | peuple+pays,,?,« musulman » n'est pas dans la liste — Les racines disponibles ne distinguent pas cette religion. [codex]
+2788,universitaire,qualité,,école+étranger,composition proposée,0.81,université,école+important | école+ensemble,,école+savoir+haut,Qui concerne les études supérieures — haut précise le niveau scolaire concerné. [codex]
+2789,contemporain,qualité,,histoire+propre,composition proposée,0.59,conception,histoire+grand | histoire+nouveau,,temps+vivre+même,Qui vit à la même époque — même indique que les périodes de vie coïncident. [codex]
+2790,e-mail,nom,f,envoyer+mot,composition proposée,0.56,téléphone,envoyer+boîte | envoyer+outil,,envoyer+écrire+mot,Un message écrit transmis par voie électronique — envoyer donne le rôle des mots écrits. [codex]
+2795,rupture,nom,f,raison+manière,composition proposée,0.63,réaction,manière+fin | raison+fin,,casser+lier+fois,Le moment où un lien se rompt — casser indique ce qui arrive au lien. [codex]
+2796,jus,nom,m,légume+lait,composition proposée,0.56,lait,sucre+légume | lait+fruit,,fruit+serrer+eau,Un liquide qu’on tire d’un fruit ou d’un légume — serrer indique comment on obtient le liquide. [codex]
 2799,compréhension,nom,f,évolution,sens proche,0.75,évolution,,,,
-2808,limité,qualité,,important+faible,composition proposée,0.64,faible,compter+faible | libre+faible,,,
+2808,limité,qualité,,important+faible,composition proposée,0.64,faible,compter+faible | libre+faible,,bord+tenir+petit,Qui reste dans des limites étroites — bord indique ce qui délimite la taille. [codex]
 2809,instrument,nom,m,élément,sens proche,0.77,élément,,,,
-2811,garage,nom,m,voiture+jardin,composition proposée,0.54,voiture,voiture+toit | toit+jardin,,,
+2811,garage,nom,m,voiture+jardin,composition proposée,0.54,voiture,voiture+toit | toit+jardin,,voiture+garder+maison,Un endroit couvert où on garde une voiture — garder précise l’usage du bâtiment. [codex]
 2813,favoriser,verbe,,permettre,sens proche,0.73,permettre,,,,
-2818,billet,nom,m,mois+livre,composition proposée,0.44,livre,semaine+livre | soir+livre,,,
-2820,poche,nom,m,sac+boîte,composition proposée,0.55,sac,sac+bouche | sac+feuille,,,
+2818,billet,nom,m,mois+livre,composition proposée,0.44,livre,semaine+livre | soir+livre,,payer+entrer+papier,Un papier qui donne accès après paiement — entrer indique ce que le papier autorise. [codex]
+2820,poche,nom,m,sac+boîte,composition proposée,0.55,sac,sac+bouche | sac+feuille,,vêtement+garder+sac,Un petit sac cousu dans un vêtement — vêtement indique où l’on garde les objets. [codex]
 2824,perspective,nom,f,évolution,sens proche,0.71,évolution,,,,
 2825,nettoyage,nom,m,nettoyer,dérivé,1.00,nettoyer,,,,
-2826,secondaire,qualité,,école+faible,composition proposée,0.61,principal,école+important | partie+important,,,
-2828,stockage,nom,m,utiliser+marché,composition proposée,0.62,transport,utiliser+eau | utiliser+nourriture,,,
+2826,secondaire,qualité,,école+faible,composition proposée,0.61,principal,école+important | partie+important,,important+bas,Qui vient après ce qui est principal — bas indique la moindre importance. [codex]
+2828,stockage,nom,m,utiliser+marché,composition proposée,0.62,transport,utiliser+eau | utiliser+nourriture,,garder+ranger+manière,Le fait de mettre des choses de côté pour plus tard — ranger précise comment on les conserve. [codex]
 2830,résoudre,verbe,,comprendre,sens proche,0.71,comprendre,,,,
 2831,musicien,nom,m,chanteur,sens proche,0.84,chanteur,,,,
-2832,repos,nom,m,calme+temps,composition proposée,0.54,calme,calme+jour | calme+dehors,,,
-2833,patron,nom,m,père+ami,composition proposée,0.54,chef,nom+ami | voisin+père,,,
-2835,degré,nom,m,nombre+langage,composition proposée,0.46,élément,signe+nombre | courbe+nombre,,,
-2839,olympique,qualité,,saison+premier,composition proposée,0.42,premier,saison+nouveau | ville+premier,,,
-2843,tapis,nom,m,sac+bois,composition proposée,0.52,manteau,blanc+chaussure | toit+chaussure,,,
-2845,dette,nom,f,raison+argent,composition proposée,0.46,fraction,maladie+argent | payer+manière,,,
-2846,attitude,nom,f,manière+esprit,composition proposée,0.68,réaction,manière+colère | personne+manière,,,
-2848,parallèle,nom,m,nouveau+partie,composition proposée,0.51,multiplication,nouveau+dehors | étroit+partie,,,
-2849,superficie,nom,f,près+partie,composition proposée,0.65,surface,large+partie | ville+partie,,,
-2851,moto,nom,f,voiture+roue,composition proposée,0.69,voiture,voiture+chaussure | voiture+bateau,,,
-2853,fuite,nom,f,voiture+ennemi,composition proposée,0.43,tempête,voiture+colère | route+colère,,,
+2832,repos,nom,m,calme+temps,composition proposée,0.54,calme,calme+jour | calme+dehors,,calme+rester+temps,Un temps où l’on suspend ses efforts pour récupérer — calme qualifie cette période sans effort. [codex]
+2833,patron,nom,m,père+ami,composition proposée,0.54,chef,nom+ami | voisin+père,,travailler+conduire+personne,Une personne à la tête d’une entreprise ou d’une équipe — conduire marque sa fonction dans le travail. [codex]
+2835,degré,nom,m,nombre+langage,composition proposée,0.46,élément,signe+nombre | courbe+nombre,,haut+partie+nombre,Une valeur qui indique une position sur une échelle — nombre donne la mesure du niveau. [codex]
+2839,olympique,qualité,,saison+premier,composition proposée,0.42,premier,saison+nouveau | ville+premier,,?,« olympique » n'est pas dans la liste — Il faut identifier ces jeux particuliers. [codex]
+2843,tapis,nom,m,sac+bois,composition proposée,0.52,manteau,blanc+chaussure | toit+chaussure,,pied+lisse+vêtement,Une pièce de tissu qu’on étend au sol — pied précise l’emplacement de cette pièce. [codex]
+2845,dette,nom,f,raison+argent,composition proposée,0.46,fraction,maladie+argent | payer+manière,,recevoir+retourner+argent,L’argent qu’on a l’obligation de rendre — retourner précise ce qu’on doit faire de la somme. [codex]
+2846,attitude,nom,f,manière+esprit,composition proposée,0.68,réaction,manière+colère | personne+manière,,corps+tenir+manière,La façon dont une personne se tient ou se comporte — tenir indique la manière de se présenter. [codex]
+2848,parallèle,nom,m,nouveau+partie,composition proposée,0.51,multiplication,nouveau+dehors | étroit+partie,,suivre+côté+chemin,Une ligne qui va dans le même sens qu’une autre sans la rejoindre — côté indique que les lignes se suivent côte à côte. [codex]
+2849,superficie,nom,f,près+partie,composition proposée,0.65,surface,large+partie | ville+partie,,terre+large+nombre,La mesure de la surface occupée — large indique l’étendue que le nombre mesure. [codex]
+2851,moto,nom,f,voiture+roue,composition proposée,0.69,voiture,voiture+chaussure | voiture+bateau,,monter+roue+voiture,Un véhicule à moteur sur deux roues — monter indique qu’on chevauche le véhicule à roues. [codex]
+2853,fuite,nom,f,voiture+ennemi,composition proposée,0.43,tempête,voiture+colère | route+colère,,partir+rapide+fois,Le fait de partir vite pour échapper à un danger — partir indique ce que fait la personne qui s’échappe. [codex]
 2855,désigner,verbe,,nommer,sens proche,0.75,nommer,,,,
 2859,inspirer,verbe,,inventer,sens proche,0.73,inventer,,,,
-2860,socialiste,qualité,,peuple+gauche,composition proposée,0.60,mouvement,travail+gauche | étranger+gauche,,,
-2861,massage,nom,m,rencontrer+corps,composition proposée,0.42,vêtement,vêtement+chat | rencontrer+huile,,,
-2862,info,nom,f,lire+idée,composition proposée,0.51,information,image+hier | image+demain,,,
+2860,socialiste,qualité,,peuple+gauche,composition proposée,0.60,mouvement,travail+gauche | étranger+gauche,,?,« socialiste » n'est pas dans la liste — Les racines disponibles ne distinguent pas cette doctrine politique. [codex]
+2861,massage,nom,m,rencontrer+corps,composition proposée,0.42,vêtement,vêtement+chat | rencontrer+huile,,main+serrer+manière,Le fait de presser et frotter le corps avec les mains — main précise le moyen et serrer la pression exercée. [codex]
+2862,info,nom,f,lire+idée,composition proposée,0.51,information,image+hier | image+demain,,savoir+envoyer+mot,Un renseignement qu’on transmet à quelqu’un — savoir indique le contenu des mots transmis. [codex]
 2865,promouvoir,verbe,,permettre+connaître,composition proposée,0.68,concevoir,permettre+partager | travailler+permettre,,,
 2866,essence,nom,f,propre+huile,composition proposée,0.64,énergie,manière+huile | huile+esprit,,,
 2867,totalité,nom,f,fraction,sens proche,0.74,fraction,,,,
