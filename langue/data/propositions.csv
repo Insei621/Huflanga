@@ -733,54 +733,54 @@
 1801,conduite,nom,f,conduire+manière,composition proposée,0.66,conduire,conduire+partie | conduire+travail,,conduire+manière,La manière de guider un véhicule — manière indique comment on le conduit. [codex]
 1806,profil,nom,m,courbe+outil,composition proposée,0.49,internet,visage+outil | outil+dessous,,visage+côté,La vue d’un visage prise sur le côté — côté indique l’angle sous lequel on voit le visage. [codex]
 1809,rare,qualité,,faible+beau,composition proposée,0.47,vrai,difficile+beau | vrai+faible,,trouver+difficile,Qu’on trouve peu souvent — difficile indique qu’il faut chercher pour en trouver. [codex]
-1810,lycée,nom,f,école+ami,composition proposée,0.62,école,école+milieu | école+frère,,,
-1811,actif,qualité,,important+libre,composition proposée,0.51,important,important+seul | important+prêt,,,
-1812,vaste,qualité,,riche+large,composition proposée,0.69,large,large+grand | large+étroit,,,
+1810,lycée,nom,f,école+ami,composition proposée,0.62,école,école+milieu | école+frère,,jeune+grand+école,L’école où vont les adolescents avant les études supérieures — grand précise l’âge des jeunes concernés. [codex]
+1811,actif,qualité,,important+libre,composition proposée,0.51,important,important+seul | important+prêt,,faire+fort,Qui agit et dépense de l’énergie — fort précise l’énergie mise dans l’action. [codex]
+1812,vaste,qualité,,riche+large,composition proposée,0.69,large,large+grand | large+étroit,,très+large,Qui s’étend sur un grand espace — très marque l’ampleur de la largeur. [codex]
 1813,bénéficier,verbe,,obtenir,sens proche,0.76,obtenir,,,,
-1815,cycle,nom,m,langage+année,composition proposée,0.55,programme,champ+année | travail+année,,,
-1816,italien,qualité,,étranger+premier,composition proposée,0.43,ancien,riche+premier | langue+premier,,,
-1817,banque,nom,f,personne+marché,composition proposée,0.42,boutique,personne+argent | marché+argent,,,
-1819,pointe,nom,f,tranchant+chaussure,composition proposée,0.58,tranchant,tranchant+corne | tranchant+feuille,,,
-1822,réellement,qualité,,manière+même,composition proposée,0.85,seulement,même+ensemble | manière+beaucoup,,,
-1824,expert,nom,m,savoir+outil,composition proposée,0.57,chercheur,travail+outil | outil+ami,,,
+1815,cycle,nom,m,langage+année,composition proposée,0.55,programme,champ+année | travail+année,,retourner+tourner+fois,Une suite d’étapes qui revient à son point de départ — tourner et retourner indiquent le retour au début. [codex]
+1816,italien,qualité,,étranger+premier,composition proposée,0.43,ancien,riche+premier | langue+premier,,?,« italien » n'est pas dans la liste — Il faut un repère propre à l’Italie. [codex]
+1817,banque,nom,f,personne+marché,composition proposée,0.42,boutique,personne+argent | marché+argent,,garder+argent+maison,Un établissement qui conserve et prête de l’argent — garder indique sa fonction principale. [codex]
+1819,pointe,nom,f,tranchant+chaussure,composition proposée,0.58,tranchant,tranchant+corne | tranchant+feuille,,mince+dernier+partie,Le bout mince d’un objet — dernier situe la partie et mince décrit sa forme. [codex]
+1822,réellement,qualité,,manière+même,composition proposée,0.85,seulement,même+ensemble | manière+beaucoup,,être+vrai,Dans les faits — vrai indique ce qui existe effectivement. [codex]
+1824,expert,nom,m,savoir+outil,composition proposée,0.57,chercheur,travail+outil | outil+ami,,savoir+fort+personne,Quelqu’un qui connaît particulièrement bien un domaine — fort marque le haut degré de savoir. [codex]
 1825,vérifier,verbe,,prouver,sens proche,0.70,prouver,,,,
-1830,occuper,verbe,,travailler+embrasser,composition proposée,0.68,rentrer,travailler+envoyer | travailler+sortir,,,
-1833,normal,qualité,,vrai+faible,composition proposée,0.64,pareil,même+bon | vrai+même,,,
-1835,bus,nom,m,voiture+route,composition proposée,0.47,voiture,voiture+matin | route+bateau,,,
-1836,héros,nom,m,histoire+ennemi,composition proposée,0.53,méchant,histoire+dieu | jeune+ennemi,,,
-1838,pire,qualité,,craindre+vrai,composition proposée,0.55,mauvais,craindre+mauvais | vrai+mauvais,,,
-1839,studio,nom,m,nouveau+jardin,composition proposée,0.41,chanteur,premier+jardin | maison+jardin,,,
-1840,estime,verbe,,important+croire,composition proposée,0.62,estimer,raison+espérer | raison+croire,,,
-1850,affiche,verbe,,image+ajouter,composition proposée,0.48,écran,image+ouvrir | signe+ajouter,,,
-1852,chute,nom,f,pluie+guerre,composition proposée,0.54,tempête,courbe+guerre | guerre+glace,,,
+1830,occuper,verbe,,travailler+embrasser,composition proposée,0.68,rentrer,travailler+envoyer | travailler+sortir,,prendre+tenir,Prendre et tenir une place — tenir indique qu’on continue à avoir la place. [codex]
+1833,normal,qualité,,vrai+faible,composition proposée,0.64,pareil,même+bon | vrai+même,,beaucoup+même,Qui correspond à ce qui arrive d’habitude — beaucoup indique que le même cas se retrouve souvent. [codex]
+1835,bus,nom,m,voiture+route,composition proposée,0.47,voiture,voiture+matin | route+bateau,,peuple+porter+voiture,Un véhicule qui transporte de nombreux voyageurs — peuple indique le groupe que le véhicule transporte. [codex]
+1836,héros,nom,m,histoire+ennemi,composition proposée,0.53,méchant,histoire+dieu | jeune+ennemi,,aider+fort+personne,Quelqu’un qui se distingue par des actes courageux — fort indique le courage mis au service de l’aide. [codex]
+1838,pire,qualité,,craindre+vrai,composition proposée,0.55,mauvais,craindre+mauvais | vrai+mauvais,,mauvais+haut,Qui est encore plus mauvais — haut indique un degré supérieur de mauvais. [codex]
+1839,studio,nom,m,nouveau+jardin,composition proposée,0.41,chanteur,premier+jardin | maison+jardin,,petit+vivre+chambre,Un petit logement d’une seule pièce — chambre indique que l’espace habitable tient dans une pièce. [codex]
+1840,estime,verbe,,important+croire,composition proposée,0.62,estimer,raison+espérer | raison+croire,,penser+croire,Juge qu’une chose est vraie ou probable — penser indique qu’il s’agit d’un jugement. [codex]
+1850,affiche,verbe,,image+ajouter,composition proposée,0.48,écran,image+ouvrir | signe+ajouter,,papier+montrer,Présente quelque chose sur un support visible — montrer indique qu’on le rend visible à d’autres. [codex]
+1852,chute,nom,f,pluie+guerre,composition proposée,0.54,tempête,courbe+guerre | guerre+glace,,tomber+fois,Le fait de descendre brusquement en tombant — fois désigne le moment où l’on tombe. [codex]
 1854,adapter,verbe,,concevoir,sens proche,0.70,concevoir,,,,
 1856,traiter,verbe,,considérer,sens proche,0.72,considérer,,,,
 1857,soumettre,verbe,,accepter,sens proche,0.77,accepter,,,,
-1858,canton,nom,m,village+partie,composition proposée,0.47,village,village+ville | village+loi,,,
-1859,apparition,nom,f,partie+histoire,composition proposée,0.70,évolution,connaître+partie | ressembler+partie,,,
-1861,revenu,nom,m,prêt+nombre,composition proposée,0.41,revenir,prêt+travail | payer+travail,,,
-1862,plateforme,nom,f,outil+campagne,composition proposée,0.63,technologie,partie+outil | outil+manière,,,
-1864,élu,nom,m,premier+ami,composition proposée,0.35,nommer,premier+épouse | année+ami,,,
-1865,faux,qualité,,vrai+mauvais,composition proposée,0.55,mensonge,mauvais+clair | vrai+vieux,,,
-1866,bar,nom,m,soir+jardin,composition proposée,0.66,restaurant,boire+jardin | soir+chambre,,,
-1868,effectivement,qualité,,raison+ensemble,composition proposée,0.85,seulement,intestins+même | intestins+important,,,
+1858,canton,nom,m,village+partie,composition proposée,0.47,village,village+ville | village+loi,,loi+terre+partie,Une subdivision administrative d’un territoire — loi marque le caractère administratif de la division. [codex]
+1859,apparition,nom,f,partie+histoire,composition proposée,0.70,évolution,connaître+partie | ressembler+partie,,commencer+voir+fois,Le moment où quelque chose devient visible — commencer indique le début de la perception. [codex]
+1861,revenu,nom,m,prêt+nombre,composition proposée,0.41,revenir,prêt+travail | payer+travail,,travailler+gagner+argent,L’argent que l’on gagne régulièrement — travailler et gagner précisent comment on reçoit cet argent. [codex]
+1862,plateforme,nom,f,outil+campagne,composition proposée,0.63,technologie,partie+outil | outil+manière,,tenir+dessus+partie,Une surface surélevée qui soutient des personnes ou des objets — dessus indique que le support est en hauteur. [codex]
+1864,élu,nom,m,premier+ami,composition proposée,0.35,nommer,premier+épouse | année+ami,,peuple+choisir+personne,Une personne que les électeurs ont choisie — peuple indique qui a fait le choix. [codex]
+1865,faux,qualité,,vrai+mauvais,composition proposée,0.55,mensonge,mauvais+clair | vrai+vieux,,sans+vrai,Qui ne correspond pas à ce qui est vrai — sans marque l’absence de vérité. [codex]
+1866,bar,nom,m,soir+jardin,composition proposée,0.66,restaurant,boire+jardin | soir+chambre,,boire+marché+maison,Un établissement où l’on achète des boissons pour les boire sur place — boire précise le produit du commerce. [codex]
+1868,effectivement,qualité,,raison+ensemble,composition proposée,0.85,seulement,intestins+même | intestins+important,,arriver+vrai,Comme on peut le constater dans les faits — vrai qualifie le fait qui s’est produit. [codex]
 1869,circulation,nom,f,multiplication,sens proche,0.71,multiplication,,,,
-1871,ceinture,nom,f,couleur+corde,composition proposée,0.56,corde,vêtement+corde | corde+chaussure,,,
-1874,sentiment,nom,m,ressentir+esprit,composition proposée,0.71,ressentir,profond+esprit | raison+esprit,,,
-1877,marketing,qualité,,outil+nouveau,composition proposée,0.55,internet,outil+ensemble | outil+important,,,
-1878,chiffre,nom,m,nombre+mois,composition proposée,0.54,résultat,nombre+marché | nombre+mot,,,
-1879,conflit,nom,m,guerre+peuple,composition proposée,0.67,guerre,guerre+pays | guerre+travail,,,
-1880,critère,nom,m,raison+outil,composition proposée,0.66,élément,important+outil | important+mot,,,
-1882,vigueur,nom,f,compter+loi,composition proposée,0.45,matière,marché+loi | loi+dehors,,,
+1871,ceinture,nom,f,couleur+corde,composition proposée,0.56,corde,vêtement+corde | corde+chaussure,,ventre+serrer+corde,Une bande qu’on serre autour de la taille — ventre indique où on la place. [codex]
+1874,sentiment,nom,m,ressentir+esprit,composition proposée,0.71,ressentir,profond+esprit | raison+esprit,,ressentir+cœur,Ce qu’on éprouve intérieurement — cœur représente le lieu des émotions. [codex]
+1877,marketing,qualité,,outil+nouveau,composition proposée,0.55,internet,outil+ensemble | outil+important,,?,« publicitaire » n'est pas dans la liste — Le CSV demande une qualité et cette combinaison ne désigne pas précisément ce domaine. [codex]
+1878,chiffre,nom,m,nombre+mois,composition proposée,0.54,résultat,nombre+marché | nombre+mot,,nombre+signe,Un signe qui sert à écrire un nombre — nombre précise ce que le signe représente. [codex]
+1879,conflit,nom,m,guerre+peuple,composition proposée,0.67,guerre,guerre+pays | guerre+travail,,contre+vouloir+guerre,Un désaccord où des intérêts ou des volontés s’opposent — guerre représente l’affrontement entre les volontés. [codex]
+1880,critère,nom,m,raison+outil,composition proposée,0.66,élément,important+outil | important+mot,,choisir+raison,Ce sur quoi on se fonde pour juger ou choisir — raison indique le fondement du choix. [codex]
+1882,vigueur,nom,f,compter+loi,composition proposée,0.45,matière,marché+loi | loi+dehors,,fort+corps,La force avec laquelle un être vit ou agit — corps est ce qui manifeste la force. [codex]
 1884,gris,qualité,,bleu,sens proche,0.82,bleu,,,,
-1886,faute,nom,f,mauvais+raison,composition proposée,0.52,raison,refuser+raison | mauvais+personne,,,
-1887,magazine,nom,m,livre+marché,composition proposée,0.48,livre,livre+papier | livre+année,,,
-1888,chinois,qualité,,étranger+vieux,composition proposée,0.40,étranger,marché+étranger | riz+étranger,,,
+1886,faute,nom,f,mauvais+raison,composition proposée,0.52,raison,refuser+raison | mauvais+personne,,faire+mauvais+fois,Une action qu’on a faite de travers — mauvais qualifie ce qu’on a fait. [codex]
+1887,magazine,nom,m,livre+marché,composition proposée,0.48,livre,livre+papier | livre+année,,image+nouveau+livre,Une publication périodique avec des articles et des images — image distingue la forme illustrée de la publication. [codex]
+1888,chinois,qualité,,étranger+vieux,composition proposée,0.40,étranger,marché+étranger | riz+étranger,,?,« chinois » n'est pas dans la liste — Il faut un repère propre à la Chine. [codex]
 1891,déclaration,nom,f,déclarer,dérivé,1.00,décision,,,,
-1892,financier,qualité,,travail+important,composition proposée,0.53,information,marché+important | travail+étranger,,,
-1893,devis,nom,m,recevoir+toit,composition proposée,0.36,vendeur,demander+toit | réparer+papier,,,
-1898,prestation,nom,f,travail+partie,composition proposée,0.69,information,travail+manière | partie+manière,,,
-1900,réussite,nom,f,réussir+manière,composition proposée,0.65,réussir,réussir+travail | réussir+histoire,,,
+1892,financier,qualité,,travail+important,composition proposée,0.53,information,marché+important | travail+étranger,,argent+garder+sûr,Qui concerne la gestion de l’argent — garder précise l’argent dont on s’occupe. [codex]
+1893,devis,nom,m,recevoir+toit,composition proposée,0.36,vendeur,demander+toit | réparer+papier,,préparer+payer+papier,Un document qui indique à l’avance la somme à payer — préparer et payer indiquent qu’on prévoit le coût par écrit. [codex]
+1898,prestation,nom,f,travail+partie,composition proposée,0.69,information,travail+manière | partie+manière,,faire+aider+fois,Un service accompli pour quelqu’un — aider indique que l’action est réalisée au bénéfice d’une autre personne. [codex]
+1900,réussite,nom,f,réussir+manière,composition proposée,0.65,réussir,réussir+travail | réussir+histoire,,réussir+fois,Le fait de parvenir au résultat recherché — fois indique le moment où on réussit. [codex]
 1901,actualité,nom,f,ensemble+histoire,composition proposée,0.65,information,histoire+image | histoire+manière,,,
 1905,philosophie,nom,f,science,sens proche,0.80,science,,,,
 1906,japonais,qualité,,étranger+vieux,composition proposée,0.37,comme,vieux+premier | vieux+nouveau,,,
