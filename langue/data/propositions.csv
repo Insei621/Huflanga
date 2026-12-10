@@ -469,57 +469,57 @@
 1265,signifier,verbe,,considérer,sens proche,0.78,considérer,,,,
 1267,end,nom,m,soir+semaine,composition proposée,0.38,soir,soir+mois | soir+hiver,,?,« end » n'est pas dans la liste — Le fragment ne permet pas d’isoler un sens autonome dans ce contexte. [codex]
 1273,rejoindre,verbe,,quitter,sens proche,0.81,quitter,,,,
-1276,davantage,qualité,,permettre+beaucoup,composition proposée,0.76,autant,ensemble+beaucoup | manière+beaucoup,,,
-1277,station,nom,f,permettre+ville,composition proposée,0.62,fraction,ville+partie | partir+ville,,,
+1276,davantage,qualité,,permettre+beaucoup,composition proposée,0.76,autant,ensemble+beaucoup | manière+beaucoup,,ajouter+beaucoup,En plus grande quantité — ajouter indique que la quantité augmente. [codex]
+1277,station,nom,f,permettre+ville,composition proposée,0.62,fraction,ville+partie | partir+ville,,arriver+attendre+endroit,Un lieu où un véhicule s’arrête pour prendre des voyageurs — attendre précise ce qu’on y fait avant le départ. [codex]
 1278,largement,qualité,,large,dérivé,1.00,seulement,,,,
-1280,compétition,nom,f,ensemble+saison,composition proposée,0.64,division,saison+manière | important+saison,,,
-1282,prévoir,verbe,,préparer+compter,composition proposée,0.69,préparer,compter+choisir | préparer+attendre,,,
-1283,identité,nom,f,personne+histoire,composition proposée,0.58,information,propre+histoire | langue+image,,,
-1286,longueur,nom,f,long+couleur,composition proposée,0.62,surface,long+corde | long+queue,,,
-1289,futur,qualité,,demain+nouveau,composition proposée,0.54,nouveau,devenir+nouveau | demain+premier,,,
-1291,informatique,qualité,,outil+ensemble,composition proposée,0.81,information,outil+étranger | utiliser+ensemble,,,
-1293,mardi,nom,m,matin+hier,composition proposée,0.70,hier,soir+hier | mois+hier,,,
-1297,phase,nom,f,courbe+saison,composition proposée,0.46,saison,courbe+semaine | courbe+année,,,
+1280,compétition,nom,f,ensemble+saison,composition proposée,0.64,division,saison+manière | important+saison,,gagner+combattre+fois,Une épreuve où plusieurs personnes cherchent à gagner — gagner précise le but de l’affrontement. [codex]
+1282,prévoir,verbe,,préparer+compter,composition proposée,0.69,préparer,compter+choisir | préparer+attendre,,avant+voir,Se représenter ce qui va arriver avant que cela se produise — avant indique qu’on se représente l’événement avant qu’il arrive. [codex]
+1283,identité,nom,f,personne+histoire,composition proposée,0.58,information,propre+histoire | langue+image,,même+personne+nom,Ce qui permet de reconnaître une personne comme elle-même — nom désigne le repère qui permet de l’identifier. [codex]
+1286,longueur,nom,f,long+couleur,composition proposée,0.62,surface,long+corde | long+queue,,long+nombre,La mesure d’un bout à l’autre — nombre indique combien la chose est longue. [codex]
+1289,futur,qualité,,demain+nouveau,composition proposée,0.54,nouveau,devenir+nouveau | demain+premier,,temps+venir+nouveau,Qui se situe après le moment présent — venir indique que ce temps est encore à venir. [codex]
+1291,informatique,qualité,,outil+ensemble,composition proposée,0.81,information,outil+étranger | utiliser+ensemble,,?,« automatique » n'est pas dans la liste — La composition demanderait une qualité qui précise le traitement automatique. [codex]
+1293,mardi,nom,m,matin+hier,composition proposée,0.70,hier,soir+hier | mois+hier,,?,« mardi » n'est pas dans la liste — Il faut pouvoir repérer ce jour précis dans la semaine. [codex]
+1297,phase,nom,f,courbe+saison,composition proposée,0.46,saison,courbe+semaine | courbe+année,,changer+temps+partie,Une partie d’un changement qui se déroule dans le temps — partie indique l’étape dans le déroulement. [codex]
 1302,touche,nom,f,toucher,dérivé,1.00,toucher,,,,
 1306,contenir,verbe,,conserver,sens proche,0.77,conserver,,,,
-1308,actuel,qualité,,nouveau+important,composition proposée,0.61,ancien,aujourd'hui+nouveau | premier+important,,,
-1309,unité,nom,f,ensemble+arme,composition proposée,0.65,division,partie+arme | partie+paix,,,
-1310,beal,qualité,,,à composer,0.00,,,,,
+1308,actuel,qualité,,nouveau+important,composition proposée,0.61,ancien,aujourd'hui+nouveau | premier+important,,temps+même,Qui existe en ce moment — même situe ce qui coïncide avec le temps présent. [codex]
+1309,unité,nom,f,ensemble+arme,composition proposée,0.65,division,partie+arme | partie+paix,,compter+partie,Un élément qu’on compte comme un tout — partie désigne l’élément pris séparément. [codex]
+1310,beal,qualité,,,à composer,0.00,,,,?,« beal » n'est pas dans la liste — La graphie ne suffit pas à identifier le mot et le sens à composer. [codex]
 1311,servir,verbe,,utiliser,sens proche,0.72,utiliser,,,,
-1313,tenue,nom,f,tenir+chaussure,composition proposée,0.44,vêtement,tenir+couleur | tenir+vêtement,,,
+1313,tenue,nom,f,tenir+chaussure,composition proposée,0.44,vêtement,tenir+couleur | tenir+vêtement,,porter+ensemble+vêtement,Les vêtements qu’une personne porte ensemble — porter et ensemble précisent l’usage des vêtements. [codex]
 1315,concept,nom,m,modèle,sens proche,0.70,modèle,,,,
-1317,échange,nom,m,partager+argent,composition proposée,0.53,information,partager+travail | envoyer+travail,,,
-1325,entier,qualité,,monde+ensemble,composition proposée,0.59,partout,monde+étranger | monde+grand,,,
-1326,ambiance,nom,f,calme+image,composition proposée,0.56,musique,calme+histoire | calme+manière,,,
-1327,détail,nom,m,vêtement+livre,composition proposée,0.49,élément,livre+dessous | ensemble+livre,,,
-1330,paiement,nom,m,payer+manière,composition proposée,0.65,soustraction,payer+travail | compter+vêtement,,,
-1331,atelier,nom,m,école+jardin,composition proposée,0.50,laboratoire,école+outil | outil+jardin,,,
-1332,dollar,nom,m,marché+argent,composition proposée,0.40,marché,mois+marché | payer+marché,,,
+1317,échange,nom,m,partager+argent,composition proposée,0.53,information,partager+travail | envoyer+travail,,donner+recevoir+fois,Le fait de donner quelque chose et d’obtenir autre chose en retour — les deux verbes expriment la réciprocité. [codex]
+1325,entier,qualité,,monde+ensemble,composition proposée,0.59,partout,monde+étranger | monde+grand,,sans+couper+plein,Qui est là avec toutes ses parties — plein indique que la chose a gardé son intégralité. [codex]
+1326,ambiance,nom,f,calme+image,composition proposée,0.56,musique,calme+histoire | calme+manière,,ressentir+ensemble+air,Ce que les personnes ressentent dans un lieu ou un groupe — air représente l’impression qui règne autour d’elles. [codex]
+1327,détail,nom,m,vêtement+livre,composition proposée,0.49,élément,livre+dessous | ensemble+livre,,voir+petit+partie,Une petite partie qu’on peut regarder à part — petit indique sa place dans l’ensemble. [codex]
+1330,paiement,nom,m,payer+manière,composition proposée,0.65,soustraction,payer+travail | compter+vêtement,,payer+fois,Le fait de verser l’argent dû — fois désigne l’occasion où l’on paie. [codex]
+1331,atelier,nom,m,école+jardin,composition proposée,0.50,laboratoire,école+outil | outil+jardin,,main+travailler+endroit,Un lieu où l’on fabrique ou répare des objets — endroit désigne le lieu de travail manuel. [codex]
+1332,dollar,nom,m,marché+argent,composition proposée,0.40,marché,mois+marché | payer+marché,,?,« dollar » n'est pas dans la liste — La tête argent exprime la monnaie mais ne précise pas laquelle. [codex]
 1333,guide,nom,m,guider,dérivé,1.00,guider,,,,
-1334,vin,nom,m,boire+fruit,composition proposée,0.50,pain,boire+pain | pain+fruit,,,
-1336,millier,nom,m,près+nombre,composition proposée,0.55,nombre,nombre+village | nombre+aujourd'hui,,,
-1337,aventure,nom,f,voyager+histoire,composition proposée,0.67,histoire,histoire+campagne | histoire+saison,,,
+1334,vin,nom,m,boire+fruit,composition proposée,0.50,pain,boire+pain | pain+fruit,,fruit+boire+eau,Une boisson faite avec du jus de raisin fermenté — fruit indique la provenance du liquide à boire. [codex]
+1336,millier,nom,m,près+nombre,composition proposée,0.55,nombre,nombre+village | nombre+aujourd'hui,,?,« mille » n'est pas dans la liste — Il faut représenter précisément la valeur mille. [codex]
+1337,aventure,nom,f,voyager+histoire,composition proposée,0.67,histoire,histoire+campagne | histoire+saison,,nouveau+craindre+histoire,Ce qu’on vit ou raconte quand on se lance dans quelque chose d’inconnu — histoire désigne la suite d’événements prise avec le risque. [codex]
 1338,coupe,nom,f,couper,dérivé,1.00,couper,,,,
-1339,tiers,nom,m,droit+nombre,composition proposée,0.49,seulement,étranger+nombre | ensemble+pays,,,
-1341,statut,nom,m,droit+nom,composition proposée,0.58,droit,droit+nombre | droit+loi,,,
+1339,tiers,nom,m,droit+nombre,composition proposée,0.49,seulement,étranger+nombre | ensemble+pays,,?,« trois » n'est pas dans la liste — Il faut préciser qu’on partage en trois. [codex]
+1341,statut,nom,m,droit+nom,composition proposée,0.58,droit,droit+nombre | droit+loi,,loi+personne+côté,La situation reconnue à quelqu’un dans un groupe ou selon la loi — côté représente sa position reconnue. [codex]
 1342,cour,nom,f,courir,dérivé ?,1.00,chambre,,,,
-1343,exercice,nom,m,compter+travail,composition proposée,0.59,travail,travail+année | ensemble+travail,,,
-1349,ci-dessous,qualité,,dessous+ensemble,composition proposée,0.57,dessous,dessous+courbe | dessous+clair,,,
-1350,épisode,nom,m,saison+livre,composition proposée,0.47,récit,mois+livre | semaine+livre,,,
-1352,figurer,verbe,,exister+ajouter,composition proposée,0.58,placer,connaître+ajouter | mentir+ajouter,,,
-1353,discours,nom,m,entendre+langage,composition proposée,0.63,mouvement,langage+esprit | langage+histoire,,,
-1354,autorité,nom,f,droit+manière,composition proposée,0.65,décision,droit+personne | droit+partie,,,
-1355,mobile,qualité,,outil+rapide,composition proposée,0.61,internet,marché+rapide | outil+nouveau,,,
-1357,contacter,verbe,,répondre+envoyer,composition proposée,0.68,demander,envoyer+demander | rencontrer+envoyer,,,
+1343,exercice,nom,m,compter+travail,composition proposée,0.59,travail,travail+année | ensemble+travail,,apprendre+essayer+fois,Une tâche qu’on répète pour apprendre — essayer précise qu’on met en pratique ce qu’on apprend. [codex]
+1349,ci-dessous,qualité,,dessous+ensemble,composition proposée,0.57,dessous,dessous+courbe | dessous+clair,,lire+bas,Plus bas dans le texte — dessous situe le passage par rapport au point où l’on lit. [codex]
+1350,épisode,nom,m,saison+livre,composition proposée,0.47,récit,mois+livre | semaine+livre,,histoire+partie,Une partie d’une histoire — partie désigne un morceau du récit. [codex]
+1352,figurer,verbe,,exister+ajouter,composition proposée,0.58,placer,connaître+ajouter | mentir+ajouter,,image+montrer,Montrer quelque chose sous une forme visible — image précise le moyen de montrer. [codex]
+1353,discours,nom,m,entendre+langage,composition proposée,0.63,mouvement,langage+esprit | langage+histoire,,peuple+parler+mot,Des paroles préparées et dites devant des gens — peuple indique le public des paroles. [codex]
+1354,autorité,nom,f,droit+manière,composition proposée,0.65,décision,droit+personne | droit+partie,,décider+permettre+raison,Le pouvoir de décider ou de donner des ordres — décider indique la capacité reconnue de trancher. [codex]
+1355,mobile,qualité,,outil+rapide,composition proposée,0.61,internet,marché+rapide | outil+nouveau,,changer+endroit+libre,Qui peut changer de place — libre indique la possibilité de se déplacer. [codex]
+1357,contacter,verbe,,répondre+envoyer,composition proposée,0.68,demander,envoyer+demander | rencontrer+envoyer,,chercher+parler,Chercher à parler à quelqu’un ou à lui faire parvenir un message — chercher précise qu’on prend l’initiative du contact. [codex]
 1358,préparation,nom,f,préparer,dérivé,1.00,conception,,,,
-1359,écriture,nom,f,langage+histoire,composition proposée,0.65,musique,écrire+histoire | écrire+manière,,,
-1364,minimum,nom,m,compter+dessous,composition proposée,0.49,environ,compter+nombre | faible+mois,,,
-1366,hésiter,verbe,,vouloir+oublier,composition proposée,0.66,essayer,oublier+essayer | vouloir+essayer,,,
-1367,porno,nom,m,sucer+chat,composition proposée,0.41,sucer,sucer+femme | femme+chat,,,
+1359,écriture,nom,f,langage+histoire,composition proposée,0.65,musique,écrire+histoire | écrire+manière,,écrire+signe,Les signes utilisés pour garder les mots par écrit — signe désigne les marques écrites. [codex]
+1364,minimum,nom,m,compter+dessous,composition proposée,0.49,environ,compter+nombre | faible+mois,,premier+bas+nombre,La plus petite valeur qu’on peut atteindre — premier et bas situent le nombre au bas de l’échelle. [codex]
+1366,hésiter,verbe,,vouloir+oublier,composition proposée,0.66,essayer,oublier+essayer | vouloir+essayer,,choisir+craindre+attendre,Retarder un choix parce qu’on n’est pas sûr de ce qu’il faut faire — attendre indique le délai avant de choisir. [codex]
+1367,porno,nom,m,sucer+chat,composition proposée,0.41,sucer,sucer+femme | femme+chat,,corps+vouloir+image,Des images qui montrent des actes sexuels pour exciter — sexe précise le sujet des images. [codex]
 1368,cité,nom,f,ville,sens proche,0.71,ville,,,,
 1371,arrêt,nom,m,arrêter,dérivé ?,1.00,arrêter,,,,
-1372,valoir,verbe,,payer+connaître,composition proposée,0.65,prouver,payer+naître | refuser+connaître,,,
-1377,britannique,qualité,,guerre+premier,composition proposée,0.49,principal,guerre+nouveau | campagne+premier,,,
+1372,valoir,verbe,,payer+connaître,composition proposée,0.65,prouver,payer+naître | refuser+connaître,,argent+être,Avoir une certaine valeur — être exprime l’état et argent donne la mesure de la valeur. [codex]
+1377,britannique,qualité,,guerre+premier,composition proposée,0.49,principal,guerre+nouveau | campagne+premier,,?,« britannique » n'est pas dans la liste — La composition exigerait un repère propre à ce pays. [codex]
 1379,offre,nom,f,permettre+marché,composition proposée,0.66,offrir,permettre+chaussure | donner+marché,,,
 1382,publication,nom,f,information,sens proche,0.74,information,,,,
 1384,issue,nom,f,partir+fin,composition proposée,0.46,fin,partie+fin | fin+fruit,,,
