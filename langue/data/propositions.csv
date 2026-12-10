@@ -2203,62 +2203,62 @@
 4765,conversion,nom,f,soustraction,sens proche,0.72,soustraction,,,,
 4767,rigueur,nom,f,raison+esprit,composition proposée,0.56,preuve,travail+esprit | travail+raison,,loi+suivre+manière,Une manière exigeante de suivre des règles ou une méthode — suivre indique le respect de la règle. [codex]
 4770,toilette,nom,f,laver+chambre,composition proposée,0.58,chambre,vêtement+chambre | papier+chambre,,corps+laver+fois,Le fait de se nettoyer le corps — laver indique ce qu’on fait. [codex]
-4772,séminaire,nom,m,école+travail,composition proposée,0.59,université,premier+école | partir+école,,,
-4776,pub,nom,f,acheter+chose,composition proposée,0.35,oui,lire+chose | acheter+fête,,,
+4772,séminaire,nom,m,école+travail,composition proposée,0.59,université,premier+école | partir+école,,apprendre+parler+fois,Une rencontre pour apprendre et discuter d’un sujet — parler indique la forme de l’apprentissage. [codex]
+4776,pub,nom,f,acheter+chose,composition proposée,0.35,oui,lire+chose | acheter+fête,,vendre+montrer+image,Une annonce destinée à faire vendre — vendre donne le but du message. [codex]
 4777,incapable,qualité,,difficile,sens proche,0.73,difficile,,,,
-4779,hâte,nom,f,beau+soif,composition proposée,0.43,peur,heureux+soif | joie+idée,,,
-4780,brun,qualité,,noir+jaune,composition proposée,0.65,jaune,visage+jaune | queue+blanc,,,
+4779,hâte,nom,f,beau+soif,composition proposée,0.43,peur,heureux+soif | joie+idée,,vouloir+tôt+esprit,L’envie que quelque chose arrive vite — tôt indique le moment désiré. [codex]
+4780,brun,qualité,,noir+jaune,composition proposée,0.65,jaune,visage+jaune | queue+blanc,,bois+sombre,D’une couleur sombre qui rappelle le bois — bois donne le repère de couleur. [codex]
 4782,tranche,nom,f,trancher,dérivé,1.00,trancher,,,,
-4783,intrigu,qualité,,histoire+sombre,composition proposée,0.50,récit,histoire+peu | idée+sombre,,,
-4784,formidable,qualité,,riche+important,composition proposée,0.57,immense,vrai+riche | riche+propre,,,
+4783,intrigu,qualité,,histoire+sombre,composition proposée,0.50,récit,histoire+peu | idée+sombre,,?,« intrigu » n'est pas dans la liste — Le contexte manque pour identifier la qualité. [codex]
+4784,formidable,qualité,,riche+important,composition proposée,0.57,immense,vrai+riche | riche+propre,,très+bon,Très réussi ou impressionnant — très renforce l’appréciation. [codex]
 4786,poème,nom,m,récit,sens proche,0.70,récit,,,,
-4787,palette,nom,f,table+couleur,composition proposée,0.63,couleur,couleur+boîte | table+image,,,
+4787,palette,nom,f,table+couleur,composition proposée,0.63,couleur,couleur+boîte | table+image,,couleur+ranger+outil,Le support sur lequel on dispose des couleurs — ranger indique ce qu’on y fait. [codex]
 4788,renforcement,nom,m,multiplication,sens proche,0.75,multiplication,,,,
-4795,originalité,nom,f,propre+histoire,composition proposée,0.68,conception,histoire+couleur | ensemble+image,,,
-4796,intervenant,nom,m,important+travail,composition proposée,0.67,information,permettre+travail | répondre+travail,,,
+4795,originalité,nom,f,propre+histoire,composition proposée,0.68,conception,histoire+couleur | ensemble+image,,autre+nouveau+côté,Ce qui fait qu’une chose est différente et nouvelle — autre et nouveau décrivent le trait distinctif. [codex]
+4796,intervenant,nom,m,important+travail,composition proposée,0.67,information,permettre+travail | répondre+travail,,parler+ensemble+personne,Quelqu’un qui prend la parole dans une activité collective — parler donne sa contribution. [codex]
 4797,exiger,verbe,,demander,sens proche,0.76,demander,,,,
-4798,préfet,nom,m,roi+loi,composition proposée,0.43,médecin,décider+roi | demander+roi,,,
-4800,fibr,qualité,,,à composer,0.00,,,,,
-4802,banc,nom,m,mur+bateau,composition proposée,0.45,sol,pied+lit | pied+mur,,,
+4798,préfet,nom,m,roi+loi,composition proposée,0.43,médecin,décider+roi | demander+roi,,pays+loi+personne,Un représentant de l’État qui administre un territoire — loi indique le cadre de sa charge. [codex]
+4800,fibr,qualité,,,à composer,0.00,,,,?,« fibr » n'est pas dans la liste — La classe qualité et la graphie ne permettent pas de choisir le sens. [codex]
+4802,banc,nom,m,mur+bateau,composition proposée,0.45,sol,pied+lit | pied+mur,,s'asseoir+long+bois,Un siège allongé pour plusieurs personnes — long décrit le support d’assise. [codex]
 4803,signification,nom,f,soustraction,sens proche,0.77,soustraction,,,,
-4806,drogue,nom,f,nourriture+arme,composition proposée,0.41,médicament,malade+arme | malade+argent,,,
-4807,litre,nom,m,verser+sucre,composition proposée,0.47,environ,verser+lait | sucre+heure,,,
-4808,tache,nom,f,douleur+couleur,composition proposée,0.57,couleur,peau+couleur | enlever+couleur,,,
+4806,drogue,nom,f,nourriture+arme,composition proposée,0.41,médicament,malade+arme | malade+argent,,corps+changer+nourriture,Une substance consommée qui change le fonctionnement du corps — changer indique l’effet recherché ou subi. [codex]
+4807,litre,nom,m,verser+sucre,composition proposée,0.47,environ,verser+lait | sucre+heure,,?,« litre » n'est pas dans la liste — Cette unité précise manque. [codex]
+4808,tache,nom,f,douleur+couleur,composition proposée,0.57,couleur,peau+couleur | enlever+couleur,,sale+couleur+signe,Une marque colorée qui salit une surface — sale précise l’effet du signe. [codex]
 4811,parer,verbe,,cacher,sens proche,0.74,cacher,,,,
 4812,reposer,verbe,,poser,sens proche,0.75,poser,,,,
-4816,catastrophe,nom,f,maladie+guerre,composition proposée,0.59,tempête,pluie+guerre | guerre+douleur,,,
-4817,insertion,nom,f,ensemble+travail,composition proposée,0.68,multiplication,permettre+travail | travail+manière,,,
-4818,amont,qualité,,rivière+important,composition proposée,0.47,barrage,rivière+ensemble | rivière+long,,,
+4816,catastrophe,nom,f,maladie+guerre,composition proposée,0.59,tempête,pluie+guerre | guerre+douleur,,mauvais+grand+fois,Un événement qui provoque des dommages très graves — grand indique l’ampleur du mal. [codex]
+4817,insertion,nom,f,ensemble+travail,composition proposée,0.68,multiplication,permettre+travail | travail+manière,,entre+mettre+fois,Le fait de mettre quelque chose au milieu d’un ensemble — entre indique où on le place. [codex]
+4818,amont,qualité,,rivière+important,composition proposée,0.47,barrage,rivière+ensemble | rivière+long,,rivière+haut,Situé du côté où l’eau vient — haut indique la direction opposée à la descente de l’eau. [codex]
 4820,rémunération,nom,f,fraction,sens proche,0.72,fraction,,,,
-4822,chargé,nom,m,important+travail,composition proposée,0.44,ingénieur,permettre+travail | prêt+travail,,,
-4823,cave,nom,f,maison+chambre,composition proposée,0.54,maison,maison+boîte | maison+toit,,,
-4824,optimal,qualité,,rapide+bon,composition proposée,0.57,rapide,rapide+important | permettre+rapide,,,
-4825,résulter,verbe,,raison+conduire,composition proposée,0.64,supposer,exister+conduire | raison+exister,,,
-4827,fidélité,nom,m,personne+paix,composition proposée,0.55,promesse,accepter+paix | accepter+joie,,,
-4831,chirurgie,nom,f,maladie+graisse,composition proposée,0.70,médecine,maladie+douleur | maladie+dent,,,
-4833,clic,nom,m,outil+fenêtre,composition proposée,0.41,écran,mot+fenêtre | fenêtre+chat,,,
-4834,boule,nom,f,étoile+bouche,composition proposée,0.60,cuillère,queue+fleur | queue+glace,,,
-4838,sculpture,nom,f,pierre+histoire,composition proposée,0.58,dessin,métal+histoire | pierre+image,,,
-4839,attribuer,verbe,,donner+ajouter,composition proposée,0.70,reconnaître,donner+connaître | donner+construire,,,
+4822,chargé,nom,m,important+travail,composition proposée,0.44,ingénieur,permettre+travail | prêt+travail,,garder+faire+personne,Une personne à qui l’on confie une tâche — faire indique la tâche dont elle a la garde. [codex]
+4823,cave,nom,f,maison+chambre,composition proposée,0.54,maison,maison+boîte | maison+toit,,maison+dessous+chambre,Une pièce située sous un bâtiment — dessous précise son niveau. [codex]
+4824,optimal,qualité,,rapide+bon,composition proposée,0.57,rapide,rapide+important | permettre+rapide,,vouloir+premier+bon,Qui donne le meilleur résultat possible — premier place ce résultat en tête. [codex]
+4825,résulter,verbe,,raison+conduire,composition proposée,0.64,supposer,exister+conduire | raison+exister,,après+naître,Se produire comme effet de quelque chose — après indique que l’effet vient à la suite de sa cause. [codex]
+4827,fidélité,nom,m,personne+paix,composition proposée,0.55,promesse,accepter+paix | accepter+joie,,promettre+garder+manière,Le fait de rester attaché ou de garder sa parole — garder indique que l’engagement dure. [codex]
+4831,chirurgie,nom,f,maladie+graisse,composition proposée,0.70,médecine,maladie+douleur | maladie+dent,,corps+couper+manière,La pratique de soigner en opérant le corps — couper évoque le geste de l’opération. [codex]
+4833,clic,nom,m,outil+fenêtre,composition proposée,0.41,écran,mot+fenêtre | fenêtre+chat,,pousser+court+bruit,Un petit bruit bref qui suit une pression — court indique la durée du bruit. [codex]
+4834,boule,nom,f,étoile+bouche,composition proposée,0.60,cuillère,queue+fleur | queue+glace,,rond+plein+partie,Un objet rond en trois dimensions — plein distingue le volume de la surface. [codex]
+4838,sculpture,nom,f,pierre+histoire,composition proposée,0.58,dessin,métal+histoire | pierre+image,,pierre+couper+image,Une forme représentée dans la matière — couper indique une façon de dégager la forme. [codex]
+4839,attribuer,verbe,,donner+ajouter,composition proposée,0.70,reconnaître,donner+connaître | donner+construire,,pour+donner,Donner ou affecter une chose à quelqu’un — pour indique son destinataire. [codex]
 4841,complexité,nom,f,multiplication,sens proche,0.74,multiplication,,,,
-4842,agriculteur,nom,m,travail+homme,composition proposée,0.65,paysan,voisin+travail | village+travail,,,
-4843,patience,nom,f,apprendre+temps,composition proposée,0.56,toujours,apprendre+douleur | beaucoup+douleur,,,
-4849,stand,nom,m,marché+jardin,composition proposée,0.50,magasin,soir+marché | remercier+marché,,,
+4842,agriculteur,nom,m,travail+homme,composition proposée,0.65,paysan,voisin+travail | village+travail,,champ+planter+personne,Une personne qui travaille la terre pour produire des récoltes — planter indique son activité au champ. [codex]
+4843,patience,nom,f,apprendre+temps,composition proposée,0.56,toujours,apprendre+douleur | beaucoup+douleur,,calme+attendre+manière,La capacité d’attendre sans s’agiter — calme indique l’état dans lequel on attend. [codex]
+4849,stand,nom,m,marché+jardin,composition proposée,0.50,magasin,soir+marché | remercier+marché,,vendre+petit+endroit,Un petit emplacement de vente ou de présentation — vendre précise l’usage. [codex]
 4854,accomplir,verbe,,reconnaître,sens proche,0.72,reconnaître,,,,
 4856,fuir,verbe,,quitter,sens proche,0.74,quitter,,,,
-4857,échoir,verbe,,dernier+verser,composition proposée,0.41,trancher,verser+mordre | dernier+descendre,,,
+4857,échoir,verbe,,dernier+verser,composition proposée,0.41,trancher,verser+mordre | dernier+descendre,,partie+recevoir,Revenir à quelqu’un comme sa part — recevoir indique à qui revient cette part. [codex]
 4863,plaine,nom,f,vallée,sens proche,0.79,vallée,,,,
-4865,circulaire,qualité,,ensemble+courbe,composition proposée,0.62,multiplication,construire+courbe | partie+courbe,,,
+4865,circulaire,qualité,,ensemble+courbe,composition proposée,0.62,multiplication,construire+courbe | partie+courbe,,tourner+rond,Qui suit la forme d’un cercle — rond indique la forme du mouvement. [codex]
 4866,saut,nom,m,sauter,dérivé ?,1.00,sauter,,,,
-4869,divorce,nom,m,mari+loi,composition proposée,0.55,mari,droit+mari | accepter+mari,,,
-4871,épargn,qualité,,,à composer,0.00,,,,,
+4869,divorce,nom,m,mari+loi,composition proposée,0.55,mari,droit+mari | accepter+mari,,mari+enlever+fois,La fin officielle d’un mariage — enlever indique la rupture de l’union. [codex]
+4871,épargn,qualité,,,à composer,0.00,,,,?,« épargn » n'est pas dans la liste — Le contexte manque pour choisir la qualité. [codex]
 4877,philosophe,nom,m,écrivain,sens proche,0.75,écrivain,,,,
-4879,terrestre,verbe,,terre+construire,composition proposée,0.61,terre,insecte+construire | montagne+construire,,,
+4879,terrestre,verbe,,terre+construire,composition proposée,0.61,terre,insecte+construire | montagne+construire,,?,"la tête « propre » est un(e) qualité, il faut un(e) verbe — Le CSV exige un verbe pour cette qualité. [codex]"
 4881,substance,nom,f,fraction,sens proche,0.75,fraction,,,,
-4883,métallique,qualité,,métal+lisse,composition proposée,0.79,métal,métal+tranchant | métal+courbe,,,
-4885,tort,nom,m,vouloir+dieu,composition proposée,0.48,mal,vouloir+raison | mauvais+dieu,,,
-4886,visuel,nom,m,langage+image,composition proposée,0.52,image,outil+image | langage+couleur,,,
-4887,élégance,nom,f,esprit+couleur,composition proposée,0.69,beauté,fleur+esprit | vêtement+couleur,,,
+4883,métallique,qualité,,métal+lisse,composition proposée,0.79,métal,métal+tranchant | métal+courbe,,métal+propre,Qui est fait de métal ou lui ressemble — métal indique le matériau. [codex]
+4885,tort,nom,m,vouloir+dieu,composition proposée,0.48,mal,vouloir+raison | mauvais+dieu,,faire+mauvais+fruit,Le mal causé à quelqu’un par une action — fruit indique la conséquence de l’acte. [codex]
+4886,visuel,nom,m,langage+image,composition proposée,0.52,image,outil+image | langage+couleur,,œil+voir+image,Un support qui présente une image à regarder — œil indique le mode de perception. [codex]
+4887,élégance,nom,f,esprit+couleur,composition proposée,0.69,beauté,fleur+esprit | vêtement+couleur,,vêtement+beau+manière,La grâce dans la façon de se présenter — beau précise l’aspect de la tenue. [codex]
 4888,planche,nom,f,roue+feuille,composition proposée,0.62,feuille,feuille+corde | table+feuille,,,
 4889,métrage,nom,m,saison+livre,composition proposée,0.43,livre,livre+année | livre+cheveu,,,
 4890,démonstration,nom,f,conception,sens proche,0.82,conception,,,,
