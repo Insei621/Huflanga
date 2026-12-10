@@ -52,65 +52,65 @@
 265,coup,nom,m,couper,dérivé ?,1.00,moment,,,,
 268,état,nom,m,endroit+corps,composition proposée,0.46,élément,ensemble+endroit | travail+endroit,,loi+pays,Un pays organisé par des institutions — pays désigne le territoire politique et loi son organisation. [codex]
 272,agir,verbe,,exister+décider,composition proposée,0.69,affirmer,prendre+exister | exister+accepter,,faire,Faire quelque chose — faire exprime directement le fait d’agir. [codex]
-286,occasion,nom,f,idée+année,composition proposée,0.52,pour,permettre+année | semaine+idée,,,
-295,meilleur,qualité,,premier+bon,composition proposée,0.53,bon,nouveau+bon | choisir+bon,,,
-298,président,nom,m,peuple+campagne,composition proposée,0.54,chef,premier+peuple | épouse+peuple,,,
-301,photo,nom,f,image+boîte,composition proposée,0.54,image,papier+image | image+dessous,,,
-304,sécurité,nom,f,permettre+travail,composition proposée,0.62,information,permettre+paix | conduire+travail,,,
+286,occasion,nom,f,idée+année,composition proposée,0.52,pour,permettre+année | semaine+idée,,bon+fois,Un moment favorable pour faire quelque chose — fois désigne le moment et bon son caractère favorable. [codex]
+295,meilleur,qualité,,premier+bon,composition proposée,0.53,bon,nouveau+bon | choisir+bon,,premier+bon,Qui est le plus bon de tous — premier place cette qualité en tête. [codex]
+298,président,nom,m,peuple+campagne,composition proposée,0.54,chef,premier+peuple | épouse+peuple,,pays+choisir+personne,La personne choisie pour diriger un pays ou un groupe — choisir indique comment elle reçoit cette fonction. [codex]
+301,photo,nom,f,image+boîte,composition proposée,0.54,image,papier+image | image+dessous,,lumière+image,Une image faite avec un appareil qui capte la lumière — lumière indique comment l’image est produite. [codex]
+304,sécurité,nom,f,permettre+travail,composition proposée,0.62,information,permettre+paix | conduire+travail,,craindre+sans+paix,Le fait d’être à l’abri du danger — paix désigne l’état où l’on n’a rien à craindre. [codex]
 305,donne,verbe,,donner,sens proche,0.72,donner,,,,
-308,bel,qualité,,sûr+beau,composition proposée,0.52,joli,bon+beau | beau+grand,,,
-312,gratuit,nom,m,libre+chat,composition proposée,0.51,chat,rapide+chat | rencontrer+chat,,,
+308,bel,qualité,,sûr+beau,composition proposée,0.52,joli,bon+beau | beau+grand,,beau,Agréable à regarder — bel est une forme de beau. [codex]
+312,gratuit,nom,m,libre+chat,composition proposée,0.51,chat,rapide+chat | rencontrer+chat,,?,« prix » n'est pas dans la liste — la composition indique l’absence de somme à payer. [codex]
 315,fonction,nom,f,fraction,sens proche,0.71,fraction,,,,
-318,origine,nom,f,racine+histoire,composition proposée,0.53,semblable,important+histoire | important+langue,,,
+318,origine,nom,f,racine+histoire,composition proposée,0.53,semblable,important+histoire | important+langue,,commencer+endroit,Le point d’où vient quelque chose — endroit désigne le point de départ. [codex]
 325,utilisation,nom,f,utiliser,dérivé,1.00,conception,,,,
-326,présente,verbe,,partie+montrer,composition proposée,0.57,donnée,porte+connaître | partie+connaître,,,
-335,époque,nom,f,histoire+aujourd'hui,composition proposée,0.64,autrefois,histoire+guerre | histoire+partie,,,
-337,travers,nom,m,ensemble+milieu,composition proposée,0.62,autour,ensemble+cœur | ensemble+lumière,,,
-347,art,nom,m,langage+histoire,composition proposée,0.51,univers,histoire+esprit | ensemble+histoire,,,
+326,présente,verbe,,partie+montrer,composition proposée,0.57,donnée,porte+connaître | partie+connaître,,montrer,Fait voir quelque chose à quelqu’un — montrer exprime l’action de présenter quelque chose. [codex]
+335,époque,nom,f,histoire+aujourd'hui,composition proposée,0.64,autrefois,histoire+guerre | histoire+partie,,histoire+temps,Un temps reconnaissable dans l’histoire — temps situe cette partie de l’histoire. [codex]
+337,travers,nom,m,ensemble+milieu,composition proposée,0.62,autour,ensemble+cœur | ensemble+lumière,,courbe+côté,Un défaut dans la façon d’agir — côté désigne un aspect et courbe évoque un écart. [codex]
+347,art,nom,m,langage+histoire,composition proposée,0.51,univers,histoire+esprit | ensemble+histoire,,beau+faire+manière,Une façon de créer quelque chose qui exprime ou touche — manière désigne la pratique de création et beau son aspect esthétique. [codex]
 353,condition,nom,f,soustraction,sens proche,0.73,soustraction,,,,
-354,gouvernement,nom,m,travail+peuple,composition proposée,0.65,mouvement,conduire+peuple | important+peuple,,,
-355,période,nom,f,raison+année,composition proposée,0.64,année,partie+année | guerre+année,,,
+354,gouvernement,nom,m,travail+peuple,composition proposée,0.65,mouvement,conduire+peuple | important+peuple,,pays+loi+personne,Les personnes qui dirigent un pays — personne désigne ceux qui prennent les décisions publiques. [codex]
+355,période,nom,f,raison+année,composition proposée,0.64,année,partie+année | guerre+année,,temps+partie,Une durée comprise entre deux moments — partie délimite une portion de temps. [codex]
 357,situation,nom,f,réaction,sens proche,0.71,réaction,,,,
 358,cause,nom,f,raison,sens proche,0.76,raison,,,,
 360,création,nom,f,créer,dérivé,1.00,conception,,,,
-364,sujet,nom,m,livre+langage,composition proposée,0.63,question,savoir+livre | savoir+langage,,,
-366,page,nom,f,semaine+fenêtre,composition proposée,0.46,ligne,image+boîte | lire+fenêtre,,,
-368,but,nom,m,vouloir+champ,composition proposée,0.50,pour,vouloir+outil | permettre+idée,,,
-373,accès,nom,m,droit+outil,composition proposée,0.52,information,entrer+outil | utiliser+travail,,,
-378,marque,verbe,,chaussure+utiliser,composition proposée,0.59,boutique,chaussure+acheter | chaussure+porter,,,
+364,sujet,nom,m,livre+langage,composition proposée,0.63,question,savoir+livre | savoir+langage,,parler+idée,Ce dont on parle — idée désigne le contenu des paroles. [codex]
+366,page,nom,f,semaine+fenêtre,composition proposée,0.46,ligne,image+boîte | lire+fenêtre,,livre+feuille,Un côté d’une feuille d’un livre — feuille désigne le support dans le livre. [codex]
+368,but,nom,m,vouloir+champ,composition proposée,0.50,pour,vouloir+outil | permettre+idée,,vouloir+arriver+endroit,Ce qu’on cherche à atteindre — endroit représente le point qu’on veut atteindre. [codex]
+373,accès,nom,m,droit+outil,composition proposée,0.52,information,entrer+outil | utiliser+travail,,entrer+chemin,Un moyen d’entrer dans un lieu — chemin désigne ce qui permet d’y entrer. [codex]
+378,marque,verbe,,chaussure+utiliser,composition proposée,0.59,boutique,chaussure+acheter | chaussure+porter,,mettre+signe+montrer,Met un signe visible sur quelque chose — montrer indique qu’on rend la marque visible. [codex]
 386,activité,nom,f,évolution,sens proche,0.70,évolution,,,,
-395,rôle,nom,m,important+frère,composition proposée,0.46,élément,important+père | important+langage,,,
-396,club,nom,m,village+saison,composition proposée,0.42,saison,école+saison | saison+ami,,,
-397,œuvre,nom,f,travail+histoire,composition proposée,0.56,conception,travail+lumière | lumière+histoire,,,
-398,genre,nom,m,vrai+langage,composition proposée,0.57,vraiment,beaucoup+langage | pourri+langage,,,
-402,national,qualité,,pays+premier,composition proposée,0.55,scientifique,premier+ensemble | partie+premier,,,
-404,version,nom,f,langue+boîte,composition proposée,0.49,méthode,langue+image | saison+langue,,,
+395,rôle,nom,m,important+frère,composition proposée,0.46,élément,important+père | important+langage,,personne+faire+partie,Ce qu’une personne est chargée de faire — partie désigne ce qui lui revient dans une activité. [codex]
+396,club,nom,m,village+saison,composition proposée,0.42,saison,école+saison | saison+ami,,aimer+ensemble+personne,Des personnes réunies par une activité qu’elles aiment — aimer précise le motif de la réunion. [codex]
+397,œuvre,nom,f,travail+histoire,composition proposée,0.56,conception,travail+lumière | lumière+histoire,,faire+fruit,Ce que quelqu’un a créé par son travail — fruit désigne le résultat de la création. [codex]
+398,genre,nom,m,vrai+langage,composition proposée,0.57,vraiment,beaucoup+langage | pourri+langage,,même+famille,Une catégorie de choses du même genre — famille regroupe ce qui partage des traits. [codex]
+402,national,qualité,,pays+premier,composition proposée,0.55,scientifique,premier+ensemble | partie+premier,,pays+ensemble,Qui concerne tout un pays — ensemble indique que le pays est considéré dans sa totalité. [codex]
+404,version,nom,f,langue+boîte,composition proposée,0.49,méthode,langue+image | saison+langue,,changer+manière,Une forme particulière d’une même chose — manière désigne la façon dont elle est réalisée après variation. [codex]
 406,situer,verbe,,placer,sens proche,0.71,placer,,,,
-410,date,nom,f,heure+année,composition proposée,0.44,année,compter+année | heure+fin,,,
-411,terme,nom,m,langage+fin,composition proposée,0.47,courant,travail+mot | raison+mot,,,
-413,intérieur,nom,m,ensemble+poussière,composition proposée,0.63,ensemble,ensemble+vêtement | ensemble+lumière,,,
-414,avis,nom,m,demander+livre,composition proposée,0.42,réponse,demander+idée | demander+endroit,,,
+410,date,nom,f,heure+année,composition proposée,0.44,année,compter+année | heure+fin,,jour+nombre,Le jour précis où quelque chose arrive — nombre repère le jour dans le calendrier. [codex]
+411,terme,nom,m,langage+fin,composition proposée,0.47,courant,travail+mot | raison+mot,,mot,Un mot employé pour désigner quelque chose — mot exprime directement ce sens. [codex]
+413,intérieur,nom,m,ensemble+poussière,composition proposée,0.63,ensemble,ensemble+vêtement | ensemble+lumière,,milieu+endroit,La partie qui se trouve en dedans — milieu situe cet endroit du côté contenu dans les limites. [codex]
+414,avis,nom,m,demander+livre,composition proposée,0.42,réponse,demander+idée | demander+endroit,,penser+idée,Ce qu’une personne pense d’une chose — idée désigne sa façon de la juger. [codex]
 418,gestion,nom,f,information,sens proche,0.72,information,,,,
 420,production,nom,f,conception,sens proche,0.76,conception,,,,
-421,euro,nom,m,payer+pays,composition proposée,0.37,dépenser,pays+argent | payer+marché,,,
+421,euro,nom,m,payer+pays,composition proposée,0.37,dépenser,pays+argent | payer+marché,,?,« europe » n'est pas dans la liste — argent désigne la monnaie précisée par son aire d’usage. [codex]
 422,action,nom,f,fraction,sens proche,0.76,fraction,,,,
-425,vidéo,nom,f,semaine+image,composition proposée,0.49,image,image+chat | image+livre,,,
+425,vidéo,nom,f,semaine+image,composition proposée,0.49,image,image+chat | image+livre,,suivre+image,Une suite d’images qu’on peut regarder — les images se suivent et donnent une impression de mouvement. [codex]
 426,population,nom,f,fraction,sens proche,0.70,fraction,,,,
 427,particulier,qualité,,important,sens proche,0.73,important,,,,
-430,liste,nom,f,nombre+feuille,composition proposée,0.46,information,nombre+partie | nombre+campagne,,,
-431,nature,nom,f,nourriture+manière,composition proposée,0.63,conception,terre+manière | montagne+manière,,,
+430,liste,nom,f,nombre+feuille,composition proposée,0.46,information,nombre+partie | nombre+campagne,,ranger+mot,Des éléments écrits les uns à la suite des autres — mot désigne les entrées et ranger leur mise en ordre. [codex]
+431,nature,nom,f,nourriture+manière,composition proposée,0.63,conception,terre+manière | montagne+manière,,terre+vivre+monde,Le monde vivant et les milieux qui l’entourent — monde désigne l’ensemble où vivent les êtres. [codex]
 435,rapidement,qualité,,rapide,dérivé,1.00,ensuite,,,,
 436,plaisir,nom,m,bonheur,sens proche,0.77,bonheur,,,,
 437,pratique,nom,f,technique,sens proche,0.77,technique,,,,
-439,ordre,nom,m,ensemble+ennemi,composition proposée,0.45,mouvement,droit+nombre | ensemble+raison,,,
-440,prise,nom,f,prendre+manière,composition proposée,0.64,prendre,prendre+travail | prendre+maladie,,,
-441,domaine,nom,m,marché+champ,composition proposée,0.60,laboratoire,ensemble+champ | important+champ,,,
-443,mode,nom,m,vêtement+outil,composition proposée,0.56,modèle,langage+chaussure | rapide+langage,,,
+439,ordre,nom,m,ensemble+ennemi,composition proposée,0.45,mouvement,droit+nombre | ensemble+raison,,ranger+manière,La façon dont les éléments sont disposés les uns après les autres — manière désigne la disposition. [codex]
+440,prise,nom,f,prendre+manière,composition proposée,0.64,prendre,prendre+travail | prendre+maladie,,prendre+main,La façon de tenir quelque chose avec la main — main désigne ce avec quoi on saisit. [codex]
+441,domaine,nom,m,marché+champ,composition proposée,0.60,laboratoire,ensemble+champ | important+champ,,travailler+côté,Une partie de ce qu’on peut étudier ou faire — côté désigne un champ d’activité. [codex]
+443,mode,nom,m,vêtement+outil,composition proposée,0.56,modèle,langage+chaussure | rapide+langage,,nouveau+vêtement+manière,Une façon de s’habiller répandue à un moment donné — manière désigne la façon de porter les vêtements. [codex]
 449,peut-être,qualité,,vraiment,sens proche,0.77,vraiment,,,,
 450,étude,nom,f,analyse,sens proche,0.80,analyse,,,,
-452,carte,nom,f,feuille+boîte,composition proposée,0.49,feuille,image+feuille | voiture+feuille,,,
-454,charge,nom,f,permettre+maladie,composition proposée,0.58,décision,permettre+main | permettre+partie,,,
-455,âge,nom,m,nombre+enfant,composition proposée,0.50,enfant,enfant+année | enfant+mois,,,
+452,carte,nom,f,feuille+boîte,composition proposée,0.49,feuille,image+feuille | voiture+feuille,,pays+image,Un dessin qui montre où se trouvent les lieux — image représente le territoire. [codex]
+454,charge,nom,f,permettre+maladie,composition proposée,0.58,décision,permettre+main | permettre+partie,,lourd+porter+partie,Ce qu’on doit porter ou supporter — partie désigne ce qui revient à la personne qui porte. [codex]
+455,âge,nom,m,nombre+enfant,composition proposée,0.50,enfant,enfant+année | enfant+mois,,vivre+année+nombre,Le nombre d’années qu’une personne a vécues — nombre compte les années vécues. [codex]
 457,objet,nom,m,partie+outil,composition proposée,0.62,élément,partie+animal | autre+outil,,,
 459,siècle,nom,m,village+histoire,composition proposée,0.45,histoire,milieu+histoire | histoire+guerre,,,
 464,album,nom,m,chanter+livre,composition proposée,0.63,chanson,livre+saison | livre+année,,,
