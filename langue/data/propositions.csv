@@ -1000,62 +1000,62 @@
 2326,portable,qualité,,vêtement+rapide,composition proposée,0.75,ordinateur,vêtement+facile | utiliser+facile,,porter+facile,Qu’on peut transporter facilement — facile indique qu’une personne peut le porter. [codex]
 2327,issu,qualité,,fruit+riche,composition proposée,0.42,ancien,nom+riche | fruit+premier,,naître+nouveau,Qui provient d’une origine — naître indique la relation avec cette origine. [codex]
 2328,angle,nom,m,courbe+toit,composition proposée,0.51,escalier,courbe+endroit | courbe+œil,,courbe+rencontrer+côté,L’écart entre deux directions qui se rencontrent — rencontrer indique le point commun des côtés. [codex]
-2331,retard,nom,m,tard+temps,composition proposée,0.45,problème,dernier+temps | tôt+temps,,,
+2331,retard,nom,m,tard+temps,composition proposée,0.45,problème,dernier+temps | tôt+temps,,tard+arriver+temps,Le temps écoulé après l’heure prévue d’arrivée — tard indique le décalage avec l’heure prévue. [codex]
 2332,révéler,verbe,,montrer,sens proche,0.78,montrer,,,,
-2335,district,nom,m,village+partie,composition proposée,0.50,division,ville+village | ville+partie,,,
-2336,publicité,nom,f,image+campagne,composition proposée,0.68,information,manière+campagne | marché+image,,,
-2339,toile,nom,f,papier+fleur,composition proposée,0.51,papier,papier+corde | étoile+papier,,,
+2335,district,nom,m,village+partie,composition proposée,0.50,division,ville+village | ville+partie,,loi+endroit+partie,Une portion d’un territoire délimitée pour l’administration — loi indique le caractère administratif. [codex]
+2336,publicité,nom,f,image+campagne,composition proposée,0.68,information,manière+campagne | marché+image,,vendre+montrer+image,Une annonce qui montre un produit pour donner envie de l’acheter — vendre indique le but de l’image. [codex]
+2339,toile,nom,f,papier+fleur,composition proposée,0.51,papier,papier+corde | étoile+papier,,corde+lier+partie,Un tissu fait de fils entrecroisés — corde représente les fils et indique les éléments dont il est composé. [codex]
 2344,chapelle,nom,f,église,sens proche,0.86,église,,,,
-2345,extension,nom,f,utiliser+partie,composition proposée,0.69,addition,construire+partie | permettre+partie,,,
+2345,extension,nom,f,utiliser+partie,composition proposée,0.69,addition,construire+partie | permettre+partie,,ajouter+large+partie,Une partie ajoutée qui agrandit un ensemble — large indique l’effet de l’ajout. [codex]
 2348,acquérir,verbe,,obtenir,sens proche,0.75,obtenir,,,,
-2349,renforcer,verbe,,permettre+combattre,composition proposée,0.67,conserver,permettre+construire | construire+combattre,,,
-2350,amitié,nom,f,joie+histoire,composition proposée,0.67,amour,histoire+ami | paix+histoire,,,
-2351,spécialement,qualité,,vêtement+ensemble,composition proposée,0.70,seulement,vêtement+important | utiliser+ensemble,,,
-2352,dialogue,nom,m,paix+langage,composition proposée,0.53,mouvement,travail+langage | rencontrer+langage,,,
-2354,diversité,nom,f,ensemble+histoire,composition proposée,0.67,évolution,ensemble+langue | ensemble+travail,,,
+2349,renforcer,verbe,,permettre+combattre,composition proposée,0.67,conserver,permettre+construire | construire+combattre,,fort+devenir+ǁa,Faire devenir plus fort — fort précise le changement voulu. [codex]
+2350,amitié,nom,f,joie+histoire,composition proposée,0.67,amour,histoire+ami | paix+histoire,,ami+lier+joie,Le lien d’affection entre des amis — lier indique la relation qui leur fait plaisir. [codex]
+2351,spécialement,qualité,,vêtement+ensemble,composition proposée,0.70,seulement,vêtement+important | utiliser+ensemble,,seulement+autre,D’une façon particulière à un seul cas — seulement précise le choix d’un cas distinct. [codex]
+2352,dialogue,nom,m,paix+langage,composition proposée,0.53,mouvement,travail+langage | rencontrer+langage,,parler+répondre+fois,Une conversation où chacun peut répondre à l’autre — répondre donne le caractère réciproque. [codex]
+2354,diversité,nom,f,ensemble+histoire,composition proposée,0.67,évolution,ensemble+langue | ensemble+travail,,autre+beaucoup+famille,La présence de nombreuses sortes dans un ensemble — famille représente les types qui y sont réunis. [codex]
 2355,déterminer,verbe,,mesurer,sens proche,0.83,mesurer,,,,
-2356,formulaire,nom,m,demander+outil,composition proposée,0.62,information,remplir+outil | remplir+langage,,,
-2358,courage,nom,m,combattre+temps,composition proposée,0.57,force,combattre+esprit | vouloir+esprit,,,
-2361,éditeur,nom,m,outil+livre,composition proposée,0.56,écrivain,nouveau+livre | livre+ami,,,
-2364,consacrer,verbe,,travailler+préparer,composition proposée,0.65,travailler,travailler+donner | travailler+promettre,,,
-2366,procès,nom,m,dernier+guerre,composition proposée,0.46,décision,droit+guerre | demander+guerre,,,
-2370,fermeture,nom,f,fermer+manière,composition proposée,0.56,fermer,fermer+vêtement | fermer+partie,,,
-2371,trouble,nom,m,profond+maladie,composition proposée,0.54,problème,sombre+maladie | maladie+langage,,,
-2375,label,nom,m,nom+marché,composition proposée,0.37,nom,signe+nom | nom+année,,,
-2378,enceint,qualité,,mur+malade,composition proposée,0.34,mur,toit+malade | chaussure+malade,,,
-2380,pâte,nom,f,cuire+feuille,composition proposée,0.59,cuillère,sucre+feuille | pain+feuille,,,
+2356,formulaire,nom,m,demander+outil,composition proposée,0.62,information,remplir+outil | remplir+langage,,remplir+écrire+papier,Un document avec des espaces à remplir — remplir indique ce qu’on fait des zones prévues. [codex]
+2358,courage,nom,m,combattre+temps,composition proposée,0.57,force,combattre+esprit | vouloir+esprit,,craindre+combattre+cœur,La force de faire face à ce qui fait peur — combattre indique qu’on affronte sa crainte. [codex]
+2361,éditeur,nom,m,outil+livre,composition proposée,0.56,écrivain,nouveau+livre | livre+ami,,livre+préparer+personne,Une personne qui prépare des livres pour les publier — préparer indique son rôle avant la publication. [codex]
+2364,consacrer,verbe,,travailler+préparer,composition proposée,0.65,travailler,travailler+donner | travailler+promettre,,seulement+donner,Donner son temps ou ses moyens à un but précis — seulement indique que le don est réservé à ce but. [codex]
+2366,procès,nom,m,dernier+guerre,composition proposée,0.46,décision,droit+guerre | demander+guerre,,loi+décider+fois,Une affaire examinée puis tranchée devant la justice — loi précise le cadre de la décision. [codex]
+2370,fermeture,nom,f,fermer+manière,composition proposée,0.56,fermer,fermer+vêtement | fermer+partie,,fermer+fois,Le fait de fermer un accès ou une activité — fois désigne le moment où cela se ferme. [codex]
+2371,trouble,nom,m,profond+maladie,composition proposée,0.54,problème,sombre+maladie | maladie+langage,,calme+perdre+raison,Ce qui perturbe un état jusque-là calme — perdre indique la disparition du calme. [codex]
+2375,label,nom,m,nom+marché,composition proposée,0.37,nom,signe+nom | nom+année,,choisir+bon+signe,Un signe qui indique qu’une chose satisfait à des critères — signe représente la marque de reconnaissance. [codex]
+2378,enceint,qualité,,mur+malade,composition proposée,0.34,mur,toit+malade | chaussure+malade,,bébé+ventre+plein,Qui porte un bébé dans son ventre — ventre situe ce qui remplit le corps. [codex]
+2380,pâte,nom,f,cuire+feuille,composition proposée,0.59,cuillère,sucre+feuille | pain+feuille,,mélanger+mou+nourriture,Un mélange mou qu’on peut travailler avant cuisson — mou indique la consistance du mélange. [codex]
 2382,intégrer,verbe,,créer,sens proche,0.76,créer,,,,
-2383,cancer,nom,m,maladie+foie,composition proposée,0.67,maladie,maladie+intestins | maladie+enfant,,,
-2384,défaite,nom,f,saison+guerre,composition proposée,0.47,mort,saison+colère | saison+ennemi,,,
-2385,serveur,nom,m,outil+fenêtre,composition proposée,0.66,ordinateur,personne+outil | envoyer+outil,,,
+2383,cancer,nom,m,maladie+foie,composition proposée,0.67,maladie,maladie+intestins | maladie+enfant,,?,« cancer » n'est pas dans la liste — Les racines ne précisent pas ce mécanisme. [codex]
+2384,défaite,nom,f,saison+guerre,composition proposée,0.47,mort,saison+colère | saison+ennemi,,combattre+perdre+fois,Le fait de perdre un affrontement — perdre précise l’issue du combat. [codex]
+2385,serveur,nom,m,outil+fenêtre,composition proposée,0.66,ordinateur,personne+outil | envoyer+outil,,boire+donner+personne,Quelqu’un qui apporte boissons ou plats aux clients — donner indique le service qu’il rend à table. [codex]
 2387,tourne,verbe,,tourner,sens proche,0.72,tourner,,,,
-2388,couche,nom,f,poussière+feuille,composition proposée,0.60,surface,peau+feuille | épais+feuille,,,
+2388,couche,nom,f,poussière+feuille,composition proposée,0.60,surface,peau+feuille | épais+feuille,,couvrir+dessus+partie,Une épaisseur étendue sur une autre matière — dessus indique comment cette partie se superpose. [codex]
 2389,prévention,nom,f,information,sens proche,0.72,information,,,,
-2390,enjeu,nom,m,important+outil,composition proposée,0.52,élément,difficile+outil | ensemble+outil,,,
-2391,parking,nom,m,voiture+jardin,composition proposée,0.52,hôtel,toit+jardin | route+jardin,,,
+2390,enjeu,nom,m,important+outil,composition proposée,0.52,élément,difficile+outil | ensemble+outil,,gagner+perdre+partie,Ce qu’on peut gagner ou perdre selon le résultat — les deux verbes indiquent les issues pour cette part. [codex]
+2391,parking,nom,m,voiture+jardin,composition proposée,0.52,hôtel,toit+jardin | route+jardin,,voiture+rester+endroit,Un lieu où l’on laisse les voitures à l’arrêt — rester indique qu’on y laisse les véhicules. [codex]
 2393,récupérer,verbe,,retirer,sens proche,0.79,retirer,,,,
-2394,fan,nom,m,vrai+ami,composition proposée,0.40,oui,sûr+ami | vrai+fête,,,
-2396,barre,nom,f,fenêtre+corde,composition proposée,0.57,fenêtre,roue+fenêtre | tête+fenêtre,,,
-2397,scénario,nom,m,livre+langage,composition proposée,0.64,récit,livre+idée | peu+livre,,,
+2394,fan,nom,m,vrai+ami,composition proposée,0.40,oui,sûr+ami | vrai+fête,,aimer+fort+personne,Quelqu’un qui admire beaucoup une personne ou une équipe — fort indique l’intensité de l’admiration. [codex]
+2396,barre,nom,f,fenêtre+corde,composition proposée,0.57,fenêtre,roue+fenêtre | tête+fenêtre,,mince+long+bâton,Une pièce longue et rigide — bâton donne la forme générale de la pièce. [codex]
+2397,scénario,nom,m,livre+langage,composition proposée,0.64,récit,livre+idée | peu+livre,,écrire+jouer+histoire,L’histoire écrite qui guide la réalisation d’un film — jouer indique ce à quoi l’histoire est destinée. [codex]
 2398,interprétation,nom,f,conception,sens proche,0.78,conception,,,,
-2400,familial,qualité,,famille+propre,composition proposée,0.59,famille,famille+étroit | famille+petit,,,
+2400,familial,qualité,,famille+propre,composition proposée,0.59,famille,famille+étroit | famille+petit,,famille+propre,Qui concerne la famille — famille précise à quel groupe la chose appartient. [codex]
 2401,préférer,verbe,,choisir,sens proche,0.75,choisir,,,,
-2403,extraire,verbe,,utiliser+percer,composition proposée,0.70,additionner,percer+ajouter | utiliser+fendre,,,
-2408,menu,nom,m,légume+fenêtre,composition proposée,0.43,écran,goûter+fenêtre | outil+fenêtre,,,
+2403,extraire,verbe,,utiliser+percer,composition proposée,0.70,additionner,percer+ajouter | utiliser+fendre,,dehors+tirer,Prendre une chose en la faisant sortir d’un ensemble — dehors indique la direction du retrait. [codex]
+2408,menu,nom,m,légume+fenêtre,composition proposée,0.43,écran,goûter+fenêtre | outil+fenêtre,,manger+choisir+papier,Une liste de plats parmi lesquels on peut choisir — papier représente le support des choix proposés. [codex]
 2411,dérouler,verbe,,terminer,sens proche,0.75,terminer,,,,
-2414,automatiquement,qualité,,utiliser+ensemble,composition proposée,0.68,seulement,intestins+ensemble | fenêtre+ensemble,,,
+2414,automatiquement,qualité,,utiliser+ensemble,composition proposée,0.68,seulement,intestins+ensemble | fenêtre+ensemble,,seul+travailler+prêt,Sans qu’une personne intervienne à chaque étape — seul indique que le fonctionnement se poursuit de lui-même. [codex]
 2415,facteur,nom,m,élément,sens proche,0.72,élément,,,,
 2416,menacer,verbe,,attaquer,sens proche,0.75,attaquer,,,,
 2417,montée,nom,f,monter,dérivé,1.00,monter,,,,
-2418,mention,nom,f,partie+loi,composition proposée,0.61,addition,raison+partie | partie+nom,,,
-2419,cérémonie,nom,f,fête+année,composition proposée,0.63,fête,fête+campagne | fête+devant,,,
+2418,mention,nom,f,partie+loi,composition proposée,0.61,addition,raison+partie | partie+nom,,nom+dire+mot,Une indication brève qui nomme quelque chose — nom précise la fonction des mots. [codex]
+2419,cérémonie,nom,f,fête+année,composition proposée,0.63,fête,fête+campagne | fête+devant,,important+ensemble+fête,Une réunion solennelle organisée pour marquer un événement — important distingue l’occasion de la réunion. [codex]
 2420,précision,nom,f,technique,sens proche,0.71,technique,,,,
 2423,appliquer,verbe,,utiliser,sens proche,0.81,utiliser,,,,
-2426,intermédiaire,nom,m,permettre+partie,composition proposée,0.69,soustraction,étranger+partie | ensemble+intestins,,,
-2428,discussion,nom,f,rencontrer+manière,composition proposée,0.70,question,partager+manière | répondre+manière,,,
-2430,régner,verbe,,naître+combattre,composition proposée,0.62,naître,naître+chasser | tuer+naître,,,
-2431,exigence,nom,f,ensemble+raison,composition proposée,0.69,conception,travail+manière | raison+manière,,,
-2433,trafic,nom,m,marché+bruit,composition proposée,0.53,réseau,nombre+marché | marché+route,,,
+2426,intermédiaire,nom,m,permettre+partie,composition proposée,0.69,soustraction,étranger+partie | ensemble+intestins,,entre+aider+personne,Une personne qui sert de lien entre d’autres — entre indique la position de la personne qui aide. [codex]
+2428,discussion,nom,f,rencontrer+manière,composition proposée,0.70,question,partager+manière | répondre+manière,,penser+parler+fois,Un échange de paroles autour d’un sujet — penser indique qu’on échange des idées en parlant. [codex]
+2430,régner,verbe,,naître+combattre,composition proposée,0.62,naître,naître+chasser | tuer+naître,,roi+conduire,Gouverner en tant que roi ou reine — roi indique à quel titre on dirige. [codex]
+2431,exigence,nom,f,ensemble+raison,composition proposée,0.69,conception,travail+manière | raison+manière,,demander+fort+raison,Ce qu’on demande et dont on n’accepte pas de faire l’économie — fort indique le caractère impératif de la demande. [codex]
+2433,trafic,nom,m,marché+bruit,composition proposée,0.53,réseau,nombre+marché | marché+route,,route+passer+manière,La circulation des véhicules sur une route — passer indique le mouvement des véhicules. [codex]
 2435,solaire,qualité,,lumière+faible,composition proposée,0.66,électrique,lumière+important | lumière+ensemble,,,
 2436,émotion,nom,f,tristesse,sens proche,0.71,tristesse,,,,
 2437,ski,nom,m,neige+montagne,composition proposée,0.44,neige,montagne+hiver | neige+chaussure,,,
