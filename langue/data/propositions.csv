@@ -2427,54 +2427,54 @@
 5235,conservateur,nom,m,important+campagne,composition proposée,0.58,scientifique,important+peuple | important+famille,,garder+vieux+personne,Une personne attachée à préserver les usages établis — vieux précise ce qu’elle veut garder. [codex]
 5241,solidaire,qualité,,libre+ensemble,composition proposée,0.50,mouvement,campagne+ensemble | paix+ensemble,,ensemble+aider+prêt,Prêt à aider les autres membres de son groupe — ensemble précise la réciprocité. [codex]
 5243,pension,nom,f,maladie+famille,composition proposée,0.58,fraction,droit+famille | maladie+chambre,,temps+recevoir+argent,Une somme reçue à intervalles réguliers — temps indique la régularité des versements. [codex]
-5247,carnet,nom,m,sac+livre,composition proposée,0.48,livre,papier+livre | livre+feuille,,,
-5248,esclave,nom,m,pauvre+homme,composition proposée,0.56,homme,père+homme | peuple+homme,,,
-5249,séduire,verbe,,montrer+gagner,composition proposée,0.69,montrer,trouver+montrer | rencontrer+montrer,,,
-5250,brevet,nom,m,droit+nom,composition proposée,0.42,ingénieur,droit+école | droit+année,,,
+5247,carnet,nom,m,sac+livre,composition proposée,0.48,livre,papier+livre | livre+feuille,,écrire+petit+livre,Un petit livre de pages où l’on note des choses — écrire donne l’usage. [codex]
+5248,esclave,nom,m,pauvre+homme,composition proposée,0.56,homme,père+homme | peuple+homme,,travailler+contre+personne,Une personne privée de liberté et soumise à un maître — contre indique que le travail est imposé contre sa volonté. [codex]
+5249,séduire,verbe,,montrer+gagner,composition proposée,0.69,montrer,trouver+montrer | rencontrer+montrer,,aimer+ǁa,Faire naître une attirance chez quelqu’un — ǁa marque l’effet recherché sur le sentiment. [codex]
+5250,brevet,nom,m,droit+nom,composition proposée,0.42,ingénieur,droit+école | droit+année,,nouveau+loi+papier,Un document qui protège officiellement une invention — loi indique la protection reconnue. [codex]
 5251,manipulation,nom,f,multiplication,sens proche,0.81,multiplication,,,,
-5255,bol,nom,m,œuf+sac,composition proposée,0.55,cuillère,sac+pain | sac+riz,,,
-5257,violent,qualité,,colère+lent,composition proposée,0.54,méchant,guerre+lent | colère+sombre,,,
-5258,trésor,nom,m,village+argent,composition proposée,0.46,secret,roi+argent | forêt+argent,,,
-5265,corriger,verbe,,réparer+comprendre,composition proposée,0.66,expliquer,réparer+montrer | répondre+réparer,,,
-5266,successeur,nom,m,premier+roi,composition proposée,0.55,fils,premier+frère | premier+père,,,
-5267,colonie,nom,f,île+famille,composition proposée,0.66,capitale,île+guerre | ville+guerre,,,
-5268,amende,nom,f,verser+loi,composition proposée,0.43,verser,payer+loi | verser+personne,,,
-5269,métropole,nom,f,ville+pays,composition proposée,0.69,capitale,ville+partie | ville+aujourd'hui,,,
-5271,dévoiler,verbe,,montrer+dérober,composition proposée,0.69,montrer,montrer+cacher | montrer+ouvrir,,,
-5273,sondage,nom,m,outil+nombre,composition proposée,0.41,résultat,dernier+outil | outil+mois,,,
-5278,avancé,qualité,,important+dernier,composition proposée,0.52,important,arriver+important | commencer+faible,,,
-5281,uni,qualité,,paix+bleu,composition proposée,0.39,bleu,étroit+bleu | paix+blanc,,,
-5284,célébrer,verbe,,fête+saluer,composition proposée,0.61,fête,fête+vivre | fête+promettre,,,
-5285,senior,nom,m,rencontrer+femme,composition proposée,0.33,étudiant,rencontrer+chat | rencontrer+saison,,,
-5287,procureur,nom,m,demander+roi,composition proposée,0.47,médecin,demander+père | conduire+roi,,,
+5255,bol,nom,m,œuf+sac,composition proposée,0.55,cuillère,sac+pain | sac+riz,,rond+manger+boîte,Un récipient rond où l’on mange ou boit — rond précise sa forme. [codex]
+5257,violent,qualité,,colère+lent,composition proposée,0.54,méchant,guerre+lent | colère+sombre,,frapper+fort,Qui emploie une grande force et fait du mal — frapper indique une manifestation de cette force. [codex]
+5258,trésor,nom,m,village+argent,composition proposée,0.46,secret,roi+argent | forêt+argent,,garder+riche+partie,Un ensemble de biens de grande valeur — riche qualifie ce qui est gardé. [codex]
+5265,corriger,verbe,,réparer+comprendre,composition proposée,0.66,expliquer,réparer+montrer | répondre+réparer,,bon+réparer,Rectifier ce qui est faux ou mal fait — réparer indique qu’on remet les choses en bon état. [codex]
+5266,successeur,nom,m,premier+roi,composition proposée,0.55,fils,premier+frère | premier+père,,travailler+suivre+personne,Une personne qui prend la place d’une autre après elle — suivre indique l’ordre des personnes. [codex]
+5267,colonie,nom,f,île+famille,composition proposée,0.66,capitale,île+guerre | ville+guerre,,pays+garder+terre,Un territoire dominé par un pays extérieur — pays indique quelle autorité tient le territoire. [codex]
+5268,amende,nom,f,verser+loi,composition proposée,0.43,verser,payer+loi | verser+personne,,loi+mauvais+argent,Une somme due pour avoir enfreint une règle — loi indique la règle dont la violation entraîne le paiement. [codex]
+5269,métropole,nom,f,ville+pays,composition proposée,0.69,capitale,ville+partie | ville+aujourd'hui,,grand+ville,Une grande ville qui organise un territoire autour d’elle — grand indique son importance. [codex]
+5271,dévoiler,verbe,,montrer+dérober,composition proposée,0.69,montrer,montrer+cacher | montrer+ouvrir,,cacher+enlever+montrer,Montrer ce qui était caché — enlever indique la disparition de ce qui cachait. [codex]
+5273,sondage,nom,m,outil+nombre,composition proposée,0.41,résultat,dernier+outil | outil+mois,,demander+peuple+nombre,Des résultats chiffrés obtenus en posant des questions — nombre indique la forme des résultats. [codex]
+5278,avancé,qualité,,important+dernier,composition proposée,0.52,important,arriver+important | commencer+faible,,aller+devant+haut,Qui est allé plus loin que le niveau de départ — devant indique la progression. [codex]
+5281,uni,qualité,,paix+bleu,composition proposée,0.39,bleu,étroit+bleu | paix+blanc,,lier+ensemble,Qui forme un tout — ensemble exprime l’effet du lien. [codex]
+5284,célébrer,verbe,,fête+saluer,composition proposée,0.61,fête,fête+vivre | fête+promettre,,fête+montrer,Marquer un événement important par des réjouissances — fête précise comment on le marque. [codex]
+5285,senior,nom,m,rencontrer+femme,composition proposée,0.33,étudiant,rencontrer+chat | rencontrer+saison,,vieux+personne,Une personne d’un âge avancé — vieux précise l’âge. [codex]
+5287,procureur,nom,m,demander+roi,composition proposée,0.47,médecin,demander+père | conduire+roi,,loi+mauvais+personne,Un magistrat qui exerce l’action publique devant les tribunaux — loi et mauvais indiquent son rôle face aux infractions. [codex]
 5289,doctrine,nom,f,pensée,sens proche,0.70,pensée,,,,
-5294,générique,qualité,,langage+important,composition proposée,0.60,conception,langage+ensemble | langage+faible,,,
-5296,linguistique,qualité,,langue+important,composition proposée,0.75,scientifique,langue+ensemble | langue+étranger,,,
+5294,générique,qualité,,langage+important,composition proposée,0.60,conception,langage+ensemble | langage+faible,,famille+ensemble,Qui vaut pour toute une catégorie — ensemble donne la portée du terme. [codex]
+5296,linguistique,qualité,,langue+important,composition proposée,0.75,scientifique,langue+ensemble | langue+étranger,,langage+penser+propre,Qui concerne les langues et leur étude — langage donne le domaine étudié. [codex]
 5297,proportion,nom,f,fraction,sens proche,0.83,fraction,,,,
 5298,sanction,nom,f,décision,sens proche,0.79,décision,,,,
-5299,saveur,nom,f,goûter+couleur,composition proposée,0.59,sucré,légume+couleur | fruit+couleur,,,
-5300,référencement,qualité,,utiliser+ensemble,composition proposée,0.69,information,connaître+ensemble | travail+ensemble,,,
-5302,exil,nom,m,père+guerre,composition proposée,0.48,mort,étranger+père | épouse+peuple,,,
+5299,saveur,nom,f,goûter+couleur,composition proposée,0.59,sucré,légume+couleur | fruit+couleur,,goûter+bouche+côté,Ce qu’on perçoit par le goût en mangeant — bouche indique le moyen de perception. [codex]
+5300,référencement,qualité,,utiliser+ensemble,composition proposée,0.69,information,connaître+ensemble | travail+ensemble,,?,« référencement » n'est pas dans la liste — La classe qualité du CSV ne correspond pas à ce nom. [codex]
+5302,exil,nom,m,père+guerre,composition proposée,0.48,mort,étranger+père | épouse+peuple,,pays+partir+temps,La période durant laquelle on vit loin de son pays par contrainte — temps désigne la durée après le départ. [codex]
 5303,survivre,verbe,,sauver,sens proche,0.78,sauver,,,,
-5304,offensive,nom,f,ennemi+campagne,composition proposée,0.58,campagne,campagne+arme | frapper+campagne,,,
-5305,portefeuille,nom,f,vêtement+marché,composition proposée,0.58,vêtement,marché+feuille | marché+argent,,,
-5308,aisément,qualité,,vêtement+difficile,composition proposée,0.69,comment,manière+difficile | manière+même,,,
-5309,noyau,nom,m,racine+nuage,composition proposée,0.57,atome,nuage+corps | racine+champ,,,
+5304,offensive,nom,f,ennemi+campagne,composition proposée,0.58,campagne,campagne+arme | frapper+campagne,,premier+combattre+fois,Une action qui lance une attaque — premier indique la prise d’initiative. [codex]
+5305,portefeuille,nom,f,vêtement+marché,composition proposée,0.58,vêtement,marché+feuille | marché+argent,,argent+porter+sac,Une petite pochette pour porter de l’argent ou des papiers — argent indique le contenu fréquent. [codex]
+5308,aisément,qualité,,vêtement+difficile,composition proposée,0.69,comment,manière+difficile | manière+même,,faire+facile,Sans difficulté — facile qualifie l’action. [codex]
+5309,noyau,nom,m,racine+nuage,composition proposée,0.57,atome,nuage+corps | racine+champ,,dur+milieu+partie,La partie dure au milieu d’un fruit — milieu situe cette partie. [codex]
 5313,invention,nom,f,conception,sens proche,0.77,conception,,,,
 5315,requérir,verbe,,demander,sens proche,0.73,demander,,,,
-5318,matelas,nom,f,lit+chaussure,composition proposée,0.63,lit,vêtement+lit | sac+lit,,,
-5319,quai,nom,m,bateau+chemin,composition proposée,0.66,pont,bateau+route | bateau+mur,,,
-5325,dynastie,nom,f,roi+famille,composition proposée,0.49,famille,guerre+famille | roi+histoire,,,
-5329,cliché,nom,m,beau+image,composition proposée,0.44,dessin,mot+image | image+cochon,,,
-5330,saisie,nom,f,demander+fenêtre,composition proposée,0.58,saisir,envoyer+personne | envoyer+fenêtre,,,
-5332,majoritairement,qualité,,partie+étranger,composition proposée,0.78,seulement,partie+important | partie+ensemble,,,
-5333,blé,nom,m,riz+graine,composition proposée,0.69,riz,riz+pain | riz+sel,,,
-5334,démission,nom,f,raison+loi,composition proposée,0.67,décision,dernier+loi | dernier+raison,,,
-5338,assaut,nom,m,ennemi+campagne,composition proposée,0.59,ennemi,ennemi+guerre | ennemi+feu,,,
+5318,matelas,nom,f,lit+chaussure,composition proposée,0.63,lit,vêtement+lit | sac+lit,,dormir+mou+lit,Une pièce souple sur laquelle on dort dans le lit — mou indique sa consistance. [codex]
+5319,quai,nom,m,bateau+chemin,composition proposée,0.66,pont,bateau+route | bateau+mur,,bateau+arriver+bord,Un bord aménagé où les bateaux s’arrêtent — arriver indique l’usage. [codex]
+5325,dynastie,nom,f,roi+famille,composition proposée,0.49,famille,guerre+famille | roi+histoire,,roi+suivre+famille,Une suite de souverains d’une même famille — suivre exprime la succession. [codex]
+5329,cliché,nom,m,beau+image,composition proposée,0.44,dessin,mot+image | image+cochon,,lumière+image,Une image prise avec un appareil photographique — lumière indique comment on l’obtient. [codex]
+5330,saisie,nom,f,demander+fenêtre,composition proposée,0.58,saisir,envoyer+personne | envoyer+fenêtre,,main+prendre+fois,Le fait de prendre et de tenir quelque chose — main précise le moyen. [codex]
+5332,majoritairement,qualité,,partie+étranger,composition proposée,0.78,seulement,partie+important | partie+ensemble,,grand+partie+ensemble,Dans la plus grande partie de l’ensemble — grand qualifie la part principale. [codex]
+5333,blé,nom,m,riz+graine,composition proposée,0.69,riz,riz+pain | riz+sel,,pain+graine,La céréale dont on fait couramment le pain — pain indique l’usage de ses grains. [codex]
+5334,démission,nom,f,raison+loi,composition proposée,0.67,décision,dernier+loi | dernier+raison,,partir+travailler+fois,Le fait de quitter volontairement ses fonctions — partir indique l’action accomplie. [codex]
+5338,assaut,nom,m,ennemi+campagne,composition proposée,0.59,ennemi,ennemi+guerre | ennemi+feu,,combattre+entrer+fois,Une attaque lancée pour pénétrer ou prendre une position — entrer précise le but. [codex]
 5340,certification,nom,f,information,sens proche,0.76,information,,,,
-5341,ange,nom,m,oiseau+dieu,composition proposée,0.57,dieu,homme+dieu | dieu+arbre,,,
-5342,foncé,nom,m,clair+couleur,composition proposée,0.66,bleu,bleu+couleur | jaune+couleur,,,
-5344,podium,nom,m,saison+poule,composition proposée,0.44,saison,saison+cheval | saison+pied,,,
+5341,ange,nom,m,oiseau+dieu,composition proposée,0.57,dieu,homme+dieu | dieu+arbre,,dieu+envoyer+personne,Un être qui agit comme messager de Dieu — envoyer indique sa mission. [codex]
+5342,foncé,nom,m,clair+couleur,composition proposée,0.66,bleu,bleu+couleur | jaune+couleur,,?,"la tête « sombre » est un(e) qualité, il faut un(e) nom — Le CSV exige un nom pour cet adjectif. [codex]"
+5344,podium,nom,m,saison+poule,composition proposée,0.44,saison,saison+cheval | saison+pied,,gagner+haut+endroit,Une plateforme surélevée où prennent place les gagnants — gagner indique à qui elle est destinée. [codex]
 5347,résident,nom,m,étranger+ville,composition proposée,0.54,étranger,étranger+village | étranger+famille,,,
 5348,périhélie,nom,f,rivière+fois,composition proposée,0.24,lèvre,rivière+jour | gauche+fois,,,
 5351,monstre,nom,m,serpent+ennemi,composition proposée,0.66,serpent,ennemi+cochon | tuer+serpent,,,
