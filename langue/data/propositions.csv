@@ -2377,56 +2377,56 @@
 5128,enveloppe,nom,f,lumière+feuille,composition proposée,0.57,feuille,vêtement+feuille | ensemble+feuille,,papier+couvrir+sac,Une pochette de papier qui couvre ce qu’on envoie — couvrir indique sa fonction. [codex]
 5129,doubler,verbe,,geler+gagner,composition proposée,0.66,monter,gonfler+gagner | gagner+couvrir,,?,« deux » n'est pas dans la liste — Il faut la quantité exacte deux. [codex]
 5132,lame,nom,f,tranchant+jambe,composition proposée,0.65,couteau,jambe+couteau | tranchant+roue,,mince+tranchant+métal,Une pièce mince de métal qui coupe — tranchant indique son usage. [codex]
-5133,sage,qualité,,dieu+jeune,composition proposée,0.48,homme,esprit+jeune | homme+jeune,,,
-5134,inventaire,nom,m,ensemble+travail,composition proposée,0.60,ensemble,ensemble+histoire | ensemble+outil,,,
-5137,camion,nom,m,voiture+bateau,composition proposée,0.61,voiture,voiture+toit | voiture+sac,,,
+5133,sage,qualité,,dieu+jeune,composition proposée,0.48,homme,esprit+jeune | homme+jeune,,penser+calme,Qui agit avec prudence et réflexion — calme indique la retenue dans la pensée et l’action. [codex]
+5134,inventaire,nom,m,ensemble+travail,composition proposée,0.60,ensemble,ensemble+histoire | ensemble+outil,,compter+ranger+livre,Une liste ordonnée des biens présents — compter précise le dénombrement des biens. [codex]
+5137,camion,nom,m,voiture+bateau,composition proposée,0.61,voiture,voiture+toit | voiture+sac,,porter+grand+voiture,Un grand véhicule qui transporte des charges — porter indique son usage. [codex]
 5139,élimination,nom,f,multiplication,sens proche,0.73,multiplication,,,,
-5142,séquence,nom,f,courbe+manière,composition proposée,0.65,équation,courbe+histoire | manière+image,,,
+5142,séquence,nom,f,courbe+manière,composition proposée,0.65,équation,courbe+histoire | manière+image,,suivre+partie+fois,Une série d’éléments disposés dans un ordre — suivre indique leur succession. [codex]
 5143,hotel,nom,m,hôtel,sens proche,0.75,hôtel,,,,
-5146,vernis,nom,m,papier+ongle,composition proposée,0.61,ongle,ongle+couleur | ongle+métal,,,
-5149,citation,nom,f,manière+histoire,composition proposée,0.70,équation,raison+histoire | raison+image,,,
-5150,neutre,qualité,,clair+autre,composition proposée,0.53,semblable,faible+autre | lisse+autre,,,
-5152,téléphonique,qualité,,personne+rapide,composition proposée,0.74,téléphone,étranger+rapide | répondre+rapide,,,
-5153,tracé,nom,m,courbe+chemin,composition proposée,0.55,chemin,courbe+route | long+chemin,,,
-5156,publicitaire,qualité,,image+nouveau,composition proposée,0.63,information,image+important | utiliser+nouveau,,,
-5162,génétique,qualité,,maladie+important,composition proposée,0.74,biologie,langage+important | maladie+ensemble,,,
-5163,combattant,nom,m,combattre+ennemi,composition proposée,0.68,combattre,combattre+guerre | combattre+peuple,,,
-5165,écho,nom,m,naître+bruit,composition proposée,0.44,naître,entendre+bruit | naître+voix,,,
-5166,costume,nom,m,noir+vêtement,composition proposée,0.66,chapeau,bleu+vêtement | blanc+vêtement,,,
-5167,coalition,nom,f,partie+campagne,composition proposée,0.62,fraction,gauche+campagne | manière+campagne,,,
-5169,serrurier,nom,m,réparer+porte,composition proposée,0.38,réparer,réparer+personne | réparer+heure,,,
+5146,vernis,nom,m,papier+ongle,composition proposée,0.61,ongle,ongle+couleur | ongle+métal,,bois+couvrir+huile,Une couche liquide qu’on applique pour protéger ou faire briller — couvrir indique sa fonction. [codex]
+5149,citation,nom,f,manière+histoire,composition proposée,0.70,équation,raison+histoire | raison+image,,même+dire+mot,Les mots qu’on reprend tels quels — même indique leur identité avec l’original. [codex]
+5150,neutre,qualité,,clair+autre,composition proposée,0.53,semblable,faible+autre | lisse+autre,,sans+choisir+calme,Qui ne prend pas parti — sans choisir indique qu’on ne soutient aucun côté. [codex]
+5152,téléphonique,qualité,,personne+rapide,composition proposée,0.74,téléphone,étranger+rapide | répondre+rapide,,loin+parler+propre,Qui concerne la conversation vocale à distance — loin indique que les personnes sont éloignées. [codex]
+5153,tracé,nom,m,courbe+chemin,composition proposée,0.55,chemin,courbe+route | long+chemin,,chemin+montrer+signe,Une ligne qui représente un parcours — chemin indique ce que la ligne dessine. [codex]
+5156,publicitaire,qualité,,image+nouveau,composition proposée,0.63,information,image+important | utiliser+nouveau,,vendre+montrer+propre,Qui sert à faire connaître un produit pour le vendre — vendre indique le but de la présentation. [codex]
+5162,génétique,qualité,,maladie+important,composition proposée,0.74,biologie,langage+important | maladie+ensemble,,?,« génétique » n'est pas dans la liste — Les racines ne précisent pas ce domaine biologique. [codex]
+5163,combattant,nom,m,combattre+ennemi,composition proposée,0.68,combattre,combattre+guerre | combattre+peuple,,combattre+personne,Quelqu’un qui prend part à un combat — combattre précise son action. [codex]
+5165,écho,nom,m,naître+bruit,composition proposée,0.44,naître,entendre+bruit | naître+voix,,retourner+bruit,Un son qu’on entend revenir — retourner indique la répétition du son. [codex]
+5166,costume,nom,m,noir+vêtement,composition proposée,0.66,chapeau,bleu+vêtement | blanc+vêtement,,ensemble+porter+vêtement,Une tenue dont on porte les pièces ensemble — ensemble indique que les pièces vont ensemble. [codex]
+5167,coalition,nom,f,partie+campagne,composition proposée,0.62,fraction,gauche+campagne | manière+campagne,,lier+combattre+personne,Un groupe formé par plusieurs parties pour agir de concert — lier indique ce qui réunit les membres. [codex]
+5169,serrurier,nom,m,réparer+porte,composition proposée,0.38,réparer,réparer+personne | réparer+heure,,porte+fermer+personne,Quelqu’un qui fabrique ou répare les systèmes de fermeture des portes — fermer indique le domaine de son travail. [codex]
 5170,sécuriser,verbe,,protéger,sens proche,0.77,protéger,,,,
-5172,relief,qualité,,lumière+épais,composition proposée,0.51,lumière,lumière+lisse | couleur+profond,,,
-5173,enfer,nom,m,mourir+ciel,composition proposée,0.49,amour,mourir+ombre | mourir+endroit,,,
-5174,urbanisme,nom,m,ville+travail,composition proposée,0.58,évolution,construire+travail | ensemble+travail,,,
-5175,prétexte,nom,m,vouloir+raison,composition proposée,0.54,mensonge,vouloir+peuple | vouloir+langage,,,
-5177,grandeur,nom,f,propre+lumière,composition proposée,0.63,semblable,grand+lumière | grand+manière,,,
-5178,gouvernance,nom,f,ensemble+raison,composition proposée,0.66,évolution,ensemble+campagne | ensemble+loi,,,
-5179,néerlandais,qualité,,langue+premier,composition proposée,0.41,premier,étranger+premier | aujourd'hui+premier,,,
+5172,relief,qualité,,lumière+épais,composition proposée,0.51,lumière,lumière+lisse | couleur+profond,,dessus+haut,Qui ressort au-dessus d’une surface — haut indique la saillie. [codex]
+5173,enfer,nom,m,mourir+ciel,composition proposée,0.49,amour,mourir+ombre | mourir+endroit,,dieu+souffrir+endroit,"Dans certaines religions, un lieu où l’on souffre après la mort — souffrir décrit le sort attribué aux personnes qui s’y trouvent. [codex]"
+5174,urbanisme,nom,m,ville+travail,composition proposée,0.58,évolution,construire+travail | ensemble+travail,,ville+construire+manière,La façon de concevoir et d’organiser une ville — ville précise ce qu’on construit. [codex]
+5175,prétexte,nom,m,vouloir+raison,composition proposée,0.54,mensonge,vouloir+peuple | vouloir+langage,,cacher+dire+raison,Une raison affichée qui dissimule le vrai motif — cacher indique le rôle de ce qu’on dit. [codex]
+5177,grandeur,nom,f,propre+lumière,composition proposée,0.63,semblable,grand+lumière | grand+manière,,grand+nombre,Une valeur qui indique la taille ou la quantité — nombre mesure la grandeur. [codex]
+5178,gouvernance,nom,f,ensemble+raison,composition proposée,0.66,évolution,ensemble+campagne | ensemble+loi,,loi+conduire+manière,La façon de diriger une organisation — conduire indique le type d’activité. [codex]
+5179,néerlandais,qualité,,langue+premier,composition proposée,0.41,premier,étranger+premier | aujourd'hui+premier,,?,« néerlandais » n'est pas dans la liste — Le repère propre aux Pays-Bas manque. [codex]
 5180,rapprocher,verbe,,approcher,sens proche,0.86,approcher,,,,
-5183,favori,nom,m,premier+ami,composition proposée,0.33,premier,premier+frère | premier+roi,,,
-5185,annuaire,nom,m,ville+outil,composition proposée,0.52,internet,rencontrer+outil | étranger+outil,,,
+5183,favori,nom,m,premier+ami,composition proposée,0.33,premier,premier+frère | premier+roi,,aimer+premier+personne,La personne qu’on préfère ou qu’on pense voir gagner — premier indique le premier choix. [codex]
+5185,annuaire,nom,m,ville+outil,composition proposée,0.52,internet,rencontrer+outil | étranger+outil,,nom+trouver+livre,Un registre permettant de retrouver des noms — trouver donne l’usage du registre. [codex]
 5187,acceptation,nom,f,accepter,dérivé,1.00,soustraction,,,,
-5190,soie,nom,f,coudre+fleur,composition proposée,0.49,fleur,vêtement+fleur | papier+fleur,,,
-5191,ambassadeur,nom,m,étranger+roi,composition proposée,0.50,professeur,étranger+épouse | étranger+ami,,,
+5190,soie,nom,f,coudre+fleur,composition proposée,0.49,fleur,vêtement+fleur | papier+fleur,,?,« soie » n'est pas dans la liste — Les racines ne distinguent pas précisément cette fibre. [codex]
+5191,ambassadeur,nom,m,étranger+roi,composition proposée,0.50,professeur,étranger+épouse | étranger+ami,,pays+envoyer+personne,Quelqu’un qu’un État envoie pour le représenter à l’étranger — envoyer indique son mandat. [codex]
 5196,procurer,verbe,,trouver,sens proche,0.79,trouver,,,,
-5198,poil,qualité,,cheveu+mou,composition proposée,0.57,cheveu,cheveu+peu | queue+peu,,,
-5200,étiquette,nom,f,vêtement+feuille,composition proposée,0.58,feuille,image+feuille | vêtement+image,,,
-5201,noblesse,nom,f,roi+famille,composition proposée,0.62,famille,peuple+famille | langue+famille,,,
+5198,poil,qualité,,cheveu+mou,composition proposée,0.57,cheveu,cheveu+peu | queue+peu,,?,"la tête « cheveu » est un(e) nom, il faut un(e) qualité — Le CSV exige une qualité et cheveu est un nom. [codex]"
+5200,étiquette,nom,f,vêtement+feuille,composition proposée,0.58,feuille,image+feuille | vêtement+image,,nom+lier+papier,Un bout de papier qui indique ce qu’est un objet — nom donne le renseignement porté. [codex]
+5201,noblesse,nom,f,roi+famille,composition proposée,0.62,famille,peuple+famille | langue+famille,,roi+famille+peuple,Un groupe social formé de familles distinguées par des titres — famille indique la transmission de ce statut. [codex]
 5209,confusion,nom,f,réaction,sens proche,0.70,réaction,,,,
-5211,téléviser,verbe,,,à composer,0.00,,,,,
+5211,téléviser,verbe,,,à composer,0.00,,,,loin+image+envoyer,Diffuser des images par la télévision — loin indique la transmission à distance. [codex]
 5212,proprement,qualité,,propre,dérivé,1.00,seulement,,,,
 5216,exploiter,verbe,,produire,sens proche,0.76,produire,,,,
-5217,antenne,nom,f,heure+aile,composition proposée,0.65,radio,école+fenêtre | école+aile,,,
+5217,antenne,nom,f,heure+aile,composition proposée,0.65,radio,école+fenêtre | école+aile,,recevoir+bruit+outil,Une pièce servant à capter un signal — recevoir indique sa fonction. [codex]
 5219,glisser,verbe,,placer,sens proche,0.76,placer,,,,
-5220,promo,nom,f,acheter+chaussure,composition proposée,0.43,boutique,acheter+semaine | acheter+fête,,,
-5223,quinzaine,nom,f,semaine+nombre,composition proposée,0.52,semaine,près+semaine | semaine+partie,,,
-5226,virtuel,qualité,,outil+seul,composition proposée,0.48,ordinateur,outil+nouveau | chat+nouveau,,,
-5233,faiblesse,nom,f,faible+raison,composition proposée,0.67,force,faible+douleur | faible+maladie,,,
-5234,étroite,verbe,,,à composer,0.77,étroit,,,,
-5235,conservateur,nom,m,important+campagne,composition proposée,0.58,scientifique,important+peuple | important+famille,,,
-5241,solidaire,qualité,,libre+ensemble,composition proposée,0.50,mouvement,campagne+ensemble | paix+ensemble,,,
-5243,pension,nom,f,maladie+famille,composition proposée,0.58,fraction,droit+famille | maladie+chambre,,,
+5220,promo,nom,f,acheter+chaussure,composition proposée,0.43,boutique,acheter+semaine | acheter+fête,,vendre+bas+argent,Une baisse temporaire du prix demandé — bas précise le montant réduit. [codex]
+5223,quinzaine,nom,f,semaine+nombre,composition proposée,0.52,semaine,près+semaine | semaine+partie,,?,« quinze » n'est pas dans la liste — La valeur quinze manque dans les racines. [codex]
+5226,virtuel,qualité,,outil+seul,composition proposée,0.48,ordinateur,outil+nouveau | chat+nouveau,,sembler+être+vrai,Qui a l’apparence ou l’effet de quelque chose sans exister de la même manière — sembler indique le caractère représenté. [codex]
+5233,faiblesse,nom,f,faible+raison,composition proposée,0.67,force,faible+douleur | faible+maladie,,faible+côté,Une limite qui rend une personne ou une chose moins forte — côté désigne le trait faible. [codex]
+5234,étroite,verbe,,,à composer,0.77,étroit,,,?,"la tête « étroit » est un(e) qualité, il faut un(e) verbe — Le CSV donne la classe verbale à cet adjectif. [codex]"
+5235,conservateur,nom,m,important+campagne,composition proposée,0.58,scientifique,important+peuple | important+famille,,garder+vieux+personne,Une personne attachée à préserver les usages établis — vieux précise ce qu’elle veut garder. [codex]
+5241,solidaire,qualité,,libre+ensemble,composition proposée,0.50,mouvement,campagne+ensemble | paix+ensemble,,ensemble+aider+prêt,Prêt à aider les autres membres de son groupe — ensemble précise la réciprocité. [codex]
+5243,pension,nom,f,maladie+famille,composition proposée,0.58,fraction,droit+famille | maladie+chambre,,temps+recevoir+argent,Une somme reçue à intervalles réguliers — temps indique la régularité des versements. [codex]
 5247,carnet,nom,m,sac+livre,composition proposée,0.48,livre,papier+livre | livre+feuille,,,
 5248,esclave,nom,m,pauvre+homme,composition proposée,0.56,homme,père+homme | peuple+homme,,,
 5249,séduire,verbe,,montrer+gagner,composition proposée,0.69,montrer,trouver+montrer | rencontrer+montrer,,,
