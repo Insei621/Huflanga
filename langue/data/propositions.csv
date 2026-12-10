@@ -1901,55 +1901,55 @@
 4138,psychologie,nom,f,science,sens proche,0.76,science,,,,
 4144,financer,verbe,,payer+construire,composition proposée,0.67,dépenser,travailler+payer | couvrir+construire,,argent+donner,Fournir de l’argent pour rendre un projet possible — argent indique ce qu’on donne. [codex]
 4145,casque,nom,m,chaussure+brouillard,composition proposée,0.55,pantalon,chaussure+bruit | cou+chaussure,,tête+couvrir+vêtement,Un équipement qu’on porte sur la tête pour la protéger — couvrir précise son rôle. [codex]
-4147,casino,nom,m,gagner+chat,composition proposée,0.42,restaurant,jouer+chat | acheter+chat,,,
-4148,utilité,nom,f,utiliser+manière,composition proposée,0.68,conception,important+manière | utiliser+raison,,,
-4149,accuser,verbe,,refuser+croire,composition proposée,0.64,affirmer,refuser+mentir | refuser+craindre,,,
-4150,probable,qualité,,craindre+important,composition proposée,0.66,semblable,croire+important | même+important,,,
+4147,casino,nom,m,gagner+chat,composition proposée,0.42,restaurant,jouer+chat | acheter+chat,,jouer+argent+maison,Un lieu où on joue de l’argent — argent indique ce qu’on mise. [codex]
+4148,utilité,nom,f,utiliser+manière,composition proposée,0.68,conception,important+manière | utiliser+raison,,utiliser+aider+côté,Ce qui rend une chose utile — bon qualifie l’effet de son usage. [codex]
+4149,accuser,verbe,,refuser+croire,composition proposée,0.64,affirmer,refuser+mentir | refuser+craindre,,faire+mauvais+dire,Dire que quelqu’un a commis une faute — faire mauvais indique le contenu de l’accusation. [codex]
+4150,probable,qualité,,craindre+important,composition proposée,0.66,semblable,croire+important | même+important,,croire+presque+sûr,Qui a de bonnes chances de se produire — presque indique que ce n’est pas certain. [codex]
 4151,autoriser,verbe,,refuser,sens proche,0.74,refuser,,,,
-4153,coûter,verbe,,sembler+payer,composition proposée,0.61,payer,payer+manquer | payer+perdre,,,
-4154,colonel,nom,m,père+guerre,composition proposée,0.61,soldat,guerre+frère | épouse+guerre,,,
-4156,mousse,nom,f,lisse+glace,composition proposée,0.63,lisse,épais+glace | épais+graine,,,
+4153,coûter,verbe,,sembler+payer,composition proposée,0.61,payer,payer+manquer | payer+perdre,,argent+demander,Exiger une somme pour obtenir quelque chose — argent indique ce qu’on doit donner. [codex]
+4154,colonel,nom,m,père+guerre,composition proposée,0.61,soldat,guerre+frère | épouse+guerre,,?,« colonel » n'est pas dans la liste — Les racines ne distinguent pas ce grade. [codex]
+4156,mousse,nom,f,lisse+glace,composition proposée,0.63,lisse,épais+glace | épais+graine,,air+mou+partie,Une matière pleine de petites bulles — air indique ce qu’elle emprisonne. [codex]
 4157,retenir,verbe,,comprendre,sens proche,0.77,comprendre,,,,
-4160,valable,qualité,,compter+important,composition proposée,0.47,seulement,compter+libre | compter+seul,,,
+4160,valable,qualité,,compter+important,composition proposée,0.47,seulement,compter+libre | compter+seul,,accepter+bon,Qui peut être accepté — accepter indique que la chose remplit les conditions. [codex]
 4163,blessure,nom,f,blesser,dérivé,1.00,genou,,,,
-4170,polonais,qualité,,guerre+étranger,composition proposée,0.42,ouvrier,étranger+vieux | étranger+premier,,,
-4172,témoin,nom,m,signe+père,composition proposée,0.44,souvenir,père+devant | homme+devant,,,
-4174,personnellement,qualité,,personne+ensemble,composition proposée,0.81,seulement,personne+important | personne+beaucoup,,,
+4170,polonais,qualité,,guerre+étranger,composition proposée,0.42,ouvrier,étranger+vieux | étranger+premier,,?,« polonais » n'est pas dans la liste — Il faut distinguer cette origine. [codex]
+4172,témoin,nom,m,signe+père,composition proposée,0.44,souvenir,père+devant | homme+devant,,voir+dire+personne,Quelqu’un qui peut dire ce qu’il a vu — voir indique d’où il tient son récit. [codex]
+4174,personnellement,qualité,,personne+ensemble,composition proposée,0.81,seulement,personne+important | personne+beaucoup,,personne+seul,Pour sa propre personne ou en son nom — seul limite la portée de ce qu’on dit. [codex]
 4176,optimiser,verbe,,mesurer,sens proche,0.72,mesurer,,,,
 4177,caractériser,verbe,,considérer,sens proche,0.76,considérer,,,,
-4178,pann,qualité,,fenêtre+mauvais,composition proposée,0.34,problème,fenêtre+difficile | fenêtre+vide,,,
-4179,tchat,nom,m,chat+outil,composition proposée,0.68,chat,rencontrer+outil | partager+outil,,,
-4181,dépannage,nom,m,réparer+marché,composition proposée,0.54,réparer,réparer+travail | réparer+voiture,,,
-4186,boucle,nom,f,courbe+corde,composition proposée,0.54,corde,route+corde | roue+oreille,,,
-4187,visibilité,nom,f,permettre+image,composition proposée,0.67,information,permettre+lumière | permettre+manière,,,
-4188,inutile,qualité,,vouloir+difficile,composition proposée,0.62,difficile,vouloir+facile | pourri+difficile,,,
+4178,pann,qualité,,fenêtre+mauvais,composition proposée,0.34,problème,fenêtre+difficile | fenêtre+vide,,?,« pann » n'est pas dans la liste — Le contexte manque pour déterminer la qualité visée. [codex]
+4179,tchat,nom,m,chat+outil,composition proposée,0.68,chat,rencontrer+outil | partager+outil,,envoyer+répondre+mot,Un échange écrit de messages presque immédiats — répondre indique que l’envoi est réciproque. [codex]
+4181,dépannage,nom,m,réparer+marché,composition proposée,0.54,réparer,réparer+travail | réparer+voiture,,réparer+aider+fois,Une aide pour remettre quelque chose en état — réparer précise le service rendu. [codex]
+4186,boucle,nom,f,courbe+corde,composition proposée,0.54,corde,route+corde | roue+oreille,,tourner+retourner+corde,Une courbe qui revient vers son point de départ — corde représente la forme et retourner le mouvement. [codex]
+4187,visibilité,nom,f,permettre+image,composition proposée,0.67,information,permettre+lumière | permettre+manière,,voir+clair+côté,La possibilité de voir quelque chose clairement — clair indique le degré de visibilité. [codex]
+4188,inutile,qualité,,vouloir+difficile,composition proposée,0.62,difficile,vouloir+facile | pourri+difficile,,aider+sans+bon,Qui n’apporte pas l’aide attendue — sans indique l’absence de bon effet. [codex]
 4189,finition,nom,f,finir,dérivé,1.00,conception,,,,
-4194,équipage,nom,m,ennemi+bateau,composition proposée,0.57,bateau,corps+bateau | ensemble+bateau,,,
-4195,farine,nom,f,viande+sucre,composition proposée,0.61,sucre,sucre+graine | sucre+riz,,,
-4196,départemental,qualité,,ville+ensemble,composition proposée,0.50,information,école+ensemble | école+important,,,
-4198,cap,nom,m,route+bateau,composition proposée,0.39,côte,route+pied | chemin+bateau,,,
-4201,file,nom,m,aller+queue,composition proposée,0.33,queue,route+queue | queue+derrière,,,
-4203,appellation,nom,f,partie+nom,composition proposée,0.68,addition,ensemble+nom | nom+manière,,,
-4208,satisfait,qualité,,répondre+heureux,composition proposée,0.56,heureux,demander+heureux | accepter+heureux,,,
-4209,mécanisme,nom,m,outil+intestins,composition proposée,0.67,élément,outil+corps | langage+intestins,,,
-4214,horreur,nom,m,histoire+colère,composition proposée,0.62,peur,sombre+colère | triste+histoire,,,
-4215,plainte,nom,f,demander+colère,composition proposée,0.53,décision,demander+loi | demander+personne,,,
-4216,masculin,qualité,,homme+premier,composition proposée,0.41,vêtement,vêtement+jeune | femme+premier,,,
-4219,nécessairement,qualité,,manière+important,composition proposée,0.84,seulement,raison+ensemble | manière+même,,,
-4220,africain,qualité,,pays+premier,composition proposée,0.44,pays,pays+noir | pays+grand,,,
+4194,équipage,nom,m,ennemi+bateau,composition proposée,0.57,bateau,corps+bateau | ensemble+bateau,,bateau+travailler+personne,Les gens qui travaillent à bord d’un bateau — bateau indique où ils travaillent ensemble. [codex]
+4195,farine,nom,f,viande+sucre,composition proposée,0.61,sucre,sucre+graine | sucre+riz,,graine+casser+poussière,Une poudre qu’on obtient en écrasant des grains — graine donne l’origine de la poudre. [codex]
+4196,départemental,qualité,,ville+ensemble,composition proposée,0.50,information,école+ensemble | école+important,,pays+partie+propre,Qui relève d’une subdivision administrative du pays — partie indique l’échelle administrative. [codex]
+4198,cap,nom,m,route+bateau,composition proposée,0.39,côte,route+pied | chemin+bateau,,mer+devant+côté,La direction qu’on garde en naviguant — devant indique le sens de la marche. [codex]
+4201,file,nom,m,aller+queue,composition proposée,0.33,queue,route+queue | queue+derrière,,suivre+droit+personne,Des personnes qui se rangent les unes derrière les autres — suivre et droit indiquent l’ordre de la file. [codex]
+4203,appellation,nom,f,partie+nom,composition proposée,0.68,addition,ensemble+nom | nom+manière,,donner+nom,Le nom donné à une chose ou à un groupe — donner indique qu’on a attribué ce nom. [codex]
+4208,satisfait,qualité,,répondre+heureux,composition proposée,0.56,heureux,demander+heureux | accepter+heureux,,vouloir+recevoir+heureux,Content d’avoir obtenu ce qu’on voulait — heureux indique l’effet de la réalisation du désir. [codex]
+4209,mécanisme,nom,m,outil+intestins,composition proposée,0.67,élément,outil+corps | langage+intestins,,partie+tourner+outil,Un assemblage de pièces qui transmet un mouvement — tourner décrit ce que produit l’assemblage. [codex]
+4214,horreur,nom,m,histoire+colère,composition proposée,0.62,peur,sombre+colère | triste+histoire,,craindre+mauvais+esprit,Un sentiment très fort de peur ou de rejet — craindre indique la réaction ressentie. [codex]
+4215,plainte,nom,f,demander+colère,composition proposée,0.53,décision,demander+loi | demander+personne,,souffrir+dire+mot,Des paroles par lesquelles on dit qu’on souffre ou qu’on a subi un tort — dire précise comment le mal est signalé. [codex]
+4216,masculin,qualité,,homme+premier,composition proposée,0.41,vêtement,vêtement+jeune | femme+premier,,homme+propre,Qui se rapporte aux hommes ou au genre masculin — homme indique le domaine. [codex]
+4219,nécessairement,qualité,,manière+important,composition proposée,0.84,seulement,raison+ensemble | manière+même,,sans+autre+sûr,D’une façon inévitable — sans autre indique qu’il ne reste pas d’autre possibilité. [codex]
+4220,africain,qualité,,pays+premier,composition proposée,0.44,pays,pays+noir | pays+grand,,?,« africain » n'est pas dans la liste — Il faut distinguer ce continent. [codex]
 4225,protéine,nom,f,molécule,sens proche,0.78,molécule,,,,
-4229,couronne,nom,f,roi+fleur,composition proposée,0.58,branche,partie+fleur | roi+feuille,,,
-4230,mature,qualité,,femme+lisse,composition proposée,0.57,femme,femme+chaud | femme+profond,,,
-4231,adhésion,nom,f,étranger+manière,composition proposée,0.62,décision,accepter+manière | accepter+partie,,,
-4233,asseoir,verbe,,embrasser+dormir,composition proposée,0.69,embrasser,marcher+embrasser | tenir+embrasser,,,
-4234,dispute,verbe,,saison+jouer,composition proposée,0.43,saison,saison+retourner | saison+perdre,,,
+4229,couronne,nom,f,roi+fleur,composition proposée,0.58,branche,partie+fleur | roi+feuille,,roi+tête+vêtement,Un objet porté sur la tête comme signe de royauté — roi indique ce que symbolise cet objet. [codex]
+4230,mature,qualité,,femme+lisse,composition proposée,0.57,femme,femme+chaud | femme+profond,,grand+finir+prêt,Qui a atteint son plein développement — finir indique que la croissance est achevée. [codex]
+4231,adhésion,nom,f,étranger+manière,composition proposée,0.62,décision,accepter+manière | accepter+partie,,accepter+ensemble+fois,Le fait d’accepter un accord ou de rejoindre un groupe — ensemble indique ce à quoi on se joint. [codex]
+4233,asseoir,verbe,,embrasser+dormir,composition proposée,0.69,embrasser,marcher+embrasser | tenir+embrasser,,s'asseoir+ǁa,Faire prendre une position assise — ǁa marque le passage à l’action causative. [codex]
+4234,dispute,verbe,,saison+jouer,composition proposée,0.43,saison,saison+retourner | saison+perdre,,contre+parler,Parle en s’opposant vivement à quelqu’un — contre indique l’opposition entre les personnes. [codex]
 4235,confirmation,nom,f,information,sens proche,0.76,information,,,,
-4238,varier,verbe,,choisir+changer,composition proposée,0.62,changer,changer+ajouter | choisir+ajouter,,,
-4239,mineur,nom,m,seul+enfant,composition proposée,0.48,parent,père+personne | droit+enfant,,,
-4240,rideau,nom,m,mur+lit,composition proposée,0.51,mur,lit+fenêtre | mur+fenêtre,,,
-4241,pharmacie,nom,f,acheter+école,composition proposée,0.56,médecine,acheter+maison | acheter+ville,,,
+4238,varier,verbe,,choisir+changer,composition proposée,0.62,changer,changer+ajouter | choisir+ajouter,,autre+changer,Se modifier ou présenter des formes différentes — autre indique ce qui distingue les formes. [codex]
+4239,mineur,nom,m,seul+enfant,composition proposée,0.48,parent,père+personne | droit+enfant,,jeune+loi+personne,Quelqu’un qui n’a pas l’âge légal de la majorité — loi précise de quel seuil d’âge il s’agit. [codex]
+4240,rideau,nom,m,mur+lit,composition proposée,0.51,mur,lit+fenêtre | mur+fenêtre,,fenêtre+couvrir+vêtement,Un tissu que l’on tire devant une fenêtre — couvrir précise son usage. [codex]
+4241,pharmacie,nom,f,acheter+école,composition proposée,0.56,médecine,acheter+maison | acheter+ville,,guérir+vendre+maison,Un commerce qui fournit des médicaments — guérir indique l’usage de ce qu’on y vend. [codex]
 4242,mentionner,verbe,,considérer,sens proche,0.79,considérer,,,,
-4243,bourse,nom,f,argent+année,composition proposée,0.42,argent,marché+année | marché+argent,,,
+4243,bourse,nom,f,argent+année,composition proposée,0.42,argent,marché+année | marché+argent,,argent+garder+sac,Un petit sac pour garder de l’argent — argent indique ce qu’il contient. [codex]
 4245,partiellement,qualité,,partie+même,composition proposée,0.81,seulement,raison+ensemble | partie+ensemble,,,
 4247,manifeste,qualité,,signe+même,composition proposée,0.59,mouvement,signe+important | signe+profond,,,
 4249,vivement,qualité,,intestins+beaucoup,composition proposée,0.67,seulement,raison+ensemble | vêtement+beaucoup,,,
