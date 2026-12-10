@@ -2742,51 +2742,51 @@
 5888,croyance,nom,f,pensée,sens proche,0.77,pensée,,,,
 5893,simultanément,qualité,,intestins+ensemble,composition proposée,0.73,seulement,manière+ensemble | même+ensemble,,temps+même,Au même moment — même indique la coïncidence. [codex]
 5894,successivement,qualité,,intestins+ensemble,composition proposée,0.72,ensuite,raison+ensemble | partie+ensemble,,fois+suivre+ensemble,L’un après l’autre dans une suite — suivre indique l’ordre des occurrences. [codex]
-5895,maîtresse,nom,f,apprendre+mère,composition proposée,0.69,grand-mère,vêtement+mère | entendre+mère,,,
-5897,campus,nom,m,école+ville,composition proposée,0.53,université,école+marché | école+village,,,
-5898,sublime,qualité,,fleur+beau,composition proposée,0.62,beauté,couleur+beau | beau+noir,,,
-5899,volontairement,qualité,,manière+étranger,composition proposée,0.78,seulement,manière+même | raison+ensemble,,,
-5900,nuance,nom,f,raison+couleur,composition proposée,0.64,couleur,manière+couleur | personne+couleur,,,
-5904,archevêque,nom,m,épouse+roi,composition proposée,0.55,roi,roi+père | roi+frère,,,
-5907,dictionnair,qualité,,,à composer,0.00,,,,,
-5913,sain,qualité,,animal+bon,composition proposée,0.46,bon,légume+bon | nourriture+bon,,,
-5914,aveugle,qualité,,ennemi+triste,composition proposée,0.51,mensonge,croire+malade | ennemi+malade,,,
-5916,chauffeur,nom,m,voiture+ami,composition proposée,0.60,voiture,voiture+mari | voiture+voisin,,,
-5917,suffrage,nom,m,droit+voix,composition proposée,0.39,voix,voix+peuple | droit+peuple,,,
-5923,archipel,qualité,,île+ensemble,composition proposée,0.73,île,île+étranger | île+important,,,
-5927,diplômer,verbe,,école+travailler,composition proposée,0.62,étudiant,école+savoir | école+réussir,,,
-5930,collier,nom,m,vêtement+cou,composition proposée,0.60,manteau,métal+cou | vêtement+corne,,,
-5933,pic,nom,m,nuage+lac,composition proposée,0.50,volcan,nuage+montagne | nuage+début,,,
+5895,maîtresse,nom,f,apprendre+mère,composition proposée,0.69,grand-mère,vêtement+mère | entendre+mère,,école+femme+personne,Une femme qui enseigne aux enfants en classe — école situe sa fonction. [codex]
+5897,campus,nom,m,école+ville,composition proposée,0.53,université,école+marché | école+village,,école+ensemble+endroit,Un ensemble de lieux et de bâtiments d’enseignement — ensemble indique le regroupement. [codex]
+5898,sublime,qualité,,fleur+beau,composition proposée,0.62,beauté,couleur+beau | beau+noir,,très+beau,D’une beauté exceptionnelle — très renforce le jugement. [codex]
+5899,volontairement,qualité,,manière+étranger,composition proposée,0.78,seulement,manière+même | raison+ensemble,,vouloir+libre,De son plein gré — libre qualifie la décision. [codex]
+5900,nuance,nom,f,raison+couleur,composition proposée,0.64,couleur,manière+couleur | personne+couleur,,couleur+petit+côté,Une petite différence de couleur ou de sens — petit indique la finesse de la distinction. [codex]
+5904,archevêque,nom,m,épouse+roi,composition proposée,0.55,roi,roi+père | roi+frère,,?,« archevêque » n'est pas dans la liste — Les racines ne distinguent pas ce rang ecclésiastique. [codex]
+5907,dictionnair,qualité,,,à composer,0.00,,,,?,« dictionnair » n'est pas dans la liste — Le CSV attend une qualité et le sens reste à confirmer. [codex]
+5913,sain,qualité,,animal+bon,composition proposée,0.46,bon,légume+bon | nourriture+bon,,corps+bon,En bon état du point de vue de la santé — corps situe la qualité. [codex]
+5914,aveugle,qualité,,ennemi+triste,composition proposée,0.51,mensonge,croire+malade | ennemi+malade,,voir+sans+clair,Qui ne peut pas voir — sans précise l’absence de vision. [codex]
+5916,chauffeur,nom,m,voiture+ami,composition proposée,0.60,voiture,voiture+mari | voiture+voisin,,voiture+conduire+personne,Quelqu’un qui conduit un véhicule — conduire indique son activité. [codex]
+5917,suffrage,nom,m,droit+voix,composition proposée,0.39,voix,voix+peuple | droit+peuple,,choisir+signe,L’expression d’un choix par un vote — signe indique comment le choix est exprimé. [codex]
+5923,archipel,qualité,,île+ensemble,composition proposée,0.73,île,île+étranger | île+important,,?,"la tête « endroit » est un(e) nom, il faut un(e) qualité — Le CSV classe ce nom comme qualité. [codex]"
+5927,diplômer,verbe,,école+travailler,composition proposée,0.62,étudiant,école+savoir | école+réussir,,réussir+papier+donner,Remettre une attestation de réussite — donner indique l’action de délivrer le document. [codex]
+5930,collier,nom,m,vêtement+cou,composition proposée,0.60,manteau,métal+cou | vêtement+corne,,cou+beau+corde,Un ornement qu’on porte autour du cou — cou indique son emplacement. [codex]
+5933,pic,nom,m,nuage+lac,composition proposée,0.50,volcan,nuage+montagne | nuage+début,,montagne+haut+partie,Un sommet pointu ou élevé — haut situe le sommet. [codex]
 5934,chemise,nom,f,pantalon,sens proche,0.75,pantalon,,,,
-5937,souplesse,nom,f,lisse+raison,composition proposée,0.56,force,lisse+travail | lisse+manière,,,
+5937,souplesse,nom,f,lisse+raison,composition proposée,0.56,force,lisse+travail | lisse+manière,,plier+facile+côté,La propriété de ce qui se plie facilement — facile indique le faible effort requis. [codex]
 5938,initiation,nom,f,conception,sens proche,0.71,conception,,,,
-5948,agenda,nom,m,outil+demain,composition proposée,0.44,programme,outil+semaine | outil+jour,,,
-5949,tribu,nom,f,peuple+famille,composition proposée,0.62,famille,famille+dieu | famille+langue,,,
-5950,indicatif,qualité,,compter+ensemble,composition proposée,0.50,information,utiliser+ensemble | partir+important,,,
-5951,référendum,nom,m,dernier+loi,composition proposée,0.50,décision,décider+loi | peuple+loi,,,
-5953,ascension,nom,f,descendre+histoire,composition proposée,0.58,évolution,montagne+histoire | montagne+manière,,,
-5955,rez-de-chaussée,nom,m,toit+chambre,composition proposée,0.67,bâtiment,toit+maison | village+chambre,,,
-5958,coule,verbe,,rivière+couler,composition proposée,0.62,couler,lac+couler | mouillé+couler,,,
-5960,conscient,nom,m,comprendre+raison,composition proposée,0.73,considérer,comprendre+intestins | comprendre+esprit,,,
-5961,tri,verbe,,travail+ranger,composition proposée,0.39,calcul,outil+ranger | travail+remplir,,,
-5962,pack,nom,m,sac+outil,composition proposée,0.38,modèle,acheter+sac | outil+boîte,,,
-5964,christianisme,nom,m,peuple+histoire,composition proposée,0.59,peuple,peuple+langage | peuple+esprit,,,
-5966,illusion,nom,f,lumière+idée,composition proposée,0.70,pensée,raison+image | croire+image,,,
+5948,agenda,nom,m,outil+demain,composition proposée,0.44,programme,outil+semaine | outil+jour,,jour+préparer+livre,Un carnet où l’on inscrit les activités prévues — jour indique leur organisation dans le temps. [codex]
+5949,tribu,nom,f,peuple+famille,composition proposée,0.62,famille,famille+dieu | famille+langue,,famille+lier+peuple,Un groupe de familles liées entre elles — lier indique la relation entre les familles. [codex]
+5950,indicatif,qualité,,compter+ensemble,composition proposée,0.50,information,utiliser+ensemble | partir+important,,signe+montrer+clair,Qui fournit une indication — signe indique ce qui guide l’interprétation. [codex]
+5951,référendum,nom,m,dernier+loi,composition proposée,0.50,décision,décider+loi | peuple+loi,,peuple+demander+fois,Un vote où l’on demande directement au peuple de se prononcer sur une question — demander précise la consultation. [codex]
+5953,ascension,nom,f,descendre+histoire,composition proposée,0.58,évolution,montagne+histoire | montagne+manière,,monter+fois,Le fait de monter vers un point haut — fois désigne cette montée. [codex]
+5955,rez-de-chaussée,nom,m,toit+chambre,composition proposée,0.67,bâtiment,toit+maison | village+chambre,,maison+terre+partie,L’étage d’une maison au niveau du sol — terre situe son niveau. [codex]
+5958,coule,verbe,,rivière+couler,composition proposée,0.62,couler,lac+couler | mouillé+couler,,couler,S’écoule ou descend dans l’eau — couler est l’infinitif. [codex]
+5960,conscient,nom,m,comprendre+raison,composition proposée,0.73,considérer,comprendre+intestins | comprendre+esprit,,?,"la tête « prêt » est un(e) qualité, il faut un(e) nom — Le CSV exige un nom pour cette qualité. [codex]"
+5961,tri,verbe,,travail+ranger,composition proposée,0.39,calcul,outil+ranger | travail+remplir,,?,"la tête « manière » est un(e) nom, il faut un(e) verbe — Le CSV attend un verbe pour ce nom. [codex]"
+5962,pack,nom,m,sac+outil,composition proposée,0.38,modèle,acheter+sac | outil+boîte,,ensemble+utiliser+partie,Un groupe de choses vendues ou fournies ensemble — ensemble indique leur regroupement. [codex]
+5964,christianisme,nom,m,peuple+histoire,composition proposée,0.59,peuple,peuple+langage | peuple+esprit,,?,« christianisme » n'est pas dans la liste — Les racines ne distinguent pas cette religion. [codex]
+5966,illusion,nom,f,lumière+idée,composition proposée,0.70,pensée,raison+image | croire+image,,sembler+vrai+image,Une image ou impression qu’on croit vraie à tort — sembler indique qu’on prend l’apparence pour la réalité. [codex]
 5968,idéologie,nom,f,pensée,sens proche,0.73,pensée,,,,
-5970,compteur,nom,m,compter+champ,composition proposée,0.61,capteur,compter+voiture | compter+fenêtre,,,
-5976,lignée,nom,f,histoire+famille,composition proposée,0.58,branche,courbe+famille | partie+famille,,,
+5970,compteur,nom,m,compter+champ,composition proposée,0.61,capteur,compter+voiture | compter+fenêtre,,suivre+compter+outil,Un appareil qui mesure ou dénombre — compter indique sa fonction. [codex]
+5976,lignée,nom,f,histoire+famille,composition proposée,0.58,branche,courbe+famille | partie+famille,,naître+suivre+famille,Une suite de personnes issues les unes des autres — suivre indique la succession des générations. [codex]
 5977,roche,nom,f,rocher,sens proche,0.75,rocher,,,,
-5979,chalet,nom,m,village+jardin,composition proposée,0.59,jardin,maison+lac | village+chambre,,,
-5984,solitaire,qualité,,montagne+jeune,composition proposée,0.53,semblable,jeune+autre | profond+jeune,,,
-5985,vitamine,nom,f,nourriture+foie,composition proposée,0.51,molécule,nourriture+graisse | peau+nourriture,,,
-5987,-clé,qualité,,,à composer,0.00,,,,,
+5979,chalet,nom,m,village+jardin,composition proposée,0.59,jardin,maison+lac | village+chambre,,montagne+bois+maison,Une maison en bois de style montagnard — montagne indique le cadre caractéristique. [codex]
+5984,solitaire,qualité,,montagne+jeune,composition proposée,0.53,semblable,jeune+autre | profond+jeune,,vivre+seul,Qui vit ou agit seul — seul précise le mode de vie. [codex]
+5985,vitamine,nom,f,nourriture+foie,composition proposée,0.51,molécule,nourriture+graisse | peau+nourriture,,?,« vitamine » n'est pas dans la liste — Les racines ne distinguent pas cette catégorie. [codex]
+5987,-clé,qualité,,,à composer,0.00,,,,important+premier,Qui joue un rôle décisif dans quelque chose — premier place ce qui compte le plus au premier rang. [codex]
 5990,positionnement,nom,m,conception,sens proche,0.79,conception,,,,
-5996,fêter,verbe,,fête+saluer,composition proposée,0.64,fête,fête+finir | fête+préparer,,,
-5997,finess,qualité,,,à composer,0.00,,,,,
-5999,fraîcheur,nom,f,calme+fleur,composition proposée,0.62,beauté,calme+couleur | chaud+joie,,,
-6000,enceinte,qualité,,mur+malade,composition proposée,0.45,femme,aile+malade | maison+malade,,,
-6001,souveraineté,nom,f,droit+paix,composition proposée,0.67,liberté,droit+peuple | partie+paix,,,
-6002,plonger,verbe,,voyager+jeter,composition proposée,0.70,sortir,voyager+sortir | vivre+jeter,,,
+5996,fêter,verbe,,fête+saluer,composition proposée,0.64,fête,fête+finir | fête+préparer,,ensemble+chanter,Marquer une occasion heureuse par une réjouissance — chanter représente l’activité festive. [codex]
+5997,finess,qualité,,,à composer,0.00,,,,?,« finess » n'est pas dans la liste — Le CSV demande une qualité et le contexte manque. [codex]
+5999,fraîcheur,nom,f,calme+fleur,composition proposée,0.62,beauté,calme+couleur | chaud+joie,,froid+doux+côté,La qualité de ce qui est agréablement frais — doux précise le degré de froid. [codex]
+6000,enceinte,qualité,,mur+malade,composition proposée,0.45,femme,aile+malade | maison+malade,,bébé+ventre+plein,Qui porte un enfant dans le ventre — ventre indique où se trouve le bébé. [codex]
+6001,souveraineté,nom,f,droit+paix,composition proposée,0.67,liberté,droit+peuple | partie+paix,,pays+décider+manière,Le pouvoir de prendre ses propres décisions sans autorité supérieure — décider indique ce pouvoir. [codex]
+6002,plonger,verbe,,voyager+jeter,composition proposée,0.70,sortir,voyager+sortir | vivre+jeter,,eau+descendre,Descendre rapidement sous la surface de l’eau — eau précise le milieu. [codex]
 6003,amusant,qualité,,rire+facile,composition proposée,0.55,facile,facile+beau | apprendre+beau,,,
 6004,suédois,qualité,,vieux+premier,composition proposée,0.34,premier,premier+étranger | premier+nouveau,,,
 6006,interaction,nom,f,évolution,sens proche,0.79,évolution,,,,
