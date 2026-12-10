@@ -1539,54 +1539,54 @@
 3391,kit,nom,m,sac+outil,composition proposée,0.45,modèle,outil+boîte | sac+métal,,partie+ensemble+outil,Des pièces réunies pour un usage commun — ensemble indique que les éléments forment un équipement. [codex]
 3396,del,qualité,,montagne+rouge,composition proposée,0.25,colline,lac+rouge | lac+sombre,,?,« del » n'est pas dans la liste — Le contexte manque pour identifier une qualité. [codex]
 3399,vainqueur,nom,m,premier+poule,composition proposée,0.35,premier,dernier+poule | saison+ennemi,,gagner+personne,Celui qui remporte une épreuve — gagner indique le résultat qui le distingue. [codex]
-3400,lol,qualité,,pou+vrai,composition proposée,0.67,oui,pou+sale | pou+peu,,,
-3405,orchestre,nom,m,chanter+école,composition proposée,0.62,chanteur,chanter+année | chanter+histoire,,,
-3406,tire,verbe,,porte+tirer,composition proposée,0.60,tirer,tirer+cracher | tirer+tomber,,,
-3411,détente,nom,f,calme+nourriture,composition proposée,0.53,calme,calme+table | calme+travail,,,
+3400,lol,qualité,,pou+vrai,composition proposée,0.67,oui,pou+sale | pou+peu,,?,« lol » n'est pas dans la liste — La classe qualité ne correspond pas à son usage. [codex]
+3405,orchestre,nom,m,chanter+école,composition proposée,0.62,chanteur,chanter+année | chanter+histoire,,ensemble+chanter+personne,Un groupe qui joue de la musique ensemble — chanter représente l’activité musicale collective. [codex]
+3406,tire,verbe,,porte+tirer,composition proposée,0.60,tirer,tirer+cracher | tirer+tomber,,tirer,Exerce une force pour faire venir ou déplacer — tirer est l’infinitif de la forme. [codex]
+3411,détente,nom,f,calme+nourriture,composition proposée,0.53,calme,calme+table | calme+travail,,calme+rester+temps,Un moment où l’on relâche ses efforts — calme précise l’effet de ce temps. [codex]
 3416,employer,verbe,,utiliser,sens proche,0.77,utiliser,,,,
-3419,interview,nom,f,semaine+livre,composition proposée,0.48,télévision,semaine+histoire | livre+campagne,,,
-3420,finance,nom,f,étranger+marché,composition proposée,0.60,information,travail+marché | partie+marché,,,
+3419,interview,nom,f,semaine+livre,composition proposée,0.48,télévision,semaine+histoire | livre+campagne,,demander+répondre+fois,Une rencontre où l’on pose des questions à quelqu’un — demander et répondre indiquent les rôles. [codex]
+3420,finance,nom,f,étranger+marché,composition proposée,0.60,information,travail+marché | partie+marché,,argent+garder+manière,L’activité qui consiste à gérer de l’argent — garder précise ce dont on s’occupe. [codex]
 3423,compliqué,qualité,,difficile,sens proche,0.84,difficile,,,,
-3425,constant,qualité,,raison+important,composition proposée,0.72,seulement,tranchant+important | profond+important,,,
-3427,favorable,qualité,,important+faible,composition proposée,0.64,important,nouveau+faible | promettre+faible,,,
-3429,alternative,nom,f,marché+manière,composition proposée,0.61,conception,outil+manière | raison+outil,,,
-3431,poitrine,nom,f,ventre+jambe,composition proposée,0.67,gorge,cou+bouche | jambe+bouche,,,
-3432,habituellement,qualité,,même+ensemble,composition proposée,0.84,seulement,intestins+même | vêtement+ensemble,,,
-3433,sympathique,qualité,,riche+calme,composition proposée,0.60,vraiment,histoire+calme | partager+calme,,,
-3434,adjoint,nom,m,premier+épouse,composition proposée,0.58,professeur,épouse+école | nouveau+épouse,,,
+3425,constant,qualité,,raison+important,composition proposée,0.72,seulement,tranchant+important | profond+important,,temps+rester+même,Qui reste le même avec le temps — même indique l’absence de variation. [codex]
+3427,favorable,qualité,,important+faible,composition proposée,0.64,important,nouveau+faible | promettre+faible,,aider+bon,Qui contribue à un résultat positif — aider précise l’effet favorable. [codex]
+3429,alternative,nom,f,marché+manière,composition proposée,0.61,conception,outil+manière | raison+outil,,autre+choisir+chemin,Une autre possibilité qu’on peut choisir — chemin représente l’option. [codex]
+3431,poitrine,nom,f,ventre+jambe,composition proposée,0.67,gorge,cou+bouche | jambe+bouche,,corps+devant+partie,Le haut de l’avant du tronc — devant situe cette partie du corps. [codex]
+3432,habituellement,qualité,,même+ensemble,composition proposée,0.84,seulement,intestins+même | vêtement+ensemble,,faire+même,Comme on fait d’ordinaire — même indique la répétition de la façon de faire. [codex]
+3433,sympathique,qualité,,riche+calme,composition proposée,0.60,vraiment,histoire+calme | partager+calme,,aimer+facile,Qui inspire facilement de la sympathie — facile indique que l’affection vient aisément. [codex]
+3434,adjoint,nom,m,premier+épouse,composition proposée,0.58,professeur,épouse+école | nouveau+épouse,,conduire+aider+personne,Quelqu’un qui aide une personne à diriger — aider indique sa fonction auprès du responsable. [codex]
 3436,évaluer,verbe,,mesurer,sens proche,0.84,mesurer,,,,
-3438,privé,qualité,,étranger+libre,composition proposée,0.40,principal,grand+droit | étranger+droit,,,
-3440,opportunité,nom,f,permettre+idée,composition proposée,0.64,expérience,important+idée | ensemble+idée,,,
-3445,baise,nom,f,sucer+femme,composition proposée,0.64,sucer,sucer+queue | sucer+nuit,,,
-3446,caisse,nom,f,voiture+boîte,composition proposée,0.50,voiture,boîte+argent | payer+boîte,,,
-3447,destin,nom,m,peuple+histoire,composition proposée,0.49,peuple,histoire+ennemi | peuple+chemin,,,
-3449,tablette,nom,f,table+fenêtre,composition proposée,0.61,ordinateur,table+boîte | voiture+table,,,
+3438,privé,qualité,,étranger+libre,composition proposée,0.40,principal,grand+droit | étranger+droit,,personne+propre,Qui relève d’une personne ou d’un groupe restreint — propre indique le caractère particulier. [codex]
+3440,opportunité,nom,f,permettre+idée,composition proposée,0.64,expérience,important+idée | ensemble+idée,,bon+essayer+fois,Un moment favorable pour faire quelque chose — bon qualifie l’occasion d’agir. [codex]
+3445,baise,nom,f,sucer+femme,composition proposée,0.64,sucer,sucer+queue | sucer+nuit,,aimer+corps+fois,"Un rapport sexuel, en langage familier — corps situe l’action dans le rapport physique. [codex]"
+3446,caisse,nom,f,voiture+boîte,composition proposée,0.50,voiture,boîte+argent | payer+boîte,,garder+boîte,Une boîte servant à contenir des objets ou de l’argent — garder indique son usage. [codex]
+3447,destin,nom,m,peuple+histoire,composition proposée,0.49,peuple,histoire+ennemi | peuple+chemin,,venir+vivre+histoire,La suite des événements qui attend une personne dans sa vie — venir situe ce récit dans ce qui doit arriver. [codex]
+3449,tablette,nom,f,table+fenêtre,composition proposée,0.61,ordinateur,table+boîte | voiture+table,,mince+lisse+bois,Une plaque mince et plate servant de support — bois représente le support. [codex]
 3451,obliger,verbe,,décider,sens proche,0.73,décider,,,,
-3452,symptôme,nom,m,maladie+douleur,composition proposée,0.61,problème,signe+maladie | signe+douleur,,,
-3456,dater,verbe,,ressembler+compter,composition proposée,0.53,compter,partir+mentir | lire+compter,,,
-3457,prière,nom,f,personne+fête,composition proposée,0.57,parole,paix+lumière | personne+paix,,,
-3458,franc,nom,m,fort+argent,composition proposée,0.38,fort,fort+peuple | fort+voisin,,,
-3460,béton,nom,m,métal+mur,composition proposée,0.59,matériau,mur+bois | pierre+métal,,,
-3462,cool,qualité,,sale+beau,composition proposée,0.61,mignon,bon+beau | sale+bon,,,
-3465,bite,nom,f,sucer+queue,composition proposée,0.70,sucer,sucer+femme | sucer+jambe,,,
-3469,rappel,nom,m,répondre+raison,composition proposée,0.58,expliquer,suivre+raison | connaître+raison,,,
-3470,solo,qualité,,chanter+dur,composition proposée,0.48,chanteur,chanter+premier | chanter+court,,,
-3472,clinique,qualité,,maladie+ensemble,composition proposée,0.70,médecine,maladie+important | maladie+propre,,,
-3475,succession,nom,f,partie+manière,composition proposée,0.66,soustraction,manière+famille | partie+famille,,,
+3452,symptôme,nom,m,maladie+douleur,composition proposée,0.61,problème,signe+maladie | signe+douleur,,malade+montrer+signe,Un signe qui révèle une maladie — montrer indique ce que permet de repérer le signe. [codex]
+3456,dater,verbe,,ressembler+compter,composition proposée,0.53,compter,partir+mentir | lire+compter,,jour+écrire,Écrire le jour qui correspond à un document ou à un fait — jour précise ce qu’on consigne. [codex]
+3457,prière,nom,f,personne+fête,composition proposée,0.57,parole,paix+lumière | personne+paix,,dieu+demander+mot,Des mots par lesquels on s’adresse à une divinité — demander indique l’orientation de ces paroles. [codex]
+3458,franc,nom,m,fort+argent,composition proposée,0.38,fort,fort+peuple | fort+voisin,,?,« franc » n'est pas dans la liste — Il faut préciser l’unité plutôt que seulement l’argent. [codex]
+3460,béton,nom,m,métal+mur,composition proposée,0.59,matériau,mur+bois | pierre+métal,,pierre+mélanger+partie,Un matériau dur fait d’un mélange qui contient des pierres — mélanger indique comment se forme cette matière. [codex]
+3462,cool,qualité,,sale+beau,composition proposée,0.61,mignon,bon+beau | sale+bon,,calme+bon,Agréable et détendu — calme donne le sens de cette appréciation familière. [codex]
+3465,bite,nom,f,sucer+queue,composition proposée,0.70,sucer,sucer+femme | sucer+jambe,,homme+dessous+partie,"Le pénis, en langage vulgaire — dessous situe l’organe dans le bas du corps. [codex]"
+3469,rappel,nom,m,répondre+raison,composition proposée,0.58,expliquer,suivre+raison | connaître+raison,,sans+oublier+mot,Un message qui évite qu’on oublie quelque chose — mot désigne ce qu’on dit pour raviver le souvenir. [codex]
+3470,solo,qualité,,chanter+dur,composition proposée,0.48,chanteur,chanter+premier | chanter+court,,jouer+seul,Exécuté par une seule personne — seul indique le nombre d’exécutants. [codex]
+3472,clinique,qualité,,maladie+ensemble,composition proposée,0.70,médecine,maladie+important | maladie+propre,,malade+guérir+propre,Qui concerne l’examen et les soins apportés au patient — malade indique la personne qu’on examine. [codex]
+3475,succession,nom,f,partie+manière,composition proposée,0.66,soustraction,manière+famille | partie+famille,,suivre+partie,Une suite d’éléments qui viennent les uns après les autres — suivre indique leur ordre. [codex]
 3477,composant,nom,m,élément,sens proche,0.71,élément,,,,
-3478,pétrole,nom,m,sel+marché,composition proposée,0.66,charbon,marché+eau | sucre+marché,,,
-3479,handicap,nom,m,travail+maladie,composition proposée,0.50,travail,travail+enfant | malade+travail,,,
+3478,pétrole,nom,m,sel+marché,composition proposée,0.66,charbon,marché+eau | sucre+marché,,terre+brûler+huile,Une huile qu’on tire du sous-sol et qu’on peut brûler — terre indique son origine. [codex]
+3479,handicap,nom,m,travail+maladie,composition proposée,0.50,travail,travail+enfant | malade+travail,,corps+difficile+côté,Une difficulté durable qui limite certaines activités — difficile exprime la limitation rencontrée. [codex]
 3480,séparation,nom,f,soustraction,sens proche,0.78,soustraction,,,,
-3481,doter,verbe,,ouvrir+construire,composition proposée,0.64,créer,geler+construire | donner+construire,,,
-3482,miroir,nom,m,mur+lumière,composition proposée,0.56,verre,mur+image | visage+mur,,,
-3483,témoignage,nom,m,livre+histoire,composition proposée,0.61,récit,travail+livre | peuple+livre,,,
-3486,génie,nom,m,jeune+langage,composition proposée,0.61,ingénieur,père+langage | langage+histoire,,,
+3481,doter,verbe,,ouvrir+construire,composition proposée,0.64,créer,geler+construire | donner+construire,,outil+donner,Donner les moyens nécessaires — outil représente le moyen fourni. [codex]
+3482,miroir,nom,m,mur+lumière,composition proposée,0.56,verre,mur+image | visage+mur,,même+image+outil,Un objet qui renvoie une image — voir indique l’usage de cet objet. [codex]
+3483,témoignage,nom,m,livre+histoire,composition proposée,0.61,récit,travail+livre | peuple+livre,,voir+vrai+mot,Ce qu’une personne dit de ce qu’elle a constaté — voir indique l’origine des paroles. [codex]
+3486,génie,nom,m,jeune+langage,composition proposée,0.61,ingénieur,père+langage | langage+histoire,,penser+fort+personne,Une personne douée d’une intelligence exceptionnelle — fort indique le degré de sa capacité de pensée. [codex]
 3487,convaincre,verbe,,prouver,sens proche,0.73,prouver,,,,
-3490,maximal,qualité,,faible+courbe,composition proposée,0.54,faible,faible+sec | faible+important,,,
-3492,ménage,nom,f,travail+maison,composition proposée,0.43,travail,laver+travail | chambre+travail,,,
+3490,maximal,qualité,,faible+courbe,composition proposée,0.54,faible,faible+sec | faible+important,,nombre+dernier+haut,Aussi élevé que possible — dernier situe le haut de l’échelle. [codex]
+3492,ménage,nom,f,travail+maison,composition proposée,0.43,travail,laver+travail | chambre+travail,,vivre+maison+personne,Les personnes qui partagent un logement — maison indique le lieu de vie commun. [codex]
 3494,nation,nom,f,fraction,sens proche,0.73,fraction,,,,
-3495,doucement,qualité,,poussière+profond,composition proposée,0.66,instant,bouche+profond | vêtement+profond,,,
-3496,chatte,nom,f,sucer+queue,composition proposée,0.63,sucer,sucer+chat | sucer+femme,,,
+3495,doucement,qualité,,poussière+profond,composition proposée,0.66,instant,bouche+profond | vêtement+profond,,doux+lent,Avec douceur ou sans brusquerie — doux précise la manière du mouvement. [codex]
+3496,chatte,nom,f,sucer+queue,composition proposée,0.63,sucer,sucer+chat | sucer+femme,,femme+chat,Un chat femelle — femme précise le sexe de l’animal. [codex]
 3499,soviétique,qualité,,guerre+important,composition proposée,0.55,mouvement,guerre+propre | guerre+nouveau,,,
 3505,internaute,nom,m,internet,sens proche,0.71,internet,,,,
 3508,gardien,nom,m,voisin+saison,composition proposée,0.46,soldat,frapper+voisin | frapper+père,,,
