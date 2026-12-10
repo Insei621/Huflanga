@@ -1587,60 +1587,60 @@
 3494,nation,nom,f,fraction,sens proche,0.73,fraction,,,,
 3495,doucement,qualité,,poussière+profond,composition proposée,0.66,instant,bouche+profond | vêtement+profond,,doux+lent,Avec douceur ou sans brusquerie — doux précise la manière du mouvement. [codex]
 3496,chatte,nom,f,sucer+queue,composition proposée,0.63,sucer,sucer+chat | sucer+femme,,femme+chat,Un chat femelle — femme précise le sexe de l’animal. [codex]
-3499,soviétique,qualité,,guerre+important,composition proposée,0.55,mouvement,guerre+propre | guerre+nouveau,,,
+3499,soviétique,qualité,,guerre+important,composition proposée,0.55,mouvement,guerre+propre | guerre+nouveau,,?,« soviétique » n'est pas dans la liste — Les racines ne désignent pas cet État. [codex]
 3505,internaute,nom,m,internet,sens proche,0.71,internet,,,,
-3508,gardien,nom,m,voisin+saison,composition proposée,0.46,soldat,frapper+voisin | frapper+père,,,
+3508,gardien,nom,m,voisin+saison,composition proposée,0.46,soldat,frapper+voisin | frapper+père,,garder+personne,Quelqu’un chargé de veiller sur un lieu ou une personne — garder indique sa fonction. [codex]
 3509,suppression,nom,f,multiplication,sens proche,0.76,multiplication,,,,
 3511,navigateur,nom,m,ordinateur,sens proche,0.70,ordinateur,,,,
-3513,carré,nom,m,rond+mur,composition proposée,0.50,rond,blanc+mur | rond+trou,,,
-3514,guère,qualité,,beaucoup+même,composition proposée,0.58,jamais,beaucoup+peu | beaucoup+fort,,,
+3513,carré,nom,m,rond+mur,composition proposée,0.50,rond,blanc+mur | rond+trou,,?,« quatre » n'est pas dans la liste — Il faut exprimer précisément le nombre de côtés. [codex]
+3514,guère,qualité,,beaucoup+même,composition proposée,0.58,jamais,beaucoup+peu | beaucoup+fort,,peu,À peine ou très peu — peu rend le faible degré. [codex]
 3516,élaboration,nom,f,conception,sens proche,0.81,conception,,,,
 3520,complément,nom,m,élément,sens proche,0.72,élément,,,,
 3521,thermique,qualité,,électrique,sens proche,0.78,électrique,,,,
 3523,diffuser,verbe,,produire,sens proche,0.70,produire,,,,
-3524,randonnée,nom,f,voyager+montagne,composition proposée,0.66,montagne,semaine+montagne | montagne+route,,,
-3526,stock,nom,m,acheter+marché,composition proposée,0.49,magasin,acheter+nombre | acheter+graisse,,,
-3528,comédie,nom,f,chanter+histoire,composition proposée,0.63,chanson,rire+histoire | danser+histoire,,,
-3533,chronique,nom,f,maladie+histoire,composition proposée,0.56,histoire,maladie+livre | histoire+douleur,,,
-3535,négociation,nom,f,travail+campagne,composition proposée,0.69,décision,travail+partie | accepter+campagne,,,
-3536,drôle,nom,m,triste+cochon,composition proposée,0.60,triste,triste+plume | rire+cochon,,,
+3524,randonnée,nom,f,voyager+montagne,composition proposée,0.66,montagne,semaine+montagne | montagne+route,,marcher+long+chemin,Une longue promenade à pied — marcher précise le mode de déplacement. [codex]
+3526,stock,nom,m,acheter+marché,composition proposée,0.49,magasin,acheter+nombre | acheter+graisse,,garder+utiliser+partie,Des biens conservés pour un usage ultérieur — garder indique leur mise en réserve. [codex]
+3528,comédie,nom,f,chanter+histoire,composition proposée,0.63,chanson,rire+histoire | danser+histoire,,rire+jouer+histoire,Une pièce ou un film fait pour faire rire — rire indique le but du récit joué. [codex]
+3533,chronique,nom,f,maladie+histoire,composition proposée,0.56,histoire,maladie+livre | histoire+douleur,,temps+suivre+histoire,Un récit d’événements racontés dans leur suite — suivre précise l’ordre des événements. [codex]
+3535,négociation,nom,f,travail+campagne,composition proposée,0.69,décision,travail+partie | accepter+campagne,,parler+accepter+fois,Une discussion où l’on cherche un accord — accepter indique le résultat recherché. [codex]
+3536,drôle,nom,m,triste+cochon,composition proposée,0.60,triste,triste+plume | rire+cochon,,rire+personne,Un individu étrange ou comique — rire précise l’impression que donne cette personne. [codex]
 3537,fauteuil,nom,m,chaise,sens proche,0.71,chaise,,,,
-3539,jazz,qualité,,danser+riche,composition proposée,0.64,musique,danser+premier | chanter+riche,,,
+3539,jazz,qualité,,danser+riche,composition proposée,0.64,musique,danser+premier | chanter+riche,,?,« jazz » n'est pas dans la liste — Les racines ne distinguent pas ce genre musical. [codex]
 3542,remonter,verbe,,monter,sens proche,0.81,monter,,,,
-3544,prime,nom,f,payer+raison,composition proposée,0.39,addition,raison+argent | prêt+raison,,,
-3547,compatible,qualité,,utiliser+faible,composition proposée,0.62,utiliser,utiliser+important | utiliser+facile,,,
-3548,conclusion,nom,f,raison+manière,composition proposée,0.70,décision,ensemble+raison | comprendre+raison,,,
-3549,incontournable,qualité,,rencontrer+important,composition proposée,0.58,important,partager+important | oublier+important,,,
-3552,câble,nom,m,toit+corde,composition proposée,0.66,tuyau,outil+corde | corde+métal,,,
-3555,communiste,qualité,,peuple+étranger,composition proposée,0.62,mouvement,peuple+gauche | guerre+gauche,,,
-3557,taxe,nom,f,payer+loi,composition proposée,0.43,loi,verser+loi | loi+marché,,,
+3544,prime,nom,f,payer+raison,composition proposée,0.39,addition,raison+argent | prêt+raison,,gagner+ajouter+argent,Une somme ajoutée comme récompense — ajouter indique le supplément reçu. [codex]
+3547,compatible,qualité,,utiliser+faible,composition proposée,0.62,utiliser,utiliser+important | utiliser+facile,,ensemble+utiliser+prêt,Qui peut être utilisé avec autre chose — ensemble précise le caractère conjoint de l’usage. [codex]
+3548,conclusion,nom,f,raison+manière,composition proposée,0.70,décision,ensemble+raison | comprendre+raison,,finir+dire+partie,La dernière partie d’une explication — finir précise la fonction de cette partie. [codex]
+3549,incontournable,qualité,,rencontrer+important,composition proposée,0.58,important,partager+important | oublier+important,,sans+passer+important,Qu’il faut prendre en compte ou rencontrer — important explique pourquoi on ne peut passer outre. [codex]
+3552,câble,nom,m,toit+corde,composition proposée,0.66,tuyau,outil+corde | corde+métal,,métal+long+corde,"Un lien long, fait notamment de fils métalliques — corde décrit sa forme et métal sa matière. [codex]"
+3555,communiste,qualité,,peuple+étranger,composition proposée,0.62,mouvement,peuple+gauche | guerre+gauche,,?,« communiste » n'est pas dans la liste — Les racines ne distinguent pas cette doctrine. [codex]
+3557,taxe,nom,f,payer+loi,composition proposée,0.43,loi,verser+loi | loi+marché,,loi+prendre+argent,Une somme prélevée au titre d’une règle publique — loi indique le fondement du prélèvement. [codex]
 3562,imagination,nom,f,imaginer,dérivé,1.00,conception,,,,
-3563,module,nom,m,outil+fenêtre,composition proposée,0.62,capteur,outil+boîte | outil+champ,,,
-3564,salope,nom,f,sucer+femme,composition proposée,0.64,sucer,sucer+cochon | femme+cochon,,,
-3565,sud-ouest,nom,m,près+rivière,composition proposée,0.59,rivière,village+rivière | ville+rivière,,,
-3566,aise,qualité,,étroit+heureux,composition proposée,0.40,heureux,mouillé+heureux | aimer+étroit,,,
-3567,sud-est,nom,m,près+rivière,composition proposée,0.56,vallée,village+rivière | près+village,,,
+3563,module,nom,m,outil+fenêtre,composition proposée,0.62,capteur,outil+boîte | outil+champ,,ajouter+utiliser+partie,Une pièce qu’on peut ajouter à un ensemble pour un usage — ajouter indique comment elle s’intègre. [codex]
+3564,salope,nom,f,sucer+femme,composition proposée,0.64,sucer,sucer+cochon | femme+cochon,,?,« salope » n'est pas dans la liste — Les racines ne restituent pas le sens injurieux précis. [codex]
+3565,sud-ouest,nom,m,près+rivière,composition proposée,0.59,rivière,village+rivière | ville+rivière,,?,« sud » n'est pas dans la liste — Les deux directions ne figurent pas dans les racines. [codex]
+3566,aise,qualité,,étroit+heureux,composition proposée,0.40,heureux,mouillé+heureux | aimer+étroit,,sans+difficile+calme,"À l’aise, dans un état de confort — calme indique le sentiment sans gêne. [codex]"
+3567,sud-est,nom,m,près+rivière,composition proposée,0.56,vallée,village+rivière | près+village,,?,« sud » n'est pas dans la liste — Les deux directions ne figurent pas dans les racines. [codex]
 3568,affronter,verbe,,attaquer,sens proche,0.78,attaquer,,,,
-3572,congrès,nom,m,peuple+année,composition proposée,0.41,université,droit+année | loi+année,,,
-3576,contente,nom,f,pourri+manière,composition proposée,0.74,content,difficile+idée | difficile+manière,,,
-3579,abonnement,nom,m,utiliser+marché,composition proposée,0.68,internet,utiliser+travail | compter+vêtement,,,
-3580,localité,nom,f,ville+partie,composition proposée,0.68,ville,ville+rivière | important+ville,,,
-3581,manche,nom,f,saison+corde,composition proposée,0.55,saison,saison+jambe | saison+couteau,,,
-3582,facture,nom,f,payer+manière,composition proposée,0.60,addition,manière+feuille | compter+manière,,,
-3585,trait,nom,m,tranchant+signe,composition proposée,0.66,semblable,tranchant+langage | tranchant+raison,,,
-3586,grève,nom,f,faim+campagne,composition proposée,0.37,colère,semaine+colère | colère+campagne,,,
-3593,décennie,nom,f,guerre+année,composition proposée,0.67,année,année+histoire | année+aujourd'hui,,,
+3572,congrès,nom,m,peuple+année,composition proposée,0.41,université,droit+année | loi+année,,grand+parler+fois,Une grande réunion pour discuter de sujets communs — parler précise le but de cette rencontre. [codex]
+3576,contente,nom,f,pourri+manière,composition proposée,0.74,content,difficile+idée | difficile+manière,,?,"la tête « heureux » est un(e) qualité, il faut un(e) nom — La classe nominale du CSV empêche de reprendre la qualité. [codex]"
+3579,abonnement,nom,m,utiliser+marché,composition proposée,0.68,internet,utiliser+travail | compter+vêtement,,temps+payer+manière,Un accord pour recevoir un service en payant pour une durée déterminée — temps précise la continuité du service. [codex]
+3580,localité,nom,f,ville+partie,composition proposée,0.68,ville,ville+rivière | important+ville,,vivre+petit+endroit,Une ville ou un village considéré comme un lieu habité — vivre caractérise ce lieu. [codex]
+3581,manche,nom,f,saison+corde,composition proposée,0.55,saison,saison+jambe | saison+couteau,,bras+vêtement+partie,La partie d’un vêtement qui couvre le bras — bras précise quelle partie est couverte. [codex]
+3582,facture,nom,f,payer+manière,composition proposée,0.60,addition,manière+feuille | compter+manière,,payer+nombre+papier,Un document qui indique la somme due — nombre désigne le montant à payer. [codex]
+3585,trait,nom,m,tranchant+signe,composition proposée,0.66,semblable,tranchant+langage | tranchant+raison,,droit+écrire+signe,Une ligne tracée sur une surface — droit décrit la forme courante du signe. [codex]
+3586,grève,nom,f,faim+campagne,composition proposée,0.37,colère,semaine+colère | colère+campagne,,ensemble+refuser+fois,Un arrêt collectif du travail pour défendre une demande — ensemble indique que le refus est collectif. [codex]
+3593,décennie,nom,f,guerre+année,composition proposée,0.67,année,année+histoire | année+aujourd'hui,,?,« dix » n'est pas dans la liste — La quantité exacte dix manque. [codex]
 3597,remarquer,verbe,,montrer,sens proche,0.77,montrer,,,,
 3599,connaitre,verbe,,connaître,sens proche,0.91,connaître,,,,
-3600,linge,nom,m,laver+vêtement,composition proposée,0.56,laver,laver+papier | laver+lit,,,
+3600,linge,nom,m,laver+vêtement,composition proposée,0.56,laver,laver+papier | laver+lit,,laver+maison+vêtement,Le tissu de la maison qu’on lave et utilise régulièrement — laver indique l’entretien courant. [codex]
 3602,synthèse,nom,f,analyse,sens proche,0.75,analyse,,,,
-3605,rayon,nom,m,soleil+champ,composition proposée,0.47,magasin,nuage+champ | trou+champ,,,
-3606,pop,qualité,,danser+sombre,composition proposée,0.49,chanson,chanter+sombre | danser+peu,,,
-3607,pratiquement,qualité,,raison+ensemble,composition proposée,0.84,seulement,intestins+ensemble | intestins+même,,,
-3608,accent,nom,m,langage+côté,composition proposée,0.46,point,langue+côté | ensemble+côté,,,
-3610,intellectuel,qualité,,esprit+important,composition proposée,0.71,scientifique,langage+important | langage+étranger,,,
-3611,individuel,qualité,,travail+propre,composition proposée,0.52,physique,travail+important | travail+ensemble,,,
-3613,susceptible,qualité,,manière+difficile,composition proposée,0.62,pour,permettre+difficile | manière+important,,,
+3605,rayon,nom,m,soleil+champ,composition proposée,0.47,magasin,nuage+champ | trou+champ,,lumière+droit+chemin,Une ligne selon laquelle se propage la lumière — droit précise la trajectoire. [codex]
+3606,pop,qualité,,danser+sombre,composition proposée,0.49,chanson,chanter+sombre | danser+peu,,?,« pop » n'est pas dans la liste — Les racines ne distinguent pas ce genre musical. [codex]
+3607,pratiquement,qualité,,raison+ensemble,composition proposée,0.84,seulement,intestins+ensemble | intestins+même,,presque,À peu de chose près — presque exprime l’approximation. [codex]
+3608,accent,nom,m,langage+côté,composition proposée,0.46,point,langue+côté | ensemble+côté,,voix+fort+signe,La mise en relief d’un son dans la parole — fort indique ce qui distingue le son dans la voix. [codex]
+3610,intellectuel,qualité,,esprit+important,composition proposée,0.71,scientifique,langage+important | langage+étranger,,penser+savoir+propre,Qui relève de la pensée et du savoir — penser précise l’activité concernée. [codex]
+3611,individuel,qualité,,travail+propre,composition proposée,0.52,physique,travail+important | travail+ensemble,,personne+seul,Qui concerne une seule personne — seul indique la portée personnelle. [codex]
+3613,susceptible,qualité,,manière+difficile,composition proposée,0.62,pour,permettre+difficile | manière+important,,colère+facile,Qui se vexe facilement — facile précise la rapidité de la réaction. [codex]
 3614,indice,nom,m,faible+outil,composition proposée,0.53,élément,faible+marché | faible+signe,,,
 3615,empire,nom,m,peuple+guerre,composition proposée,0.55,peuple,peuple+ennemi | pays+ennemi,,,
 3619,nord-est,nom,m,près+rivière,composition proposée,0.59,rivière,village+rivière | près+village,,,
