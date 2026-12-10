@@ -520,64 +520,64 @@
 1371,arrêt,nom,m,arrêter,dérivé ?,1.00,arrêter,,,,
 1372,valoir,verbe,,payer+connaître,composition proposée,0.65,prouver,payer+naître | refuser+connaître,,argent+être,Avoir une certaine valeur — être exprime l’état et argent donne la mesure de la valeur. [codex]
 1377,britannique,qualité,,guerre+premier,composition proposée,0.49,principal,guerre+nouveau | campagne+premier,,?,« britannique » n'est pas dans la liste — La composition exigerait un repère propre à ce pays. [codex]
-1379,offre,nom,f,permettre+marché,composition proposée,0.66,offrir,permettre+chaussure | donner+marché,,,
+1379,offre,nom,f,permettre+marché,composition proposée,0.66,offrir,permettre+chaussure | donner+marché,,donner+choisir+partie,Ce que quelqu’un propose de donner ou de vendre — choisir précise qu’on peut accepter la proposition. [codex]
 1382,publication,nom,f,information,sens proche,0.74,information,,,,
-1384,issue,nom,f,partir+fin,composition proposée,0.46,fin,partie+fin | fin+fruit,,,
-1387,ferme,qualité,,maison+calme,composition proposée,0.57,maison,fermer+calme | terre+calme,,,
+1384,issue,nom,f,partir+fin,composition proposée,0.46,fin,partie+fin | fin+fruit,,sortir+chemin,Un passage qui permet de sortir — chemin indique par où on peut sortir. [codex]
+1387,ferme,qualité,,maison+calme,composition proposée,0.57,maison,fermer+calme | terre+calme,,sans+plier+dur,Qui résiste à la pression — dur indique que la chose garde sa forme. [codex]
 1392,élevé,qualité,,faible,sens proche,0.74,faible,,,,
-1398,engagement,nom,m,ensemble+travail,composition proposée,0.69,mouvement,étranger+travail | important+travail,,,
+1398,engagement,nom,m,ensemble+travail,composition proposée,0.69,mouvement,étranger+travail | important+travail,,promettre+mot,Une promesse de faire quelque chose — mot désigne la parole donnée. [codex]
 1399,logement,nom,m,bâtiment,sens proche,0.71,bâtiment,,,,
-1401,stratégie,nom,f,manière+campagne,composition proposée,0.63,méthode,outil+campagne | permettre+campagne,,,
-1403,métier,nom,m,savoir+travail,composition proposée,0.59,travail,devenir+travail | apprendre+travail,,,
-1405,collaboration,nom,f,travail+campagne,composition proposée,0.68,conception,travailler+campagne | travail+partie,,,
+1401,stratégie,nom,f,manière+campagne,composition proposée,0.63,méthode,outil+campagne | permettre+campagne,,penser+gagner+chemin,Un plan pour atteindre un objectif — chemin représente la suite d’actions pensée pour réussir. [codex]
+1403,métier,nom,m,savoir+travail,composition proposée,0.59,travail,devenir+travail | apprendre+travail,,apprendre+travailler+manière,Un travail qu’on apprend à faire — apprendre indique qu’il demande un savoir-faire. [codex]
+1405,collaboration,nom,f,travail+campagne,composition proposée,0.68,conception,travailler+campagne | travail+partie,,ensemble+travailler+manière,Le fait de travailler ensemble — ensemble précise comment les personnes travaillent. [codex]
 1406,réduire,verbe,,mesurer,sens proche,0.75,mesurer,,,,
-1410,conseiller,nom,m,,à composer,0.55,aider,,,,
-1411,retraite,nom,f,maladie+campagne,composition proposée,0.47,décision,partir+maladie | maladie+année,,,
-1412,indique,verbe,,important+ajouter,composition proposée,0.64,donnée,important+comprendre | important+connaître,,,
-1413,russe,qualité,,guerre+étranger,composition proposée,0.35,guerre,guerre+jeune | guerre+premier,,,
-1414,saint,qualité,,roi+vieux,composition proposée,0.59,ermite,dieu+vieux | roi+beau,,,
+1410,conseiller,nom,m,,à composer,0.55,aider,,,aider+dire+personne,Quelqu’un qui aide les autres à décider — dire indique qu’il leur apporte des indications. [codex]
+1411,retraite,nom,f,maladie+campagne,composition proposée,0.47,décision,partir+maladie | maladie+année,,travailler+finir+temps,La période de vie qui suit la fin du travail professionnel — finir situe cette période après le travail. [codex]
+1412,indique,verbe,,important+ajouter,composition proposée,0.64,donnée,important+comprendre | important+connaître,,signe+montrer,Donne une indication pour faire connaître quelque chose — signe précise ce qui permet de montrer. [codex]
+1413,russe,qualité,,guerre+étranger,composition proposée,0.35,guerre,guerre+jeune | guerre+premier,,?,« russe » n'est pas dans la liste — Il faut un repère propre à la Russie. [codex]
+1414,saint,qualité,,roi+vieux,composition proposée,0.59,ermite,dieu+vieux | roi+beau,,dieu+bon,Qui est tenu pour sacré ou particulièrement bon aux yeux de Dieu — dieu indique le cadre religieux. [codex]
 1416,effectuer,verbe,,obtenir,sens proche,0.70,obtenir,,,,
-1420,coût,nom,m,payer+nombre,composition proposée,0.48,résultat,nombre+marché | prêt+nombre,,,
+1420,coût,nom,m,payer+nombre,composition proposée,0.48,résultat,nombre+marché | prêt+nombre,,utiliser+argent,L’argent qu’il faut dépenser pour obtenir quelque chose — utiliser précise à quoi sert la somme. [codex]
 1421,remporter,verbe,,gagner,sens proche,0.75,gagner,,,,
-1424,commentaire,nom,m,savoir+livre,composition proposée,0.62,question,comprendre+livre | répondre+livre,,,
-1425,maire,nom,m,épouse+ville,composition proposée,0.46,chef,ville+père | ville+roi,,,
+1424,commentaire,nom,m,savoir+livre,composition proposée,0.62,question,comprendre+livre | répondre+livre,,penser+dire+mot,Ce qu’on dit à propos de quelque chose — penser indique que les mots expriment une réaction. [codex]
+1425,maire,nom,m,épouse+ville,composition proposée,0.46,chef,ville+père | ville+roi,,ville+choisir+personne,La personne choisie pour diriger une commune — ville situe la charge exercée. [codex]
 1431,préciser,verbe,,expliquer,sens proche,0.79,expliquer,,,,
-1432,vien,qualité,,pou+prêt,composition proposée,0.43,bonjour,pou+pourri | pou+beau,,,
-1433,difficulté,nom,f,difficile+manière,composition proposée,0.75,difficile,difficile+raison | difficile+personne,,,
+1432,vien,qualité,,pou+prêt,composition proposée,0.43,bonjour,pou+pourri | pou+beau,,?,« vien » n'est pas dans la liste — La graphie ne permet pas de proposer une qualité précise. [codex]
+1433,difficulté,nom,f,difficile+manière,composition proposée,0.75,difficile,difficile+raison | difficile+personne,,réussir+dur+côté,Ce qui rend le résultat difficile à atteindre — dur qualifie l’aspect qui fait obstacle. [codex]
 1436,gratuitement,nom,m,internet,sens proche,0.70,internet,,,,
 1437,charger,verbe,,utiliser,sens proche,0.75,utiliser,,,,
 1438,installer,verbe,,placer,sens proche,0.73,placer,,,,
 1439,essentiel,qualité,,important,sens proche,0.83,important,,,,
-1442,budget,nom,m,prêt+nombre,composition proposée,0.48,programme,nombre+marché | prêt+marché,,,
-1446,sérieux,qualité,,important+beaucoup,composition proposée,0.61,vraiment,savoir+beaucoup | répondre+beaucoup,,,
-1448,lendemain,nom,m,tard+matin,composition proposée,0.67,soir,tard+soir | soir+début,,,
-1451,influence,nom,f,raison+histoire,composition proposée,0.70,évolution,important+histoire | intestins+histoire,,,
+1442,budget,nom,m,prêt+nombre,composition proposée,0.48,programme,nombre+marché | prêt+marché,,payer+préparer+argent,L’argent qu’on prévoit de dépenser ou de recevoir — préparer indique que les sommes sont prévues. [codex]
+1446,sérieux,qualité,,important+beaucoup,composition proposée,0.61,vraiment,savoir+beaucoup | répondre+beaucoup,,faire+sûr,Sur qui on peut compter pour accomplir une tâche — sûr indique la fiabilité dans l’action. [codex]
+1448,lendemain,nom,m,tard+matin,composition proposée,0.67,soir,tard+soir | soir+début,,après+jour,Le jour qui suit le jour dont on parle — après indique la place du jour dans la suite. [codex]
+1451,influence,nom,f,raison+histoire,composition proposée,0.70,évolution,important+histoire | intestins+histoire,,penser+changer+manière,L’effet qu’on a sur la pensée ou la conduite de quelqu’un — changer indique l’effet produit. [codex]
 1452,fabrication,nom,f,conception,sens proche,0.82,conception,,,,
-1456,café,nom,m,boire+pain,composition proposée,0.58,restaurant,goûter+pain | boire+riz,,,
+1456,café,nom,m,boire+pain,composition proposée,0.58,restaurant,goûter+pain | boire+riz,,graine+chaud+eau,Une boisson préparée avec des grains de café — graine précise ce qui donne son goût à l’eau chaude. [codex]
 1460,intéressant,qualité,,important,sens proche,0.76,important,,,,
 1463,organiser,verbe,,préparer,sens proche,0.74,préparer,,,,
 1464,impossible,qualité,,difficile,sens proche,0.85,difficile,,,,
-1466,élire,verbe,,tuer+décider,composition proposée,0.60,nommer,naître+décider | gagner+décider,,,
-1472,représentant,nom,m,ensemble+signe,composition proposée,0.54,principal,étranger+partie | signe+partie,,,
-1473,oeuvre,nom,m,travail+histoire,composition proposée,0.51,conception,travail+lumière | travail+image,,,
-1474,jeunesse,nom,f,jeune+histoire,composition proposée,0.53,histoire,histoire+famille | jeune+campagne,,,
-1475,électronique,qualité,,utiliser+ensemble,composition proposée,0.69,électrique,utiliser+nouveau | outil+nouveau,,,
-1476,coin,nom,m,petit+endroit,composition proposée,0.56,endroit,endroit+côté | jardin+côté,,,
-1477,somme,nom,m,personne+argent,composition proposée,0.53,fraction,manière+argent | payer+manière,,,
+1466,élire,verbe,,tuer+décider,composition proposée,0.60,nommer,naître+décider | gagner+décider,,peuple+choisir,Choisir quelqu’un par un vote — peuple indique que le choix se fait collectivement. [codex]
+1472,représentant,nom,m,ensemble+signe,composition proposée,0.54,principal,étranger+partie | signe+partie,,peuple+parler+personne,Quelqu’un qui parle ou agit pour d’autres — peuple indique pour qui il parle. [codex]
+1473,oeuvre,nom,m,travail+histoire,composition proposée,0.51,conception,travail+lumière | travail+image,,faire+fruit,Ce que quelqu’un a créé par son travail — fruit désigne le résultat de la création. [codex]
+1474,jeunesse,nom,f,jeune+histoire,composition proposée,0.53,histoire,histoire+famille | jeune+campagne,,jeune+temps,Le temps de la vie avant l’âge mûr — jeune précise l’âge qui caractérise cette période. [codex]
+1475,électronique,qualité,,utiliser+ensemble,composition proposée,0.69,électrique,utiliser+nouveau | outil+nouveau,,?,« électron » n'est pas dans la liste — Il manque un repère précis pour les circuits électroniques. [codex]
+1476,coin,nom,m,petit+endroit,composition proposée,0.56,endroit,endroit+côté | jardin+côté,,bord+rencontrer+endroit,L’endroit où deux bords se rejoignent — rencontrer indique leur point de jonction. [codex]
+1477,somme,nom,m,personne+argent,composition proposée,0.53,fraction,manière+argent | payer+manière,,ensemble+ajouter+nombre,Le nombre obtenu en réunissant des quantités — ajouter indique comment on obtient le résultat. [codex]
 1479,apparaître,verbe,,ressembler,sens proche,0.72,ressembler,,,,
 1482,opposition,nom,f,réaction,sens proche,0.74,réaction,,,,
-1485,durable,qualité,,rapide+ensemble,composition proposée,0.58,conception,travail+rapide | paix+important,,,
-1486,immédiatement,qualité,,intestins+nouveau,composition proposée,0.74,lorsque,personne+nouveau | manière+nouveau,,,
-1487,cuir,nom,m,métal+chaussure,composition proposée,0.58,métal,noir+chaussure | métal+mouton,,,
-1488,chang,qualité,,changer+même,composition proposée,0.56,changer,changer+nouveau | chanter+même,,,
-1489,performance,nom,f,travail+saison,composition proposée,0.69,conception,travail+manière | saison+manière,,,
-1493,évidemment,qualité,,comprendre+même,composition proposée,0.86,toujours,sûr+même | même+beaucoup,,,
-1496,complexe,qualité,,langage+important,composition proposée,0.66,élément,profond+important | important+ensemble,,,
+1485,durable,qualité,,rapide+ensemble,composition proposée,0.58,conception,travail+rapide | paix+important,,temps+rester+fort,Qui garde son état longtemps — rester indique la continuité et fort la résistance. [codex]
+1486,immédiatement,qualité,,intestins+nouveau,composition proposée,0.74,lorsque,personne+nouveau | manière+nouveau,,sans+attendre+tôt,Tout de suite — sans attendre indique l’absence de délai. [codex]
+1487,cuir,nom,m,métal+chaussure,composition proposée,0.58,métal,noir+chaussure | métal+mouton,,animal+préparer+peau,Une peau animale préparée pour être utilisée — préparer indique ce qu’on fait de la peau. [codex]
+1488,chang,qualité,,changer+même,composition proposée,0.56,changer,changer+nouveau | chanter+même,,?,« chang » n'est pas dans la liste — La graphie ne permet pas d’identifier le mot avec certitude. [codex]
+1489,performance,nom,f,travail+saison,composition proposée,0.69,conception,travail+manière | saison+manière,,faire+réussir+fruit,Le résultat obtenu en accomplissant une tâche — fruit désigne le résultat de l’action. [codex]
+1493,évidemment,qualité,,comprendre+même,composition proposée,0.86,toujours,sûr+même | même+beaucoup,,voir+clair,D’une façon facile à comprendre ou à constater — clair indique que le fait se voit facilement. [codex]
+1496,complexe,qualité,,langage+important,composition proposée,0.66,élément,profond+important | important+ensemble,,partie+lier+difficile,Difficile à comprendre parce que de nombreuses parties se tiennent — lier indique que les parties dépendent les unes des autres. [codex]
 1500,certainement,qualité,,certain,dérivé,1.00,autant,,,,
-1502,patient,nom,m,malade+personne,composition proposée,0.68,médicament,malade+travail | personne+maladie,,,
-1504,conférence,nom,f,histoire+campagne,composition proposée,0.57,université,répondre+campagne | rencontrer+campagne,,,
-1505,scolaire,qualité,,école+important,composition proposée,0.57,école,école+ensemble | école+étranger,,,
-1506,passion,nom,f,joie+histoire,composition proposée,0.67,expérience,partager+histoire | histoire+esprit,,,
+1502,patient,nom,m,malade+personne,composition proposée,0.68,médicament,malade+travail | personne+maladie,,malade+recevoir+personne,Une personne qu’on soigne — recevoir indique que c’est cette personne qui reçoit les soins. [codex]
+1504,conférence,nom,f,histoire+campagne,composition proposée,0.57,université,répondre+campagne | rencontrer+campagne,,savoir+parler+fois,Une rencontre où une personne expose un sujet devant un public — parler indique ce qu’on y fait pour transmettre un savoir. [codex]
+1505,scolaire,qualité,,école+important,composition proposée,0.57,école,école+ensemble | école+étranger,,école+apprendre+prêt,Qui concerne l’apprentissage à l’école — école précise le cadre où l’on se prépare en apprenant. [codex]
+1506,passion,nom,f,joie+histoire,composition proposée,0.67,expérience,partager+histoire | histoire+esprit,,aimer+fort+joie,Un goût très fort pour une activité ou une chose — fort précise l’intensité de ce qu’on aime. [codex]
 1509,alimentation,nom,f,multiplication,sens proche,0.73,multiplication,,,,
 1515,terrasse,nom,f,table+jardin,composition proposée,0.69,jardin,jardin+chambre | toit+jardin,,,
 1519,faveur,nom,f,raison+campagne,composition proposée,0.57,contre,droit+campagne | raison+paix,,,
