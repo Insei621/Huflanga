@@ -2150,59 +2150,59 @@
 4637,amuser,verbe,,jouer+aimer,composition proposée,0.68,aimer,sortir+aimer | sauter+aimer,,rire+ǁa,Faire rire ou divertir quelqu’un — ǁa marque le fait de provoquer le rire. [codex]
 4638,légal,qualité,,loi+droit,composition proposée,0.50,droit,loi+seul | loi+étranger,,loi+accepter+sûr,Qui est permis par la loi — accepter indique l’autorisation. [codex]
 4639,sérieusement,qualité,,manière+beaucoup,composition proposée,0.78,seulement,intestins+beaucoup | intestins+même,,faire+important+sûr,"De façon appliquée, en prenant la chose au sérieux — important indique l’attention qu’on lui accorde. [codex]"
-4640,suprême,qualité,,peuple+premier,composition proposée,0.46,peuple,peuple+dernier | peuple+nouveau,,,
-4641,fermé,qualité,,fermer+étroit,composition proposée,0.64,fermer,fermer+vide | fermer+mouillé,,,
-4649,typique,qualité,,montagne+riche,composition proposée,0.57,semblable,riche+courbe | montagne+important,,,
+4640,suprême,qualité,,peuple+premier,composition proposée,0.46,peuple,peuple+dernier | peuple+nouveau,,haut+dernier,Placé au rang le plus élevé — dernier indique le terme de la montée. [codex]
+4641,fermé,qualité,,fermer+étroit,composition proposée,0.64,fermer,fermer+vide | fermer+mouillé,,fermer+dur,Qui ne laisse plus passer — dur indique la résistance à l’ouverture. [codex]
+4649,typique,qualité,,montagne+riche,composition proposée,0.57,semblable,riche+courbe | montagne+important,,famille+même,Qui présente les traits habituels de son groupe — même indique les traits communs. [codex]
 4650,encourager,verbe,,continuer,sens proche,0.75,continuer,,,,
-4651,inclinaison,nom,f,courbe+couleur,composition proposée,0.55,courbe,courbe+partie | courbe+heure,,,
-4653,défenseur,nom,m,combattre+homme,composition proposée,0.49,défendre,gauche+homme | homme+ennemi,,,
-4661,québécois,nom,m,premier+travail,composition proposée,0.38,scientifique,nouveau+travail | étranger+travail,,,
-4663,clôture,nom,f,fin+fenêtre,composition proposée,0.42,fin,porte+fin | table+fin,,,
+4651,inclinaison,nom,f,courbe+couleur,composition proposée,0.55,courbe,courbe+partie | courbe+heure,,bas+côté+nombre,La mesure de l’écart par rapport à une position droite — nombre mesure combien la chose penche. [codex]
+4653,défenseur,nom,m,combattre+homme,composition proposée,0.49,défendre,gauche+homme | homme+ennemi,,garder+combattre+personne,Quelqu’un qui protège une personne ou un camp — garder indique le but de sa lutte. [codex]
+4661,québécois,nom,m,premier+travail,composition proposée,0.38,scientifique,nouveau+travail | étranger+travail,,?,« québécois » n'est pas dans la liste — Il manque un repère propre au Québec. [codex]
+4663,clôture,nom,f,fin+fenêtre,composition proposée,0.42,fin,porte+fin | table+fin,,fermer+bord+mur,Une barrière qui entoure un terrain — bord indique où la barrière ferme l’espace. [codex]
 4665,résister,verbe,,combattre,sens proche,0.70,combattre,,,,
-4666,concurrent,nom,m,raison+marché,composition proposée,0.57,marché,important+marché | combattre+marché,,,
+4666,concurrent,nom,m,raison+marché,composition proposée,0.57,marché,important+marché | combattre+marché,,gagner+combattre+personne,Quelqu’un qui cherche à l’emporter sur les mêmes adversaires — gagner indique le but de la rivalité. [codex]
 4668,admettre,verbe,,reconnaître,sens proche,0.87,reconnaître,,,,
-4670,consentement,nom,m,droit+personne,composition proposée,0.70,seulement,droit+vêtement | droit+raison,,,
-4672,provisoire,qualité,,loi+nouveau,composition proposée,0.52,décision,loi+premier | partie+nouveau,,,
+4670,consentement,nom,m,droit+personne,composition proposée,0.70,seulement,droit+vêtement | droit+raison,,vouloir+accepter+mot,L’accord donné de son plein gré — vouloir précise la liberté du choix. [codex]
+4672,provisoire,qualité,,loi+nouveau,composition proposée,0.52,décision,loi+premier | partie+nouveau,,temps+court,Qui ne doit durer qu’un temps — court délimite la durée. [codex]
 4673,éditer,verbe,,écrire,sens proche,0.70,écrire,,,,
-4679,passionner,qualité,,,à composer,0.79,expérimenter,,,,
-4681,fabrique,verbe,,métal+construire,composition proposée,0.68,fabriquer,bois+construire | porte+construire,,,
-4682,continuité,nom,f,ensemble+raison,composition proposée,0.69,évolution,ensemble+manière | important+manière,,,
-4683,moulin,qualité,,village+petit,composition proposée,0.56,château,bois+petit | sel+petit,,,
-4690,encre,nom,f,papier+huile,composition proposée,0.58,papier,papier+eau | plume+papier,,,
+4679,passionner,qualité,,,à composer,0.79,expérimenter,,,?,« passionner » n'est pas dans la liste — Le CSV demande une qualité pour ce verbe. [codex]
+4681,fabrique,verbe,,métal+construire,composition proposée,0.68,fabriquer,bois+construire | porte+construire,,construire,Fabrique un objet ou une structure — construire indique la réalisation matérielle. [codex]
+4682,continuité,nom,f,ensemble+raison,composition proposée,0.69,évolution,ensemble+manière | important+manière,,temps+rester+manière,Le fait de se poursuivre sans interruption — rester indique la durée sans coupure. [codex]
+4683,moulin,qualité,,village+petit,composition proposée,0.56,château,bois+petit | sel+petit,,?,« moulin » n'est pas dans la liste — Le CSV attend une qualité pour ce nom. [codex]
+4690,encre,nom,f,papier+huile,composition proposée,0.58,papier,papier+eau | plume+papier,,écrire+noir+eau,Un liquide coloré qui sert à écrire — écrire en précise l’usage. [codex]
 4691,illustration,nom,f,conception,sens proche,0.77,conception,,,,
-4695,confier,verbe,,porter+demander,composition proposée,0.69,donner,travailler+demander | travailler+donner,,,
-4697,chœur,nom,m,chanter+mur,composition proposée,0.56,église,chanter+aile | voix+mur,,,
-4703,apre,nom,f,pou+hier,composition proposée,0.42,pou,pou+demain | pou+soir,,,
-4705,véritablement,qualité,,même+ensemble,composition proposée,0.80,seulement,manière+même | manière+important,,,
-4706,charte,nom,f,loi+feuille,composition proposée,0.51,loi,loi+campagne | ensemble+loi,,,
-4712,noble,qualité,,roi+riche,composition proposée,0.50,roi,roi+pauvre | père+riche,,,
+4695,confier,verbe,,porter+demander,composition proposée,0.69,donner,travailler+demander | travailler+donner,,garder+donner,Donner à quelqu’un quelque chose à garder ou à faire — garder précise la responsabilité donnée. [codex]
+4697,chœur,nom,m,chanter+mur,composition proposée,0.56,église,chanter+aile | voix+mur,,chanter+ensemble+personne,Un groupe de personnes qui chantent ensemble — ensemble précise leur façon de chanter. [codex]
+4703,apre,nom,f,pou+hier,composition proposée,0.42,pou,pou+demain | pou+soir,,?,« apre » n'est pas dans la liste — Le CSV exige un nom et le contexte manque. [codex]
+4705,véritablement,qualité,,même+ensemble,composition proposée,0.80,seulement,manière+même | manière+important,,être+vrai,"Dans la réalité, avec authenticité — vrai indique la réalité du fait. [codex]"
+4706,charte,nom,f,loi+feuille,composition proposée,0.51,loi,loi+campagne | ensemble+loi,,ensemble+écrire+loi,Un texte qui établit des principes communs — ensemble indique que les règles valent pour un groupe. [codex]
+4712,noble,qualité,,roi+riche,composition proposée,0.50,roi,roi+pauvre | père+riche,,roi+propre,Qui appartient à la noblesse — roi situe le rang dans la société de cour. [codex]
 4713,variation,nom,f,fraction,sens proche,0.81,fraction,,,,
-4714,porte-parole,nom,m,entendre+campagne,composition proposée,0.56,chef,devant+campagne | dernier+campagne,,,
+4714,porte-parole,nom,m,entendre+campagne,composition proposée,0.56,chef,devant+campagne | dernier+campagne,,peuple+dire+personne,Quelqu’un qui parle publiquement au nom d’autres — peuple désigne le groupe au nom duquel il parle. [codex]
 4715,attacher,verbe,,approcher,sens proche,0.77,approcher,,,,
 4717,acheteur,nom,m,vendeur,sens proche,0.81,vendeur,,,,
-4719,conjoint,nom,m,étranger+mari,composition proposée,0.59,parent,travail+mari | droit+mari,,,
-4723,particularité,nom,f,important+manière,composition proposée,0.69,conception,important+partie | ensemble+raison,,,
-4726,promenade,nom,f,route+jardin,composition proposée,0.62,plage,goûter+route | voyager+forêt,,,
-4730,satellite,nom,f,étoile+outil,composition proposée,0.49,capteur,étoile+marché | partir+nuage,,,
-4731,colle,verbe,,lisse+enlever,composition proposée,0.59,lisse,lisse+gratter | lisse+casser,,,
-4733,laser,qualité,,métal+rapide,composition proposée,0.52,capteur,couleur+rapide | arme+rapide,,,
-4734,manga,nom,m,aimer+livre,composition proposée,0.49,dessin,peu+livre | vrai+livre,,,
-4737,migrant,nom,m,étranger+milieu,composition proposée,0.51,étranger,étranger+peuple | étranger+pays,,,
+4719,conjoint,nom,m,étranger+mari,composition proposée,0.59,parent,travail+mari | droit+mari,,aimer+lier+personne,La personne liée à une autre par une union de couple — lier indique l’union. [codex]
+4723,particularité,nom,f,important+manière,composition proposée,0.69,conception,important+partie | ensemble+raison,,autre+important+côté,Un trait distinctif chez une chose — autre indique ce qui la distingue. [codex]
+4726,promenade,nom,f,route+jardin,composition proposée,0.62,plage,goûter+route | voyager+forêt,,marcher+calme+chemin,Un trajet à pied fait sans se presser — calme qualifie la marche. [codex]
+4730,satellite,nom,f,étoile+outil,composition proposée,0.49,capteur,étoile+marché | partir+nuage,,ciel+tourner+partie,Un corps ou un engin qui tourne autour d’un autre — tourner précise son mouvement. [codex]
+4731,colle,verbe,,lisse+enlever,composition proposée,0.59,lisse,lisse+gratter | lisse+casser,,lier+tenir,Attache des choses de façon qu’elles restent ensemble — lier indique le résultat de l’adhésion. [codex]
+4733,laser,qualité,,métal+rapide,composition proposée,0.52,capteur,couleur+rapide | arme+rapide,,?,« laser » n'est pas dans la liste — Il manque ce repère technique parmi les racines. [codex]
+4734,manga,nom,m,aimer+livre,composition proposée,0.49,dessin,peu+livre | vrai+livre,,?,« manga » n'est pas dans la liste — Les racines expriment la bande dessinée mais ne précisent pas son origine japonaise. [codex]
+4737,migrant,nom,m,étranger+milieu,composition proposée,0.51,étranger,étranger+peuple | étranger+pays,,vivre+partir+personne,Une personne qui part vivre ailleurs — vivre indique le but du déplacement. [codex]
 4740,honte,nom,f,peur,sens proche,0.73,peur,,,,
-4741,noix,nom,f,sucre+graine,composition proposée,0.52,graine,sucre+huile | lait+graine,,,
-4744,banlieue,nom,f,ville+voisin,composition proposée,0.67,ville,ville+école | ville+famille,,,
-4746,répartir,verbe,,partir+couvrir,composition proposée,0.70,diviser,couvrir+compter | remplir+partir,,,
+4741,noix,nom,f,sucre+graine,composition proposée,0.52,graine,sucre+huile | lait+graine,,dur+peau+fruit,Un fruit protégé par une coque dure — dur et peau décrivent sa coque. [codex]
+4744,banlieue,nom,f,ville+voisin,composition proposée,0.67,ville,ville+école | ville+famille,,ville+près+endroit,La zone urbaine qui entoure une grande ville — près situe la zone par rapport à la ville. [codex]
+4746,répartir,verbe,,partir+couvrir,composition proposée,0.70,diviser,couvrir+compter | remplir+partir,,partie+partager,Distribuer en plusieurs parts — partie indique le résultat du partage. [codex]
 4748,argument,nom,m,élément,sens proche,0.72,élément,,,,
-4749,république,nom,f,ville+peuple,composition proposée,0.63,capitale,peuple+guerre | peuple+partie,,,
-4751,sauvegarde,nom,f,utiliser+partie,composition proposée,0.56,conserver,réparer+partie | demander+partie,,,
+4749,république,nom,f,ville+peuple,composition proposée,0.63,capitale,peuple+guerre | peuple+partie,,peuple+loi+pays,Un État où le pouvoir n’est pas transmis par un monarque — peuple ordonne ce régime autour des citoyens. [codex]
+4751,sauvegarde,nom,f,utiliser+partie,composition proposée,0.56,conserver,réparer+partie | demander+partie,,même+garder+partie,Une copie conservée pour la retrouver en cas de perte — garder indique pourquoi la copie est conservée. [codex]
 4754,progresser,verbe,,évoluer,sens proche,0.84,évoluer,,,,
 4755,boulevard,nom,m,rue,sens proche,0.79,rue,,,,
-4757,entrepreneur,nom,m,étranger+travail,composition proposée,0.63,ingénieur,construire+travail | travailler+marché,,,
-4763,temporaire,qualité,,conduire+nouveau,composition proposée,0.60,soustraction,travail+étranger | conduire+étranger,,,
-4764,fier,qualité,,mentir+heureux,composition proposée,0.59,heureux,saluer+heureux | montrer+heureux,,,
+4757,entrepreneur,nom,m,étranger+travail,composition proposée,0.63,ingénieur,construire+travail | travailler+marché,,travailler+commencer+personne,Quelqu’un qui lance une activité économique — commencer indique l’initiative. [codex]
+4763,temporaire,qualité,,conduire+nouveau,composition proposée,0.60,soustraction,travail+étranger | conduire+étranger,,temps+rester+court,Destiné à durer un temps limité — court précise la durée. [codex]
+4764,fier,qualité,,mentir+heureux,composition proposée,0.59,heureux,saluer+heureux | montrer+heureux,,réussir+heureux,Qui éprouve du plaisir devant une réussite — réussir indique la cause du sentiment. [codex]
 4765,conversion,nom,f,soustraction,sens proche,0.72,soustraction,,,,
-4767,rigueur,nom,f,raison+esprit,composition proposée,0.56,preuve,travail+esprit | travail+raison,,,
-4770,toilette,nom,f,laver+chambre,composition proposée,0.58,chambre,vêtement+chambre | papier+chambre,,,
+4767,rigueur,nom,f,raison+esprit,composition proposée,0.56,preuve,travail+esprit | travail+raison,,loi+suivre+manière,Une manière exigeante de suivre des règles ou une méthode — suivre indique le respect de la règle. [codex]
+4770,toilette,nom,f,laver+chambre,composition proposée,0.58,chambre,vêtement+chambre | papier+chambre,,corps+laver+fois,Le fait de se nettoyer le corps — laver indique ce qu’on fait. [codex]
 4772,séminaire,nom,m,école+travail,composition proposée,0.59,université,premier+école | partir+école,,,
 4776,pub,nom,f,acheter+chose,composition proposée,0.35,oui,lire+chose | acheter+fête,,,
 4777,incapable,qualité,,difficile,sens proche,0.73,difficile,,,,
