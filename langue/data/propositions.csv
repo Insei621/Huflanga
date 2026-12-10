@@ -359,59 +359,59 @@
 1021,entretien,nom,m,réparer+travail,composition proposée,0.57,travail,ensemble+travail | couvrir+travail,,rencontrer+parler+fois,Une rencontre où des personnes parlent d’un sujet précis — fois désigne le moment de la conversation. [codex]
 1024,province,nom,f,ville+pays,composition proposée,0.69,capitale,ville+partie | ville+rivière,,pays+terre+partie,Une région d’un pays — partie désigne une portion du territoire. [codex]
 1025,fonds,nom,m,marché+argent,composition proposée,0.45,argent,pays+argent | ensemble+argent,,garder+argent,Une somme mise de côté pour un usage — garder précise que l’argent constitue une réserve. [codex]
-1029,supérieur,nom,m,faible+dessous,composition proposée,0.55,égal,important+dessous | haut+travail,,,
-1030,agréable,qualité,,facile+calme,composition proposée,0.63,calme,facile+doux | facile+beau,,,
-1032,championnat,nom,m,saison+poule,composition proposée,0.62,saison,saison+pays | saison+monde,,,
+1029,supérieur,nom,m,faible+dessous,composition proposée,0.55,égal,important+dessous | haut+travail,,travailler+haut+personne,Une personne qui exerce une autorité plus élevée au travail — haut indique sa place dans la hiérarchie. [codex]
+1030,agréable,qualité,,facile+calme,composition proposée,0.63,calme,facile+doux | facile+beau,,ressentir+bon,Qui fait éprouver une sensation plaisante — ressentir précise le sens de bon. [codex]
+1032,championnat,nom,m,saison+poule,composition proposée,0.62,saison,saison+pays | saison+monde,,jouer+gagner+saison,Une série d’épreuves qui désigne un champion — saison indique la durée sur laquelle se répartissent les épreuves. [codex]
 1036,approche,nom,f,approcher,dérivé,1.00,conception,,,,
-1039,importance,nom,f,important+partie,composition proposée,0.76,important,important+manière | important+raison,,,
-1040,honneur,nom,m,heureux+épouse,composition proposée,0.42,heureux,remercier+épouse | heureux+nom,,,
-1043,domicile,nom,m,étranger+maison,composition proposée,0.44,téléphone,compter+maison | demander+maison,,,
-1047,bande,nom,f,queue+image,composition proposée,0.42,pièce,image+corde | queue+couleur,,,
+1039,importance,nom,f,important+partie,composition proposée,0.76,important,important+manière | important+raison,,compter+grand+côté,Le poids qu’une chose a dans une situation — grand précise que cet aspect compte beaucoup. [codex]
+1040,honneur,nom,m,heureux+épouse,composition proposée,0.42,heureux,remercier+épouse | heureux+nom,,bon+nom,L’estime qu’une personne reçoit pour sa conduite — nom représente la réputation. [codex]
+1043,domicile,nom,m,étranger+maison,composition proposée,0.44,téléphone,compter+maison | demander+maison,,vivre+maison,Le lieu où une personne habite — vivre précise l’usage de la maison. [codex]
+1047,bande,nom,f,queue+image,composition proposée,0.42,pièce,image+corde | queue+couleur,,mince+long+partie,Un morceau long et étroit — partie désigne le morceau et long sa forme. [codex]
 1050,lutte,nom,f,lutter,dérivé,1.00,lutter,,,,
-1051,assurance,nom,f,ensemble+maladie,composition proposée,0.61,information,étranger+maladie | permettre+maladie,,,
+1051,assurance,nom,f,ensemble+maladie,composition proposée,0.61,information,étranger+maladie | permettre+maladie,,promettre+garder+raison,Un engagement qui protège des conséquences d’un dommage — promettre indique le fondement de cette protection. [codex]
 1052,présenter,verbe,,montrer,sens proche,0.77,montrer,,,,
-1053,avenir,nom,m,ensemble+demain,composition proposée,0.58,instant,esprit+demain | devenir+demain,,,
-1054,football,nom,m,saison+monde,composition proposée,0.39,saison,jouer+saison | saison+milieu,,,
+1053,avenir,nom,m,ensemble+demain,composition proposée,0.58,instant,esprit+demain | devenir+demain,,venir+temps,Le temps qui viendra plus tard — venir indique où se situe ce temps. [codex]
+1054,football,nom,m,saison+monde,composition proposée,0.39,saison,jouer+saison | saison+milieu,,pied+jouer+fois,Un jeu où deux équipes marquent avec un ballon joué surtout au pied — pied précise comment on joue. [codex]
 1057,fonctionnement,nom,m,conception,sens proche,0.76,conception,,,,
 1059,consommation,nom,f,multiplication,sens proche,0.76,multiplication,,,,
-1060,lundi,nom,m,matin+hier,composition proposée,0.69,matin,mois+hier | soir+hier,,,
-1062,justice,nom,f,paix+loi,composition proposée,0.60,vérité,droit+paix | peuple+loi,,,
-1063,respect,nom,m,accepter+travail,composition proposée,0.54,reconnaître,droit+travail | travail+esprit,,,
+1060,lundi,nom,m,matin+hier,composition proposée,0.69,matin,mois+hier | soir+hier,,?,« lundi » n'est pas dans la liste — Il faut pouvoir identifier ce jour dans la semaine. [codex]
+1062,justice,nom,f,paix+loi,composition proposée,0.60,vérité,droit+paix | peuple+loi,,loi+bon+manière,Le fait de donner à chacun ce qui lui revient — loi et bon expriment ce qui règle équitablement l’action. [codex]
+1063,respect,nom,m,accepter+travail,composition proposée,0.54,reconnaître,droit+travail | travail+esprit,,personne+bon+manière,Une façon d’agir qui tient compte de l’autre — bon qualifie la manière de traiter une personne. [codex]
 1065,croissance,nom,f,évolution,sens proche,0.78,évolution,,,,
-1070,participer,verbe,,répondre+préparer,composition proposée,0.65,mener,préparer+partager | répondre+partager,,,
-1071,ouest,nom,m,près+rivière,composition proposée,0.59,rivière,ville+rivière | village+rivière,,,
-1074,distance,nom,f,courbe+manière,composition proposée,0.67,vitesse,route+manière | courbe+partie,,,
+1070,participer,verbe,,répondre+préparer,composition proposée,0.65,mener,préparer+partager | répondre+partager,,partie+prendre,Faire sa part dans une activité commune — prendre sa partie revient à s’engager dans l’activité. [codex]
+1071,ouest,nom,m,près+rivière,composition proposée,0.59,rivière,ville+rivière | village+rivière,,soleil+descendre+côté,La direction où le soleil se couche — descendre indique le mouvement du soleil en fin de jour. [codex]
+1074,distance,nom,f,courbe+manière,composition proposée,0.67,vitesse,route+manière | courbe+partie,,entre+endroit+nombre,La mesure de l’écart entre deux lieux — nombre mesure ce qui sépare les lieux. [codex]
 1076,avancer,verbe,,revenir,sens proche,0.78,revenir,,,,
-1077,inscription,nom,f,recevoir+partie,composition proposée,0.67,information,demander+partie | remplir+partie,,,
+1077,inscription,nom,f,recevoir+partie,composition proposée,0.67,information,demander+partie | remplir+partie,,entrer+écrire+nom,Le nom qu’on ajoute à une liste pour admettre quelqu’un — nom est ce qu’on écrit pour enregistrer l’entrée. [codex]
 1081,réalisation,nom,f,conception,sens proche,0.86,conception,,,,
 1082,composer,verbe,,produire,sens proche,0.76,produire,,,,
-1083,participe,verbe,,signe+partir,composition proposée,0.47,cours,signe+préparer | signe+travailler,,,
-1086,étape,nom,f,route+année,composition proposée,0.50,journée,semaine+partie | semaine+route,,,
-1090,critique,qualité,,histoire+propre,composition proposée,0.72,scientifique,histoire+important | langage+important,,,
+1083,participe,verbe,,signe+partir,composition proposée,0.47,cours,signe+préparer | signe+travailler,,partie+prendre,Prend part à une activité commune — prendre sa partie indique qu’elle s’engage dans l’activité. [codex]
+1086,étape,nom,f,route+année,composition proposée,0.50,journée,semaine+partie | semaine+route,,passer+partie,Une des parties successives d’un parcours — partie désigne ce qu’on traverse en avançant. [codex]
+1090,critique,qualité,,histoire+propre,composition proposée,0.72,scientifique,histoire+important | langage+important,,penser+vrai,Qui examine les défauts et les qualités d’une chose — penser indique l’examen et vrai le souci de juger juste. [codex]
 1091,opération,nom,f,soustraction,sens proche,0.71,soustraction,,,,
-1092,document,nom,m,ensemble+livre,composition proposée,0.67,information,outil+livre | important+livre,,,
-1096,tableau,nom,m,courbe+livre,composition proposée,0.50,dessin,livre+dessous | livre+fenêtre,,,
-1100,maximum,qualité,,permettre+faible,composition proposée,0.49,environ,nombre+faible | compter+faible,,,
-1106,média,nom,m,outil+langage,composition proposée,0.61,internet,outil+marché | outil+monde,,,
-1107,partenaire,nom,m,rencontrer+outil,composition proposée,0.54,recherche,rencontrer+vêtement | rencontrer+personne,,,
-1110,événement,nom,m,ensemble+histoire,composition proposée,0.65,mouvement,ensemble+vêtement | ensemble+campagne,,,
-1114,location,nom,f,ensemble+voiture,composition proposée,0.63,transport,voiture+travail | permettre+voiture,,,
-1121,direct,qualité,,dehors+rapide,composition proposée,0.48,internet,rapide+libre | rapide+premier,,,
-1123,piscine,nom,f,voiture+jardin,composition proposée,0.68,plage,nager+jardin | jardin+chambre,,,
-1125,magnifique,qualité,,montagne+beau,composition proposée,0.65,beau,fleur+beau | jardin+beau,,,
-1126,différence,nom,f,comprendre+partie,composition proposée,0.72,différent,comprendre+manière | faible+manière,,,
-1127,montant,nom,m,verser+nombre,composition proposée,0.51,addition,payer+nombre | nombre+argent,,,
-1129,limite,nom,f,courbe+raison,composition proposée,0.55,soustraction,faible+raison | faible+partie,,,
-1130,défense,nom,f,combattre+campagne,composition proposée,0.66,défendre,combattre+partie | combattre+guerre,,,
-1132,musée,nom,m,ville+jardin,composition proposée,0.54,bibliothèque,village+jardin | jardin+histoire,,,
-1133,agence,nom,f,école+campagne,composition proposée,0.52,information,étranger+campagne | étranger+école,,,
+1092,document,nom,m,ensemble+livre,composition proposée,0.67,information,outil+livre | important+livre,,savoir+écrire+papier,Un écrit qui garde ou transmet des renseignements — papier désigne le support de l’information écrite. [codex]
+1096,tableau,nom,m,courbe+livre,composition proposée,0.50,dessin,livre+dessous | livre+fenêtre,,montrer+image+bois,Un panneau où l’on écrit ou montre quelque chose — bois représente le support qui présente le contenu. [codex]
+1100,maximum,qualité,,permettre+faible,composition proposée,0.49,environ,nombre+faible | compter+faible,,nombre+dernier+haut,Aussi haut que possible sur une échelle — dernier indique qu’on atteint l’extrémité haute. [codex]
+1106,média,nom,m,outil+langage,composition proposée,0.61,internet,outil+marché | outil+monde,,peuple+dire+manière,Un moyen de transmettre des informations à beaucoup de gens — manière indique le moyen de diffuser. [codex]
+1107,partenaire,nom,m,rencontrer+outil,composition proposée,0.54,recherche,rencontrer+vêtement | rencontrer+personne,,faire+ensemble+personne,Quelqu’un avec qui on mène une activité — ensemble indique que l’activité se fait à plusieurs. [codex]
+1110,événement,nom,m,ensemble+histoire,composition proposée,0.65,mouvement,ensemble+vêtement | ensemble+campagne,,important+arriver+fois,Ce qui arrive et mérite qu’on en parle — important distingue cette occurrence. [codex]
+1114,location,nom,f,ensemble+voiture,composition proposée,0.63,transport,voiture+travail | permettre+voiture,,payer+utiliser+temps,Le droit d’utiliser quelque chose pour un temps en payant — temps précise que l’usage est temporaire. [codex]
+1121,direct,qualité,,dehors+rapide,composition proposée,0.48,internet,rapide+libre | rapide+premier,,passer+droit,Qui va droit au but ou sans intermédiaire — droit indique l’absence de détour. [codex]
+1123,piscine,nom,f,voiture+jardin,composition proposée,0.68,plage,nager+jardin | jardin+chambre,,nager+eau+trou,Un bassin rempli d’eau où l’on nage — trou représente le bassin qui contient l’eau. [codex]
+1125,magnifique,qualité,,montagne+beau,composition proposée,0.65,beau,fleur+beau | jardin+beau,,très+beau,D’une très grande beauté — très renforce beau. [codex]
+1126,différence,nom,f,comprendre+partie,composition proposée,0.72,différent,comprendre+manière | faible+manière,,ressembler+non+côté,Ce par quoi deux choses se distinguent — côté désigne l’aspect où elles ne se ressemblent pas. [codex]
+1127,montant,nom,m,verser+nombre,composition proposée,0.51,addition,payer+nombre | nombre+argent,,argent+nombre,Le nombre qui indique une somme d’argent — argent précise ce que le nombre mesure. [codex]
+1129,limite,nom,f,courbe+raison,composition proposée,0.55,soustraction,faible+raison | faible+partie,,finir+bord,L’endroit où quelque chose s’arrête — bord marque le point au-delà duquel ça ne continue pas. [codex]
+1130,défense,nom,f,combattre+campagne,composition proposée,0.66,défendre,combattre+partie | combattre+guerre,,combattre+garder+manière,L’action de protéger contre une attaque — combattre précise la situation de la protection. [codex]
+1132,musée,nom,m,ville+jardin,composition proposée,0.54,bibliothèque,village+jardin | jardin+histoire,,garder+montrer+maison,Un bâtiment où l’on conserve et montre des objets importants — garder et montrer indiquent ses deux fonctions. [codex]
+1133,agence,nom,f,école+campagne,composition proposée,0.52,information,étranger+campagne | étranger+école,,aider+travailler+endroit,Un bureau qui fournit un service précis — endroit représente le lieu où le service est assuré. [codex]
 1134,compétence,nom,f,technique,sens proche,0.71,technique,,,,
-1135,idéal,qualité,,facile+beau,composition proposée,0.54,facile,permettre+beau | facile+bon,,,
-1139,absence,nom,f,travail+raison,composition proposée,0.62,multiplication,faible+raison | autre+raison,,,
+1135,idéal,qualité,,facile+beau,composition proposée,0.54,facile,permettre+beau | facile+bon,,vouloir+premier+bon,Qui correspond à ce qu’on peut souhaiter de mieux — premier place ce qui est bon au-dessus des autres choix. [codex]
+1139,absence,nom,f,travail+raison,composition proposée,0.62,multiplication,faible+raison | autre+raison,,sans+être+endroit,Le fait de ne pas être là — endroit indique le lieu où la personne manque. [codex]
 1140,utilisateur,nom,m,ordinateur,sens proche,0.72,ordinateur,,,,
 1141,existence,nom,f,évolution,sens proche,0.71,évolution,,,,
-1144,perte,nom,f,perdre+maladie,composition proposée,0.53,faible,faible+maladie | perdre+douleur,,,
-1145,repas,nom,m,goûter+nourriture,composition proposée,0.62,goûter,goûter+soir | goûter+semaine,,,
+1144,perte,nom,f,perdre+maladie,composition proposée,0.53,faible,faible+maladie | perdre+douleur,,perdre+fois,Le fait de ne plus avoir quelque chose — fois indique l’occasion où l’on perd la chose. [codex]
+1145,repas,nom,m,goûter+nourriture,composition proposée,0.62,goûter,goûter+soir | goûter+semaine,,manger+fois,Un moment où l’on mange — fois désigne le moment consacré à manger. [codex]
 1147,classement,nom,m,ensemble+saison,composition proposée,0.60,division,saison+nombre | nombre+partie,,,
 1148,enquête,nom,f,histoire+campagne,composition proposée,0.59,analyse,travail+campagne | campagne+manière,,,
 1150,attaque,nom,f,attaquer,dérivé,1.00,attaquer,,,,
