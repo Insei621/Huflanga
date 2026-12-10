@@ -831,70 +831,70 @@
 1985,bilan,nom,m,travail+début,composition proposée,0.57,résultat,travail+mois | travail+année,,finir+compter+papier,Un document qui résume les résultats obtenus — finir indique qu’on compte les résultats au terme de l’activité. [codex]
 1989,cesse,nom,f,vouloir+manière,composition proposée,0.52,vouloir,vouloir+raison | vouloir+histoire,,?,"la tête « finir » est un(e) verbe, il faut un(e) nom — Le CSV demande un nom pour cette forme verbale. [codex]"
 1990,indiquer,verbe,,expliquer,sens proche,0.77,expliquer,,,,
-1991,examen,nom,m,travail+jour,composition proposée,0.48,analyse,travail+loi | demander+travail,,,
+1991,examen,nom,m,travail+jour,composition proposée,0.48,analyse,travail+loi | demander+travail,,savoir+essayer+fois,Une épreuve qui sert à vérifier ce que quelqu’un sait — essayer précise le but de l’épreuve. [codex]
 1995,proposition,nom,f,décision,sens proche,0.75,décision,,,,
-2001,tissu,nom,m,vêtement+métal,composition proposée,0.62,vêtement,vêtement+papier | épais+vêtement,,,
-2005,sympa,qualité,,bon+beau,composition proposée,0.63,joli,facile+beau | beau+sûr,,,
+2001,tissu,nom,m,vêtement+métal,composition proposée,0.62,vêtement,vêtement+papier | épais+vêtement,,corde+coudre+partie,Une matière souple faite de fils assemblés — corde représente les fils et indique les éléments qui forment cette matière. [codex]
+2005,sympa,qualité,,bon+beau,composition proposée,0.63,joli,facile+beau | beau+sûr,,aimer+facile,Qui plaît par sa façon agréable d’être — facile indique qu’on apprécie la personne sans effort. [codex]
 2010,indispensable,qualité,,important,sens proche,0.75,important,,,,
 2012,après-midi,nom,m,matinée,sens proche,0.83,matinée,,,,
 2013,formule,nom,f,méthode,sens proche,0.70,méthode,,,,
 2014,superbe,qualité,,joli,sens proche,0.74,joli,,,,
-2018,tourisme,nom,m,montagne+marché,composition proposée,0.52,transport,ville+marché | village+marché,,,
+2018,tourisme,nom,m,montagne+marché,composition proposée,0.52,transport,ville+marché | village+marché,,voyager+voir+manière,Le fait de voyager pour découvrir des lieux — voir désigne le but de cette manière de voyager. [codex]
 2021,former,verbe,,créer,sens proche,0.74,créer,,,,
-2023,catholique,qualité,,peuple+étranger,composition proposée,0.55,scientifique,peuple+important | histoire+étranger,,,
+2023,catholique,qualité,,peuple+étranger,composition proposée,0.55,scientifique,peuple+important | histoire+étranger,,?,« catholique » n'est pas dans la liste — Les racines disponibles ne distinguent pas cette confession. [codex]
 2028,respecter,verbe,,reconnaître,sens proche,0.70,reconnaître,,,,
-2029,confortable,qualité,,vêtement+calme,composition proposée,0.61,vêtement,chaussure+calme | vêtement+facile,,,
+2029,confortable,qualité,,vêtement+calme,composition proposée,0.61,vêtement,chaussure+calme | vêtement+facile,,corps+doux,Qui permet au corps de se sentir à l’aise — doux décrit la sensation corporelle. [codex]
 2030,composition,nom,f,conception,sens proche,0.80,conception,,,,
-2032,plastique,qualité,,métal+lisse,composition proposée,0.72,métal,métal+tranchant | métal+épais,,,
+2032,plastique,qualité,,métal+lisse,composition proposée,0.72,métal,métal+tranchant | métal+épais,,?,« plastique » n'est pas dans la liste — Il manque un repère qui distingue cette matière. [codex]
 2033,marquer,verbe,,montrer,sens proche,0.71,montrer,,,,
-2034,réforme,nom,f,loi+campagne,composition proposée,0.63,décision,nouveau+loi | travail+loi,,,
-2035,hommage,nom,m,remercier+histoire,composition proposée,0.44,chanteur,saluer+histoire | remercier+épouse,,,
+2034,réforme,nom,f,loi+campagne,composition proposée,0.63,décision,nouveau+loi | travail+loi,,loi+changer+manière,Un changement pour refaire autrement des règles ou une organisation — loi indique ce qu’on change. [codex]
+2035,hommage,nom,m,remercier+histoire,composition proposée,0.44,chanteur,saluer+histoire | remercier+épouse,,bon+nom+mot,Des paroles qui montrent l’estime qu’on porte à quelqu’un — mot désigne ce qu’on dit pour l’honorer. [codex]
 2036,emplacement,nom,m,bâtiment,sens proche,0.72,bâtiment,,,,
 2037,parti,nom,m,partir,dérivé,1.00,mouvement,,,,
-2038,sexy,qualité,,femme+chaud,composition proposée,0.50,mignon,femme+mince | sucer+mince,,,
-2043,municipalité,nom,f,ville+loi,composition proposée,0.62,ville,ville+partie | ensemble+ville,,,
-2045,décès,nom,m,épouse+maladie,composition proposée,0.62,mort,père+maladie | mari+maladie,,,
+2038,sexy,qualité,,femme+chaud,composition proposée,0.50,mignon,femme+mince | sucer+mince,,corps+vouloir+beau,Qui suscite une attirance physique — beau désigne l’apparence qui suscite l’envie. [codex]
+2043,municipalité,nom,f,ville+loi,composition proposée,0.62,ville,ville+partie | ensemble+ville,,ville+loi+personne,Les personnes qui administrent une commune — ville situe le groupe et loi sa charge. [codex]
+2045,décès,nom,m,épouse+maladie,composition proposée,0.62,mort,père+maladie | mari+maladie,,mourir+fois,Le moment où une personne meurt — fois désigne l’événement. [codex]
 2050,restauration,nom,f,conception,sens proche,0.73,conception,,,,
-2051,décret,nom,m,loi+nom,composition proposée,0.69,loi,loi+roi | loi+début,,,
+2051,décret,nom,m,loi+nom,composition proposée,0.69,loi,loi+roi | loi+début,,décider+écrire+loi,Une règle écrite prise par une autorité — décider indique l’acte officiel avant l’écriture. [codex]
 2052,autorisation,nom,f,information,sens proche,0.75,information,,,,
-2054,précis,qualité,,important+clair,composition proposée,0.62,différent,connaître+clair | ensemble+clair,,,
-2057,culturel,qualité,,ville+important,composition proposée,0.58,scientifique,ville+ensemble | histoire+important,,,
+2054,précis,qualité,,important+clair,composition proposée,0.62,différent,connaître+clair | ensemble+clair,,signe+vrai+clair,Qui donne exactement l’information nécessaire — clair décrit une indication bien déterminée. [codex]
+2057,culturel,qualité,,ville+important,composition proposée,0.58,scientifique,ville+ensemble | histoire+important,,peuple+vivre+propre,Qui se rapporte aux pratiques et aux œuvres d’un peuple — peuple précise le groupe dont proviennent ces pratiques. [codex]
 2058,représentation,nom,f,conception,sens proche,0.78,conception,,,,
-2059,chapitre,nom,m,livre+loi,composition proposée,0.58,livre,livre+mois | livre+partie,,,
-2062,indépendance,nom,f,ensemble+guerre,composition proposée,0.67,liberté,étranger+paix | étranger+guerre,,,
-2067,arabe,qualité,,langue+étranger,composition proposée,0.47,langue,langue+noir | langue+riche,,,
+2059,chapitre,nom,m,livre+loi,composition proposée,0.58,livre,livre+mois | livre+partie,,livre+partie,Une grande section d’un livre — partie indique qu’elle appartient au livre. [codex]
+2062,indépendance,nom,f,ensemble+guerre,composition proposée,0.67,liberté,étranger+paix | étranger+guerre,,libre+vivre+manière,Le fait de pouvoir décider et agir par soi-même — libre indique l’absence de dépendance. [codex]
+2067,arabe,qualité,,langue+étranger,composition proposée,0.47,langue,langue+noir | langue+riche,,?,« arabe » n'est pas dans la liste — Les racines disponibles ne distinguent pas cette identité. [codex]
 2069,soutenir,verbe,,défendre,sens proche,0.82,défendre,,,,
 2070,engager,verbe,,mener,sens proche,0.72,mener,,,,
-2075,tarif,nom,m,payer+marché,composition proposée,0.45,frais,payer+nombre | nombre+marché,,,
-2076,supplémentaire,qualité,,permettre+faible,composition proposée,0.64,addition,ajouter+important | nouveau+faible,,,
-2078,léger,qualité,,lourd+doux,composition proposée,0.63,lourd,épais+lourd | lourd+lisse,,,
+2075,tarif,nom,m,payer+marché,composition proposée,0.45,frais,payer+nombre | nombre+marché,,payer+décider+nombre,Le prix annoncé pour un bien ou un service — nombre exprime la somme à payer. [codex]
+2076,supplémentaire,qualité,,permettre+faible,composition proposée,0.64,addition,ajouter+important | nouveau+faible,,ajouter+autre,Qui vient s’ajouter à ce qu’il y a déjà — ajouter précise la relation avec l’ensemble existant. [codex]
+2078,léger,qualité,,lourd+doux,composition proposée,0.63,lourd,épais+lourd | lourd+lisse,,sans+lourd,Qui pèse peu — sans indique le faible poids. [codex]
 2079,empêcher,verbe,,arrêter,sens proche,0.73,arrêter,,,,
-2080,comté,nom,m,épouse+village,composition proposée,0.45,village,village+roi | ville+roi,,,
-2084,connexion,nom,f,utiliser+fenêtre,composition proposée,0.58,internet,utiliser+manière | manière+fenêtre,,,
-2085,institution,nom,f,école+manière,composition proposée,0.69,information,ensemble+loi | ensemble+école,,,
-2086,bref,qualité,,peu+bon,composition proposée,0.47,oui,vrai+peu | vrai+bon,,,
+2080,comté,nom,m,épouse+village,composition proposée,0.45,village,village+roi | ville+roi,,loi+pays+partie,Une division du territoire appelée comté — partie désigne la division administrative. [codex]
+2084,connexion,nom,f,utiliser+fenêtre,composition proposée,0.58,internet,utiliser+manière | manière+fenêtre,,lier+chemin,Une liaison qui permet de passer ou de communiquer — lier précise la fonction du chemin. [codex]
+2085,institution,nom,f,école+manière,composition proposée,0.69,information,ensemble+loi | ensemble+école,,loi+ensemble+personne,Un organisme établi pour remplir une fonction publique — loi indique que le groupe a une fonction reconnue. [codex]
+2086,bref,qualité,,peu+bon,composition proposée,0.47,oui,vrai+peu | vrai+bon,,dire+court,Exprimé en peu de mots — court mesure la longueur du propos. [codex]
 2088,dépendre,verbe,,considérer,sens proche,0.73,considérer,,,,
-2090,lux,qualité,,lumière+clair,composition proposée,0.32,lampe,lumière+près | lumière+calme,,,
+2090,lux,qualité,,lumière+clair,composition proposée,0.32,lampe,lumière+près | lumière+calme,,?,« lux » n'est pas dans la liste — Il faudrait confirmer le sens et identifier l’unité. [codex]
 2091,exécution,nom,f,soustraction,sens proche,0.71,soustraction,,,,
-2092,truc,nom,m,cochon+chose,composition proposée,0.57,pareil,sale+chose | vrai+chose,,,
-2094,attente,nom,f,attendre+temps,composition proposée,0.63,attendre,attendre+heure | attendre+personne,,,
-2096,transfert,nom,m,partir+travail,composition proposée,0.69,transport,utiliser+travail | conduire+travail,,,
+2092,truc,nom,m,cochon+chose,composition proposée,0.57,pareil,sale+chose | vrai+chose,,chose,Une chose dont on ne précise pas le nom — chose donne ce sens familier. [codex]
+2094,attente,nom,f,attendre+temps,composition proposée,0.63,attendre,attendre+heure | attendre+personne,,attendre+temps,Le temps passé à attendre — attendre indique à quoi est consacré ce temps. [codex]
+2096,transfert,nom,m,partir+travail,composition proposée,0.69,transport,utiliser+travail | conduire+travail,,porter+changer+endroit,Le déplacement d’une chose vers un autre lieu ou destinataire — changer indique que l’endroit n’est plus le même. [codex]
 2100,obligation,nom,f,soustraction,sens proche,0.71,soustraction,,,,
 2101,associer,verbe,,ajouter,sens proche,0.73,ajouter,,,,
-2102,employé,nom,m,étranger+travail,composition proposée,0.54,ouvrier,important+travail | utiliser+travail,,,
-2103,suisse,qualité,,couteau+étranger,composition proposée,0.39,étranger,étranger+nouveau | étranger+premier,,,
-2104,concurrence,nom,f,raison+marché,composition proposée,0.66,pression,marché+manière | personne+marché,,,
+2102,employé,nom,m,étranger+travail,composition proposée,0.54,ouvrier,important+travail | utiliser+travail,,travailler+payer+personne,Quelqu’un qu’on paie pour faire un travail — payer indique la relation de travail. [codex]
+2103,suisse,qualité,,couteau+étranger,composition proposée,0.39,étranger,étranger+nouveau | étranger+premier,,?,« suisse » n'est pas dans la liste — Il manque un repère propre à la Suisse. [codex]
+2104,concurrence,nom,f,raison+marché,composition proposée,0.66,pression,marché+manière | personne+marché,,vendre+gagner+manière,La rivalité entre ceux qui cherchent à vendre aux mêmes clients — gagner indique le but de la rivalité. [codex]
 2105,aménagement,nom,m,conception,sens proche,0.70,conception,,,,
-2106,relatif,qualité,,loi+important,composition proposée,0.48,multiplication,important+droit | travail+important,,,
+2106,relatif,qualité,,loi+important,composition proposée,0.48,multiplication,important+droit | travail+important,,changer+autre,Qui se comprend par rapport à autre chose — autre indique le repère qui détermine la valeur. [codex]
 2107,travailleur,nom,m,travail,sens proche,0.75,travail,,,,
-2108,graphique,qualité,,image+ensemble,composition proposée,0.66,conception,image+important | image+propre,,,
-2109,bassin,nom,m,rivière+milieu,composition proposée,0.59,fleuve,village+eau | rivière+jardin,,,
-2111,télécharger,verbe,,utiliser+lire,composition proposée,0.62,utiliser,utiliser+envoyer | lire+envoyer,,,
-2114,automobile,nom,f,voiture+marché,composition proposée,0.60,électrique,nouveau+voiture | important+voiture,,,
+2108,graphique,qualité,,image+ensemble,composition proposée,0.66,conception,image+important | image+propre,,image+montrer+clair,Qui rend une information visible par des formes et des traits — image précise le moyen de rendre l’information claire. [codex]
+2109,bassin,nom,m,rivière+milieu,composition proposée,0.59,fleuve,village+eau | rivière+jardin,,eau+garder+trou,Un creux qui retient de l’eau — garder indique ce que fait la cavité. [codex]
+2111,télécharger,verbe,,utiliser+lire,composition proposée,0.62,utiliser,utiliser+envoyer | lire+envoyer,,outil+recevoir,Recevoir un fichier et le copier sur son appareil — recevoir exprime le mouvement vers l’appareil. [codex]
+2114,automobile,nom,f,voiture+marché,composition proposée,0.60,électrique,nouveau+voiture | important+voiture,,roue+conduire+voiture,Un véhicule à moteur qu’on conduit sur la route — conduire indique son mode d’usage. [codex]
 2116,acier,nom,m,métal,sens proche,0.78,métal,,,,
-2117,belge,qualité,,premier+jeune,composition proposée,0.30,ouvrier,étranger+jeune | étranger+premier,,,
-2118,charme,nom,m,calme+fleur,composition proposée,0.61,beauté,calme+vêtement | calme+jardin,,,
-2120,potentiel,nom,m,important+champ,composition proposée,0.60,important,important+marché | important+outil,,,
+2117,belge,qualité,,premier+jeune,composition proposée,0.30,ouvrier,étranger+jeune | étranger+premier,,?,« belge » n'est pas dans la liste — Il manque un repère propre à la Belgique. [codex]
+2118,charme,nom,m,calme+fleur,composition proposée,0.61,beauté,calme+vêtement | calme+jardin,,aimer+tirer+raison,Ce qui attire et plaît chez quelqu’un ou quelque chose — raison désigne ce qui suscite l’attirance. [codex]
+2120,potentiel,nom,m,important+champ,composition proposée,0.60,important,important+marché | important+outil,,devenir+fort+côté,Ce qu’une personne ou une chose pourrait réussir ou devenir — devenir indique une force qui peut se développer. [codex]
 2121,révolution,nom,f,évolution,sens proche,0.73,évolution,,,,
 2123,arrondissement,nom,m,ensemble+ville,composition proposée,0.60,bâtiment,ville+partie | compter+ville,,,
 2126,amélioration,nom,f,évolution,sens proche,0.83,évolution,,,,
