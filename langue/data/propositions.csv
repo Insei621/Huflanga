@@ -18,7 +18,7 @@
 182,exemple,nom,m,même+outil,composition proposée,0.59,élément,autre+outil | important+image,,comprendre+idée,Un cas concret qui aide à comprendre — idée est ce qu’on donne pour éclairer une explication. [codex]
 183,qualité,nom,f,travail+couleur,composition proposée,0.67,conception,ensemble+couleur | ensemble+nourriture,,bon+côté,Ce qu’il y a de bon chez quelqu’un ou dans quelque chose — côté désigne un aspect positif. [codex]
 185,mise,nom,f,mettre+travail,composition proposée,0.66,mettre,mettre+raison | utiliser+travail,,mettre+manière,Le fait de mettre quelque chose en place — manière désigne la façon dont on met en place. [codex]
-187,mieux,qualité,,comprendre+facile,composition proposée,0.70,bien,apprendre+difficile | comprendre+difficile,,?,« comparer » n'est pas dans la liste — bon est pris à un degré supérieur. [codex]
+187,mieux,qualité,,comprendre+facile,composition proposée,0.70,bien,apprendre+difficile | comprendre+difficile,,bon+haut,D’une meilleure façon — bon indique la qualité et haut marque un degré supérieur. [codex]
 188,article,nom,m,loi+livre,composition proposée,0.51,code,droit+livre | ensemble+livre,,écrire+partie,Un texte publié dans un journal ou une revue — partie désigne un élément écrit de la publication. [codex]
 189,politique,qualité,,peuple+important,composition proposée,0.67,scientifique,guerre+important | guerre+propre,,pays+loi+important,Qui concerne la façon de gouverner — pays et loi évoquent les décisions publiques. [codex]
 196,ailleurs,qualité,,aujourd'hui+même,composition proposée,0.76,autant,aujourd'hui+beaucoup | aujourd'hui+autre,,endroit+autre,Dans un autre endroit — autre qualifie le lieu. [codex]
@@ -59,7 +59,7 @@
 304,sécurité,nom,f,permettre+travail,composition proposée,0.62,information,permettre+paix | conduire+travail,,craindre+sans+paix,Le fait d’être à l’abri du danger — paix désigne l’état où l’on n’a rien à craindre. [codex]
 305,donne,verbe,,donner,sens proche,0.72,donner,,,,
 308,bel,qualité,,sûr+beau,composition proposée,0.52,joli,bon+beau | beau+grand,,beau,Agréable à regarder — bel est une forme de beau. [codex]
-312,gratuit,nom,m,libre+chat,composition proposée,0.51,chat,rapide+chat | rencontrer+chat,,?,« prix » n'est pas dans la liste — la composition indique l’absence de somme à payer. [codex]
+312,gratuit,nom,m,libre+chat,composition proposée,0.51,chat,rapide+chat | rencontrer+chat,,sans+payer+fruit,Ce qu’on obtient sans payer — fruit désigne ce qu’on reçoit et sans+payer précise qu’aucun paiement n’est demandé. [codex]
 315,fonction,nom,f,fraction,sens proche,0.71,fraction,,,,
 318,origine,nom,f,racine+histoire,composition proposée,0.53,semblable,important+histoire | important+langue,,commencer+endroit,Le point d’où vient quelque chose — endroit désigne le point de départ. [codex]
 325,utilisation,nom,f,utiliser,dérivé,1.00,conception,,,,
