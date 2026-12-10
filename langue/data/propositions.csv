@@ -308,57 +308,57 @@
 918,matériel,nom,m,vêtement+outil,composition proposée,0.63,matériau,outil+nourriture | vêtement+travail,,préparer+travailler+outil,Les objets dont on se sert pour un travail — outil indique leur usage pratique. [codex]
 919,moderne,qualité,,histoire+propre,composition proposée,0.61,conception,riche+propre | histoire+large,,temps+nouveau,Qui appartient à l’époque récente — nouveau qualifie l’époque. [codex]
 922,super,qualité,,bon+beaucoup,composition proposée,0.61,vraiment,vrai+bon | bon+beau,,très+bon,Vraiment très bien — très renforce le jugement positif. [codex]
-925,sélection,nom,f,ensemble+saison,composition proposée,0.64,conception,choisir+partie | choisir+campagne,,,
-927,artiste,nom,m,homme+histoire,composition proposée,0.69,écrivain,jeune+histoire | jeune+image,,,
-928,hauteur,nom,f,large+dessous,composition proposée,0.58,surface,haut+lumière | large+lumière,,,
-929,quotidien,qualité,,travail+profond,composition proposée,0.52,travail,travail+ensemble | travail+beaucoup,,,
+925,sélection,nom,f,ensemble+saison,composition proposée,0.64,conception,choisir+partie | choisir+campagne,,choisir+partie,La partie retenue après un choix — partie désigne ce qu’on a choisi dans l’ensemble. [codex]
+927,artiste,nom,m,homme+histoire,composition proposée,0.69,écrivain,jeune+histoire | jeune+image,,beau+faire+personne,Une personne qui crée des œuvres pour exprimer ou émouvoir — faire et beau indiquent son activité de création. [codex]
+928,hauteur,nom,f,large+dessous,composition proposée,0.58,surface,haut+lumière | large+lumière,,bas+haut+nombre,La distance du bas vers le haut — haut indique dans quel sens on mesure. [codex]
+929,quotidien,qualité,,travail+profond,composition proposée,0.52,travail,travail+ensemble | travail+beaucoup,,jour+même,Qui a lieu chaque jour — même marque la répétition d’un jour à l’autre. [codex]
 933,enseignement,nom,m,enseigner,dérivé,1.00,scientifique,,,,
-936,vendredi,nom,m,soir+hier,composition proposée,0.69,soir,matin+hier | semaine+hier,,,
-937,commun,qualité,,important+ensemble,composition proposée,0.58,ensemble,propre+ensemble | ensemble+étranger,,,
-938,totalement,qualité,,manière+même,composition proposée,0.79,seulement,partie+même | vêtement+même,,,
-939,combat,nom,m,combattre+guerre,composition proposée,0.66,combattre,combattre+ennemi | guerre+ennemi,,,
-941,catégorie,nom,f,partie+année,composition proposée,0.64,classe,saison+partie | poule+partie,,,
+936,vendredi,nom,m,soir+hier,composition proposée,0.69,soir,matin+hier | semaine+hier,,?,« vendredi » n'est pas dans la liste — Les racines disponibles ne situent pas ce jour précisément dans la semaine. [codex]
+937,commun,qualité,,important+ensemble,composition proposée,0.58,ensemble,propre+ensemble | ensemble+étranger,,partager+même,Que plusieurs personnes ont en partage — partager précise à qui appartient la même chose. [codex]
+938,totalement,qualité,,manière+même,composition proposée,0.79,seulement,partie+même | vêtement+même,,ensemble+plein,En entier — plein indique que toutes les parties sont comprises. [codex]
+939,combat,nom,m,combattre+guerre,composition proposée,0.66,combattre,combattre+ennemi | guerre+ennemi,,combattre+fois,Un affrontement entre des adversaires — fois désigne le moment où ils se combattent. [codex]
+941,catégorie,nom,f,partie+année,composition proposée,0.64,classe,saison+partie | poule+partie,,même+ressembler+famille,Un groupe de choses qui ont des traits en commun — famille regroupe ce qui se ressemble. [codex]
 942,installation,nom,f,conception,sens proche,0.77,conception,,,,
-944,militaire,qualité,,guerre+étranger,composition proposée,0.61,guerre,guerre+important | guerre+propre,,,
+944,militaire,qualité,,guerre+étranger,composition proposée,0.61,guerre,guerre+important | guerre+propre,,guerre+prêt,Qui relève des forces chargées de combattre — prêt indique la préparation à la guerre. [codex]
 946,garde,nom,m,garder,dérivé,1.00,garder,,,,
-951,classique,qualité,,couleur+important,composition proposée,0.64,conception,histoire+lisse | langage+lisse,,,
+951,classique,qualité,,couleur+important,composition proposée,0.64,conception,histoire+lisse | langage+lisse,,vieux+sûr,Qui suit une forme reconnue depuis longtemps — vieux indique l’ancienneté et sûr le modèle éprouvé. [codex]
 957,éducation,nom,f,information,sens proche,0.73,information,,,,
-958,principe,nom,m,droit+langage,composition proposée,0.63,élément,loi+langage | droit+manière,,,
+958,principe,nom,m,droit+langage,composition proposée,0.63,élément,loi+langage | droit+manière,,faire+premier+idée,Une idée de départ qui guide une action — premier indique que les choix suivants en découlent. [codex]
 960,ouvrage,nom,m,livre,sens proche,0.73,livre,,,,
 961,efficace,qualité,,rapide,sens proche,0.70,rapide,,,,
-964,soin,nom,m,vêtement+temps,composition proposée,0.43,vêtement,temps+peau | temps+main,,,
-965,acteur,nom,m,jeune+outil,composition proposée,0.61,chanteur,outil+homme | père+outil,,,
-966,contraire,qualité,,raison+même,composition proposée,0.75,seulement,intestins+même | raison+autre,,,
-969,découverte,nom,f,partir+histoire,composition proposée,0.72,découvrir,montagne+histoire | voyager+histoire,,,
-972,police,nom,f,ville+arme,composition proposée,0.42,frontière,campagne+arme | loi+arme,,,
-974,pose,verbe,,porte+mettre,composition proposée,0.61,poser,porte+répondre | porte+jeter,,,
-976,propriété,nom,f,droit+maison,composition proposée,0.61,soustraction,partie+maison | ensemble+maison,,,
-979,tendance,nom,f,difficile+manière,composition proposée,0.59,manière,difficile+image | raison+manière,,,
+964,soin,nom,m,vêtement+temps,composition proposée,0.43,vêtement,temps+peau | temps+main,,guérir+aider+manière,Ce qu’on fait pour aider quelqu’un à aller mieux — guérir précise le but de l’aide. [codex]
+965,acteur,nom,m,jeune+outil,composition proposée,0.61,chanteur,outil+homme | père+outil,,histoire+jouer+personne,Une personne qui joue un rôle dans une histoire — jouer précise son activité. [codex]
+966,contraire,qualité,,raison+même,composition proposée,0.75,seulement,intestins+même | raison+autre,,contre+autre,Qui va dans le sens opposé — contre précise l’écart avec l’autre possibilité. [codex]
+969,découverte,nom,f,partir+histoire,composition proposée,0.72,découvrir,montagne+histoire | voyager+histoire,,trouver+nouveau+idée,Ce qu’on vient de trouver ou de comprendre — nouveau précise que c’était jusque-là inconnu. [codex]
+972,police,nom,f,ville+arme,composition proposée,0.42,frontière,campagne+arme | loi+arme,,loi+garder+personne,Les personnes chargées de faire respecter la loi — garder indique ce qu’elles protègent. [codex]
+974,pose,verbe,,porte+mettre,composition proposée,0.61,poser,porte+répondre | porte+jeter,,mettre,Place quelque chose à un endroit — mettre exprime ici l’action de poser. [codex]
+976,propriété,nom,f,droit+maison,composition proposée,0.61,soustraction,partie+maison | ensemble+maison,,garder+personne+partie,Ce qui appartient à quelqu’un — personne indique le détenteur et partie le bien détenu. [codex]
+979,tendance,nom,f,difficile+manière,composition proposée,0.59,manière,difficile+image | raison+manière,,changer+côté,Le sens dans lequel quelque chose évolue — côté représente la direction du changement. [codex]
 983,appareil,nom,m,ordinateur,sens proche,0.75,ordinateur,,,,
 985,représenter,verbe,,reconnaître,sens proche,0.77,reconnaître,,,,
-986,entièrement,qualité,,vêtement+ensemble,composition proposée,0.74,seulement,partie+ensemble | partie+propre,,,
-991,élection,nom,f,manière+campagne,composition proposée,0.62,décision,ensemble+campagne | loi+campagne,,,
-992,arrière,nom,f,derrière+aile,composition proposée,0.62,derrière,gauche+poussière | courbe+derrière,,,
+986,entièrement,qualité,,vêtement+ensemble,composition proposée,0.74,seulement,partie+ensemble | partie+propre,,sans+manquer+plein,"En entier, de bout en bout — plein indique qu’il ne manque aucune partie. [codex]"
+991,élection,nom,f,manière+campagne,composition proposée,0.62,décision,ensemble+campagne | loi+campagne,,choisir+peuple+fois,Le moment où plusieurs personnes votent pour choisir quelqu’un — peuple indique qui participe au choix. [codex]
+992,arrière,nom,f,derrière+aile,composition proposée,0.62,derrière,gauche+poussière | courbe+derrière,,derrière,La partie qui se trouve derrière — derrière situe directement cette partie. [codex]
 993,appartement,nom,m,bâtiment,sens proche,0.70,bâtiment,,,,
-995,naturel,qualité,,animal+profond,composition proposée,0.55,profond,profond+important | insecte+profond,,,
+995,naturel,qualité,,animal+profond,composition proposée,0.55,profond,profond+important | insecte+profond,,terre+vivre+vrai,Qui vient de la nature ou se produit spontanément — terre et vivre renvoient au monde vivant. [codex]
 997,développer,verbe,,expérimenter,sens proche,0.78,expérimenter,,,,
-998,volonté,nom,f,vouloir+manière,composition proposée,0.65,force,manière+idée | vouloir+idée,,,
-1000,numérique,qualité,,outil+nouveau,composition proposée,0.65,technologie,outil+ensemble | outil+important,,,
-1001,régulièrement,qualité,,intestins+ensemble,composition proposée,0.71,seulement,ensemble+beaucoup | vêtement+ensemble,,,
-1004,améliorer,verbe,,permettre+changer,composition proposée,0.69,mesurer,changer+aider | utiliser+aider,,,
-1005,théâtre,nom,m,danser+histoire,composition proposée,0.55,danse,milieu+histoire | danser+milieu,,,
-1006,suffire,verbe,,permettre+manquer,composition proposée,0.59,permettre,sembler+permettre | vouloir+permettre,,,
-1010,parfaitement,qualité,,vêtement+ensemble,composition proposée,0.71,vêtement,tranchant+ensemble | vêtement+beaucoup,,,
-1011,local,qualité,,village+important,composition proposée,0.46,bureau,village+nouveau | ville+important,,,
-1012,crise,nom,f,maladie+guerre,composition proposée,0.53,guerre,guerre+douleur | difficile+guerre,,,
-1013,dossier,nom,m,demander+outil,composition proposée,0.52,programme,droit+outil | demander+livre,,,
-1015,célèbre,qualité,,nom+riche,composition proposée,0.45,ancien,nom+grand | riche+premier,,,
-1016,rendez-vous,nom,m,rencontrer+demain,composition proposée,0.52,rencontrer,rencontrer+semaine | rencontrer+temps,,,
+998,volonté,nom,f,vouloir+manière,composition proposée,0.65,force,manière+idée | vouloir+idée,,vouloir+fort+esprit,Le choix ferme de faire quelque chose — esprit porte l’intention renforcée par fort. [codex]
+1000,numérique,qualité,,outil+nouveau,composition proposée,0.65,technologie,outil+ensemble | outil+important,,?,« lisible » n'est pas dans la liste — Les racines testées ne donnent pas une tête de qualité qui exprime le codage. [codex]
+1001,régulièrement,qualité,,intestins+ensemble,composition proposée,0.71,seulement,ensemble+beaucoup | vêtement+ensemble,,temps+suivre+même,À des moments espacés de façon égale — même indique que l’écart de temps se répète. [codex]
+1004,améliorer,verbe,,permettre+changer,composition proposée,0.69,mesurer,changer+aider | utiliser+aider,,bon+changer,Changer quelque chose pour le rendre meilleur — bon précise le sens du changement. [codex]
+1005,théâtre,nom,m,danser+histoire,composition proposée,0.55,danse,milieu+histoire | danser+milieu,,histoire+jouer+maison,Le lieu où des acteurs jouent une pièce — maison désigne le bâtiment où ils jouent. [codex]
+1006,suffire,verbe,,permettre+manquer,composition proposée,0.59,permettre,sembler+permettre | vouloir+permettre,,assez+être,Être en quantité suffisante pour le besoin — assez indique que la quantité atteint ce qu’il faut. [codex]
+1010,parfaitement,qualité,,vêtement+ensemble,composition proposée,0.71,vêtement,tranchant+ensemble | vêtement+beaucoup,,sans+manquer+bon,D’une façon qui ne présente aucun défaut — sans manquer précise que rien ne fait défaut. [codex]
+1011,local,qualité,,village+important,composition proposée,0.46,bureau,village+nouveau | ville+important,,endroit+près,Qui concerne le lieu où l’on se trouve ou ses environs — près limite l’étendue au voisinage. [codex]
+1012,crise,nom,f,maladie+guerre,composition proposée,0.53,guerre,guerre+douleur | difficile+guerre,,mauvais+changer+temps,Une période où une situation se dégrade brusquement — temps désigne la période marquée par le changement. [codex]
+1013,dossier,nom,m,demander+outil,composition proposée,0.52,programme,droit+outil | demander+livre,,lier+papier,Un ensemble de documents sur le même sujet — lier indique ce qui réunit les papiers. [codex]
+1015,célèbre,qualité,,nom+riche,composition proposée,0.45,ancien,nom+grand | riche+premier,,beaucoup+connaître+important,Connu de beaucoup de monde — beaucoup précise l’étendue de la renommée. [codex]
+1016,rendez-vous,nom,m,rencontrer+demain,composition proposée,0.52,rencontrer,rencontrer+semaine | rencontrer+temps,,décider+rencontrer+heure,Un moment convenu pour se rencontrer — heure désigne le moment fixé. [codex]
 1018,structure,nom,f,conception,sens proche,0.79,conception,,,,
-1019,prochain,qualité,,demain+dernier,composition proposée,0.67,demain,demain+premier | préparer+dernier,,,
-1021,entretien,nom,m,réparer+travail,composition proposée,0.57,travail,ensemble+travail | couvrir+travail,,,
-1024,province,nom,f,ville+pays,composition proposée,0.69,capitale,ville+partie | ville+rivière,,,
-1025,fonds,nom,m,marché+argent,composition proposée,0.45,argent,pays+argent | ensemble+argent,,,
+1019,prochain,qualité,,demain+dernier,composition proposée,0.67,demain,demain+premier | préparer+dernier,,suivre+premier,Qui vient juste après — premier indique le premier élément de la suite. [codex]
+1021,entretien,nom,m,réparer+travail,composition proposée,0.57,travail,ensemble+travail | couvrir+travail,,rencontrer+parler+fois,Une rencontre où des personnes parlent d’un sujet précis — fois désigne le moment de la conversation. [codex]
+1024,province,nom,f,ville+pays,composition proposée,0.69,capitale,ville+partie | ville+rivière,,pays+terre+partie,Une région d’un pays — partie désigne une portion du territoire. [codex]
+1025,fonds,nom,m,marché+argent,composition proposée,0.45,argent,pays+argent | ensemble+argent,,garder+argent,Une somme mise de côté pour un usage — garder précise que l’argent constitue une réserve. [codex]
 1029,supérieur,nom,m,faible+dessous,composition proposée,0.55,égal,important+dessous | haut+travail,,,
 1030,agréable,qualité,,facile+calme,composition proposée,0.63,calme,facile+doux | facile+beau,,,
 1032,championnat,nom,m,saison+poule,composition proposée,0.62,saison,saison+pays | saison+monde,,,
