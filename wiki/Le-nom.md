@@ -80,7 +80,7 @@ Le lieu de la consonne donne la personne, son mode donne le genre ou la politess
 |  | Occlusive | Fricative | Nasale |
 | --- | --- | --- | --- |
 | 1re (lèvres) | p : je | f : libre | m : libre |
-| 2e (avant) | t : tu | s : vous de politesse | n : libre |
+| 2e (avant) | t : tu | s : vous de politesse | n : tu de mépris |
 | 3e (arrière) | k : il | x : elle | ŋ : ça (chose) |
 
 | Voyelle | Nombre |
@@ -102,12 +102,25 @@ Un pronom s'écrit **r + voyelle de personne + syllabe de la grille**. La premi�
 | ripa | moi | ripi | nous (sans toi) |
 | ruta | toi | ripo | nous (avec toi) |
 | rusa | vous (politesse) | ruti | vous |
+| **runa** | **toi (mépris)** | **runi** | **vous (mépris)** |
 | raka | lui | raki | eux |
 | rexa | elle | rexi | elles |
 | roŋa | ça | roŋi | ces choses |
 | raku | on | rake, rexe, roŋe | les deux (duel) |
 
 Exemple : ripa-wa kaki-pa = moi, je mange.
+
+### Le tu de mépris
+
+La 2e personne a trois registres, qui ne diffèrent que par la consonne : *t* (neutre), *s* (respect), *n* (mépris).
+
+| Registre | Pronom | Verbe | Au pluriel |
+| --- | --- | --- | --- |
+| neutre | ruta | kaki-ta | ruti, kaki-ti |
+| respect | rusa | kaki-sa | |
+| mépris | runa | kaki-na | runi, kaki-ni |
+
+*runa-wa kaki-na* = toi, tu manges (avec mépris). Pour parler **d'**une personne avec mépris, on emploie *roŋa* (ça). Le français n'ayant pas de pronom équivalent, la traduction vers le français donne « tu » avec une note.
 
 La forme sans r (apa, ata…) a été écartée : une voyelle initiale attire un coup de glotte, et « ʔapa » s'entendrait comme la négation ʔa.
 

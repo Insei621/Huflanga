@@ -252,15 +252,15 @@ if(location.hash==='#construire') onglet(true);
 
 // ------------------------------------------------------------ grilles de la spécification
 const PRONOMS=[['moi','ripa'],['toi','ruta'],['lui','raka'],['elle','rexa'],['ça','roŋa'],['nous','ripi'],
-  ['vous','ruti'],['eux','raki'],['elles','rexi'],['on','raku']];
+  ['vous','ruti'],['eux','raki'],['elles','rexi'],['on','raku'],['toi (mépris)','runa'],['vous (mépris)','runi']];
 const POSS=[['—',''],['mon / ma','ripa'],['ton / ta','ruta'],['son (à lui)','raka'],['son (à elle)','rexa'],
   ['notre','ripi'],['votre','ruti'],['leur','raki'],['un nom… (de X)','NOM']];
 // chemin « lieu.possNom » -> l'objet correspondant dans la proposition
 const sousObjet=(P,s)=>s?s.split('.').reduce((o,k)=>o[k]||(o[k]=nomVide()),P):P;
 const NOMBRES=[['a','un seul'],['e','deux (duel)'],['i','plusieurs'],['o','non comptable'],['u','en général']];
 const PERSONNES=[['je','pa'],['tu','ta'],['il / elle / ça',null],['nous','pi'],['nous (avec toi)','po'],['vous','ti'],
-  ['vous (politesse)','sa'],['ils','ki'],['elles','xi'],['on','ku'],['un nom…','NOM']];
-const PRO_DE_C={pa:'ripa',ta:'ruta',pi:'ripi',po:'ripo',ti:'ruti',sa:'rusa',ki:'raki',xi:'rexi',ku:'raku'};
+  ['vous (politesse)','sa'],['tu (mépris)','na'],['vous (mépris)','ni'],['ils','ki'],['elles','xi'],['on','ku'],['un nom…','NOM']];
+const PRO_DE_C={pa:'ripa',ta:'ruta',pi:'ripi',po:'ripo',ti:'ruti',sa:'rusa',na:'runa',ni:'runi',ki:'raki',xi:'rexi',ku:'raku'};
 const PRO3=[['raka','lui'],['rexa','elle'],['roŋa','ça']];
 const ANT=[['avant'],['pile'],['après']];
 const ASPECTS=[['a','neutre','·'],['i','perfectif (une fois, fini)','●'],['e','en cours','━━'],['o','accompli (résultat)','●→'],['u','habituel','· · ·']];
@@ -371,7 +371,7 @@ function construire(P,sorte){
     d.push(Bt==='wa'?'trame B omise (constaté, réel)':`-${Bt} : ${EVID.find(e=>e[0]===P.evid)[1]}, ${MODES.find(m=>m[0]===mode)[1]}`);
     ex.push(pre+d.join(' · '));
   }
-  if(!sorte&&P.type==='he'&&!['ta','ti','sa'].includes(personneC(P))) err.push('un ordre se donne à « tu » ou « vous » (case 2)');
+  if(!sorte&&P.type==='he'&&!['ta','ti','sa','na','ni'].includes(personneC(P))) err.push('un ordre se donne à « tu » ou « vous » (case 2)');
   if(sorte){
     const s=SUBS[sorte];
     out.unshift(...(s.ouvre?[['ʘ','subordonnée']]:[]));

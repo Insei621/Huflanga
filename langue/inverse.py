@@ -44,7 +44,7 @@ MODE = {"a": "réel", "e": "hypothétique", "i": "souhaité", "o": "possible", "
 # personne de la trame C -> (personne 0-5 pour la conjugaison, pronom sujet, genre, glose)
 PERS = {"pa": (0, "je", "m"), "pe": (3, "nous", "m"), "pi": (3, "nous", "m"), "po": (3, "nous", "m"),
         "ta": (1, "tu", "m"), "te": (4, "vous", "m"), "ti": (4, "vous", "m"), "sa": (4, "vous", "m"),
-        "si": (4, "vous", "m"), "ke": (5, "ils", "m"), "ki": (5, "ils", "m"), "xi": (5, "elles", "f"),
+        "si": (4, "vous", "m"), "na": (1, "tu", "m"), "ne": (4, "vous", "m"), "ni": (4, "vous", "m"), "ke": (5, "ils", "m"), "ki": (5, "ils", "m"), "xi": (5, "elles", "f"),
         "ŋi": (5, "elles", "f"), "ŋa": (2, "ça", "m"), "ku": (2, "on", "m"), "xa": (2, "elle", "f"),
         "ka": (2, "il", "m"), None: (2, "il", "m")}
 # pronoms : base -> (personne 0-5, genre, sujet, tonique, objet, datif, possessif m/f/pl)
@@ -57,6 +57,9 @@ PRONOMS = {
     "rute": (4, "m", "vous", "vous deux", "vous", "vous", ("votre", "votre", "vos")),
     "ruti": (4, "m", "vous", "vous", "vous", "vous", ("votre", "votre", "vos")),
     "rusa": (4, "m", "vous", "vous", "vous", "vous", ("votre", "votre", "vos")),
+    "runa": (1, "m", "tu", "toi", "te", "te", ("ton", "ta", "tes")),
+    "rune": (4, "m", "vous", "vous deux", "vous", "vous", ("votre", "votre", "vos")),
+    "runi": (4, "m", "vous", "vous", "vous", "vous", ("votre", "votre", "vos")),
     "raka": (2, "m", "il", "lui", "le", "lui", ("son", "sa", "ses")),
     "rexa": (2, "f", "elle", "elle", "la", "lui", ("son", "sa", "ses")),
     "roŋa": (2, "m", "ça", "ça", "le", "lui", ("son", "sa", "ses")),
@@ -1115,6 +1118,10 @@ class Francais:
     def proposition(self, p, relative=False, imperatif=False, si=False, sorte=None, reprise=None):
         groupes = grouper(p["items"], p["verbe"])
         v = p["verbe"]
+        if (v and v["C"] in ("na", "ne", "ni")) or any(
+                (x.get("m") or {}).get("base") in ("runa", "rune", "runi")
+                for g in groupes if g["g"] == "np" for x in (g, g.get("possesseur") or {})):
+            self.noter("« tu » ou « vous » de mépris : le français ne le rend pas")
         if v is None:
             # proposition sans verbe : on rend les groupes tels quels
             morceaux = []
@@ -1449,7 +1456,7 @@ ROLE_TXT = {"w": "sujet", "l": "objet", "j": "avec", "k": "possesseur ou « chez
 NOMBRE_TXT = {"a": "singulier", "e": "duel", "i": "pluriel", "o": "non comptable", "u": "générique"}
 CATEGORIE_ROLE = {"w": "sujet", "l": "objet", "k": "possesseur", "j": "avec", "s": "destinataire"}
 PERS_TXT = {"pa": "je", "pe": "nous deux", "pi": "nous (sans toi)", "po": "nous (avec toi)", "ta": "tu",
-            "te": "vous deux", "ti": "vous", "sa": "vous (politesse)", "ke": "eux deux", "ki": "ils",
+            "te": "vous deux", "ti": "vous", "sa": "vous (politesse)", "na": "tu (mépris)", "ne": "vous deux (mépris)", "ni": "vous (mépris)", "ke": "eux deux", "ki": "ils",
             "xi": "elles", "ŋi": "ces choses", "ku": "on", "xa": "elle", "ka": "il", "ŋa": "ça"}
 VALENCE_TXT = {"ǁa": "causatif (faire faire)", "ǁe": "réciproque (l'un l'autre)"}
 

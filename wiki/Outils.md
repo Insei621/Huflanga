@@ -144,4 +144,4 @@ web/                   pages autonomes (écoute, exemples)
   sans toucher au dictionnaire.
 - `python outils/obsidian.py` : régénère le graphe des mots pour Obsidian.
 - Vérifications : `python outils/test_traducteur.py`, `test_familles.py`, `test_horaires.py`,
-  `test_audit_traduction.py`, `test_analyser_textes.py`.
+  `test_audit_traduction.py`, `test_analyser_textes.py`, `test_mepris.py`.

@@ -366,6 +366,8 @@ La consonne dit d'où vient l'information, la voyelle dit si l'action est réell
 | `tiju-la kaki-po` | nous (avec toi) | Nous mangeons le fruit. |
 | `tiju-la kaki-ti` | vous | Vous mangez le fruit. |
 | `tiju-la kaki-sa` | vous (politesse) | Vous mangez le fruit. |
+| `tiju-la kaki-na` | tu (mépris) | Tu manges le fruit. |
+| `tiju-la kaki-ni` | vous (mépris) | Vous mangez le fruit. |
 | `tiju-la kaki-ki` | ils | Ils mangent le fruit. |
 | `tiju-la kaki-xi` | elles | Elles mangent le fruit. |
 | `tiju-la kaki-ku` | on | On mange le fruit. |

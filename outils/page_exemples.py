@@ -147,7 +147,7 @@ CONTRASTES = [
 ]
 
 PERSONNES = [("pa", "je"), ("ta", "tu"), (None, "il, elle, ça (-n)"), ("pi", "nous (sans toi)"), ("po", "nous (avec toi)"),
-             ("ti", "vous"), ("sa", "vous (politesse)"), ("ki", "ils"), ("xi", "elles"), ("ku", "on"),
+             ("ti", "vous"), ("sa", "vous (politesse)"), ("na", "tu (mépris)"), ("ni", "vous (mépris)"), ("ki", "ils"), ("xi", "elles"), ("ku", "on"),
              ("pe", "nous deux"), ("ke", "eux deux")]
 PHRASES = [
     ("Quand…", "ʘ noko-pa nipa-ta tiju-la kaki-pa", "proposition + nipa-ta (« au temps où »), en tête"),

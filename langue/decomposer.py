@@ -20,10 +20,11 @@ FRISE = {"p": (0, 1), "t": (1, 1), "k": (2, 1), "f": (0, 0), "s": (1, 0), "x": (
          "m": (0, 2), "n": (1, 2), "ŋ": (2, 2)}
 # trame C -> bouton « Qui fait l'action ? » (les valeurs absentes du constructeur sont rapprochées)
 PERSONNE = {"pa": "pa", "ta": "ta", "pi": "pi", "po": "po", "ti": "ti", "sa": "sa", "ki": "ki", "xi": "xi",
-            "ku": "ku", "pe": "pi", "te": "ti", "si": "sa", "ke": "ki", "ŋi": "xi", None: None, "ka": None,
+            "ku": "ku", "pe": "pi", "te": "ti", "si": "sa", "na": "na", "ne": "ni", "ni": "ni", "ke": "ki", "ŋi": "xi", None: None, "ka": None,
             "xa": None, "ŋa": None}
 PRONOM_FR = {"ripa": "moi", "ruta": "toi", "raka": "lui", "rexa": "elle", "roŋa": "ça", "ripi": "nous",
-             "ripo": "nous", "ripe": "nous", "ruti": "vous", "rute": "vous", "rusa": "vous", "raki": "eux",
+             "ripo": "nous", "ripe": "nous", "ruti": "vous", "rute": "vous", "rusa": "vous", "runa": "toi (mépris)", "rune": "vous (mépris)", "runi": "vous (mépris)",
+             "raki": "eux",
              "rake": "eux", "rexi": "elles", "rexe": "elles", "roŋi": "elles", "roŋe": "elles", "raku": "on"}
 POSS_PRONOMS = {"ripa", "ruta", "raka", "rexa", "ripi", "ruti", "raki"}
 SORTES = {"quand": "quand", "que": "que", "parce que": "parce", "pour": "pour"}
