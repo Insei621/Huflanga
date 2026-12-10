@@ -1950,55 +1950,55 @@
 4241,pharmacie,nom,f,acheter+école,composition proposée,0.56,médecine,acheter+maison | acheter+ville,,guérir+vendre+maison,Un commerce qui fournit des médicaments — guérir indique l’usage de ce qu’on y vend. [codex]
 4242,mentionner,verbe,,considérer,sens proche,0.79,considérer,,,,
 4243,bourse,nom,f,argent+année,composition proposée,0.42,argent,marché+année | marché+argent,,argent+garder+sac,Un petit sac pour garder de l’argent — argent indique ce qu’il contient. [codex]
-4245,partiellement,qualité,,partie+même,composition proposée,0.81,seulement,raison+ensemble | partie+ensemble,,,
-4247,manifeste,qualité,,signe+même,composition proposée,0.59,mouvement,signe+important | signe+profond,,,
-4249,vivement,qualité,,intestins+beaucoup,composition proposée,0.67,seulement,raison+ensemble | vêtement+beaucoup,,,
-4250,perso,nom,m,vrai+personne,composition proposée,0.61,vraiment,essayer+personne | pourri+personne,,,
-4254,imaginaire,qualité,,histoire+propre,composition proposée,0.75,univers,histoire+autre | histoire+profond,,,
+4245,partiellement,qualité,,partie+même,composition proposée,0.81,seulement,raison+ensemble | partie+ensemble,,partie+seulement,Pour une partie seulement — partie délimite ce que seulement exclut du reste. [codex]
+4247,manifeste,qualité,,signe+même,composition proposée,0.59,mouvement,signe+important | signe+profond,,voir+clair,Qui se voit clairement — clair décrit ce qui se constate facilement. [codex]
+4249,vivement,qualité,,intestins+beaucoup,composition proposée,0.67,seulement,raison+ensemble | vêtement+beaucoup,,très+rapide,D’une façon rapide et énergique — très renforce la vitesse du mouvement. [codex]
+4250,perso,nom,m,vrai+personne,composition proposée,0.61,vraiment,essayer+personne | pourri+personne,,personne+partie,"Un personnage, si c’est l’abréviation employée — partie indique le rôle tenu par cette personne. [codex]"
+4254,imaginaire,qualité,,histoire+propre,composition proposée,0.75,univers,histoire+autre | histoire+profond,,rêver+autre,Qui existe dans ce qu’on imagine — rêver indique l’origine de l’image. [codex]
 4255,souple,qualité,,lisse,sens proche,0.72,lisse,,,,
-4256,alerte,nom,f,envoyer+maladie,composition proposée,0.46,information,envoyer+arme | envoyer+brouillard,,,
-4259,bête,nom,f,sale+vache,composition proposée,0.60,vache,triste+vache | vache+colère,,,
-4260,raisonnable,qualité,,accepter+faible,composition proposée,0.65,seulement,personne+faible | raison+faible,,,
-4261,étonnant,qualité,,vrai+important,composition proposée,0.55,vrai,important+beau | vrai+sombre,,,
+4256,alerte,nom,f,envoyer+maladie,composition proposée,0.46,information,envoyer+arme | envoyer+brouillard,,craindre+dire+mot,Un avertissement qui annonce un danger — dire indique comment on signale le danger. [codex]
+4259,bête,nom,f,sale+vache,composition proposée,0.60,vache,triste+vache | vache+colère,,animal,Un animal — animal exprime le sens nominal. [codex]
+4260,raisonnable,qualité,,accepter+faible,composition proposée,0.65,seulement,personne+faible | raison+faible,,penser+bon,Qui agit avec bon sens — bon qualifie le jugement de la personne. [codex]
+4261,étonnant,qualité,,vrai+important,composition proposée,0.55,vrai,important+beau | vrai+sombre,,croire+difficile,Qui surprend parce qu’on s’y attend peu — difficile exprime l’effet sur ce qu’on croit. [codex]
 4262,adresser,verbe,,envoyer,sens proche,0.77,envoyer,,,,
-4263,diminuer,verbe,,faible+couvrir,composition proposée,0.67,mesurer,gonfler+conduire | faible+gonfler,,,
-4265,mâle,nom,m,queue+animal,composition proposée,0.51,chien,queue+chien | serpent+chien,,,
+4263,diminuer,verbe,,faible+couvrir,composition proposée,0.67,mesurer,gonfler+conduire | faible+gonfler,,bas+descendre,Devenir moins grand ou moins important — descendre indique la baisse. [codex]
+4265,mâle,nom,m,queue+animal,composition proposée,0.51,chien,queue+chien | serpent+chien,,homme+animal,Un animal du sexe masculin — homme précise le sexe dans cette composition. [codex]
 4266,adversaire,nom,m,ennemi,sens proche,0.74,ennemi,,,,
-4271,chaleureux,qualité,,heureux+doux,composition proposée,0.57,calme,heureux+calme | partager+doux,,,
-4272,nationalité,nom,f,étranger+loi,composition proposée,0.60,étranger,étranger+langue | étranger+raison,,,
-4273,extrait,nom,m,écorce+livre,composition proposée,0.50,élément,livre+graine | livre+intestins,,,
-4274,intégralité,nom,f,ensemble+partie,composition proposée,0.72,ensemble,ensemble+manière | ensemble+image,,,
-4277,rendement,nom,m,faible+travail,composition proposée,0.73,seulement,faible+nombre | faible+manière,,,
-4279,investisseur,nom,m,étranger+marché,composition proposée,0.55,marché,marché+argent | construire+marché,,,
+4271,chaleureux,qualité,,heureux+doux,composition proposée,0.57,calme,heureux+calme | partager+doux,,aimer+chaud,Qui montre de l’affection dans son accueil — chaud représente la chaleur de l’affection. [codex]
+4272,nationalité,nom,f,étranger+loi,composition proposée,0.60,étranger,étranger+langue | étranger+raison,,pays+loi+nom,L’appartenance reconnue à un pays — loi indique le caractère officiel de ce lien. [codex]
+4273,extrait,nom,m,écorce+livre,composition proposée,0.50,élément,livre+graine | livre+intestins,,enlever+choisir+partie,Une partie retenue et détachée de l’ensemble — choisir indique pourquoi on l’enlève. [codex]
+4274,intégralité,nom,f,ensemble+partie,composition proposée,0.72,ensemble,ensemble+manière | ensemble+image,,sans+manquer+partie,L’ensemble de toutes les parties — sans manquer indique qu’aucune partie n’est absente. [codex]
+4277,rendement,nom,m,faible+travail,composition proposée,0.73,seulement,faible+nombre | faible+manière,,travailler+gagner+nombre,La quantité de résultat obtenue pour un travail donné — nombre mesure ce que le travail rapporte. [codex]
+4279,investisseur,nom,m,étranger+marché,composition proposée,0.55,marché,marché+argent | construire+marché,,mettre+argent+personne,Une personne qui engage son argent dans un projet — mettre indique qu’elle y place des moyens. [codex]
 4281,mobilisation,nom,f,multiplication,sens proche,0.78,multiplication,,,,
 4282,justifier,verbe,,expliquer,sens proche,0.80,expliquer,,,,
-4284,pôle,nom,m,milieu+marché,composition proposée,0.52,réseau,marché+champ | école+marché,,,
+4284,pôle,nom,m,milieu+marché,composition proposée,0.52,réseau,marché+champ | école+marché,,terre+dernier+endroit,Une des deux extrémités de l’axe de la Terre — dernier situe ce point à une extrémité. [codex]
 4287,domination,nom,f,pression,sens proche,0.70,pression,,,,
-4291,universel,qualité,,langage+ensemble,composition proposée,0.55,science,langage+nouveau | langage+libre,,,
-4296,blonde,nom,f,queue+femme,composition proposée,0.66,fille,sucer+femme | jeune+queue,,,
-4297,fonctionnaire,nom,m,étranger+travail,composition proposée,0.61,soustraction,droit+travail | personne+travail,,,
-4300,préfecture,nom,f,partir+ville,composition proposée,0.53,information,conduire+ville | demander+ville,,,
-4301,révision,nom,f,travail+loi,composition proposée,0.66,décision,partie+loi | manière+loi,,,
+4291,universel,qualité,,langage+ensemble,composition proposée,0.55,science,langage+nouveau | langage+libre,,monde+plein+même,Qui s’applique partout ou à tout le monde — monde étend le même principe à l’ensemble. [codex]
+4296,blonde,nom,f,queue+femme,composition proposée,0.66,fille,sucer+femme | jeune+queue,,jaune+cheveu+femme,Une femme aux cheveux clairs — jaune et cheveu décrivent ce qui la distingue. [codex]
+4297,fonctionnaire,nom,m,étranger+travail,composition proposée,0.61,soustraction,droit+travail | personne+travail,,loi+travailler+personne,Une personne qui travaille dans l’administration publique — loi situe le cadre de son emploi. [codex]
+4300,préfecture,nom,f,partir+ville,composition proposée,0.53,information,conduire+ville | demander+ville,,loi+ville+maison,L’établissement qui représente l’État dans un territoire — loi indique sa fonction publique. [codex]
+4301,révision,nom,f,travail+loi,composition proposée,0.66,décision,partie+loi | manière+loi,,retourner+apprendre+fois,Le fait de reprendre ce qu’on a déjà appris — retourner indique qu’on revient sur ce qu’on connaît. [codex]
 4302,aborder,verbe,,expliquer,sens proche,0.72,expliquer,,,,
-4305,show,nom,m,danser+soir,composition proposée,0.45,soirée,rire+soir | chanter+soir,,,
+4305,show,nom,m,danser+soir,composition proposée,0.45,soirée,rire+soir | chanter+soir,,peuple+jouer+fois,Un spectacle présenté à un public — peuple précise pour qui on joue. [codex]
 4307,perception,nom,f,conception,sens proche,0.78,conception,,,,
-4308,clavier,qualité,,fenêtre+facile,composition proposée,0.60,ordinateur,doigt+facile | fenêtre+rapide,,,
-4309,infanterie,nom,f,guerre+aile,composition proposée,0.60,division,guerre+cheval | guerre+arme,,,
-4311,immédiat,qualité,,étranger+rapide,composition proposée,0.51,celui-ci,rapide+nouveau | rapide+important,,,
-4313,hygiène,nom,f,travail+nourriture,composition proposée,0.60,santé,nourriture+maladie | nourriture+vêtement,,,
-4314,trôn,qualité,,,à composer,0.00,,,,,
-4315,seuil,nom,m,nombre+dessous,composition proposée,0.41,nombre,courbe+nombre | nombre+champ,,,
-4316,miel,qualité,,lait+doux,composition proposée,0.63,lait,sucre+doux | lait+chaud,,,
-4320,efficacement,qualité,,permettre+ensemble,composition proposée,0.72,permettre,manière+important | permettre+important,,,
+4308,clavier,qualité,,fenêtre+facile,composition proposée,0.60,ordinateur,doigt+facile | fenêtre+rapide,,?,« clavier » n'est pas dans la liste — Le CSV classe ce nom comme qualité. [codex]
+4309,infanterie,nom,f,guerre+aile,composition proposée,0.60,division,guerre+cheval | guerre+arme,,pied+guerre+personne,Les soldats qui combattent principalement au sol — pied indique leur mode traditionnel de déplacement. [codex]
+4311,immédiat,qualité,,étranger+rapide,composition proposée,0.51,celui-ci,rapide+nouveau | rapide+important,,sans+attendre+tôt,Qui arrive tout de suite — sans attendre indique qu’il n’y a pas de délai. [codex]
+4313,hygiène,nom,f,travail+nourriture,composition proposée,0.60,santé,nourriture+maladie | nourriture+vêtement,,corps+laver+manière,Les habitudes de propreté qui protègent la santé — laver indique le geste principal. [codex]
+4314,trôn,qualité,,,à composer,0.00,,,,?,« trôn » n'est pas dans la liste — Le contexte manque pour choisir une qualité. [codex]
+4315,seuil,nom,m,nombre+dessous,composition proposée,0.41,nombre,courbe+nombre | nombre+champ,,entrer+bord,Le bord qu’on franchit en entrant — entrer indique ce qu’on fait à cet endroit. [codex]
+4316,miel,qualité,,lait+doux,composition proposée,0.63,lait,sucre+doux | lait+chaud,,?,« miel » n'est pas dans la liste — Le CSV la classe comme qualité et les racines ne distinguent pas le produit. [codex]
+4320,efficacement,qualité,,permettre+ensemble,composition proposée,0.72,permettre,manière+important | permettre+important,,faire+réussir+bon,D’une façon qui atteint le résultat recherché — réussir précise l’effet obtenu. [codex]
 4321,tirage,nom,m,tirer,dérivé,1.00,résultat,,,,
-4325,diocèse,nom,m,ville+roi,composition proposée,0.54,église,village+roi | ville+père,,,
-4326,chevalier,nom,m,roi+cheval,composition proposée,0.58,soldat,roi+homme | épouse+cheval,,,
-4327,élégant,qualité,,métal+beau,composition proposée,0.61,brillant,doux+blanc | blanc+beau,,,
-4329,provenance,nom,f,étranger+partie,composition proposée,0.56,transport,nombre+partie | étranger+rivière,,,
-4330,intime,qualité,,propre+profond,composition proposée,0.57,amour,livre+profond | triste+propre,,,
-4331,franchise,nom,f,saison+personne,composition proposée,0.47,saison,propre+saison | saison+aujourd'hui,,,
-4334,sanitaire,qualité,,travail+important,composition proposée,0.62,santé,conduire+important | nourriture+important,,,
-4337,dîner,nom,m,goûter+soir,composition proposée,0.63,goûter,manger+soir | boire+soir,,,
+4325,diocèse,nom,m,ville+roi,composition proposée,0.54,église,village+roi | ville+père,,?,« diocèse » n'est pas dans la liste — Les racines ne distinguent pas cette unité religieuse. [codex]
+4326,chevalier,nom,m,roi+cheval,composition proposée,0.58,soldat,roi+homme | épouse+cheval,,cheval+combattre+personne,Un combattant monté à cheval dans la société médiévale — cheval indique le caractère monté. [codex]
+4327,élégant,qualité,,métal+beau,composition proposée,0.61,brillant,doux+blanc | blanc+beau,,vêtement+beau,Qui a de la grâce ou du goût dans sa tenue — vêtement précise ce qui paraît beau. [codex]
+4329,provenance,nom,f,étranger+partie,composition proposée,0.56,transport,nombre+partie | étranger+rivière,,venir+commencer+endroit,Le lieu d’où vient une chose — commencer indique le départ de ce qui vient. [codex]
+4330,intime,qualité,,propre+profond,composition proposée,0.57,amour,livre+profond | triste+propre,,personne+près+propre,Qui touche de très près à la vie d’une personne — près exprime la proximité personnelle. [codex]
+4331,franchise,nom,f,saison+personne,composition proposée,0.47,saison,propre+saison | saison+aujourd'hui,,vrai+dire+manière,La manière de dire ce qu’on pense ouvertement — vrai indique qu’on parle sans dissimuler. [codex]
+4334,sanitaire,qualité,,travail+important,composition proposée,0.62,santé,conduire+important | nourriture+important,,corps+garder+propre,Qui concerne la protection de la santé — garder décrit l’objectif de préserver le corps. [codex]
+4337,dîner,nom,m,goûter+soir,composition proposée,0.63,goûter,manger+soir | boire+soir,,soir+manger+fois,Le repas pris le soir — soir situe le moment du repas. [codex]
 4338,heureusement,qualité,,heureux,dérivé,1.00,toujours,,,,
 4340,filiale,nom,f,marché+famille,composition proposée,0.51,usine,mère+marché | marché+campagne,,,
 4343,constamment,qualité,,intestins+ensemble,composition proposée,0.77,toujours,raison+ensemble | intestins+propre,,,
