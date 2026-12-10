@@ -1691,64 +1691,64 @@
 3716,trajet,nom,m,voyager+route,composition proposée,0.57,voyage,temps+route | voyager+chemin,,aller+chemin,Le chemin parcouru pour aller d’un lieu à un autre — aller précise qu’il s’agit d’un déplacement. [codex]
 3717,dégât,nom,m,réparer+bruit,composition proposée,0.42,orage,pluie+bruit | ennemi+bruit,,casser+perdre+fruit,Un dommage produit par un accident ou une action — fruit décrit le résultat de la casse ou de la perte. [codex]
 3718,vapeur,nom,m,huile+fumée,composition proposée,0.59,charbon,fumée+eau | fumée+bateau,,eau+chaud+air,"L’eau sous forme de gaz, souvent après chauffage — air indique sa forme gazeuse. [codex]"
-3720,recueil,nom,m,livre+nombre,composition proposée,0.67,livre,livre+langue | livre+langage,,,
-3721,fabricant,nom,m,métal+marché,composition proposée,0.55,vendeur,acheter+marché | utiliser+marché,,,
-3723,interprèt,qualité,,,à composer,0.00,,,,,
-3725,passager,nom,m,passer+voiture,composition proposée,0.61,voiture,conduire+voiture | descendre+voiture,,,
-3726,hectare,nom,m,près+graine,composition proposée,0.62,environ,près+jardin | près+forêt,,,
-3728,animer,verbe,,préparer+partager,composition proposée,0.64,partager,partager+ouvrir | travailler+partager,,,
+3720,recueil,nom,m,livre+nombre,composition proposée,0.67,livre,livre+langue | livre+langage,,écrire+ensemble+livre,Un livre qui rassemble plusieurs textes — ensemble indique le rassemblement des écrits. [codex]
+3721,fabricant,nom,m,métal+marché,composition proposée,0.55,vendeur,acheter+marché | utiliser+marché,,faire+outil+personne,Quelqu’un qui fabrique des objets — faire précise l’activité de cette personne. [codex]
+3723,interprèt,qualité,,,à composer,0.00,,,,?,« interprèt » n'est pas dans la liste — Le contexte manque pour déterminer la qualité visée. [codex]
+3725,passager,nom,m,passer+voiture,composition proposée,0.61,voiture,conduire+voiture | descendre+voiture,,voyager+porter+personne,Quelqu’un qu’un véhicule emmène pendant un trajet — porter indique son rôle dans le déplacement. [codex]
+3726,hectare,nom,m,près+graine,composition proposée,0.62,environ,près+jardin | près+forêt,,?,« hectare » n'est pas dans la liste — Les racines ne représentent pas la valeur précise de cette unité. [codex]
+3728,animer,verbe,,préparer+partager,composition proposée,0.64,partager,partager+ouvrir | travailler+partager,,ensemble+jouer,Faire participer des gens et rendre une activité vivante — ensemble précise à qui s’adresse le jeu. [codex]
 3734,comparer,verbe,,additionner,sens proche,0.75,additionner,,,,
-3738,chimique,qualité,,insecte+important,composition proposée,0.64,molécule,graine+important | insecte+faible,,,
-3739,citer,verbe,,parler+ajouter,composition proposée,0.66,parler,mentir+ajouter | dire+ajouter,,,
-3741,sensibilité,nom,f,profond+manière,composition proposée,0.70,réaction,ressentir+manière | faible+manière,,,
+3738,chimique,qualité,,insecte+important,composition proposée,0.64,molécule,graine+important | insecte+faible,,?,« chimique » n'est pas dans la liste — Les racines ne délimitent pas précisément ce domaine. [codex]
+3739,citer,verbe,,parler+ajouter,composition proposée,0.66,parler,mentir+ajouter | dire+ajouter,,mot+même+dire,Répéter les mots d’une personne ou d’un texte — même indique qu’on reprend les mots tels quels. [codex]
+3741,sensibilité,nom,f,profond+manière,composition proposée,0.70,réaction,ressentir+manière | faible+manière,,facile+ressentir+côté,L’aptitude à ressentir rapidement ou profondément — facile indique la réceptivité. [codex]
 3742,baiser,verbe,,embrasser,sens proche,0.71,embrasser,,,,
-3747,intensité,nom,f,faible+lumière,composition proposée,0.69,température,lumière+douleur | raison+lumière,,,
-3749,bénéfice,nom,m,droit+nombre,composition proposée,0.58,résultat,droit+marché | travail+marché,,,
-3750,opérateur,nom,m,outil+marché,composition proposée,0.60,réseau,étranger+outil | premier+outil,,,
-3752,jury,nom,m,dernier+livre,composition proposée,0.27,professeur,premier+été | dernier+peuple,,,
+3747,intensité,nom,f,faible+lumière,composition proposée,0.69,température,lumière+douleur | raison+lumière,,fort+nombre,La mesure de la force d’un phénomène — nombre mesure combien il est fort. [codex]
+3749,bénéfice,nom,m,droit+nombre,composition proposée,0.58,résultat,droit+marché | travail+marché,,gagner+garder+argent,La somme gagnée après déduction des dépenses — garder indique la part gardée. [codex]
+3750,opérateur,nom,m,outil+marché,composition proposée,0.60,réseau,étranger+outil | premier+outil,,outil+utiliser+personne,Une personne qui fait fonctionner un appareil — utiliser indique son travail. [codex]
+3752,jury,nom,m,dernier+livre,composition proposée,0.27,professeur,premier+été | dernier+peuple,,choisir+ensemble+personne,Un groupe qui évalue des personnes ou des projets — choisir précise l’objectif de son jugement. [codex]
 3753,tranquille,qualité,,calme,sens proche,0.74,calme,,,,
-3754,policier,nom,m,homme+arme,composition proposée,0.59,soldat,jeune+ennemi | homme+ennemi,,,
-3755,phare,verbe,,,à composer,0.40,port,,,,
-3756,grille,nom,f,feuille+fenêtre,composition proposée,0.61,feuille,courbe+fenêtre | courbe+feuille,,,
-3757,parfum,nom,m,doux+fleur,composition proposée,0.56,fleur,doux+fruit | doux+vêtement,,,
-3758,audience,nom,f,dernier+manière,composition proposée,0.60,information,semaine+manière | manière+année,,,
+3754,policier,nom,m,homme+arme,composition proposée,0.59,soldat,jeune+ennemi | homme+ennemi,,loi+garder+personne,Une personne chargée de faire respecter la loi — garder précise sa fonction. [codex]
+3755,phare,verbe,,,à composer,0.40,port,,,?,"la tête « signe » est un(e) nom, il faut un(e) verbe — Le CSV donne une classe verbale à ce nom. [codex]"
+3756,grille,nom,f,feuille+fenêtre,composition proposée,0.61,feuille,courbe+fenêtre | courbe+feuille,,métal+trou+mur,Une paroi ajourée faite de pièces de métal — trou précise qu’elle laisse des ouvertures. [codex]
+3757,parfum,nom,m,doux+fleur,composition proposée,0.56,fleur,doux+fruit | doux+vêtement,,bon+sentir+air,Une odeur agréable — bon qualifie ce qu’on sent. [codex]
+3758,audience,nom,f,dernier+manière,composition proposée,0.60,information,semaine+manière | manière+année,,ensemble+entendre+personne,Les personnes qui écoutent ou regardent une émission — entendre indique l’activité du public. [codex]
 3759,déposer,verbe,,retirer,sens proche,0.82,retirer,,,,
-3760,sacrer,qualité,,,à composer,0.63,battre,,,,
+3760,sacrer,qualité,,,à composer,0.63,battre,,,?,"la tête « choisir » est un(e) verbe, il faut un(e) qualité — Le CSV exige une qualité pour ce verbe. [codex]"
 3761,tournage,nom,m,tourner,dérivé,1.00,voyage,,,,
 3762,connecter,verbe,,utiliser,sens proche,0.70,utiliser,,,,
 3763,conversation,nom,f,réaction,sens proche,0.70,réaction,,,,
-3764,épaisseur,nom,f,épais+couleur,composition proposée,0.69,surface,épais+feuille | épais+métal,,,
+3764,épaisseur,nom,f,épais+couleur,composition proposée,0.69,surface,épais+feuille | épais+métal,,mince+large+nombre,La mesure entre les deux faces d’un objet — nombre désigne cette dimension. [codex]
 3765,qualifier,verbe,,considérer,sens proche,0.74,considérer,,,,
 3768,pratiquer,verbe,,apprendre,sens proche,0.77,apprendre,,,,
-3773,trimestre,nom,m,marché+année,composition proposée,0.56,année,mois+année | mois+marché,,,
-3776,spectateur,nom,m,personne+monde,composition proposée,0.52,celui-ci,monde+lumière | personne+lumière,,,
-3778,signal,qualité,,bruit+courbe,composition proposée,0.55,capteur,bruit+faible | bruit+important,,,
-3785,romain,qualité,,roi+étroit,composition proposée,0.49,autrefois,roi+grand | peuple+étroit,,,
-3793,résumé,nom,m,clair+livre,composition proposée,0.54,livre,lire+livre | suivre+livre,,,
-3796,canapé,nom,m,table+lit,composition proposée,0.68,lit,lit+sac | lit+toit,,,
-3797,star,nom,f,fête+femme,composition proposée,0.45,chanson,étoile+femme | saison+femme,,,
+3773,trimestre,nom,m,marché+année,composition proposée,0.56,année,mois+année | mois+marché,,?,« trois » n'est pas dans la liste — Le nombre exact trois manque dans les racines. [codex]
+3776,spectateur,nom,m,personne+monde,composition proposée,0.52,celui-ci,monde+lumière | personne+lumière,,jouer+voir+personne,Quelqu’un qui regarde une représentation — voir indique ce que fait le public. [codex]
+3778,signal,qualité,,bruit+courbe,composition proposée,0.55,capteur,bruit+faible | bruit+important,,?,"la tête « signe » est un(e) nom, il faut un(e) qualité — La classe qualité ne correspond pas à ce nom. [codex]"
+3785,romain,qualité,,roi+étroit,composition proposée,0.49,autrefois,roi+grand | peuple+étroit,,?,« romain » n'est pas dans la liste — Il manque un repère propre à Rome. [codex]
+3793,résumé,nom,m,clair+livre,composition proposée,0.54,livre,lire+livre | suivre+livre,,court+dire+mot,Un texte qui reprend brièvement les points principaux — court indique ce qu’on fait aux propos d’origine. [codex]
+3796,canapé,nom,m,table+lit,composition proposée,0.68,lit,lit+sac | lit+toit,,s'asseoir+ensemble+lit,Un siège long où plusieurs personnes peuvent s’asseoir — ensemble précise l’usage collectif. [codex]
+3797,star,nom,f,fête+femme,composition proposée,0.45,chanson,étoile+femme | saison+femme,,beaucoup+connaître+personne,Une personne célèbre dans son domaine — beaucoup indique le nombre de gens qui la connaissent. [codex]
 3798,dépasser,verbe,,atteindre,sens proche,0.83,atteindre,,,,
-3801,crime,nom,m,homme+guerre,composition proposée,0.61,mensonge,peuple+arme | peuple+ennemi,,,
-3806,hockey,nom,m,saison+glace,composition proposée,0.37,glace,jouer+glace | jouer+saison,,,
+3801,crime,nom,m,homme+guerre,composition proposée,0.61,mensonge,peuple+arme | peuple+ennemi,,loi+casser+fois,Un acte très grave interdit par la loi — casser indique la transgression. [codex]
+3806,hockey,nom,m,saison+glace,composition proposée,0.37,glace,jouer+glace | jouer+saison,,?,« hockey » n'est pas dans la liste — Les racines ne distinguent pas assez ce sport. [codex]
 3810,ressortir,verbe,,sortir,sens proche,0.76,sortir,,,,
 3812,apport,nom,m,apporter,dérivé ?,1.00,élément,,,,
 3815,sélectionner,verbe,,choisir,sens proche,0.81,choisir,,,,
-3817,certificat,nom,m,droit+outil,composition proposée,0.49,information,droit+travail | droit+vêtement,,,
-3819,registre,nom,m,ensemble+nom,composition proposée,0.44,information,droit+langage | droit+nom,,,
+3817,certificat,nom,m,droit+outil,composition proposée,0.49,information,droit+travail | droit+vêtement,,vrai+écrire+papier,Un document qui atteste un fait — vrai indique ce que l’écrit certifie. [codex]
+3819,registre,nom,m,ensemble+nom,composition proposée,0.44,information,droit+langage | droit+nom,,nom+garder+livre,Un livre où l’on conserve des noms ou des faits consignés — garder explique sa fonction. [codex]
 3824,éliminer,verbe,,enlever,sens proche,0.74,enlever,,,,
-3826,sonore,qualité,,bruit+propre,composition proposée,0.53,musique,bruit+lisse | bruit+courbe,,,
-3827,volant,qualité,,voiture+mouillé,composition proposée,0.55,voiture,bord+mouillé | roue+mouillé,,,
+3826,sonore,qualité,,bruit+propre,composition proposée,0.53,musique,bruit+lisse | bruit+courbe,,bruit+entendre+clair,Qui produit un son ou tient du son — entendre indique le mode de perception. [codex]
+3827,volant,qualité,,voiture+mouillé,composition proposée,0.55,voiture,bord+mouillé | roue+mouillé,,air+voler+libre,Qui se déplace dans l’air — voler indique ce mouvement. [codex]
 3829,princesse,nom,f,reine,sens proche,0.81,reine,,,,
-3830,créateur,nom,m,nouveau+esprit,composition proposée,0.56,univers,propre+livre | nouveau+langage,,,
-3831,fantastique,qualité,,histoire+sombre,composition proposée,0.66,univers,histoire+propre | histoire+profond,,,
-3833,prêtre,nom,m,père+peuple,composition proposée,0.59,père,père+homme | roi+père,,,
+3830,créateur,nom,m,nouveau+esprit,composition proposée,0.56,univers,propre+livre | nouveau+langage,,nouveau+faire+personne,Quelqu’un qui produit quelque chose de nouveau — nouveau qualifie ce qu’il fait. [codex]
+3831,fantastique,qualité,,histoire+sombre,composition proposée,0.66,univers,histoire+propre | histoire+profond,,rêver+sembler+vrai,Qui évoque un monde imaginaire — rêver indique l’origine imaginaire. [codex]
+3833,prêtre,nom,m,père+peuple,composition proposée,0.59,père,père+homme | roi+père,,dieu+parler+personne,Quelqu’un qui accomplit les rites d’une religion — dieu indique à qui s’adressent ces rites. [codex]
 3834,afficher,verbe,,ajouter,sens proche,0.74,ajouter,,,,
 3837,refaire,verbe,,faire,sens proche,0.78,faire,,,,
-3839,étendue,nom,f,large+partie,composition proposée,0.58,fraction,large+raison | faible+partie,,,
-3840,fromage,nom,m,pain+lait,composition proposée,0.67,pain,viande+pain | légume+lait,,,
+3839,étendue,nom,f,large+partie,composition proposée,0.58,fraction,large+raison | faible+partie,,large+terre+partie,Une grande surface de terrain — large décrit la taille de cette partie. [codex]
+3840,fromage,nom,m,pain+lait,composition proposée,0.67,pain,viande+pain | légume+lait,,lait+dur+nourriture,Un aliment fait de lait transformé en masse ferme — lait indique la matière de départ. [codex]
 3842,librement,qualité,,libre,dérivé,1.00,seulement,,,,
-3843,climatique,qualité,,lumière+important,composition proposée,0.69,climat,conduire+important | raison+important,,,
-3848,agglomération,nom,f,ensemble+ville,composition proposée,0.65,fraction,ville+partie | important+ville,,,
+3843,climatique,qualité,,lumière+important,composition proposée,0.69,climat,conduire+important | raison+important,,air+saison+propre,Qui concerne le climat d’un lieu — air et saison indiquent le temps suivi sur la durée. [codex]
+3848,agglomération,nom,f,ensemble+ville,composition proposée,0.65,fraction,ville+partie | important+ville,,ville+près+endroit,Une ville et les lieux bâtis qui la touchent — près indique la continuité autour de la ville. [codex]
 3849,fondre,verbe,,couler,sens proche,0.75,couler,,,,
 3850,curieux,qualité,,heureux+beaucoup,composition proposée,0.57,heureux,vieux+heureux | vrai+heureux,,,
 3851,maternelle,nom,f,école+enfant,composition proposée,0.57,enfant,langue+enfant | personne+école,,,
