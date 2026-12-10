@@ -1424,61 +1424,61 @@
 3178,boulot,nom,m,dormir+travail,composition proposée,0.58,copain,sale+travail | fatigué+travail,,travailler+manière,Un travail que quelqu’un fait — manière désigne l’activité concrète de travail. [codex]
 3180,docteur,nom,m,professeur,sens proche,0.79,professeur,,,,
 3181,villa,nom,f,village+maison,composition proposée,0.68,maison,ville+maison | maison+île,,dehors+grand+maison,"Une grande maison individuelle, souvent avec jardin — dehors évoque l’espace autour de cette maison. [codex]"
-3182,paire,nom,f,couleur+chaussure,composition proposée,0.61,chaussure,étoile+chaussure | chaussure+personne,,,
-3183,fréquence,nom,f,faible+manière,composition proposée,0.68,température,courbe+raison | courbe+intestins,,,
-3187,profession,nom,f,personne+travail,composition proposée,0.66,information,travail+famille | étranger+travail,,,
-3188,relais,nom,m,premier+temps,composition proposée,0.44,réseau,compter+temps | temps+route,,,
-3190,abri,qualité,,endroit+mouillé,composition proposée,0.50,endroit,toit+mouillé | jardin+mouillé,,,
-3192,assister,verbe,,rencontrer+préparer,composition proposée,0.66,préparer,venir+préparer | préparer+entendre,,,
+3182,paire,nom,f,couleur+chaussure,composition proposée,0.61,chaussure,étoile+chaussure | chaussure+personne,,?,« deux » n'est pas dans la liste — Il faut une racine pour la quantité exacte deux. [codex]
+3183,fréquence,nom,f,faible+manière,composition proposée,0.68,température,courbe+raison | courbe+intestins,,fois+compter+nombre,Le nombre de fois qu’un fait se produit — compter indique comment on mesure les occurrences. [codex]
+3187,profession,nom,f,personne+travail,composition proposée,0.66,information,travail+famille | étranger+travail,,apprendre+travailler+manière,Un travail qu’on exerce en ayant appris à le faire — apprendre précise le savoir-faire de cette activité. [codex]
+3188,relais,nom,m,premier+temps,composition proposée,0.44,réseau,compter+temps | temps+route,,suivre+changer+personne,Quelqu’un qui prend la suite d’un autre — suivre situe la personne dans la succession. [codex]
+3190,abri,qualité,,endroit+mouillé,composition proposée,0.50,endroit,toit+mouillé | jardin+mouillé,,?,"la tête « endroit » est un(e) nom, il faut un(e) qualité — Le CSV donne la classe qualité pour ce nom. [codex]"
+3192,assister,verbe,,rencontrer+préparer,composition proposée,0.66,préparer,venir+préparer | préparer+entendre,,aider,Apporter de l’aide à quelqu’un — aider exprime ce sens. [codex]
 3193,entraîner,verbe,,conduire,sens proche,0.77,conduire,,,,
-3194,choc,nom,m,genou+brouillard,composition proposée,0.48,orage,genou+bruit | douleur+brouillard,,,
+3194,choc,nom,m,genou+brouillard,composition proposée,0.48,orage,genou+bruit | douleur+brouillard,,frapper+fort+fois,Un coup brusque et fort — fort indique l’intensité du coup. [codex]
 3195,échapper,verbe,,attaquer,sens proche,0.73,attaquer,,,,
 3198,tir,nom,m,tirer,dérivé ?,1.00,arme,,,,
 3199,occupation,nom,f,fraction,sens proche,0.71,fraction,,,,
-3200,contemporaine,nom,f,propre+histoire,composition proposée,0.66,musique,lumière+histoire | ensemble+histoire,,,
-3202,gouverneur,nom,m,ville+roi,composition proposée,0.58,roi,roi+campagne | roi+épouse,,,
+3200,contemporaine,nom,f,propre+histoire,composition proposée,0.66,musique,lumière+histoire | ensemble+histoire,,temps+même+personne,Une femme qui vit à la même époque qu’une autre personne — même rapproche leurs époques. [codex]
+3202,gouverneur,nom,m,ville+roi,composition proposée,0.58,roi,roi+campagne | roi+épouse,,loi+conduire+personne,Quelqu’un qui dirige un territoire — loi indique le cadre de son autorité. [codex]
 3203,souligner,verbe,,affirmer,sens proche,0.78,affirmer,,,,
-3207,écart,nom,m,nombre+derrière,composition proposée,0.43,point,trou+nombre | ombre+nombre,,,
+3207,écart,nom,m,nombre+derrière,composition proposée,0.43,point,trou+nombre | ombre+nombre,,entre+autre+nombre,La distance ou la différence entre deux valeurs — entre indique ce qu’on compare. [codex]
 3209,plaire,verbe,,ressembler,sens proche,0.70,ressembler,,,,
 3211,retourne,verbe,,retourner,sens proche,0.75,retourner,,,,
-3213,single,nom,m,chanter+livre,composition proposée,0.61,chanson,saison+livre | poule+livre,,,
-3215,panneau,nom,m,mur+fenêtre,composition proposée,0.60,fenêtre,toit+fenêtre | papier+fenêtre,,,
-3216,circonscription,nom,f,ville+partie,composition proposée,0.64,division,partie+campagne | partie+loi,,,
-3219,atteinte,nom,f,raison+maladie,composition proposée,0.55,atteindre,faible+maladie | conduire+maladie,,,
+3213,single,nom,m,chanter+livre,composition proposée,0.61,chanson,saison+livre | poule+livre,,chanter+seul+mot,Un morceau de musique publié séparément — seul indique la publication isolée du morceau. [codex]
+3215,panneau,nom,m,mur+fenêtre,composition proposée,0.60,fenêtre,toit+fenêtre | papier+fenêtre,,montrer+bois,Une surface rigide qui présente une information — bois représente le support du message. [codex]
+3216,circonscription,nom,f,ville+partie,composition proposée,0.64,division,partie+campagne | partie+loi,,choisir+loi+partie,Une zone qui forme une unité pour une élection — choisir indique la fonction électorale de cette division. [codex]
+3219,atteinte,nom,f,raison+maladie,composition proposée,0.55,atteindre,faible+maladie | conduire+maladie,,toucher+mauvais+fois,Un dommage porté à une personne ou à un droit — mauvais qualifie l’effet du contact. [codex]
 3220,distinguer,verbe,,reconnaître,sens proche,0.79,reconnaître,,,,
-3222,ordinaire,qualité,,travail+autre,composition proposée,0.65,semblable,vêtement+autre | langage+autre,,,
+3222,ordinaire,qualité,,travail+autre,composition proposée,0.65,semblable,vêtement+autre | langage+autre,,beaucoup+même,Qui ressemble à ce qu’on voit habituellement — beaucoup indique que le même cas revient souvent. [codex]
 3224,progression,nom,f,évolution,sens proche,0.84,évolution,,,,
-3226,incendie,nom,m,maladie+feu,composition proposée,0.54,orage,guerre+feu | ville+feu,,,
-3227,bonus,nom,m,gagner+argent,composition proposée,0.46,jeu,gagner+dessous | gratter+argent,,,
-3229,ingrédient,nom,m,mélanger+légume,composition proposée,0.62,élément,utiliser+légume | légume+graisse,,,
+3226,incendie,nom,m,maladie+feu,composition proposée,0.54,orage,guerre+feu | ville+feu,,brûler+grand+feu,Un feu important qui brûle des choses — grand distingue l’ampleur de ce feu. [codex]
+3227,bonus,nom,m,gagner+argent,composition proposée,0.46,jeu,gagner+dessous | gratter+argent,,ajouter+bon+partie,Un avantage donné en plus — ajouter précise que cette partie est supplémentaire. [codex]
+3229,ingrédient,nom,m,mélanger+légume,composition proposée,0.62,élément,utiliser+légume | légume+graisse,,mélanger+nourriture+partie,Un aliment qui entre dans la préparation d’un plat — mélanger indique ce qu’on fait de cette partie. [codex]
 3231,prévenir,verbe,,protéger,sens proche,0.72,protéger,,,,
-3232,baie,nom,f,île+mer,composition proposée,0.59,mer,rivière+mer | île+rivière,,,
-3234,bronze,nom,m,pierre+métal,composition proposée,0.57,métal,métal+corne | métal+cheval,,,
-3235,débit,nom,m,rapide+nombre,composition proposée,0.50,température,nombre+eau | faible+nombre,,,
-3237,décéder,verbe,,mourir+compter,composition proposée,0.63,mourir,recevoir+mourir | mourir+retourner,,,
-3239,candidature,nom,f,refuser+campagne,composition proposée,0.63,décision,demander+campagne | personne+campagne,,,
-3241,inférieur,qualité,,dessous+faible,composition proposée,0.61,égal,près+faible | faible+haut,,,
-3242,tonne,nom,f,lourd+graine,composition proposée,0.45,tasse,lourd+vache | lourd+heure,,,
-3243,tennis,nom,m,jouer+chaussure,composition proposée,0.31,danse,saison+chaussure | nager+saison,,,
-3244,récent,qualité,,premier+important,composition proposée,0.42,important,important+dernier | premier+lent,,,
-3248,hôte,nom,m,voisin+insecte,composition proposée,0.50,hôtel,voisin+endroit | insecte+ami,,,
-3249,légende,nom,f,histoire+corne,composition proposée,0.56,histoire,serpent+histoire | histoire+dieu,,,
-3252,fidèle,qualité,,ami+propre,composition proposée,0.38,souvenir,ami+riche | remercier+propre,,,
-3253,stratégique,qualité,,campagne+important,composition proposée,0.66,technique,construire+important | travail+important,,,
-3254,collaborateur,nom,m,travail+ami,composition proposée,0.65,chercheur,nouveau+travail | travailler+ami,,,
-3256,seigneur,nom,m,roi+famille,composition proposée,0.64,roi,roi+père | village+roi,,,
+3232,baie,nom,f,île+mer,composition proposée,0.59,mer,rivière+mer | île+rivière,,mer+entrer+bord,Une avancée de la mer dans les terres — entrer représente la pénétration de la mer. [codex]
+3234,bronze,nom,m,pierre+métal,composition proposée,0.57,métal,métal+corne | métal+cheval,,?,« bronze » n'est pas dans la liste — Les racines disponibles ne distinguent pas ces métaux. [codex]
+3235,débit,nom,m,rapide+nombre,composition proposée,0.50,température,nombre+eau | faible+nombre,,couler+temps+nombre,La quantité de liquide qui passe pendant un temps donné — nombre mesure le flux par durée. [codex]
+3237,décéder,verbe,,mourir+compter,composition proposée,0.63,mourir,recevoir+mourir | mourir+retourner,,mourir,Cesser de vivre — mourir donne le sens. [codex]
+3239,candidature,nom,f,refuser+campagne,composition proposée,0.63,décision,demander+campagne | personne+campagne,,choisir+vouloir+mot,Une demande d’être choisi pour une place — mot désigne la demande où l’on exprime cette volonté. [codex]
+3241,inférieur,qualité,,dessous+faible,composition proposée,0.61,égal,près+faible | faible+haut,,nombre+bas,Qui est placé plus bas — bas précise la position. [codex]
+3242,tonne,nom,f,lourd+graine,composition proposée,0.45,tasse,lourd+vache | lourd+heure,,?,« tonne » n'est pas dans la liste — Il manque une racine pour cette unité et sa valeur. [codex]
+3243,tennis,nom,m,jouer+chaussure,composition proposée,0.31,danse,saison+chaussure | nager+saison,,?,« tennis » n'est pas dans la liste — Les racines disponibles ne distinguent pas précisément ce jeu. [codex]
+3244,récent,qualité,,premier+important,composition proposée,0.42,important,important+dernier | premier+lent,,passer+temps+près,Qui s’est produit il y a peu — près situe le passé proche. [codex]
+3248,hôte,nom,m,voisin+insecte,composition proposée,0.50,hôtel,voisin+endroit | insecte+ami,,maison+recevoir+personne,Une personne qui reçoit quelqu’un chez elle — recevoir précise son rôle. [codex]
+3249,légende,nom,f,histoire+corne,composition proposée,0.56,histoire,serpent+histoire | histoire+dieu,,vieux+dire+histoire,Un récit ancien transmis de personne à personne — vieux indique l’ancienneté du récit. [codex]
+3252,fidèle,qualité,,ami+propre,composition proposée,0.38,souvenir,ami+riche | remercier+propre,,suivre+même,Qui reste attaché à quelqu’un ou tient sa parole — même indique qu’on maintient son engagement. [codex]
+3253,stratégique,qualité,,campagne+important,composition proposée,0.66,technique,construire+important | travail+important,,gagner+penser+important,Qui compte dans un plan conçu pour réussir — penser et gagner indiquent la préparation du résultat. [codex]
+3254,collaborateur,nom,m,travail+ami,composition proposée,0.65,chercheur,nouveau+travail | travailler+ami,,travailler+ensemble+personne,Quelqu’un qui travaille avec d’autres — ensemble indique sa participation commune. [codex]
+3256,seigneur,nom,m,roi+famille,composition proposée,0.64,roi,roi+père | village+roi,,terre+roi+personne,Une personne qui gouvernait un domaine — terre situe l’étendue sur laquelle elle exerçait son autorité. [codex]
 3258,répartition,nom,f,multiplication,sens proche,0.77,multiplication,,,,
-3259,artisan,nom,m,travail+maison,composition proposée,0.55,ouvrier,travail+ami | outil+maison,,,
-3260,plate,nom,f,outil+chaussure,composition proposée,0.43,ligne,large+outil | toit+outil,,,
+3259,artisan,nom,m,travail+maison,composition proposée,0.55,ouvrier,travail+ami | outil+maison,,main+faire+personne,Une personne qui fabrique des objets de ses mains — main précise le mode de fabrication. [codex]
+3260,plate,nom,f,outil+chaussure,composition proposée,0.43,ligne,large+outil | toit+outil,,?,« plate » n'est pas dans la liste — Le contexte manque pour distinguer le nom d’une forme de l’adjectif plat. [codex]
 3261,similaire,qualité,,semblable,sens proche,0.80,semblable,,,,
-3262,condamner,verbe,,refuser+craindre,composition proposée,0.68,déclarer,refuser+combattre | refuser+croire,,,
-3263,look,nom,m,beau+chaussure,composition proposée,0.54,pantalon,couleur+chaussure | sac+couleur,,,
+3262,condamner,verbe,,refuser+craindre,composition proposée,0.68,déclarer,refuser+combattre | refuser+croire,,loi+décider,Déclarer quelqu’un coupable et fixer sa peine — loi indique le cadre de la décision. [codex]
+3263,look,nom,m,beau+chaussure,composition proposée,0.54,pantalon,couleur+chaussure | sac+couleur,,voir+vêtement+image,L’apparence qu’on se donne par ses vêtements — vêtement indique un élément visible du style. [codex]
 3264,louer,verbe,,vendre,sens proche,0.74,vendre,,,,
-3267,logo,nom,m,papier+nom,composition proposée,0.45,modèle,nom+couleur | bleu+nom,,,
+3267,logo,nom,m,papier+nom,composition proposée,0.45,modèle,nom+couleur | bleu+nom,,nom+image+signe,Un signe visuel qui représente une organisation — nom précise ce que remplace l’image. [codex]
 3270,avenue,nom,f,rue,sens proche,0.78,rue,,,,
 3271,introduction,nom,f,évolution,sens proche,0.79,évolution,,,,
-3272,cimetière,nom,m,village+ville,composition proposée,0.64,village,village+milieu | village+pierre,,,
-3273,déco,nom,f,jardin+couleur,composition proposée,0.58,cuisine,maison+couleur | table+jardin,,,
+3272,cimetière,nom,m,village+ville,composition proposée,0.64,village,village+milieu | village+pierre,,mourir+terre+endroit,Un lieu où l’on enterre les morts — terre indique où l’on dépose les corps. [codex]
+3273,déco,nom,f,jardin+couleur,composition proposée,0.58,cuisine,maison+couleur | table+jardin,,beau+maison+manière,La façon de rendre un lieu agréable par son aménagement — beau indique le but de cette manière. [codex]
 3274,contrainte,nom,f,pression,sens proche,0.74,pression,,,,
 3275,observation,nom,f,observer,dérivé,1.00,évolution,,,,
 3277,époux,nom,m,mari,sens proche,0.73,mari,,,,
