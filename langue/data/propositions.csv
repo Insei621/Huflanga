@@ -1851,56 +1851,56 @@
 4040,voter,verbe,,jouer+demander,composition proposée,0.60,prononcer,refuser+jouer | payer+décider,,signe+choisir,Exprimer un choix par un bulletin ou un autre signe — signe indique le moyen d’exprimer le choix. [codex]
 4041,bénévole,nom,m,remercier+travail,composition proposée,0.45,remercier,remercier+école | remercier+personne,,libre+aider+personne,Quelqu’un qui donne du temps pour aider de son plein gré — libre indique qu’il choisit de rendre cette aide. [codex]
 4042,législation,nom,f,manière+loi,composition proposée,0.69,loi,ensemble+loi | important+loi,,loi+ensemble+livre,L’ensemble des lois en vigueur dans un domaine — livre représente le recueil où elles sont consignées. [codex]
-4044,harmonie,nom,f,ensemble+paix,composition proposée,0.58,beauté,paix+lumière | ensemble+lumière,,,
-4045,militant,nom,m,peuple+campagne,composition proposée,0.63,mouvement,homme+campagne | peuple+milieu,,,
-4046,résider,verbe,,travailler+exister,composition proposée,0.68,habiter,recevoir+exister | exister+entrer,,,
-4048,entourage,nom,m,famille+esprit,composition proposée,0.59,toujours,beaucoup+enfant | beaucoup+famille,,,
-4049,livrer,verbe,,recevoir+dérober,composition proposée,0.67,emporter,envoyer+dérober | partager+dérober,,,
-4051,faculté,nom,f,droit+école,composition proposée,0.59,université,école+manière | droit+manière,,,
+4044,harmonie,nom,f,ensemble+paix,composition proposée,0.58,beauté,paix+lumière | ensemble+lumière,,lier+bon+manière,Un accord agréable entre plusieurs éléments — bon indique l’effet de leur lien. [codex]
+4045,militant,nom,m,peuple+campagne,composition proposée,0.63,mouvement,homme+campagne | peuple+milieu,,croire+combattre+personne,Quelqu’un qui agit pour une cause qu’il défend — croire indique ce qui motive son engagement. [codex]
+4046,résider,verbe,,travailler+exister,composition proposée,0.68,habiter,recevoir+exister | exister+entrer,,maison+vivre,Vivre habituellement dans un lieu — maison indique où l’on vit. [codex]
+4048,entourage,nom,m,famille+esprit,composition proposée,0.59,toujours,beaucoup+enfant | beaucoup+famille,,près+vivre+personne,Les personnes qui vivent ou se trouvent près de quelqu’un — près indique ce qui les rapproche. [codex]
+4049,livrer,verbe,,recevoir+dérober,composition proposée,0.67,emporter,envoyer+dérober | partager+dérober,,porter+donner,Apporter une chose à son destinataire — donner indique ce qu’on fait à l’arrivée. [codex]
+4051,faculté,nom,f,droit+école,composition proposée,0.59,université,école+manière | droit+manière,,faire+facile+côté,Une capacité de faire quelque chose — facile indique qu’on en a la possibilité. [codex]
 4052,civilisation,nom,f,évolution,sens proche,0.73,évolution,,,,
-4054,aérien,qualité,,bateau+lourd,composition proposée,0.56,avion,flotter+rapide | bateau+rapide,,,
-4055,ampleur,nom,f,ensemble+raison,composition proposée,0.57,gravité,important+raison | raison+manière,,,
-4057,carton,nom,m,jaune+papier,composition proposée,0.70,papier,papier+sac | papier+métal,,,
-4058,maillot,nom,m,jaune+chaussure,composition proposée,0.55,pantalon,jaune+vêtement | bleu+chaussure,,,
-4062,tournant,nom,m,tourner+début,composition proposée,0.60,tourner,tourner+milieu | tranchant+début,,,
-4064,recul,nom,m,faible+temps,composition proposée,0.41,temps,faible+début | important+temps,,,
-4067,suspension,nom,f,table+raison,composition proposée,0.65,pression,conduire+table | raison+poussière,,,
-4071,ball,nom,m,saison+bâton,composition proposée,0.31,saison,saison+glace | jouer+saison,,,
-4076,aussitôt,qualité,,colère+tard,composition proposée,0.65,alors,bouche+tard | colère+nouveau,,,
+4054,aérien,qualité,,bateau+lourd,composition proposée,0.56,avion,flotter+rapide | bateau+rapide,,air+voler+propre,Qui se déplace dans l’air ou relève de ce déplacement — air donne le milieu. [codex]
+4055,ampleur,nom,f,ensemble+raison,composition proposée,0.57,gravité,important+raison | raison+manière,,grand+large+nombre,La grandeur qu’atteint un phénomène — nombre indique la mesure de son étendue. [codex]
+4057,carton,nom,m,jaune+papier,composition proposée,0.70,papier,papier+sac | papier+métal,,épais+dur+papier,Un papier épais et plus rigide qu’une feuille — dur et épais décrivent le matériau. [codex]
+4058,maillot,nom,m,jaune+chaussure,composition proposée,0.55,pantalon,jaune+vêtement | bleu+chaussure,,corps+jouer+vêtement,Un vêtement porté pour le sport — jouer indique son usage. [codex]
+4062,tournant,nom,m,tourner+début,composition proposée,0.60,tourner,tourner+milieu | tranchant+début,,tourner+côté+chemin,Le point du chemin où la direction change — tourner indique le changement de côté. [codex]
+4064,recul,nom,m,faible+temps,composition proposée,0.41,temps,faible+début | important+temps,,derrière+aller+fois,Le fait d’aller vers l’arrière — derrière indique la direction du déplacement. [codex]
+4067,suspension,nom,f,table+raison,composition proposée,0.65,pression,conduire+table | raison+poussière,,haut+tenir+manière,Le fait de garder une chose accrochée en hauteur — haut indique la position de ce qui est tenu. [codex]
+4071,ball,nom,m,saison+bâton,composition proposée,0.31,saison,saison+glace | jouer+saison,,air+rond+partie,Un ballon si c’est le mot anglais visé — air et rond précisent le contenu et la forme. [codex]
+4076,aussitôt,qualité,,colère+tard,composition proposée,0.65,alors,bouche+tard | colère+nouveau,,sans+attendre+tôt,"Sans attendre, dès ce moment — sans attendre indique l’absence de délai. [codex]"
 4077,fatigue,nom,f,fatiguer,dérivé,1.00,douleur,,,,
-4078,astuce,qualité,,idée+facile,composition proposée,0.50,facile,chose+facile | essayer+facile,,,
-4079,considérablement,qualité,,intestins+important,composition proposée,0.77,seulement,raison+ensemble | raison+important,,,
-4081,aperçu,nom,m,voir+livre,composition proposée,0.46,voir,voir+endroit | voir+brouillard,,,
+4078,astuce,qualité,,idée+facile,composition proposée,0.50,facile,chose+facile | essayer+facile,,?,« astuce » n'est pas dans la liste — Le CSV impose une qualité pour ce nom. [codex]
+4079,considérablement,qualité,,intestins+important,composition proposée,0.77,seulement,raison+ensemble | raison+important,,très+grand,À un degré très important — très indique l’ampleur du changement. [codex]
+4081,aperçu,nom,m,voir+livre,composition proposée,0.46,voir,voir+endroit | voir+brouillard,,court+voir+image,Une vue rapide qui permet de se faire une idée — court précise la brièveté de la vue. [codex]
 4082,épaule,nom,f,jambe,sens proche,0.73,jambe,,,,
-4084,communautaire,qualité,,travail+ensemble,composition proposée,0.69,information,travail+important | important+ensemble,,,
+4084,communautaire,qualité,,travail+ensemble,composition proposée,0.69,information,travail+important | important+ensemble,,peuple+ensemble+propre,Qui concerne une communauté — ensemble indique le groupe où s’inscrit l’activité. [codex]
 4085,libérer,verbe,,briser,sens proche,0.80,briser,,,,
 4086,opposer,verbe,,affirmer,sens proche,0.77,affirmer,,,,
-4087,gloire,nom,f,peuple+joie,composition proposée,0.53,vérité,joie+histoire | joie+guerre,,,
-4089,pollution,nom,f,raison+poussière,composition proposée,0.67,pression,poussière+maladie | important+poussière,,,
-4090,compagnon,nom,m,vêtement+ami,composition proposée,0.61,grand-père,vêtement+frère | vêtement+père,,,
+4087,gloire,nom,f,peuple+joie,composition proposée,0.53,vérité,joie+histoire | joie+guerre,,peuple+bon+nom,Une réputation admirée par beaucoup de gens — peuple indique ceux qui connaissent ce nom. [codex]
+4089,pollution,nom,f,raison+poussière,composition proposée,0.67,pression,poussière+maladie | important+poussière,,sale+devenir+manière,Ce qui salit ou dégrade un milieu naturel — sale indique l’effet de cette action. [codex]
+4090,compagnon,nom,m,vêtement+ami,composition proposée,0.61,grand-père,vêtement+frère | vêtement+père,,ensemble+aller+personne,Quelqu’un qui accompagne une autre personne — ensemble indique qu’on fait route avec elle. [codex]
 4091,abandonner,verbe,,quitter,sens proche,0.79,quitter,,,,
-4092,apparemment,qualité,,intestins+même,composition proposée,0.83,toujours,raison+même | intestins+beaucoup,,,
-4093,avancée,nom,f,rapide+partie,composition proposée,0.63,évolution,rapide+aujourd'hui | rapide+histoire,,,
-4094,descente,nom,f,descendre+montagne,composition proposée,0.64,descendre,descendre+route | descendre+saison,,,
-4095,exposé,nom,m,important+livre,composition proposée,0.43,écrit,étroit+livre | construire+livre,,,
+4092,apparemment,qualité,,intestins+même,composition proposée,0.83,toujours,raison+même | intestins+beaucoup,,sembler+clair,D’après ce qu’on peut voir — sembler maintient la possibilité d’une autre réalité. [codex]
+4093,avancée,nom,f,rapide+partie,composition proposée,0.63,évolution,rapide+aujourd'hui | rapide+histoire,,aller+devant+partie,Un pas accompli vers un objectif — devant indique le sens du progrès. [codex]
+4094,descente,nom,f,descendre+montagne,composition proposée,0.64,descendre,descendre+route | descendre+saison,,descendre+chemin,Un trajet vers le bas — descendre indique le sens du chemin. [codex]
+4095,exposé,nom,m,important+livre,composition proposée,0.43,écrit,étroit+livre | construire+livre,,savoir+dire+mot,Une présentation orale d’un sujet — savoir précise ce qu’on explique dans ces paroles. [codex]
 4097,joindre,verbe,,envoyer,sens proche,0.76,envoyer,,,,
-4098,marier,verbe,,rencontrer+plier,composition proposée,0.62,quitter,retourner+rencontrer | rencontrer+mourir,,,
+4098,marier,verbe,,rencontrer+plier,composition proposée,0.62,quitter,retourner+rencontrer | rencontrer+mourir,,mari+lier,Unir deux personnes par mariage — lier exprime l’union matrimoniale. [codex]
 4100,lentement,qualité,,lent,dérivé,1.00,intestins,,,,
 4107,autoroute,nom,f,route,sens proche,0.74,route,,,,
-4110,fortune,nom,f,famille+argent,composition proposée,0.55,argent,mère+argent | pauvre+argent,,,
-4113,francophone,qualité,,langue+étranger,composition proposée,0.49,scientifique,langue+nouveau | rencontrer+étranger,,,
-4114,syndicat,nom,m,droit+travail,composition proposée,0.47,ouvrier,travail+peuple | travail+loi,,,
-4119,filtre,nom,m,poussière+outil,composition proposée,0.64,capteur,huile+bruit | trou+huile,,,
-4121,gain,nom,m,gagner+nombre,composition proposée,0.54,résultat,gagner+bruit | faible+argent,,,
-4122,foot,nom,m,jouer+soir,composition proposée,0.34,jouer,jouer+hier | jouer+fête,,,
-4127,allié,nom,m,ennemi+ami,composition proposée,0.61,ennemi,ennemi+roi | ennemi+frère,,,
-4128,fur,qualité,,début+long,composition proposée,0.52,fil,cœur+long | long+peu,,,
-4129,laine,nom,f,coudre+viande,composition proposée,0.50,mouton,coudre+graine | épais+viande,,,
-4133,colis,nom,m,sac+boîte,composition proposée,0.43,vendeur,envoyer+sac | matin+boîte,,,
-4137,appuyer,verbe,,tirer+ajouter,composition proposée,0.65,placer,tenir+ajouter | travailler+ajouter,,,
+4110,fortune,nom,f,famille+argent,composition proposée,0.55,argent,mère+argent | pauvre+argent,,beaucoup+garder+argent,Une grande quantité d’argent ou de biens possédés — beaucoup indique l’ampleur des moyens. [codex]
+4113,francophone,qualité,,langue+étranger,composition proposée,0.49,scientifique,langue+nouveau | rencontrer+étranger,,?,« français » n'est pas dans la liste — Le nom de la langue ne figure pas parmi les racines. [codex]
+4114,syndicat,nom,m,droit+travail,composition proposée,0.47,ouvrier,travail+peuple | travail+loi,,travailler+ensemble+personne,Un groupe qui représente et défend des travailleurs — travailler indique qui le groupe réunit. [codex]
+4119,filtre,nom,m,poussière+outil,composition proposée,0.64,capteur,huile+bruit | trou+huile,,passer+choisir+outil,Un dispositif qui laisse passer certains éléments et retient les autres — choisir représente la sélection. [codex]
+4121,gain,nom,m,gagner+nombre,composition proposée,0.54,résultat,gagner+bruit | faible+argent,,gagner+prendre+fruit,Ce qu’on gagne après une action — fruit indique le résultat obtenu. [codex]
+4122,foot,nom,m,jouer+soir,composition proposée,0.34,jouer,jouer+hier | jouer+fête,,pied+jouer+fois,Un jeu où l’on joue un ballon surtout avec les pieds — pied indique le moyen de jouer. [codex]
+4127,allié,nom,m,ennemi+ami,composition proposée,0.61,ennemi,ennemi+roi | ennemi+frère,,ensemble+combattre+personne,Quelqu’un qui se joint à d’autres pour agir ou combattre — ensemble indique le côté commun. [codex]
+4128,fur,qualité,,début+long,composition proposée,0.52,fil,cœur+long | long+peu,,?,« fur » n'est pas dans la liste — Le fragment seul ne donne pas le sens de la locution. [codex]
+4129,laine,nom,f,coudre+viande,composition proposée,0.50,mouton,coudre+graine | épais+viande,,mouton+cheveu,La fibre qui couvre le mouton — cheveu représente la fibre animale. [codex]
+4133,colis,nom,m,sac+boîte,composition proposée,0.43,vendeur,envoyer+sac | matin+boîte,,envoyer+garder+boîte,Un paquet qui protège ce qu’on envoie — boîte représente l’emballage de l’envoi. [codex]
+4137,appuyer,verbe,,tirer+ajouter,composition proposée,0.65,placer,tenir+ajouter | travailler+ajouter,,pousser,Exercer une pression sur quelque chose — pousser exprime l’action physique. [codex]
 4138,psychologie,nom,f,science,sens proche,0.76,science,,,,
-4144,financer,verbe,,payer+construire,composition proposée,0.67,dépenser,travailler+payer | couvrir+construire,,,
-4145,casque,nom,m,chaussure+brouillard,composition proposée,0.55,pantalon,chaussure+bruit | cou+chaussure,,,
+4144,financer,verbe,,payer+construire,composition proposée,0.67,dépenser,travailler+payer | couvrir+construire,,argent+donner,Fournir de l’argent pour rendre un projet possible — argent indique ce qu’on donne. [codex]
+4145,casque,nom,m,chaussure+brouillard,composition proposée,0.55,pantalon,chaussure+bruit | cou+chaussure,,tête+couvrir+vêtement,Un équipement qu’on porte sur la tête pour la protéger — couvrir précise son rôle. [codex]
 4147,casino,nom,m,gagner+chat,composition proposée,0.42,restaurant,jouer+chat | acheter+chat,,,
 4148,utilité,nom,f,utiliser+manière,composition proposée,0.68,conception,important+manière | utiliser+raison,,,
 4149,accuser,verbe,,refuser+croire,composition proposée,0.64,affirmer,refuser+mentir | refuser+craindre,,,
