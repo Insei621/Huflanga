@@ -1,57 +1,57 @@
 ﻿rang,mot,classe,genre,proposition,source,similarite,proche,autres,decision,ia,ia_explication
 53,site,nom,m,outil+chat,composition proposée,0.69,internet,rencontrer+outil | marché+chat,,endroit,Un endroit spécifique ou un lieu. — « un endroit » (0.87) — autres : endroit+personne (0.77) | penser+endroit (0.75)
 74,rencontre,nom,m,rencontrer,dérivé,1.00,rencontrer,,,,
-82,cas,nom,m,demander+raison,composition proposée,0.50,problème,raison+temps | raison+endroit,,,
+82,cas,nom,m,demander+raison,composition proposée,0.50,problème,raison+temps | raison+endroit,,arriver+fois,Une situation particulière qui se présente — fois désigne l’occurrence de ce qui arrive. [codex]
 87,place,nom,f,placer,dérivé,1.00,partie,,,,
-111,suite,nom,f,raison+fin,composition proposée,0.63,après,nouveau+raison | raison+début,,,
-118,prix,nom,m,acheter+marché,composition proposée,0.47,marché,payer+marché | vendre+marché,,,
-125,groupe,nom,m,ensemble+pays,composition proposée,0.52,réseau,ensemble+monde | ensemble+marché,,,
+111,suite,nom,f,raison+fin,composition proposée,0.63,après,nouveau+raison | raison+début,,suivre+partie,Ce qui vient après le début — partie désigne la portion qui suit. [codex]
+118,prix,nom,m,acheter+marché,composition proposée,0.47,marché,payer+marché | vendre+marché,,payer+argent,La somme à payer pour un achat — argent désigne ce qu’on paie. [codex]
+125,groupe,nom,m,ensemble+pays,composition proposée,0.52,réseau,ensemble+monde | ensemble+marché,,ensemble+personne,Des personnes réunies — ensemble indique que les personnes forment un tout. [codex]
 135,part,nom,m,partir,dérivé ?,1.00,partie,,,,
 136,compte,nom,m,compter,dérivé,1.00,compter,,,,
-152,français,qualité,,langue+étranger,composition proposée,0.54,étranger,étranger+premier | aujourd'hui+étranger,,,
-157,équipe,nom,f,école+saison,composition proposée,0.52,division,aider+saison | travailler+saison,,,
+152,français,qualité,,langue+étranger,composition proposée,0.54,étranger,étranger+premier | aujourd'hui+étranger,,?,« français » n'est pas dans la liste — Conserver « français » selon la consigne de relecture. [codex]
+157,équipe,nom,f,école+saison,composition proposée,0.52,division,aider+saison | travailler+saison,,travailler+ensemble+personne,Des personnes qui travaillent ensemble — travailler indique ce qui les réunit. [codex]
 162,projet,nom,m,programme,sens proche,0.75,programme,,,,
-167,niveau,nom,m,faible+milieu,composition proposée,0.53,résultat,nombre+dessous | nombre+milieu,,,
-168,produit,nom,m,utiliser+marché,composition proposée,0.62,matériau,utiliser+fruit | vêtement+outil,,,
-169,service,nom,m,travail+marché,composition proposée,0.62,réseau,travail+outil | permettre+travail,,,
-175,forme,nom,f,manière+couleur,composition proposée,0.59,conception,racine+manière | courbe+manière,,,
-182,exemple,nom,m,même+outil,composition proposée,0.59,élément,autre+outil | important+image,,,
-183,qualité,nom,f,travail+couleur,composition proposée,0.67,conception,ensemble+couleur | ensemble+nourriture,,,
-185,mise,nom,f,mettre+travail,composition proposée,0.66,mettre,mettre+raison | utiliser+travail,,,
-187,mieux,qualité,,comprendre+facile,composition proposée,0.70,bien,apprendre+difficile | comprendre+difficile,,,
-188,article,nom,m,loi+livre,composition proposée,0.51,code,droit+livre | ensemble+livre,,,
-189,politique,qualité,,peuple+important,composition proposée,0.67,scientifique,guerre+important | guerre+propre,,,
-196,ailleurs,qualité,,aujourd'hui+même,composition proposée,0.76,autant,aujourd'hui+beaucoup | aujourd'hui+autre,,,
-197,titre,nom,m,droit+nom,composition proposée,0.52,nom,premier+nom | dernier+nom,,,
-199,société,nom,f,marché+famille,composition proposée,0.58,conception,manière+famille | loi+famille,,,
-202,système,nom,m,outil+marché,composition proposée,0.62,modèle,outil+champ | outil+intestins,,,
-203,entreprise,nom,f,travail+marché,composition proposée,0.67,information,personne+marché | école+marché,,,
+167,niveau,nom,m,faible+milieu,composition proposée,0.53,résultat,nombre+dessous | nombre+milieu,,haut+nombre,La hauteur ou le degré atteint — nombre exprime la mesure et haut indique ce qu’on mesure. [codex]
+168,produit,nom,m,utiliser+marché,composition proposée,0.62,matériau,utiliser+fruit | vêtement+outil,,construire+fruit,Quelque chose qu’on fabrique — fruit désigne le résultat de la fabrication. [codex]
+169,service,nom,m,travail+marché,composition proposée,0.62,réseau,travail+outil | permettre+travail,,aider+manière,Une aide qu’on apporte à quelqu’un — manière désigne une façon d’aider. [codex]
+175,forme,nom,f,manière+couleur,composition proposée,0.59,conception,racine+manière | courbe+manière,,bord+image,L’apparence extérieure d’une chose — bord précise le contour visible. [codex]
+182,exemple,nom,m,même+outil,composition proposée,0.59,élément,autre+outil | important+image,,comprendre+idée,Un cas concret qui aide à comprendre — idée est ce qu’on donne pour éclairer une explication. [codex]
+183,qualité,nom,f,travail+couleur,composition proposée,0.67,conception,ensemble+couleur | ensemble+nourriture,,bon+côté,Ce qu’il y a de bon chez quelqu’un ou dans quelque chose — côté désigne un aspect positif. [codex]
+185,mise,nom,f,mettre+travail,composition proposée,0.66,mettre,mettre+raison | utiliser+travail,,mettre+manière,Le fait de mettre quelque chose en place — manière désigne la façon dont on met en place. [codex]
+187,mieux,qualité,,comprendre+facile,composition proposée,0.70,bien,apprendre+difficile | comprendre+difficile,,?,« comparer » n'est pas dans la liste — bon est pris à un degré supérieur. [codex]
+188,article,nom,m,loi+livre,composition proposée,0.51,code,droit+livre | ensemble+livre,,écrire+partie,Un texte publié dans un journal ou une revue — partie désigne un élément écrit de la publication. [codex]
+189,politique,qualité,,peuple+important,composition proposée,0.67,scientifique,guerre+important | guerre+propre,,pays+loi+important,Qui concerne la façon de gouverner — pays et loi évoquent les décisions publiques. [codex]
+196,ailleurs,qualité,,aujourd'hui+même,composition proposée,0.76,autant,aujourd'hui+beaucoup | aujourd'hui+autre,,endroit+autre,Dans un autre endroit — autre qualifie le lieu. [codex]
+197,titre,nom,m,droit+nom,composition proposée,0.52,nom,premier+nom | dernier+nom,,livre+nom,Le nom d’un livre ou d’une œuvre — nom indique comment on appelle l’œuvre. [codex]
+199,société,nom,f,marché+famille,composition proposée,0.58,conception,manière+famille | loi+famille,,vivre+ensemble+peuple,Les gens qui vivent ensemble et s’organisent — peuple désigne la collectivité. [codex]
+202,système,nom,m,outil+marché,composition proposée,0.62,modèle,outil+champ | outil+intestins,,lier+partie+manière,Des éléments qui fonctionnent ensemble — manière désigne leur façon de s’agencer. [codex]
+203,entreprise,nom,f,travail+marché,composition proposée,0.67,information,personne+marché | école+marché,,vendre+travailler+endroit,Une organisation qui produit ou vend — endroit désigne le lieu où l’on travaille pour vendre. [codex]
 205,région,nom,f,ville,sens proche,0.75,ville,,,,
-206,film,nom,m,livre+saison,composition proposée,0.53,récit,livre+image | livre+monde,,,
+206,film,nom,m,livre+saison,composition proposée,0.53,récit,livre+image | livre+monde,,changer+image,Des images animées qui racontent une histoire — image désigne ce qu’on voit défiler. [codex]
 208,demande,verbe,,demander,sens proche,0.79,demander,,,,
-210,grâce,nom,f,permettre+lumière,composition proposée,0.53,et,partir+lumière | rapide+lumière,,,
-211,face,nom,f,combattre+devant,composition proposée,0.57,contre,craindre+devant | combattre+derrière,,,
-219,commune,nom,f,ensemble+ville,composition proposée,0.60,ville,village+partie | ville+partie,,,
-223,centre,nom,m,ville+milieu,composition proposée,0.59,milieu,village+milieu | ville+champ,,,
-227,rapport,nom,m,faible+travail,composition proposée,0.56,évolution,travail+raison | travail+nombre,,,
-231,général,qualité,,guerre+premier,composition proposée,0.50,division,partie+premier | étranger+premier,,,
-234,type,nom,m,utiliser+métal,composition proposée,0.58,modèle,utiliser+champ | utiliser+langage,,,
-237,cadre,nom,m,ensemble+champ,composition proposée,0.59,programme,travail+champ | ensemble+travail,,,
-238,besoin,nom,m,facile+personne,composition proposée,0.55,pour,facile+temps | facile+idée,,,
-242,salle,nom,f,chambre+maison,composition proposée,0.58,chambre,chambre+table | chambre+jardin,,,
+210,grâce,nom,f,permettre+lumière,composition proposée,0.53,et,partir+lumière | rapide+lumière,,donner+bon+côté,La faveur ou le bienfait qu’on reçoit — côté désigne ici l’aspect bon de ce qu’on donne. [codex]
+211,face,nom,f,combattre+devant,composition proposée,0.57,contre,craindre+devant | combattre+derrière,,devant+côté,Le côté qu’on voit de devant — côté désigne la surface orientée vers l’avant. [codex]
+219,commune,nom,f,ensemble+ville,composition proposée,0.60,ville,village+partie | ville+partie,,loi+village,Une ville ou un village administré localement — village désigne la localité et loi son statut. [codex]
+223,centre,nom,m,ville+milieu,composition proposée,0.59,milieu,village+milieu | ville+champ,,milieu,Le point ou la zone au milieu — milieu exprime directement ce sens. [codex]
+227,rapport,nom,m,faible+travail,composition proposée,0.56,évolution,travail+raison | travail+nombre,,montrer+écrire+papier,Un texte qui présente ce qu’on a observé — papier désigne le document écrit qui présente les faits. [codex]
+231,général,qualité,,guerre+premier,composition proposée,0.50,division,partie+premier | étranger+premier,,beaucoup+même,Qui vaut dans la plupart des cas — même indique ce qui se retrouve dans beaucoup de cas. [codex]
+234,type,nom,m,utiliser+métal,composition proposée,0.58,modèle,utiliser+champ | utiliser+langage,,ressembler+famille,Une catégorie de choses qui se ressemblent — famille désigne le regroupement par ressemblance. [codex]
+237,cadre,nom,m,ensemble+champ,composition proposée,0.59,programme,travail+champ | ensemble+travail,,tenir+bord,Le bord rigide qui tient une image — bord désigne la structure qui maintient l’image. [codex]
+238,besoin,nom,m,facile+personne,composition proposée,0.55,pour,facile+temps | facile+idée,,manquer+raison,Ce qui nous est nécessaire et nous manque — raison désigne ce qui motive la recherche de ce qui manque. [codex]
+242,salle,nom,f,chambre+maison,composition proposée,0.58,chambre,chambre+table | chambre+jardin,,ensemble+chambre,Une pièce où plusieurs personnes peuvent se réunir — chambre désigne une pièce et ensemble son usage. [codex]
 243,développement,nom,m,évolution,sens proche,0.79,évolution,,,,
 244,proposer,verbe,,offrir,sens proche,0.83,offrir,,,,
 247,simple,qualité,,facile,sens proche,0.75,facile,,,,
 248,formation,nom,f,information,sens proche,0.76,information,,,,
-250,vue,nom,f,montagne+manière,composition proposée,0.38,manière,montagne+image | milieu+manière,,,
-252,public,qualité,,travail+étranger,composition proposée,0.49,information,marché+étranger | travail+nouveau,,,
-253,sens,nom,m,langage+esprit,composition proposée,0.61,esprit,esprit+champ | profond+langage,,,
-256,base,nom,f,partir+racine,composition proposée,0.55,addition,partir+feuille | partir+table,,,
-258,série,nom,f,saison+histoire,composition proposée,0.51,saison,saison+livre | saison+partie,,,
-264,membre,nom,m,partie+ami,composition proposée,0.52,chef,partie+nom | partie+frère,,,
+250,vue,nom,f,montagne+manière,composition proposée,0.38,manière,montagne+image | milieu+manière,,voir+image,Ce qu’on voit depuis un endroit — image désigne ce qui s’offre aux yeux. [codex]
+252,public,qualité,,travail+étranger,composition proposée,0.49,information,marché+étranger | travail+nouveau,,peuple+libre,Accessible à tous — libre indique que l’accès est ouvert à tous. [codex]
+253,sens,nom,m,langage+esprit,composition proposée,0.61,esprit,esprit+champ | profond+langage,,mot+idée,Ce que veut dire un mot — idée désigne ce que le mot exprime. [codex]
+256,base,nom,f,partir+racine,composition proposée,0.55,addition,partir+feuille | partir+table,,tenir+dessous,La partie du bas qui soutient le reste — dessous indique la position et tenir le rôle de support. [codex]
+258,série,nom,f,saison+histoire,composition proposée,0.51,saison,saison+livre | saison+partie,,suivre+fois,Des éléments qui se suivent — fois désigne des occurrences qui se succèdent. [codex]
+264,membre,nom,m,partie+ami,composition proposée,0.52,chef,partie+nom | partie+frère,,ensemble+partie,Quelqu’un qui appartient à un groupe — partie désigne un élément de l’ensemble. [codex]
 265,coup,nom,m,couper,dérivé ?,1.00,moment,,,,
-268,état,nom,m,endroit+corps,composition proposée,0.46,élément,ensemble+endroit | travail+endroit,,,
-272,agir,verbe,,exister+décider,composition proposée,0.69,affirmer,prendre+exister | exister+accepter,,,
+268,état,nom,m,endroit+corps,composition proposée,0.46,élément,ensemble+endroit | travail+endroit,,loi+pays,Un pays organisé par des institutions — pays désigne le territoire politique et loi son organisation. [codex]
+272,agir,verbe,,exister+décider,composition proposée,0.69,affirmer,prendre+exister | exister+accepter,,faire,Faire quelque chose — faire exprime directement le fait d’agir. [codex]
 286,occasion,nom,f,idée+année,composition proposée,0.52,pour,permettre+année | semaine+idée,,,
 295,meilleur,qualité,,premier+bon,composition proposée,0.53,bon,nouveau+bon | choisir+bon,,,
 298,président,nom,m,peuple+campagne,composition proposée,0.54,chef,premier+peuple | épouse+peuple,,,
