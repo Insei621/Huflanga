@@ -1801,56 +1801,56 @@
 3944,régiment,nom,m,guerre+corps,composition proposée,0.60,division,corps+campagne | étranger+corps,,guerre+ranger+personne,Une unité organisée de soldats — ranger indique le regroupement des combattants. [codex]
 3946,réglementation,nom,f,multiplication,sens proche,0.76,multiplication,,,,
 3947,psychologique,qualité,,travail+profond,composition proposée,0.78,physique,maladie+profond | douleur+important,,esprit+ressentir+propre,"Qui concerne l’esprit, les pensées ou les sentiments — esprit précise le domaine. [codex]"
-3948,folie,nom,f,sombre+joie,composition proposée,0.58,tristesse,sombre+colère | triste+colère,,,
+3948,folie,nom,f,sombre+joie,composition proposée,0.58,tristesse,sombre+colère | triste+colère,,esprit+malade+manière,Un état de grand trouble de l’esprit — esprit précise ce que la maladie touche. [codex]
 3951,introduire,verbe,,additionner,sens proche,0.73,additionner,,,,
-3954,initial,qualité,,premier+important,composition proposée,0.53,premier,premier+nouveau | premier+courbe,,,
+3954,initial,qualité,,premier+important,composition proposée,0.53,premier,premier+nouveau | premier+courbe,,commencer+premier,Qui vient au début — premier situe l’élément au commencement. [codex]
 3955,identique,qualité,,semblable,sens proche,0.76,semblable,,,,
 3956,rapporter,verbe,,apporter,sens proche,0.80,apporter,,,,
-3957,vif,qualité,,profond+jaune,composition proposée,0.44,brillant,jaune+fort | plume+profond,,,
+3957,vif,qualité,,profond+jaune,composition proposée,0.44,brillant,jaune+fort | plume+profond,,vivre+rapide,Qui bouge ou réagit très vite — rapide donne la vivacité du mouvement. [codex]
 3958,explication,nom,f,information,sens proche,0.78,information,,,,
-3960,ultime,qualité,,dernier+autre,composition proposée,0.43,premier,ennemi+premier | premier+autre,,,
-3961,sauce,nom,f,cuire+viande,composition proposée,0.69,soupe,viande+riz | viande+plume,,,
-3967,instance,nom,f,personne+partie,composition proposée,0.69,fraction,raison+partie | partie+manière,,,
-3968,voïvodie,nom,f,ville+jambe,composition proposée,0.24,galaxie,mordre+ville | village+jambe,,,
-3972,console,nom,f,table+fenêtre,composition proposée,0.60,ordinateur,utiliser+fenêtre | utiliser+table,,,
+3960,ultime,qualité,,dernier+autre,composition proposée,0.43,premier,ennemi+premier | premier+autre,,dernier,Qui vient tout à la fin — dernier exprime directement cet ordre. [codex]
+3961,sauce,nom,f,cuire+viande,composition proposée,0.69,soupe,viande+riz | viande+plume,,manger+goûter+eau,Un liquide ou une préparation qu’on ajoute à un plat pour le goût — goûter indique sa fonction. [codex]
+3967,instance,nom,f,personne+partie,composition proposée,0.69,fraction,raison+partie | partie+manière,,loi+décider+personne,Un groupe chargé de décider dans un cadre officiel — loi précise le cadre de sa décision. [codex]
+3968,voïvodie,nom,f,ville+jambe,composition proposée,0.24,galaxie,mordre+ville | village+jambe,,?,« voïvodie » n'est pas dans la liste — Il manque un repère pour cette institution précise. [codex]
+3972,console,nom,f,table+fenêtre,composition proposée,0.60,ordinateur,utiliser+fenêtre | utiliser+table,,jouer+outil,Un appareil que l’on utilise pour jouer — jouer précise son usage. [codex]
 3973,personnaliser,verbe,,concevoir,sens proche,0.78,concevoir,,,,
-3974,adolescent,nom,m,jeune+enfant,composition proposée,0.70,garçon,enfant+homme | jeune+homme,,,
-3978,authentique,qualité,,riche+propre,composition proposée,0.59,semblable,histoire+propre | esprit+riche,,,
-3981,coque,nom,f,couleur+bateau,composition proposée,0.49,couleur,couleur+aile | voiture+couleur,,,
-3984,précédemment,qualité,,être+ensemble,composition proposée,0.68,seulement,même+ensemble | été+ensemble,,,
-3985,arc,nom,m,corde+aile,composition proposée,0.47,corde,corde+ciel | oiseau+corde,,,
-3986,blessé,qualité,,genou+malade,composition proposée,0.56,soldat,frapper+malade | jambe+malade,,,
-3987,clip,nom,m,livre+chat,composition proposée,0.53,chanson,chanter+livre | sac+livre,,,
-3990,islam,nom,m,étranger+peuple,composition proposée,0.50,peuple,peuple+esprit | peuple+idée,,,
-3992,tendre,qualité,,embrasser+tranchant,composition proposée,0.73,toucher,toucher+tranchant | pousser+tranchant,,,
-3993,abus,nom,m,mauvais+personne,composition proposée,0.45,mensonge,mauvais+raison | refuser+maladie,,,
-3997,box,nom,f,boîte+mois,composition proposée,0.42,boîte,boîte+chat | boîte+semaine,,,
-4001,survie,nom,f,combattre+maladie,composition proposée,0.50,sauver,combattre+nourriture | chasser+maladie,,,
-4003,poursuite,nom,f,conduire+campagne,composition proposée,0.59,continuer,conduire+fin | raison+campagne,,,
+3974,adolescent,nom,m,jeune+enfant,composition proposée,0.70,garçon,enfant+homme | jeune+homme,,jeune+grand+enfant,Une personne entre l’enfance et l’âge adulte — grand distingue cet âge de celui du petit enfant. [codex]
+3978,authentique,qualité,,riche+propre,composition proposée,0.59,semblable,histoire+propre | esprit+riche,,naître+vrai,Qui vient véritablement de la source annoncée — vrai indique la correspondance avec son origine. [codex]
+3981,coque,nom,f,couleur+bateau,composition proposée,0.49,couleur,couleur+aile | voiture+couleur,,couvrir+dur+peau,Une enveloppe dure qui couvre un objet ou un fruit — peau représente sa surface protectrice. [codex]
+3984,précédemment,qualité,,être+ensemble,composition proposée,0.68,seulement,même+ensemble | été+ensemble,,temps+avant,À un moment antérieur — avant situe le moment. [codex]
+3985,arc,nom,m,corde+aile,composition proposée,0.47,corde,corde+ciel | oiseau+corde,,courbe+bâton,Un bâton courbé qui peut servir à tirer des flèches — courbe précise la forme. [codex]
+3986,blessé,qualité,,genou+malade,composition proposée,0.56,soldat,frapper+malade | jambe+malade,,corps+casser+malade,Qui a subi une blessure — casser indique une atteinte au corps. [codex]
+3987,clip,nom,m,livre+chat,composition proposée,0.53,chanson,chanter+livre | sac+livre,,court+changer+image,Une courte suite d’images animées — court indique la durée. [codex]
+3990,islam,nom,m,étranger+peuple,composition proposée,0.50,peuple,peuple+esprit | peuple+idée,,?,« islam » n'est pas dans la liste — Les racines ne distinguent pas cette religion. [codex]
+3992,tendre,qualité,,embrasser+tranchant,composition proposée,0.73,toucher,toucher+tranchant | pousser+tranchant,,doux,Qui se laisse toucher ou mâcher sans dureté — doux exprime directement ce sens. [codex]
+3993,abus,nom,m,mauvais+personne,composition proposée,0.45,mensonge,mauvais+raison | refuser+maladie,,utiliser+trop+manière,Un usage excessif d’une chose ou d’un pouvoir — trop précise l’excès. [codex]
+3997,box,nom,f,boîte+mois,composition proposée,0.42,boîte,boîte+chat | boîte+semaine,,petit+fermer+endroit,"Un espace de petite taille, séparé des autres — fermer précise qu’on peut le tenir clos. [codex]"
+4001,survie,nom,f,combattre+maladie,composition proposée,0.50,sauver,combattre+nourriture | chasser+maladie,,vivre+rester+temps,Le fait de rester vivant malgré un danger — rester indique la prolongation de la vie. [codex]
+4003,poursuite,nom,f,conduire+campagne,composition proposée,0.59,continuer,conduire+fin | raison+campagne,,chercher+suivre+fois,Le fait de suivre quelqu’un pour le rattraper — chercher précise le but du mouvement. [codex]
 4004,qualification,nom,f,addition,sens proche,0.70,addition,,,,
 4007,commettre,verbe,,reconnaître,sens proche,0.74,reconnaître,,,,
-4008,bière,nom,f,boire+viande,composition proposée,0.58,tasse,boire+graine | boire+nourriture,,,
-4009,densité,nom,f,faible+couleur,composition proposée,0.65,température,faible+lumière | faible+manière,,,
-4010,ambition,nom,f,ensemble+idée,composition proposée,0.66,expérience,manière+idée | important+idée,,,
-4011,héritage,nom,m,ensemble+père,composition proposée,0.56,grand-père,père+histoire | peuple+histoire,,,
-4012,lieutenant,nom,m,épouse+ennemi,composition proposée,0.59,soldat,épouse+roi | épouse+guerre,,,
-4016,demi-grand,nom,m,grand+fois,composition proposée,0.32,grand,grand+étoile | grand+frère,,,
-4019,réunir,verbe,,préparer+construire,composition proposée,0.64,créer,préparer+partager | partager+construire,,,
+4008,bière,nom,f,boire+viande,composition proposée,0.58,tasse,boire+graine | boire+nourriture,,?,« bière » n'est pas dans la liste — Les racines ne désignent pas précisément cette boisson. [codex]
+4009,densité,nom,f,faible+couleur,composition proposée,0.65,température,faible+lumière | faible+manière,,plein+endroit+nombre,La quantité contenue dans un volume ou un espace donné — nombre indique combien l’espace contient. [codex]
+4010,ambition,nom,f,ensemble+idée,composition proposée,0.66,expérience,manière+idée | important+idée,,haut+vouloir+idée,Le désir d’atteindre un objectif élevé — haut précise l’importance de ce qu’on veut. [codex]
+4011,héritage,nom,m,ensemble+père,composition proposée,0.56,grand-père,père+histoire | peuple+histoire,,mourir+recevoir+partie,Ce qu’on reçoit d’une personne après sa mort — mourir situe le moment de la transmission. [codex]
+4012,lieutenant,nom,m,épouse+ennemi,composition proposée,0.59,soldat,épouse+roi | épouse+guerre,,?,« lieutenant » n'est pas dans la liste — Il faut distinguer ce grade précis. [codex]
+4016,demi-grand,nom,m,grand+fois,composition proposée,0.32,grand,grand+étoile | grand+frère,,?,« demi-grand » n'est pas dans la liste — Le contexte manque pour identifier le nom visé. [codex]
+4019,réunir,verbe,,préparer+construire,composition proposée,0.64,créer,préparer+partager | partager+construire,,ensemble+mettre,Mettre plusieurs éléments ensemble — ensemble indique le résultat du déplacement. [codex]
 4020,supporter,verbe,,porter,sens proche,0.75,porter,,,,
-4021,concasseur,nom,m,vendre+sable,composition proposée,0.49,charbon,sable+outil | utiliser+sable,,,
+4021,concasseur,nom,m,vendre+sable,composition proposée,0.49,charbon,sable+outil | utiliser+sable,,pierre+casser+outil,Un appareil qui brise des pierres en petits morceaux — pierre indique ce que l’appareil casse. [codex]
 4022,suppose,nom,f,supposer,dérivé,1.00,supposer,,,,
-4024,révolutionnaire,qualité,,guerre+propre,composition proposée,0.75,mouvement,guerre+nouveau | peuple+nouveau,,,
-4026,statue,nom,f,roi+pierre,composition proposée,0.58,église,ville+pierre | épouse+pierre,,,
-4028,mixte,qualité,,libre+blanc,composition proposée,0.34,électrique,libre+bleu | chambre+libre,,,
-4029,nouveauté,nom,f,nouveau+idée,composition proposée,0.69,nouvelle,nouveau+image | nouveau+aujourd'hui,,,
-4032,effectif,qualité,,nombre+important,composition proposée,0.54,seulement,compter+important | compter+ensemble,,,
-4034,figure,nom,f,signe+partie,composition proposée,0.49,partie,plume+partie | étoile+partie,,,
+4024,révolutionnaire,qualité,,guerre+propre,composition proposée,0.75,mouvement,guerre+nouveau | peuple+nouveau,,loi+changer+fort,Qui cherche un changement radical de l’ordre établi — fort indique l’ampleur du changement des règles. [codex]
+4026,statue,nom,f,roi+pierre,composition proposée,0.58,église,ville+pierre | épouse+pierre,,personne+pierre+image,"Une représentation en volume, souvent faite de pierre — image indique la représentation et pierre le matériau. [codex]"
+4028,mixte,qualité,,libre+blanc,composition proposée,0.34,électrique,libre+bleu | chambre+libre,,autre+mélanger+ensemble,Qui réunit des éléments de plusieurs types — autre indique la différence entre les éléments réunis. [codex]
+4029,nouveauté,nom,f,nouveau+idée,composition proposée,0.69,nouvelle,nouveau+image | nouveau+aujourd'hui,,nouveau+fruit,Une chose qui vient d’apparaître ou d’être créée — nouveau situe le résultat dans le temps récent. [codex]
+4032,effectif,qualité,,nombre+important,composition proposée,0.54,seulement,compter+important | compter+ensemble,,être+vrai,Qui existe ou se produit réellement — vrai indique qu’on constate le fait. [codex]
+4034,figure,nom,f,signe+partie,composition proposée,0.49,partie,plume+partie | étoile+partie,,visage,La face d’une personne — visage donne le sens courant. [codex]
 4035,subir,verbe,,souffrir,sens proche,0.71,souffrir,,,,
-4036,préférence,nom,f,choisir+manière,composition proposée,0.66,seulement,utiliser+manière | choisir+partie,,,
-4038,management,nom,m,ensemble+travail,composition proposée,0.68,conception,important+travail | nouveau+travail,,,
-4040,voter,verbe,,jouer+demander,composition proposée,0.60,prononcer,refuser+jouer | payer+décider,,,
-4041,bénévole,nom,m,remercier+travail,composition proposée,0.45,remercier,remercier+école | remercier+personne,,,
-4042,législation,nom,f,manière+loi,composition proposée,0.69,loi,ensemble+loi | important+loi,,,
+4036,préférence,nom,f,choisir+manière,composition proposée,0.66,seulement,utiliser+manière | choisir+partie,,aimer+premier+idée,Le choix qu’on fait passer avant les autres — idée représente la possibilité et premier indique la priorité donnée à ce qu’on aime. [codex]
+4038,management,nom,m,ensemble+travail,composition proposée,0.68,conception,important+travail | nouveau+travail,,conduire+travailler+manière,La façon de diriger le travail d’un groupe — conduire indique la responsabilité exercée. [codex]
+4040,voter,verbe,,jouer+demander,composition proposée,0.60,prononcer,refuser+jouer | payer+décider,,signe+choisir,Exprimer un choix par un bulletin ou un autre signe — signe indique le moyen d’exprimer le choix. [codex]
+4041,bénévole,nom,m,remercier+travail,composition proposée,0.45,remercier,remercier+école | remercier+personne,,libre+aider+personne,Quelqu’un qui donne du temps pour aider de son plein gré — libre indique qu’il choisit de rendre cette aide. [codex]
+4042,législation,nom,f,manière+loi,composition proposée,0.69,loi,ensemble+loi | important+loi,,loi+ensemble+livre,L’ensemble des lois en vigueur dans un domaine — livre représente le recueil où elles sont consignées. [codex]
 4044,harmonie,nom,f,ensemble+paix,composition proposée,0.58,beauté,paix+lumière | ensemble+lumière,,,
 4045,militant,nom,m,peuple+campagne,composition proposée,0.63,mouvement,homme+campagne | peuple+milieu,,,
 4046,résider,verbe,,travailler+exister,composition proposée,0.68,habiter,recevoir+exister | exister+entrer,,,
