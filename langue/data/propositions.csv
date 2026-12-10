@@ -208,55 +208,55 @@
 693,réaliser,verbe,,concevoir,sens proche,0.84,concevoir,,,,
 697,position,nom,f,partie+manière,composition proposée,0.68,pression,gauche+manière | raison+manière,,rester+côté,L’endroit où se trouve quelqu’un ou quelque chose — côté situe ce qui se tient là. [codex]
 699,directeur,nom,m,travailler+père,composition proposée,0.65,professeur,travailler+nom | travail+père,,conduire+personne,Quelqu’un qui dirige un groupe ou un établissement — conduire indique qu’il guide les autres. [codex]
-700,référence,nom,f,connaître+partie,composition proposée,0.63,conception,utiliser+partie | partie+langage,,,
-701,double,qualité,,tranchant+premier,composition proposée,0.46,tranchant,tranchant+faible | métal+faible,,,
+700,référence,nom,f,connaître+partie,composition proposée,0.63,conception,utiliser+partie | partie+langage,,trouver+signe,Une indication qui permet de retrouver la source — signe désigne ce qui guide vers le document ou le passage. [codex]
+701,double,qualité,,tranchant+premier,composition proposée,0.46,tranchant,tranchant+faible | métal+faible,,?,« deux » n'est pas dans la liste — La valeur exacte de deux est nécessaire. [codex]
 705,visite,nom,f,visiter,dérivé,1.00,visiter,,,,
-706,quartier,nom,m,ville+village,composition proposée,0.70,village,ville+milieu | ville+jardin,,,
-708,joue,verbe,,jouer+chanter,composition proposée,0.60,jouer,jouer+tourner | jouer+gratter,,,
-709,gamme,nom,f,marché+chaussure,composition proposée,0.51,boutique,marché+couleur | large+chaussure,,,
-712,manque,verbe,,faible+manquer,composition proposée,0.64,manquer,difficile+manquer | beaucoup+manquer,,,
+706,quartier,nom,m,ville+village,composition proposée,0.70,village,ville+milieu | ville+jardin,,ville+partie,Une partie d’une ville — partie désigne la portion de ville. [codex]
+708,joue,verbe,,jouer+chanter,composition proposée,0.60,jouer,jouer+tourner | jouer+gratter,,jouer,Prend part à un jeu — jouer est l’infinitif de cette forme verbale. [codex]
+709,gamme,nom,f,marché+chaussure,composition proposée,0.51,boutique,marché+couleur | large+chaussure,,ressembler+suivre+famille,Un ensemble de choses semblables offertes en plusieurs variantes — série désigne le groupe de variantes. [codex]
+712,manque,verbe,,faible+manquer,composition proposée,0.64,manquer,difficile+manquer | beaucoup+manquer,,manquer,Fait défaut ou est absent — manquer est l’infinitif de cette forme verbale. [codex]
 714,retrouver,verbe,,trouver,sens proche,0.87,trouver,,,,
-716,international,qualité,,étranger+premier,composition proposée,0.64,scientifique,étranger+important | marché+étranger,,,
-718,véritable,qualité,,propre+grand,composition proposée,0.65,propre,propre+important | vrai+propre,,,
-722,disponible,qualité,,utiliser+rapide,composition proposée,0.51,utiliser,choisir+rapide | acheter+rapide,,,
-728,commande,nom,f,utiliser+partie,composition proposée,0.53,addition,demander+partie | recevoir+partie,,,
-733,numéro,nom,m,nom+mois,composition proposée,0.49,code,dernier+nom | nom+jour,,,
-740,sorte,nom,f,autre+chose,composition proposée,0.62,chose,propre+chose | manière+chose,,,
-741,peine,nom,f,vouloir+fois,composition proposée,0.47,avant,fois+colère | tard+raison,,,
+716,international,qualité,,étranger+premier,composition proposée,0.64,scientifique,étranger+important | marché+étranger,,pays+entre+ensemble,Qui concerne plusieurs pays réunis par une même activité — entre marque le lien entre les pays. [codex]
+718,véritable,qualité,,propre+grand,composition proposée,0.65,propre,propre+important | vrai+propre,,vrai,Qui est réel ou authentique — vrai exprime directement ce sens. [codex]
+722,disponible,qualité,,utiliser+rapide,composition proposée,0.51,utiliser,choisir+rapide | acheter+rapide,,utiliser+prêt,Qu’on peut utiliser dès maintenant — prêt indique que la chose est à disposition pour cet usage. [codex]
+728,commande,nom,f,utiliser+partie,composition proposée,0.53,addition,demander+partie | recevoir+partie,,acheter+demander+mot,Une demande adressée pour acheter quelque chose — mot porte la demande d’achat. [codex]
+733,numéro,nom,m,nom+mois,composition proposée,0.49,code,dernier+nom | nom+jour,,nom+nombre,Un nombre qui sert à repérer une chose — nombre tient le rôle d’un nom. [codex]
+740,sorte,nom,f,autre+chose,composition proposée,0.62,chose,propre+chose | manière+chose,,ressembler+partie,Une catégorie de choses qui se ressemblent — partie désigne un sous-ensemble défini par des ressemblances. [codex]
+741,peine,nom,f,vouloir+fois,composition proposée,0.47,avant,fois+colère | tard+raison,,souffrir+esprit,Une tristesse qui fait souffrir — esprit situe la souffrance dans ce qu’on ressent. [codex]
 742,facilement,qualité,,facile,dérivé,1.00,seulement,,,,
 746,importer,verbe,,utiliser,sens proche,0.78,utiliser,,,,
-747,finalement,qualité,,raison+nouveau,composition proposée,0.79,seulement,intestins+nouveau | raison+même,,,
-750,voie,nom,f,route+manière,composition proposée,0.58,route,route+raison | raison+chemin,,,
+747,finalement,qualité,,raison+nouveau,composition proposée,0.79,seulement,intestins+nouveau | raison+même,,temps+dernier,À la fin de ce qui s’est passé — dernier indique le dernier moment. [codex]
+750,voie,nom,f,route+manière,composition proposée,0.58,route,route+raison | raison+chemin,,chemin,Un passage par lequel on va quelque part — chemin exprime directement le sens de passage. [codex]
 751,séjour,nom,m,voyage,sens proche,0.72,voyage,,,,
-753,mission,nom,f,travail+campagne,composition proposée,0.61,décision,manière+campagne | permettre+campagne,,,
-755,presse,nom,f,langue+campagne,composition proposée,0.61,télévision,manière+campagne | dernier+langue,,,
-756,achat,nom,m,acheter+marché,composition proposée,0.66,acheter,acheter+argent | acheter+outil,,,
-757,possibilité,nom,f,permettre+manière,composition proposée,0.70,permettre,permettre+raison | permettre+idée,,,
-759,processus,nom,m,travail+langage,composition proposée,0.66,mouvement,permettre+travail | travail+outil,,,
-762,montre,verbe,,montrer+comprendre,composition proposée,0.67,montrer,montrer+voir | montrer+ressembler,,,
-765,confiance,nom,f,savoir+raison,composition proposée,0.62,expérience,travailler+personne | aider+raison,,,
-766,lecture,nom,f,lire+manière,composition proposée,0.57,analyse,écrire+manière | lire+histoire,,,
-767,mètre,nom,m,près+corde,composition proposée,0.54,environ,près+mur | près+trou,,,
+753,mission,nom,f,travail+campagne,composition proposée,0.61,décision,manière+campagne | permettre+campagne,,envoyer+faire+partie,Une tâche confiée à quelqu’un qu’on envoie l’accomplir — partie désigne sa tâche dans une activité plus vaste. [codex]
+755,presse,nom,f,langue+campagne,composition proposée,0.61,télévision,manière+campagne | dernier+langue,,nouveau+écrire+papier,Les journaux qui publient des nouvelles — papier désigne les publications où l’on écrit les nouvelles. [codex]
+756,achat,nom,m,acheter+marché,composition proposée,0.66,acheter,acheter+argent | acheter+outil,,acheter+fois,Le fait d’acheter quelque chose — fois désigne l’occasion où on achète. [codex]
+757,possibilité,nom,f,permettre+manière,composition proposée,0.70,permettre,permettre+raison | permettre+idée,,permettre+manière,Une façon envisageable de faire quelque chose — manière désigne une option que la situation permet. [codex]
+759,processus,nom,m,travail+langage,composition proposée,0.66,mouvement,permettre+travail | travail+outil,,suivre+partie+manière,Une suite d’étapes par laquelle quelque chose se fait — manière désigne la façon dont les étapes s’enchaînent. [codex]
+762,montre,verbe,,montrer+comprendre,composition proposée,0.67,montrer,montrer+voir | montrer+ressembler,,montrer,Fait voir quelque chose — montrer est l’infinitif de cette forme verbale. [codex]
+765,confiance,nom,f,savoir+raison,composition proposée,0.62,expérience,travailler+personne | aider+raison,,croire+sûr+idée,Le sentiment qu’on peut compter sur quelqu’un — sûr exprime le sentiment que la personne est fiable. [codex]
+766,lecture,nom,f,lire+manière,composition proposée,0.57,analyse,écrire+manière | lire+histoire,,lire+fois,Le fait de lire un texte — fois désigne une occasion de lire. [codex]
+767,mètre,nom,m,près+corde,composition proposée,0.54,environ,près+mur | près+trou,,?,"« mètre » n'est pas dans la liste — nombre représente une mesure, mais aucune racine ne précise cette unité. [codex]"
 768,regard,nom,m,regarder,dérivé ?,1.00,visage,,,,
-769,party,nom,f,essayer+fête,composition proposée,0.53,soirée,partager+fête | jouer+fête,,,
-771,disposition,nom,f,permettre+partie,composition proposée,0.70,information,compter+manière | permettre+travail,,,
+769,party,nom,f,essayer+fête,composition proposée,0.53,soirée,partager+fête | jouer+fête,,fête,Une réunion où l’on s’amuse ensemble — fête donne le sens du mot anglais. [codex]
+771,disposition,nom,f,permettre+partie,composition proposée,0.70,information,compter+manière | permettre+travail,,mettre+partie+manière,La façon dont des éléments sont placés — manière désigne la façon de les mettre en place. [codex]
 773,assurer,verbe,,conserver,sens proche,0.72,conserver,,,,
-775,ouverture,nom,f,ouvrir+partie,composition proposée,0.61,conception,ouvrir+manière | ouvrir+raison,,,
-778,final,qualité,,début+seul,composition proposée,0.54,résultat,finir+premier | espérer+premier,,,
+775,ouverture,nom,f,ouvrir+partie,composition proposée,0.61,conception,ouvrir+manière | ouvrir+raison,,ouvrir+trou,Un passage dans quelque chose de fermé — trou désigne l’espace par lequel on peut passer. [codex]
+778,final,qualité,,début+seul,composition proposée,0.54,résultat,finir+premier | espérer+premier,,dernier,Qui vient à la fin — dernier exprime directement cet ordre. [codex]
 780,dimanche,nom,m,soir,sens proche,0.75,soir,,,,
-781,train,nom,m,vouloir+bateau,composition proposée,0.50,avant,pourri+bateau | prêt+route,,,
-784,cherche,verbe,,vouloir+chercher,composition proposée,0.65,recherche,difficile+chercher | chercher+permettre,,,
-786,salon,nom,m,jardin+chambre,composition proposée,0.52,magasin,table+jardin | jardin+marché,,,
-787,compagnie,nom,f,partie+famille,composition proposée,0.57,famille,famille+campagne | travailler+famille,,,
-789,responsable,nom,m,travail+raison,composition proposée,0.62,information,important+personne | travailler+raison,,,
-790,actuellement,qualité,,aujourd'hui+ensemble,composition proposée,0.78,seulement,aujourd'hui+important | aujourd'hui+étranger,,,
-795,généralement,qualité,,intestins+ensemble,composition proposée,0.82,seulement,faible+ensemble | raison+ensemble,,,
+781,train,nom,m,vouloir+bateau,composition proposée,0.50,avant,pourri+bateau | prêt+route,,lier+roue+voiture,Des véhicules reliés qui roulent sur des rails — voiture désigne les véhicules et lier indique qu’ils se suivent attachés. [codex]
+784,cherche,verbe,,vouloir+chercher,composition proposée,0.65,recherche,difficile+chercher | chercher+permettre,,chercher,Essaie de trouver quelque chose — chercher est l’infinitif de cette forme verbale. [codex]
+786,salon,nom,m,jardin+chambre,composition proposée,0.52,magasin,table+jardin | jardin+marché,,recevoir+chambre,La pièce d’une maison où l’on reçoit les gens — chambre désigne la pièce et recevoir son usage. [codex]
+787,compagnie,nom,f,partie+famille,composition proposée,0.57,famille,famille+campagne | travailler+famille,,vendre+ensemble+personne,Une entreprise qui vend des biens ou des services — personne désigne les gens réunis pour cette activité. [codex]
+789,responsable,nom,m,travail+raison,composition proposée,0.62,information,important+personne | travailler+raison,,garder+personne,La personne qui doit veiller à ce que quelque chose soit fait — garder précise la charge confiée à cette personne. [codex]
+790,actuellement,qualité,,aujourd'hui+ensemble,composition proposée,0.78,seulement,aujourd'hui+important | aujourd'hui+étranger,,aujourd'hui+même,En ce moment — aujourd’hui donne le repère et même insiste sur le moment présent. [codex]
+795,généralement,qualité,,intestins+ensemble,composition proposée,0.82,seulement,faible+ensemble | raison+ensemble,,fois+beaucoup,Dans la plupart des cas — beaucoup indique que cela vaut dans un grand nombre de cas. [codex]
 796,puissance,nom,f,force,sens proche,0.73,force,,,,
-797,forum,nom,m,lire+chat,composition proposée,0.45,internet,remercier+chat | partager+chat,,,
-798,course,nom,f,courir+saison,composition proposée,0.58,saison,voiture+saison | saison+route,,,
-803,contact,nom,m,rencontrer+vêtement,composition proposée,0.52,téléphone,rencontrer+temps | envoyer+vêtement,,,
-804,parc,nom,m,village+jardin,composition proposée,0.59,jardin,lac+jardin | jardin+forêt,,,
-805,tandis,qualité,,derrière+tranchant,composition proposée,0.64,alors,derrière+sombre | derrière+près,,,
+797,forum,nom,m,lire+chat,composition proposée,0.45,internet,remercier+chat | partager+chat,,parler+ensemble+endroit,Un lieu où les gens discutent ensemble — endroit désigne le lieu de discussion. [codex]
+798,course,nom,f,courir+saison,composition proposée,0.58,saison,voiture+saison | saison+route,,courir+fois,Une épreuve où l’on court — fois désigne la rencontre et courir l’action principale. [codex]
+803,contact,nom,m,rencontrer+vêtement,composition proposée,0.52,téléphone,rencontrer+temps | envoyer+vêtement,,toucher+fois,Le fait de toucher quelque chose ou quelqu’un — fois désigne le moment du toucher. [codex]
+804,parc,nom,m,village+jardin,composition proposée,0.59,jardin,lac+jardin | jardin+forêt,,ensemble+jardin,Un jardin où les gens peuvent se promener — jardin désigne l’espace aménagé pour un usage partagé. [codex]
+805,tandis,qualité,,derrière+tranchant,composition proposée,0.64,alors,derrière+sombre | derrière+près,,temps+pendant,Pendant le temps où autre chose se passe — pendant indique que les faits ont lieu en même temps. [codex]
 807,siège,nom,m,ville+devant,composition proposée,0.46,bureau,ville+nom | près+nom,,,
 811,laisse,verbe,,laisser,sens proche,0.77,laisser,,,,
 814,bain,nom,m,manger+lit,composition proposée,0.43,cuisine,lit+eau | lit+couleur,,,
