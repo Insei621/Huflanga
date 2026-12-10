@@ -579,57 +579,57 @@
 1505,scolaire,qualité,,école+important,composition proposée,0.57,école,école+ensemble | école+étranger,,école+apprendre+prêt,Qui concerne l’apprentissage à l’école — école précise le cadre où l’on se prépare en apprenant. [codex]
 1506,passion,nom,f,joie+histoire,composition proposée,0.67,expérience,partager+histoire | histoire+esprit,,aimer+fort+joie,Un goût très fort pour une activité ou une chose — fort précise l’intensité de ce qu’on aime. [codex]
 1509,alimentation,nom,f,multiplication,sens proche,0.73,multiplication,,,,
-1515,terrasse,nom,f,table+jardin,composition proposée,0.69,jardin,jardin+chambre | toit+jardin,,,
-1519,faveur,nom,f,raison+campagne,composition proposée,0.57,contre,droit+campagne | raison+paix,,,
-1523,test,nom,m,essayer+outil,composition proposée,0.45,calcul,utiliser+outil | semaine+outil,,,
-1524,partenair,qualité,,partager+étranger,composition proposée,0.45,partager,partager+nouveau | rencontrer+étranger,,,
+1515,terrasse,nom,f,table+jardin,composition proposée,0.69,jardin,jardin+chambre | toit+jardin,,dehors+lisse+endroit,Un espace plat et aménagé à l’extérieur — dehors et lisse situent et décrivent le lieu. [codex]
+1519,faveur,nom,f,raison+campagne,composition proposée,0.57,contre,droit+campagne | raison+paix,,aider+donner+fois,Un service qu’on accepte de rendre à quelqu’un — donner indique le geste par lequel on aide. [codex]
+1523,test,nom,m,essayer+outil,composition proposée,0.45,calcul,utiliser+outil | semaine+outil,,essayer+voir+fois,Une épreuve pour voir si quelque chose fonctionne — essayer indique le moyen d’observer le résultat. [codex]
+1524,partenair,qualité,,partager+étranger,composition proposée,0.45,partager,partager+nouveau | rencontrer+étranger,,?,"« partenair » n'est pas dans la liste — La graphie évoque partenaire, déjà traité comme nom. [codex]"
 1526,aspect,nom,m,élément,sens proche,0.72,élément,,,,
-1527,victime,nom,f,malade+raison,composition proposée,0.50,malade,raison+mère | malade+arme,,,
-1529,foi,nom,f,peuple+joie,composition proposée,0.66,vérité,personne+joie | raison+joie,,,
-1530,recette,nom,f,viande+idée,composition proposée,0.59,soupe,légume+idée | goûter+idée,,,
-1531,surprise,nom,f,attendre+joie,composition proposée,0.53,tristesse,dernier+joie | attendre+idée,,,
-1532,anniversaire,nom,m,remercier+fête,composition proposée,0.55,fête,fête+enfant | rencontrer+fête,,,
-1533,adulte,nom,m,enfant+chat,composition proposée,0.67,enfant,enfant+femme | enfant+animal,,,
-1535,erreur,nom,f,mauvais+personne,composition proposée,0.52,problème,mauvais+chose | mauvais+image,,,
+1527,victime,nom,f,malade+raison,composition proposée,0.50,malade,raison+mère | malade+arme,,mauvais+recevoir+personne,Quelqu’un qui subit un dommage — recevoir indique que le mal est subi par cette personne. [codex]
+1529,foi,nom,f,peuple+joie,composition proposée,0.66,vérité,personne+joie | raison+joie,,croire+fort+esprit,"Une croyance profonde, souvent religieuse — fort caractérise ce que l’esprit croit. [codex]"
+1530,recette,nom,f,viande+idée,composition proposée,0.59,soupe,légume+idée | goûter+idée,,cuire+écrire+manière,Les indications pour préparer un plat — écrire précise comment on transmet la manière de cuisiner. [codex]
+1531,surprise,nom,f,attendre+joie,composition proposée,0.53,tristesse,dernier+joie | attendre+idée,,sans+attendre+fois,Une chose qui arrive alors qu’on ne l’attendait pas — sans indique que l’attente est absente. [codex]
+1532,anniversaire,nom,m,remercier+fête,composition proposée,0.55,fête,fête+enfant | rencontrer+fête,,année+même+jour,Le jour qui revient chaque année à la même date — même rapproche ce jour de celui de l’événement. [codex]
+1533,adulte,nom,m,enfant+chat,composition proposée,0.67,enfant,enfant+femme | enfant+animal,,grand+devenir+personne,Une personne qui a fini de grandir — finir situe la personne après la croissance. [codex]
+1535,erreur,nom,f,mauvais+personne,composition proposée,0.52,problème,mauvais+chose | mauvais+image,,penser+mauvais+fruit,Un résultat faux parce qu’on s’est trompé — fruit désigne le résultat produit par le mauvais raisonnement. [codex]
 1536,écoute,nom,f,écouter,dérivé,1.00,écouter,,,,
-1540,résidence,nom,f,ville+maison,composition proposée,0.61,ville,ville+famille | ville+chambre,,,
-1541,récemment,qualité,,été+nouveau,composition proposée,0.54,maintenant,été+important | été+ensemble,,,
-1542,support,nom,m,papier+outil,composition proposée,0.65,matériau,vêtement+outil | utiliser+outil,,,
-1543,top,qualité,,dessous+bon,composition proposée,0.35,joli,sec+bon | dessous+beau,,,
-1545,défaut,nom,m,autre+raison,composition proposée,0.62,problème,même+raison | faible+personne,,,
-1549,volume,nom,m,courbe+nombre,composition proposée,0.47,poids,épais+nombre | papier+nombre,,,
-1550,revue,nom,f,livre+année,composition proposée,0.39,scientifique,école+livre | livre+campagne,,,
+1540,résidence,nom,f,ville+maison,composition proposée,0.61,ville,ville+famille | ville+chambre,,rester+maison,Le lieu où quelqu’un demeure — rester indique l’usage de la maison. [codex]
+1541,récemment,qualité,,été+nouveau,composition proposée,0.54,maintenant,été+important | été+ensemble,,passer+temps+près,Il y a peu de temps — près indique que le moment passé est proche. [codex]
+1542,support,nom,m,papier+outil,composition proposée,0.65,matériau,vêtement+outil | utiliser+outil,,tenir+dessous+partie,Ce qui soutient une chose par le dessous — dessous indique l’emplacement de ce qui tient la chose. [codex]
+1543,top,qualité,,dessous+bon,composition proposée,0.35,joli,sec+bon | dessous+beau,,premier+bon,Excellent — premier place la qualité au sommet. [codex]
+1545,défaut,nom,m,autre+raison,composition proposée,0.62,problème,même+raison | faible+personne,,mauvais+côté,Ce qui ne va pas dans une chose ou une personne — côté désigne l’aspect négatif. [codex]
+1549,volume,nom,m,courbe+nombre,composition proposée,0.47,poids,épais+nombre | papier+nombre,,remplir+endroit+nombre,La quantité de place qu’un objet occupe — nombre mesure l’espace rempli. [codex]
+1550,revue,nom,f,livre+année,composition proposée,0.39,scientifique,école+livre | livre+campagne,,nouveau+suivre+livre,Une publication faite de numéros qui paraissent régulièrement — livre représente chaque numéro et suivre leur succession. [codex]
 1552,forcément,qualité,,vraiment,sens proche,0.86,vraiment,,,,
-1555,original,qualité,,image+riche,composition proposée,0.52,dessin,image+beau | couleur+nouveau,,,
+1555,original,qualité,,image+riche,composition proposée,0.52,dessin,image+beau | couleur+nouveau,,autre+nouveau,Qui se distingue par quelque chose de nouveau — autre distingue la création de ce qu’on connaît déjà. [codex]
 1557,augmentation,nom,f,multiplication,sens proche,0.81,multiplication,,,,
-1558,commission,nom,f,loi+campagne,composition proposée,0.64,décision,partie+loi | ensemble+loi,,,
-1560,garantie,nom,f,compter+voiture,composition proposée,0.49,information,compter+raison | compter+vêtement,,,
+1558,commission,nom,f,loi+campagne,composition proposée,0.64,décision,partie+loi | ensemble+loi,,décider+ensemble+personne,Un groupe chargé d’examiner une question et de prendre des décisions — ensemble indique que la décision est collective. [codex]
+1560,garantie,nom,f,compter+voiture,composition proposée,0.49,information,compter+raison | compter+vêtement,,réparer+promettre+mot,Une promesse de réparer ou de remplacer une chose défectueuse — mot désigne l’engagement pris. [codex]
 1561,réduction,nom,f,multiplication,sens proche,0.75,multiplication,,,,
-1564,délai,nom,m,droit+mois,composition proposée,0.41,compter,compter+mois | nombre+mois,,,
-1570,salarié,nom,m,personne+travail,composition proposée,0.51,travail,droit+travail | prêt+travail,,,
-1571,revanche,nom,f,même+raison,composition proposée,0.67,toujours,beaucoup+raison | raison+aujourd'hui,,,
-1573,avantage,nom,m,important+temps,composition proposée,0.64,élément,important+vêtement | important+outil,,,
-1577,concert,nom,m,chanter+fête,composition proposée,0.53,soirée,chanter+soir | chanter+année,,,
+1564,délai,nom,m,droit+mois,composition proposée,0.41,compter,compter+mois | nombre+mois,,attendre+temps,Le temps qui peut s’écouler avant qu’une chose soit faite — attendre précise ce que mesure cette durée. [codex]
+1570,salarié,nom,m,personne+travail,composition proposée,0.51,travail,droit+travail | prêt+travail,,travailler+recevoir+personne,Une personne qui reçoit un salaire pour son travail — recevoir indique le paiement qu’elle obtient en travaillant. [codex]
+1571,revanche,nom,f,même+raison,composition proposée,0.67,toujours,beaucoup+raison | raison+aujourd'hui,,perdre+gagner+fois,Une nouvelle occasion de gagner après une défaite — perdre situe la première rencontre et gagner le but de la seconde. [codex]
+1573,avantage,nom,m,important+temps,composition proposée,0.64,élément,important+vêtement | important+outil,,gagner+bon+côté,Ce qui aide quelqu’un à obtenir un meilleur résultat — côté désigne le point favorable. [codex]
+1577,concert,nom,m,chanter+fête,composition proposée,0.53,soirée,chanter+soir | chanter+année,,chanter+entendre+fois,Une rencontre où le public vient écouter de la musique — entendre indique ce que vient faire le public. [codex]
 1578,consister,verbe,,permettre,sens proche,0.80,permettre,,,,
 1580,fortement,qualité,,fort,dérivé,1.00,seulement,,,,
-1582,démarche,nom,f,travail+manière,composition proposée,0.66,conception,manière+campagne | travailler+manière,,,
-1583,quantité,nom,f,nourriture+nombre,composition proposée,0.67,masse,nombre+graisse | nourriture+manière,,,
-1585,débat,nom,m,travail+monde,composition proposée,0.52,question,travail+peuple | parler+travail,,,
-1586,impact,nom,m,important+bruit,composition proposée,0.55,évolution,important+nombre | important+marché,,,
-1587,vote,nom,m,décider+loi,composition proposée,0.41,décision,demander+loi | refuser+loi,,,
+1582,démarche,nom,f,travail+manière,composition proposée,0.66,conception,manière+campagne | travailler+manière,,commencer+faire+chemin,Une suite de choses qu’on entreprend pour obtenir un résultat — chemin représente les actions qu’on enchaîne. [codex]
+1583,quantité,nom,f,nourriture+nombre,composition proposée,0.67,masse,nombre+graisse | nourriture+manière,,compter+nombre,Combien il y a de quelque chose — nombre indique ce qu’on peut compter ou mesurer. [codex]
+1585,débat,nom,m,travail+monde,composition proposée,0.52,question,travail+peuple | parler+travail,,contre+parler+fois,Une discussion où des personnes confrontent leurs idées — contre indique que les idées peuvent s’opposer. [codex]
+1586,impact,nom,m,important+bruit,composition proposée,0.55,évolution,important+nombre | important+marché,,frapper+changer+fruit,L’effet produit par un choc ou une action — fruit désigne le changement qui en résulte. [codex]
+1587,vote,nom,m,décider+loi,composition proposée,0.41,décision,demander+loi | refuser+loi,,choisir+signe,Une marque par laquelle quelqu’un exprime son choix — signe rend visible l’option choisie. [codex]
 1589,fournir,verbe,,apporter,sens proche,0.81,apporter,,,,
-1590,juge,nom,m,refuser+loi,composition proposée,0.50,prononcer,droit+père | demander+loi,,,
-1591,festival,nom,m,fête+année,composition proposée,0.49,soirée,fête+monde | fête+saison,,,
-1593,efficacité,nom,f,important+manière,composition proposée,0.66,évolution,faible+manière | travail+manière,,,
-1594,plat,qualité,,légume+rond,composition proposée,0.53,four,légume+lisse | légume+épais,,,
+1590,juge,nom,m,refuser+loi,composition proposée,0.50,prononcer,droit+père | demander+loi,,loi+décider+personne,Quelqu’un qui tranche un litige selon la loi — décider indique sa fonction. [codex]
+1591,festival,nom,m,fête+année,composition proposée,0.49,soirée,fête+monde | fête+saison,,jouer+suivre+fête,Une fête qui réunit plusieurs spectacles — suivre indique que les représentations se succèdent. [codex]
+1593,efficacité,nom,f,important+manière,composition proposée,0.66,évolution,faible+manière | travail+manière,,réussir+bon+manière,Le fait d’obtenir le résultat recherché — réussir précise que la manière de faire atteint son but. [codex]
+1594,plat,qualité,,légume+rond,composition proposée,0.53,four,légume+lisse | légume+épais,,sans+courbe+lisse,Qui n’a pas de bosses ni de creux — sans courbe indique une surface plane. [codex]
 1595,architecture,nom,f,conception,sens proche,0.74,conception,,,,
-1596,rythme,nom,m,lent+temps,composition proposée,0.50,temps,lent+cœur | temps+cœur,,,
+1596,rythme,nom,m,lent+temps,composition proposée,0.50,temps,lent+cœur | temps+cœur,,suivre+même+fois,Une répétition organisée de sons ou de mouvements — même indique ce qui revient dans leur succession. [codex]
 1597,génération,nom,f,conception,sens proche,0.73,conception,,,,
-1601,habitude,nom,f,beaucoup+idée,composition proposée,0.63,toujours,temps+idée | beaucoup+temps,,,
+1601,habitude,nom,f,beaucoup+idée,composition proposée,0.63,toujours,temps+idée | beaucoup+temps,,même+faire+manière,Une façon de faire qu’on répète souvent — même indique la répétition de la conduite. [codex]
 1602,rappeler,verbe,,expliquer,sens proche,0.80,expliquer,,,,
-1606,multiple,qualité,,large+ensemble,composition proposée,0.69,multiplication,langage+large | faible+ensemble,,,
-1608,accéder,verbe,,recevoir+ouvrir,composition proposée,0.69,ouvrir,entrer+ajouter | utiliser+ouvrir,,,
-1613,réunion,nom,f,semaine+campagne,composition proposée,0.57,journée,semaine+fête | fête+campagne,,,
+1606,multiple,qualité,,large+ensemble,composition proposée,0.69,multiplication,langage+large | faible+ensemble,,partie+beaucoup,Qui comporte plusieurs éléments — beaucoup qualifie le nombre de parties. [codex]
+1608,accéder,verbe,,recevoir+ouvrir,composition proposée,0.69,ouvrir,entrer+ajouter | utiliser+ouvrir,,entrer,Parvenir à entrer dans un lieu — entrer donne le sens concret de l’action. [codex]
+1613,réunion,nom,f,semaine+campagne,composition proposée,0.57,journée,semaine+fête | fête+campagne,,rencontrer+ensemble+fois,Un moment où plusieurs personnes se retrouvent — ensemble indique le caractère collectif de la rencontre. [codex]
 1614,tombe,verbe,,tomber+descendre,composition proposée,0.67,tomber,tomber+frapper | tomber+cracher,,,
 1615,moindre,qualité,,craindre+faible,composition proposée,0.65,même,même+faible | laisser+faible,,,
 1616,correspondre,verbe,,répondre,sens proche,0.74,répondre,,,,
