@@ -2000,53 +2000,53 @@
 4334,sanitaire,qualité,,travail+important,composition proposée,0.62,santé,conduire+important | nourriture+important,,corps+garder+propre,Qui concerne la protection de la santé — garder décrit l’objectif de préserver le corps. [codex]
 4337,dîner,nom,m,goûter+soir,composition proposée,0.63,goûter,manger+soir | boire+soir,,soir+manger+fois,Le repas pris le soir — soir situe le moment du repas. [codex]
 4338,heureusement,qualité,,heureux,dérivé,1.00,toujours,,,,
-4340,filiale,nom,f,marché+famille,composition proposée,0.51,usine,mère+marché | marché+campagne,,,
-4343,constamment,qualité,,intestins+ensemble,composition proposée,0.77,toujours,raison+ensemble | intestins+propre,,,
-4346,ferroviaire,qualité,,route+important,composition proposée,0.65,transport,ville+important | route+nouveau,,,
-4347,vaisselle,nom,m,laver+table,composition proposée,0.61,table,table+poussière | table+nourriture,,,
-4348,drame,nom,m,triste+histoire,composition proposée,0.61,récit,triste+livre | triste+guerre,,,
-4351,fiscal,qualité,,loi+étranger,composition proposée,0.38,loi,loi+droit | loi+important,,,
-4357,coffre,nom,m,toit+boîte,composition proposée,0.50,toit,toit+sac | ranger+toit,,,
+4340,filiale,nom,f,marché+famille,composition proposée,0.51,usine,mère+marché | marché+campagne,,marché+enfant+maison,Une entreprise contrôlée par une autre — enfant représente le lien avec l’entreprise mère. [codex]
+4343,constamment,qualité,,intestins+ensemble,composition proposée,0.77,toujours,raison+ensemble | intestins+propre,,rester+temps+même,Sans interruption ou de façon répétée — rester indique la continuité. [codex]
+4346,ferroviaire,qualité,,route+important,composition proposée,0.65,transport,ville+important | route+nouveau,,métal+route+propre,Qui concerne les trains et leurs voies — métal évoque les rails. [codex]
+4347,vaisselle,nom,m,laver+table,composition proposée,0.61,table,table+poussière | table+nourriture,,manger+boire+outil,Les objets dont on se sert pour manger et boire — manger et boire précisent leur fonction. [codex]
+4348,drame,nom,m,triste+histoire,composition proposée,0.61,récit,triste+livre | triste+guerre,,souffrir+grand+histoire,Un événement grave qui fait beaucoup souffrir — souffrir indique l’effet de l’événement. [codex]
+4351,fiscal,qualité,,loi+étranger,composition proposée,0.38,loi,loi+droit | loi+important,,loi+payer+propre,Qui concerne les contributions imposées par l’État — loi indique le caractère obligatoire du paiement. [codex]
+4357,coffre,nom,m,toit+boîte,composition proposée,0.50,toit,toit+sac | ranger+toit,,dur+fermer+boîte,Une boîte solide que l’on peut fermer — dur indique sa solidité. [codex]
 4358,immigration,nom,f,évolution,sens proche,0.70,évolution,,,,
 4359,humidité,nom,f,chaleur,sens proche,0.77,chaleur,,,,
 4362,distinction,nom,f,soustraction,sens proche,0.74,soustraction,,,,
-4364,fédération,nom,f,ensemble+campagne,composition proposée,0.68,division,partie+loi | ensemble+loi,,,
+4364,fédération,nom,f,ensemble+campagne,composition proposée,0.68,division,partie+loi | ensemble+loi,,pays+lier+peuple,Une union de territoires qui partagent certaines décisions — lier décrit le regroupement des territoires. [codex]
 4365,accorder,verbe,,donner,sens proche,0.77,donner,,,,
-4366,balcon,nom,m,toit+jardin,composition proposée,0.65,jardin,mur+jardin | jardin+fenêtre,,,
-4367,vaisseau,nom,m,ennemi+bateau,composition proposée,0.59,bateau,corps+bateau | trou+bateau,,,
-4369,anime,verbe,,histoire+partager,composition proposée,0.40,musique,histoire+aimer | émoussé+partager,,,
-4370,encontre,nom,f,rencontrer+raison,composition proposée,0.65,contre,étranger+raison | demander+raison,,,
-4372,payant,qualité,,payer+libre,composition proposée,0.50,payer,payer+seul | payer+facile,,,
-4373,monastère,nom,m,village+roi,composition proposée,0.67,église,village+père | village+frère,,,
+4366,balcon,nom,m,toit+jardin,composition proposée,0.65,jardin,mur+jardin | jardin+fenêtre,,fenêtre+dehors+partie,Une petite plateforme au-dehors d’un bâtiment en hauteur — dehors situe l’avancée par rapport à la fenêtre. [codex]
+4367,vaisseau,nom,m,ennemi+bateau,composition proposée,0.59,bateau,corps+bateau | trou+bateau,,grand+mer+bateau,Un grand navire — grand indique la taille du bateau. [codex]
+4369,anime,verbe,,histoire+partager,composition proposée,0.40,musique,histoire+aimer | émoussé+partager,,ensemble+jouer,Rend une activité vivante et y fait participer des gens — ensemble indique la participation du groupe. [codex]
+4370,encontre,nom,f,rencontrer+raison,composition proposée,0.65,contre,étranger+raison | demander+raison,,contre+côté,"La direction opposée, dans « à l’encontre de » — contre indique l’opposition. [codex]"
+4372,payant,qualité,,payer+libre,composition proposée,0.50,payer,payer+seul | payer+facile,,payer+sûr,Pour lequel il faut payer — payer indique le prix exigé. [codex]
+4373,monastère,nom,m,village+roi,composition proposée,0.67,église,village+père | village+frère,,dieu+ensemble+maison,Un établissement où des religieux vivent ensemble — ensemble précise leur vie commune. [codex]
 4381,transparence,nom,f,matière,sens proche,0.70,matière,,,,
-4385,vice-président,nom,m,épouse+campagne,composition proposée,0.56,chef,premier+épouse | frère+campagne,,,
-4386,meurtre,nom,m,tuer+père,composition proposée,0.61,mort,tuer+épouse | tuer+mari,,,
+4385,vice-président,nom,m,épouse+campagne,composition proposée,0.56,chef,premier+épouse | frère+campagne,,?,« second » n'est pas dans la liste — Il faut distinguer précisément la place auprès du président. [codex]
+4386,meurtre,nom,m,tuer+père,composition proposée,0.61,mort,tuer+épouse | tuer+mari,,personne+tuer+fois,Le fait de tuer une personne volontairement — tuer indique l’acte commis. [codex]
 4388,diminution,nom,f,multiplication,sens proche,0.77,multiplication,,,,
-4392,littéralement,qualité,,intestins+tranchant,composition proposée,0.70,seulement,aujourd'hui+tranchant | vêtement+tranchant,,,
-4393,schéma,nom,m,courbe+langage,composition proposée,0.64,plan,langage+champ | outil+langage,,,
-4394,citron,nom,m,sucre+légume,composition proposée,0.64,sucré,jaune+sucre | vert+sucre,,,
-4398,grade,nom,m,corps+année,composition proposée,0.39,classe,droit+année | droit+saison,,,
-4400,romantique,qualité,,histoire+sombre,composition proposée,0.60,musique,histoire+profond | histoire+riche,,,
-4402,thématique,qualité,,histoire+ensemble,composition proposée,0.70,conception,histoire+important | manière+ensemble,,,
-4404,protocole,nom,m,outil+loi,composition proposée,0.61,programme,loi+langage | travail+loi,,,
-4406,asiatique,qualité,,femme+important,composition proposée,0.49,plante,graine+étranger | vêtement+riche,,,
-4408,avérer,verbe,,sembler+conduire,composition proposée,0.66,sembler,sembler+devenir | sembler+être,,,
-4409,hein,qualité,,vomir+vrai,composition proposée,0.74,oui,vomir+sûr | vrai+sale,,,
-4413,parlementaire,nom,f,droit+campagne,composition proposée,0.63,scientifique,étranger+travail | travail+loi,,,
-4414,technologique,qualité,,outil+important,composition proposée,0.85,technologie,marché+important | travail+important,,,
+4392,littéralement,qualité,,intestins+tranchant,composition proposée,0.70,seulement,aujourd'hui+tranchant | vêtement+tranchant,,mot+même,En suivant les mots dans leur sens exact — même indique qu’on garde leur sens propre. [codex]
+4393,schéma,nom,m,courbe+langage,composition proposée,0.64,plan,langage+champ | outil+langage,,peu+montrer+image,Un dessin simplifié qui montre comment une chose est organisée — montrer indique le rôle de l’image. [codex]
+4394,citron,nom,m,sucre+légume,composition proposée,0.64,sucré,jaune+sucre | vert+sucre,,?,« citron » n'est pas dans la liste — Les racines ne distinguent pas cet agrume. [codex]
+4398,grade,nom,m,corps+année,composition proposée,0.39,classe,droit+année | droit+saison,,haut+ranger+nom,Un rang nommé dans une hiérarchie — haut situe ce rang par rapport aux autres. [codex]
+4400,romantique,qualité,,histoire+sombre,composition proposée,0.60,musique,histoire+profond | histoire+riche,,aimer+doux,Qui exprime une affection amoureuse et tendre — aimer indique le sentiment. [codex]
+4402,thématique,qualité,,histoire+ensemble,composition proposée,0.70,conception,histoire+important | manière+ensemble,,parler+idée+propre,Qui s’organise autour d’un sujet — idée indique le thème qui relie les éléments. [codex]
+4404,protocole,nom,m,outil+loi,composition proposée,0.61,programme,loi+langage | travail+loi,,suivre+écrire+loi,Une suite de règles écrites qu’on doit suivre — suivre dit ce qu’on fait de ces règles. [codex]
+4406,asiatique,qualité,,femme+important,composition proposée,0.49,plante,graine+étranger | vêtement+riche,,?,« asiatique » n'est pas dans la liste — Il faut distinguer ce continent. [codex]
+4408,avérer,verbe,,sembler+conduire,composition proposée,0.66,sembler,sembler+devenir | sembler+être,,vrai+devenir,Se révéler vrai — vrai indique ce qui apparaît après vérification. [codex]
+4409,hein,qualité,,vomir+vrai,composition proposée,0.74,oui,vomir+sûr | vrai+sale,,?,« hein » n'est pas dans la liste — Le CSV exige une qualité qui ne correspond pas à cet emploi. [codex]
+4413,parlementaire,nom,f,droit+campagne,composition proposée,0.63,scientifique,étranger+travail | travail+loi,,peuple+loi+personne,Un élu qui siège dans une assemblée chargée de voter les lois — peuple indique qui l’élu représente. [codex]
+4414,technologique,qualité,,outil+important,composition proposée,0.85,technologie,marché+important | travail+important,,outil+nouveau+propre,Qui concerne les outils et procédés nouveaux — nouveau qualifie le type d’outils. [codex]
 4418,entretenir,verbe,,conserver,sens proche,0.77,conserver,,,,
-4422,exécutif,qualité,,loi+premier,composition proposée,0.57,organe,décider+premier | compter+premier,,,
-4424,abandon,nom,m,accepter+début,composition proposée,0.46,quitter,accepter+fin | retourner+raison,,,
-4425,mystère,nom,m,histoire+ciel,composition proposée,0.62,secret,sombre+esprit | ombre+esprit,,,
-4427,définitif,qualité,,loi+nouveau,composition proposée,0.55,décision,loi+premier | raison+nouveau,,,
-4429,bienvenu,verbe,,bon+remercier,composition proposée,0.59,heureux,vrai+remercier | heureux+remercier,,,
-4431,filière,nom,f,école+marché,composition proposée,0.60,technique,marché+campagne | marché+manière,,,
-4433,récompense,nom,f,promettre+année,composition proposée,0.48,promesse,argent+année | recevoir+année,,,
-4435,mental,qualité,,langage+profond,composition proposée,0.66,physique,langage+malade | esprit+profond,,,
-4437,antique,qualité,,histoire+important,composition proposée,0.62,autrefois,histoire+profond | histoire+propre,,,
-4438,adhérent,nom,m,ensemble+personne,composition proposée,0.48,information,compter+personne | compter+intestins,,,
-4442,imprimer,verbe,,papier+utiliser,composition proposée,0.67,utiliser,papier+envoyer | papier+ajouter,,,
-4443,gâteau,nom,m,goûter+pain,composition proposée,0.58,pain,goûter+couteau | goûter+œuf,,,
+4422,exécutif,qualité,,loi+premier,composition proposée,0.57,organe,décider+premier | compter+premier,,loi+faire+prêt,Qui est chargé de mettre les décisions en application — faire précise l’exécution de la règle. [codex]
+4424,abandon,nom,m,accepter+début,composition proposée,0.46,quitter,accepter+fin | retourner+raison,,laisser+partir+fois,Le fait de laisser quelqu’un ou quelque chose et de partir — partir indique qu’on ne reste pas. [codex]
+4425,mystère,nom,m,histoire+ciel,composition proposée,0.62,secret,sombre+esprit | ombre+esprit,,cacher+comprendre+idée,Quelque chose qu’on ne comprend pas parce que son explication échappe — cacher indique ce qui rend l’idée inaccessible. [codex]
+4427,définitif,qualité,,loi+nouveau,composition proposée,0.55,décision,loi+premier | raison+nouveau,,retourner+sans+dernier,Qui clôt une décision sans qu’on y revienne — dernier indique le caractère final. [codex]
+4429,bienvenu,verbe,,bon+remercier,composition proposée,0.59,heureux,vrai+remercier | heureux+remercier,,?,"la tête « heureux » est un(e) qualité, il faut un(e) verbe — Le CSV exige un verbe pour cette qualité. [codex]"
+4431,filière,nom,f,école+marché,composition proposée,0.60,technique,marché+campagne | marché+manière,,suivre+travailler+chemin,Un parcours dans un domaine de travail ou de formation — chemin représente les étapes qu’on suit. [codex]
+4433,récompense,nom,f,promettre+année,composition proposée,0.48,promesse,argent+année | recevoir+année,,réussir+donner+fruit,Ce qu’on donne à quelqu’un pour saluer sa réussite — donner indique comment le résultat est reconnu. [codex]
+4435,mental,qualité,,langage+profond,composition proposée,0.66,physique,langage+malade | esprit+profond,,esprit+propre,Qui concerne la pensée ou les facultés de l’esprit — esprit précise le domaine. [codex]
+4437,antique,qualité,,histoire+important,composition proposée,0.62,autrefois,histoire+profond | histoire+propre,,histoire+très+vieux,Qui appartient aux époques anciennes — très accentue l’ancienneté. [codex]
+4438,adhérent,nom,m,ensemble+personne,composition proposée,0.48,information,compter+personne | compter+intestins,,accepter+ensemble+personne,Quelqu’un qui a rejoint un groupe ou une association — accepter indique qu’il s’est rallié au groupe. [codex]
+4442,imprimer,verbe,,papier+utiliser,composition proposée,0.67,utiliser,papier+envoyer | papier+ajouter,,papier+écrire,Reproduire un texte ou une image sur le papier — papier indique le support. [codex]
+4443,gâteau,nom,m,goûter+pain,composition proposée,0.58,pain,goûter+couteau | goûter+œuf,,sucre+cuire+pain,Une préparation sucrée cuite au four — sucre précise ce qui distingue la préparation. [codex]
 4446,multitud,qualité,,,à composer,0.00,,,,,
 4448,volontaire,qualité,,travail+étranger,composition proposée,0.64,soustraction,raison+étranger | personne+étranger,,,
 4449,cuivre,nom,m,métal,sens proche,0.72,métal,,,,
