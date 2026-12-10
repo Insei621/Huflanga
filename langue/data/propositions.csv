@@ -2259,64 +2259,64 @@
 4885,tort,nom,m,vouloir+dieu,composition proposée,0.48,mal,vouloir+raison | mauvais+dieu,,faire+mauvais+fruit,Le mal causé à quelqu’un par une action — fruit indique la conséquence de l’acte. [codex]
 4886,visuel,nom,m,langage+image,composition proposée,0.52,image,outil+image | langage+couleur,,œil+voir+image,Un support qui présente une image à regarder — œil indique le mode de perception. [codex]
 4887,élégance,nom,f,esprit+couleur,composition proposée,0.69,beauté,fleur+esprit | vêtement+couleur,,vêtement+beau+manière,La grâce dans la façon de se présenter — beau précise l’aspect de la tenue. [codex]
-4888,planche,nom,f,roue+feuille,composition proposée,0.62,feuille,feuille+corde | table+feuille,,,
-4889,métrage,nom,m,saison+livre,composition proposée,0.43,livre,livre+année | livre+cheveu,,,
+4888,planche,nom,f,roue+feuille,composition proposée,0.62,feuille,feuille+corde | table+feuille,,mince+lisse+bois,Un morceau de bois plat et peu épais — mince et lisse indiquent sa forme. [codex]
+4889,métrage,nom,m,saison+livre,composition proposée,0.43,livre,livre+année | livre+cheveu,,long+nombre,La mesure de la longueur d’une chose — nombre indique l’étendue mesurée. [codex]
 4890,démonstration,nom,f,conception,sens proche,0.82,conception,,,,
-4891,rural,qualité,,village+important,composition proposée,0.54,paysan,village+riche | village+nouveau,,,
-4899,rassembler,verbe,,partager+construire,composition proposée,0.69,créer,couvrir+construire | rencontrer+construire,,,
-4900,faune,nom,f,forêt+animal,composition proposée,0.57,forêt,forêt+insecte | forêt+nourriture,,,
-4902,menace,nom,f,raison+ennemi,composition proposée,0.55,force,craindre+arme | craindre+ennemi,,,
+4891,rural,qualité,,village+important,composition proposée,0.54,paysan,village+riche | village+nouveau,,campagne+propre,Qui se rapporte à la campagne — campagne précise le milieu. [codex]
+4899,rassembler,verbe,,partager+construire,composition proposée,0.69,créer,couvrir+construire | rencontrer+construire,,ensemble+mettre,Mettre plusieurs choses ou personnes ensemble — ensemble indique le résultat. [codex]
+4900,faune,nom,f,forêt+animal,composition proposée,0.57,forêt,forêt+insecte | forêt+nourriture,,endroit+vivre+animal,L’ensemble des animaux qui vivent dans un lieu — endroit limite le groupe d’animaux. [codex]
+4902,menace,nom,f,raison+ennemi,composition proposée,0.55,force,craindre+arme | craindre+ennemi,,mauvais+promettre+mot,Des paroles annonçant un mal possible — promettre précise ce que l’on fait avec ces paroles. [codex]
 4903,concentrer,verbe,,travailler,sens proche,0.77,travailler,,,,
-4905,perle,nom,f,fleur+corne,composition proposée,0.58,fleur,fleur+étoile | fleur+métal,,,
-4908,systématiquement,qualité,,intestins+ensemble,composition proposée,0.78,seulement,raison+ensemble | manière+important,,,
-4909,footballeur,nom,m,jeune+saison,composition proposée,0.55,chanteur,saison+père | saison+homme,,,
+4905,perle,nom,f,fleur+corne,composition proposée,0.58,fleur,fleur+étoile | fleur+métal,,rond+petit+pierre,Une petite bille brillante utilisée comme ornement — rond et petit décrivent sa forme. [codex]
+4908,systématiquement,qualité,,intestins+ensemble,composition proposée,0.78,seulement,raison+ensemble | manière+important,,fois+suivre+même,De la même façon à chaque occurrence — même indique la répétition de la procédure. [codex]
+4909,footballeur,nom,m,jeune+saison,composition proposée,0.55,chanteur,saison+père | saison+homme,,pied+jouer+personne,Une personne qui joue au football — pied distingue son mode de jeu. [codex]
 4911,exposer,verbe,,montrer,sens proche,0.73,montrer,,,,
-4913,discret,qualité,,seul+doux,composition proposée,0.53,doux,doux+clair | clair+calme,,,
-4914,pneu,nom,m,roue+chaussure,composition proposée,0.55,roue,voiture+roue | sec+roue,,,
-4916,oriental,qualité,,montagne+large,composition proposée,0.47,principal,partie+étroit | montagne+important,,,
-4918,pler,verbe,,,à composer,0.00,,,,,
+4913,discret,qualité,,seul+doux,composition proposée,0.53,doux,doux+clair | clair+calme,,voir+difficile,Qui se remarque peu — difficile indique qu’il n’attire pas facilement le regard. [codex]
+4914,pneu,nom,m,roue+chaussure,composition proposée,0.55,roue,voiture+roue | sec+roue,,air+couvrir+roue,L’enveloppe d’une roue souvent remplie d’air — couvrir indique sa position sur la roue. [codex]
+4916,oriental,qualité,,montagne+large,composition proposée,0.47,principal,partie+étroit | montagne+important,,soleil+monter+propre,Qui se rapporte à l’est — monter indique où le soleil se lève. [codex]
+4918,pler,verbe,,,à composer,0.00,,,,?,« pler » n'est pas dans la liste — Aucun verbe certain ne se dégage sans contexte. [codex]
 4919,détermination,nom,f,soustraction,sens proche,0.79,soustraction,,,,
-4921,alinéa,nom,m,compter+loi,composition proposée,0.44,loi,loi+jour | loi+dessus,,,
+4921,alinéa,nom,m,compter+loi,composition proposée,0.44,loi,loi+jour | loi+dessus,,écrire+couper+partie,Un passage de texte séparé du précédent — couper précise la disposition de cette partie. [codex]
 4922,stationnement,nom,m,transport,sens proche,0.73,transport,,,,
 4925,consommer,verbe,,dépenser,sens proche,0.72,dépenser,,,,
-4927,légitime,qualité,,refuser+droit,composition proposée,0.58,liberté,refuser+propre | peuple+droit,,,
+4927,légitime,qualité,,refuser+droit,composition proposée,0.58,liberté,refuser+propre | peuple+droit,,loi+accepter+bon,Qui est justifié ou reconnu comme valable — accepter indique la reconnaissance. [codex]
 4928,exploration,nom,f,évolution,sens proche,0.78,évolution,,,,
 4931,particule,nom,f,fraction,sens proche,0.76,fraction,,,,
-4932,dépression,nom,f,profond+maladie,composition proposée,0.70,pression,partie+maladie | maladie+intestins,,,
-4933,dépendance,nom,f,important+raison,composition proposée,0.70,évolution,important+maladie | ensemble+raison,,,
+4932,dépression,nom,f,profond+maladie,composition proposée,0.70,pression,partie+maladie | maladie+intestins,,triste+long+esprit,Un état durable de grande tristesse — long précise la durée du trouble. [codex]
+4933,dépendance,nom,f,important+raison,composition proposée,0.70,évolution,important+maladie | ensemble+raison,,sans+libre+manière,Le fait d’avoir besoin d’un autre pour agir — sans libre indique l’impossibilité d’agir seul. [codex]
 4936,crainte,nom,f,peur,sens proche,0.76,peur,,,,
-4937,fibre,nom,f,métal+graine,composition proposée,0.53,matériau,métal+chaussure | écorce+chaussure,,,
-4938,qualifié,qualité,,répondre+premier,composition proposée,0.44,considérer,devenir+premier | raison+premier,,,
+4937,fibre,nom,f,métal+graine,composition proposée,0.53,matériau,métal+chaussure | écorce+chaussure,,mince+long+corde,Un élément très fin et allongé qui compose une matière — mince précise la finesse du fil. [codex]
+4938,qualifié,qualité,,répondre+premier,composition proposée,0.44,considérer,devenir+premier | raison+premier,,apprendre+savoir+prêt,Qui possède la formation nécessaire — savoir indique la compétence acquise. [codex]
 4940,documentation,nom,f,information,sens proche,0.86,information,,,,
-4944,terrorisme,nom,f,peuple+guerre,composition proposée,0.58,mouvement,pays+guerre | étranger+guerre,,,
-4947,coloris,nom,m,couleur+métal,composition proposée,0.69,couleur,couleur+bois | couleur+chaussure,,,
-4951,bisou,nom,m,rire+pou,composition proposée,0.51,bonjour,sucer+nuage | sucer+soir,,,
-4952,carburant,nom,m,faible+voiture,composition proposée,0.68,électricité,voiture+eau | voiture+graisse,,,
+4944,terrorisme,nom,f,peuple+guerre,composition proposée,0.58,mouvement,pays+guerre | étranger+guerre,,?,« terrorisme » n'est pas dans la liste — Les racines ne distinguent pas précisément cette notion. [codex]
+4947,coloris,nom,m,couleur+métal,composition proposée,0.69,couleur,couleur+bois | couleur+chaussure,,choisir+couleur,La couleur ou la combinaison de couleurs retenue — choisir indique la sélection des couleurs. [codex]
+4951,bisou,nom,m,rire+pou,composition proposée,0.51,bonjour,sucer+nuage | sucer+soir,,aimer+embrasser+fois,Un petit baiser donné par affection — aimer indique le sentiment exprimé. [codex]
+4952,carburant,nom,m,faible+voiture,composition proposée,0.68,électricité,voiture+eau | voiture+graisse,,brûler+voiture+huile,Une substance qu’un moteur transforme en énergie en la brûlant — brûler indique le principe de son usage. [codex]
 4956,démontrer,verbe,,prouver,sens proche,0.93,prouver,,,,
 4958,activer,verbe,,utiliser,sens proche,0.76,utiliser,,,,
-4960,spirituel,qualité,,esprit+profond,composition proposée,0.58,pensée,esprit+propre | peuple+profond,,,
+4960,spirituel,qualité,,esprit+profond,composition proposée,0.58,pensée,esprit+propre | peuple+profond,,esprit+propre,Qui concerne la vie de l’esprit ou la religion — esprit indique le domaine. [codex]
 4962,parcourir,verbe,,croiser,sens proche,0.71,croiser,,,,
-4964,chaudière,nom,f,voiture+eau,composition proposée,0.60,électricité,voiture+graisse | réparer+voiture,,,
+4964,chaudière,nom,f,voiture+eau,composition proposée,0.60,électricité,voiture+graisse | réparer+voiture,,eau+chaud+outil,Un appareil qui fait chauffer de l’eau — chaud indique l’effet sur l’eau. [codex]
 4966,localisation,nom,f,multiplication,sens proche,0.78,multiplication,,,,
-4967,opus,nom,m,saison+livre,composition proposée,0.39,livre,livre+mois | livre+année,,,
-4968,cardinal,nom,m,premier+roi,composition proposée,0.44,roi,roi+père | roi+famille,,,
+4967,opus,nom,m,saison+livre,composition proposée,0.39,livre,livre+mois | livre+année,,faire+fruit,Une œuvre produite par un auteur — fruit désigne le résultat de la création. [codex]
+4968,cardinal,nom,m,premier+roi,composition proposée,0.44,roi,roi+père | roi+famille,,?,« cardinal » n'est pas dans la liste — Il manque un repère précis pour ce rang ecclésiastique. [codex]
 4971,logistique,nom,f,technique,sens proche,0.74,technique,,,,
-4976,signaler,verbe,,demander+ajouter,composition proposée,0.63,expliquer,envoyer+demander | saluer+ajouter,,,
-4978,olive,qualité,,huile+jaune,composition proposée,0.57,huile,huile+blanc | huile+rouge,,,
-4981,applicable,qualité,,utiliser+droit,composition proposée,0.59,soustraction,compter+droit | permettre+droit,,,
+4976,signaler,verbe,,demander+ajouter,composition proposée,0.63,expliquer,envoyer+demander | saluer+ajouter,,signe+montrer,Indiquer quelque chose par un signe — signe indique le moyen employé. [codex]
+4978,olive,qualité,,huile+jaune,composition proposée,0.57,huile,huile+blanc | huile+rouge,,?,« olive » n'est pas dans la liste — Le contexte ne précise pas le sens ni le repère. [codex]
+4981,applicable,qualité,,utiliser+droit,composition proposée,0.59,soustraction,compter+droit | permettre+droit,,utiliser+prêt,Qu’on peut mettre en pratique — prêt indique la possibilité d’usage. [codex]
 4983,ramener,verbe,,rentrer,sens proche,0.82,rentrer,,,,
-4984,délicieux,qualité,,goûter+doux,composition proposée,0.65,goûter,manger+doux | goûter+beau,,,
-4985,taire,verbe,,entendre+accepter,composition proposée,0.69,défendre,entendre+combattre | refuser+entendre,,,
-4986,naviguer,verbe,,voyager+utiliser,composition proposée,0.57,voyager,voyager+nager | voyager+flotter,,,
-4988,escorte,nom,f,femme+bateau,composition proposée,0.38,femme,rencontrer+femme | sucer+femme,,,
-4990,marbre,nom,m,blanc+pierre,composition proposée,0.70,pierre,pierre+bois | noir+pierre,,,
+4984,délicieux,qualité,,goûter+doux,composition proposée,0.65,goûter,manger+doux | goûter+beau,,goûter+très+bon,Qui a très bon goût — goûter précise ce qui est apprécié. [codex]
+4985,taire,verbe,,entendre+accepter,composition proposée,0.69,défendre,entendre+combattre | refuser+entendre,,sans+parler+garder,Garder une information sans la dire — garder exprime la rétention de la parole. [codex]
+4986,naviguer,verbe,,voyager+utiliser,composition proposée,0.57,voyager,voyager+nager | voyager+flotter,,bateau+conduire,Se déplacer en conduisant un bateau — bateau indique le moyen de déplacement. [codex]
+4988,escorte,nom,f,femme+bateau,composition proposée,0.38,femme,rencontrer+femme | sucer+femme,,garder+suivre+personne,Des personnes qui accompagnent pour protéger — garder indique le but de l’accompagnement. [codex]
+4990,marbre,nom,m,blanc+pierre,composition proposée,0.70,pierre,pierre+bois | noir+pierre,,?,« marbre » n'est pas dans la liste — Les racines ne distinguent pas précisément cette roche. [codex]
 4991,allure,nom,f,aller,dérivé,1.00,vitesse,,,,
-4992,comptable,qualité,,compter+important,composition proposée,0.63,information,travail+important | travail+étranger,,,
-4994,purement,qualité,,raison+ensemble,composition proposée,0.78,seulement,manière+même | même+ensemble,,,
-5005,négatif,qualité,,mauvais+faible,composition proposée,0.57,faible,mauvais+important | seul+faible,,,
+4992,comptable,qualité,,compter+important,composition proposée,0.63,information,travail+important | travail+étranger,,argent+compter+propre,Qui concerne les comptes d’argent — compter indique l’opération. [codex]
+4994,purement,qualité,,raison+ensemble,composition proposée,0.78,seulement,manière+même | même+ensemble,,sans+mélanger+propre,"Seulement, sans autre élément mêlé — sans mélanger indique la restriction. [codex]"
+5005,négatif,qualité,,mauvais+faible,composition proposée,0.57,faible,mauvais+important | seul+faible,,mauvais,Qui va dans un sens défavorable — mauvais exprime ce sens. [codex]
 5007,sagesse,nom,f,vérité,sens proche,0.72,vérité,,,,
-5008,créature,nom,f,serpent+personne,composition proposée,0.59,plante,serpent+manière | lumière+animal,,,
-5009,épée,nom,f,bâton+arme,composition proposée,0.69,arme,corne+arme | serpent+arme,,,
+5008,créature,nom,f,serpent+personne,composition proposée,0.59,plante,serpent+manière | lumière+animal,,naître+vivre+animal,"Un être vivant, souvent un animal — vivre indique qu’il s’agit d’un être vivant. [codex]"
+5009,épée,nom,f,bâton+arme,composition proposée,0.69,arme,corne+arme | serpent+arme,,métal+tranchant+arme,Une arme à longue lame coupante — tranchant indique la propriété de la lame. [codex]
 5010,gminer,verbe,,,à composer,0.00,,,,,
 5011,attache,verbe,,histoire+ajouter,composition proposée,0.51,approcher,histoire+permettre | porte+apprendre,,,
 5015,résistant,qualité,,combattre+lisse,composition proposée,0.57,matériau,vêtement+faible | métal+faible,,,
