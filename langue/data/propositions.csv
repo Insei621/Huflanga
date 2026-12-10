@@ -2530,58 +2530,58 @@
 5445,solitude,nom,f,tristesse,sens proche,0.76,tristesse,,,,
 5446,exclusion,nom,f,soustraction,sens proche,0.73,soustraction,,,,
 5447,enrichir,verbe,,partager+ajouter,composition proposée,0.65,expérimenter,partager+ouvrir | connaître+ajouter,,riche+devenir+ǁa,Rendre plus riche — ǁa indique qu’on cause ce changement. [codex]
-5449,délégué,nom,m,remercier+loi,composition proposée,0.49,chef,droit+épouse | droit+campagne,,,
-5453,chèque,nom,m,payer+argent,composition proposée,0.37,frais,payer+papier | prêt+argent,,,
-5456,correct,qualité,,faible+bon,composition proposée,0.59,bon,facile+bon | clair+bon,,,
-5457,vintag,qualité,,,à composer,0.00,,,,,
+5449,délégué,nom,m,remercier+loi,composition proposée,0.49,chef,droit+épouse | droit+campagne,,ensemble+envoyer+personne,Quelqu’un qu’un groupe charge de le représenter — envoyer indique le mandat reçu. [codex]
+5453,chèque,nom,m,payer+argent,composition proposée,0.37,frais,payer+papier | prêt+argent,,payer+écrire+papier,Un document signé par lequel on ordonne un paiement — écrire indique la forme de l’ordre. [codex]
+5456,correct,qualité,,faible+bon,composition proposée,0.59,bon,facile+bon | clair+bon,,bon+droit,Qui respecte ce qui est demandé — droit indique la conformité attendue. [codex]
+5457,vintag,qualité,,,à composer,0.00,,,,?,« vintag » n'est pas dans la liste — Elle évoque vintage sans le confirmer. [codex]
 5459,difficilement,qualité,,difficile,dérivé,1.00,seulement,,,,
-5460,ludique,qualité,,outil+riche,composition proposée,0.52,expérimenter,langage+riche | apprendre+riche,,,
+5460,ludique,qualité,,outil+riche,composition proposée,0.52,expérimenter,langage+riche | apprendre+riche,,jouer+beau,Qui se présente comme un jeu agréable — jouer indique la forme de l’activité. [codex]
 5462,séparer,verbe,,diviser,sens proche,0.78,diviser,,,,
 5466,suggérer,verbe,,expliquer,sens proche,0.79,expliquer,,,,
-5467,sérénité,qualité,,joie+calme,composition proposée,0.54,joie,paix+calme | joie+propre,,,
+5467,sérénité,qualité,,joie+calme,composition proposée,0.54,joie,paix+calme | joie+propre,,?,"la tête « esprit » est un(e) nom, il faut un(e) qualité — La classe qualité ne correspond pas à ce nom. [codex]"
 5474,renseigner,verbe,,demander,sens proche,0.73,demander,,,,
-5477,ruine,nom,f,triste+terre,composition proposée,0.43,château,pauvre+pierre | mourir+pierre,,,
+5477,ruine,nom,f,triste+terre,composition proposée,0.43,château,pauvre+pierre | mourir+pierre,,vieux+casser+maison,Ce qui reste d’un bâtiment détruit — casser précise son état. [codex]
 5478,émergence,nom,f,évolution,sens proche,0.82,évolution,,,,
-5481,coureur,nom,m,saison+cheval,composition proposée,0.43,chanteur,saison+homme | courir+homme,,,
-5482,tchèque,qualité,,étranger+premier,composition proposée,0.29,premier,glace+premier | premier+jeune,,,
+5481,coureur,nom,m,saison+cheval,composition proposée,0.43,chanteur,saison+homme | courir+homme,,courir+personne,Quelqu’un qui court — courir indique son activité. [codex]
+5482,tchèque,qualité,,étranger+premier,composition proposée,0.29,premier,glace+premier | premier+jeune,,?,« tchèque » n'est pas dans la liste — Cette origine manque dans les racines. [codex]
 5483,placement,nom,m,placer,dérivé,1.00,soustraction,,,,
-5484,impérial,qualité,,roi+nouveau,composition proposée,0.55,roi,roi+premier | roi+étroit,,,
-5485,déroulement,nom,m,ensemble+début,composition proposée,0.64,seulement,ensemble+raison | permettre+début,,,
-5486,charmant,qualité,,calme+beau,composition proposée,0.60,beau,petit+calme | village+beau,,,
-5490,balance,nom,f,tranchant+chaussure,composition proposée,0.60,pression,courbe+intestins | faible+table,,,
+5484,impérial,qualité,,roi+nouveau,composition proposée,0.55,roi,roi+premier | roi+étroit,,roi+grand+propre,Qui relève d’un empereur ou de son empire — grand indique l’étendue de ce pouvoir. [codex]
+5485,déroulement,nom,m,ensemble+début,composition proposée,0.64,seulement,ensemble+raison | permettre+début,,commencer+suivre+manière,La façon dont des étapes se succèdent — suivre indique leur ordre. [codex]
+5486,charmant,qualité,,calme+beau,composition proposée,0.60,beau,petit+calme | village+beau,,voir+aimer+facile,Qui plaît facilement — aimer indique l’effet sur les autres. [codex]
+5490,balance,nom,f,tranchant+chaussure,composition proposée,0.60,pression,courbe+intestins | faible+table,,lourd+compter+outil,Un appareil qui mesure le poids — lourd indique la grandeur mesurée. [codex]
 5492,significatif,qualité,,important,sens proche,0.79,important,,,,
-5496,artificiel,qualité,,sable+important,composition proposée,0.54,élément,sable+nouveau | insecte+profond,,,
-5497,saga,nom,f,saison+histoire,composition proposée,0.43,histoire,saison+livre | livre+histoire,,,
-5498,flash,qualité,,outil+noir,composition proposée,0.50,écran,rapide+noir | chat+rapide,,,
-5499,alternatif,qualité,,outil+nouveau,composition proposée,0.54,nouveau,nouveau+important | langage+nouveau,,,
-5500,valider,verbe,,remplir+décider,composition proposée,0.63,remplir,suivre+remplir | remplir+demander,,,
-5502,récolte,nom,f,saison+graine,composition proposée,0.53,cueillir,graine+année | graine+campagne,,,
-5503,affection,nom,f,vêtement+maladie,composition proposée,0.70,réaction,raison+maladie | partie+maladie,,,
-5504,tranquillement,qualité,,marcher+même,composition proposée,0.73,maintenant,marcher+autre | temps+autre,,,
-5506,atout,nom,m,fort+outil,composition proposée,0.56,élément,vrai+outil | important+outil,,,
-5507,guilde,nom,m,famille+chose,composition proposée,0.34,donc,personne+chose | personne+famille,,,
-5509,ours,nom,m,mouton+animal,composition proposée,0.63,loup,oiseau+mouton | cochon+animal,,,
-5510,rendez,nom,m,rencontrer+demain,composition proposée,0.48,rencontrer,rencontrer+soir | trouver+demain,,,
-5512,popularité,nom,f,nombre+histoire,composition proposée,0.48,évolution,nombre+campagne | nombre+aujourd'hui,,,
-5513,scandale,nom,m,guerre+bruit,composition proposée,0.56,mensonge,colère+bruit | guerre+colère,,,
-5514,bombe,nom,f,arme+fumée,composition proposée,0.60,arme,arme+voiture | arme+nuage,,,
-5517,céréale,nom,f,riz+graine,composition proposée,0.65,riz,légume+graine | viande+graine,,,
+5496,artificiel,qualité,,sable+important,composition proposée,0.54,élément,sable+nouveau | insecte+profond,,personne+faire+propre,Fabriqué ou produit par l’être humain — personne indique l’origine. [codex]
+5497,saga,nom,f,saison+histoire,composition proposée,0.43,histoire,saison+livre | livre+histoire,,suivre+long+histoire,Une longue histoire composée d’épisodes successifs — suivre indique leur enchaînement. [codex]
+5498,flash,qualité,,outil+noir,composition proposée,0.50,écran,rapide+noir | chat+rapide,,lumière+court,Qui se produit en un éclair — court indique la très brève durée. [codex]
+5499,alternatif,qualité,,outil+nouveau,composition proposée,0.54,nouveau,nouveau+important | langage+nouveau,,autre+choisir+libre,Qui offre un autre choix — autre marque la possibilité différente. [codex]
+5500,valider,verbe,,remplir+décider,composition proposée,0.63,remplir,suivre+remplir | remplir+demander,,vrai+accepter,Reconnaître qu’une chose satisfait aux conditions — accepter exprime l’approbation. [codex]
+5502,récolte,nom,f,saison+graine,composition proposée,0.53,cueillir,graine+année | graine+campagne,,champ+prendre+fruit,Ce qu’on recueille après avoir cultivé la terre — champ indique l’origine de ce qu’on prend. [codex]
+5503,affection,nom,f,vêtement+maladie,composition proposée,0.70,réaction,raison+maladie | partie+maladie,,aimer+cœur,Le sentiment d’attachement envers quelqu’un — cœur représente le lieu du sentiment. [codex]
+5504,tranquillement,qualité,,marcher+même,composition proposée,0.73,maintenant,marcher+autre | temps+autre,,faire+calme,Sans agitation — calme indique la manière d’agir. [codex]
+5506,atout,nom,m,fort+outil,composition proposée,0.56,élément,vrai+outil | important+outil,,gagner+aider+côté,Un avantage qui aide à réussir — gagner indique le résultat favorisé. [codex]
+5507,guilde,nom,m,famille+chose,composition proposée,0.34,donc,personne+chose | personne+famille,,travailler+lier+personne,Une association de personnes d’un même métier — ensemble indique leur regroupement. [codex]
+5509,ours,nom,m,mouton+animal,composition proposée,0.63,loup,oiseau+mouton | cochon+animal,,?,« ours » n'est pas dans la liste — Les racines ne distinguent pas cet animal. [codex]
+5510,rendez,nom,m,rencontrer+demain,composition proposée,0.48,rencontrer,rencontrer+soir | trouver+demain,,rencontrer+fois,"Un rendez-vous, si la forme est un fragment de la locution — rencontrer indique l’objet de la rencontre. [codex]"
+5512,popularité,nom,f,nombre+histoire,composition proposée,0.48,évolution,nombre+campagne | nombre+aujourd'hui,,peuple+aimer+joie,Le fait d’être apprécié de beaucoup de gens — peuple indique l’étendue de cette appréciation. [codex]
+5513,scandale,nom,m,guerre+bruit,composition proposée,0.56,mensonge,colère+bruit | guerre+colère,,mauvais+dire+fois,Un événement jugé choquant qui fait parler — dire indique la réaction publique. [codex]
+5514,bombe,nom,f,arme+fumée,composition proposée,0.60,arme,arme+voiture | arme+nuage,,casser+arme,Un engin conçu pour exploser — casser indique son effet. [codex]
+5517,céréale,nom,f,riz+graine,composition proposée,0.65,riz,légume+graine | viande+graine,,champ+manger+graine,Une plante cultivée pour ses grains comestibles — manger indique l’usage des grains. [codex]
 5518,déguster,verbe,,goûter,sens proche,0.86,goûter,,,,
-5519,capture,nom,f,chasser+image,composition proposée,0.49,soustraction,combattre+image | utiliser+guerre,,,
-5520,indien,qualité,,homme+grand,composition proposée,0.42,océan,étranger+noir | peuple+noir,,,
-5523,thérapie,nom,f,apprendre+maladie,composition proposée,0.59,médecine,travail+maladie | manière+maladie,,,
+5519,capture,nom,f,chasser+image,composition proposée,0.49,soustraction,combattre+image | utiliser+guerre,,prendre+garder+fois,Le fait de saisir et de retenir un être ou une chose — garder indique la suite de la prise. [codex]
+5520,indien,qualité,,homme+grand,composition proposée,0.42,océan,étranger+noir | peuple+noir,,?,« indien » n'est pas dans la liste — Cette origine manque. [codex]
+5523,thérapie,nom,f,apprendre+maladie,composition proposée,0.59,médecine,travail+maladie | manière+maladie,,guérir+préparer+manière,Une méthode employée pour traiter un trouble ou une maladie — guérir indique le but. [codex]
 5524,mystérieux,qualité,,inconnu,sens proche,0.71,inconnu,,,,
 5526,marron,qualité,,bleu,sens proche,0.74,bleu,,,,
-5529,astrologique,qualité,,homme+important,composition proposée,0.46,naissance,livre+important | connaître+profond,,,
-5530,croisière,nom,f,voyager+bateau,composition proposée,0.60,bateau,saison+bateau | semaine+bateau,,,
+5529,astrologique,qualité,,homme+important,composition proposée,0.46,naissance,livre+important | connaître+profond,,étoile+croire+propre,Qui relève des croyances qui relient les astres à la vie humaine — croire précise la nature de ce lien. [codex]
+5530,croisière,nom,f,voyager+bateau,composition proposée,0.60,bateau,saison+bateau | semaine+bateau,,voyager+joie+bateau,Un voyage d’agrément en bateau — joie indique la raison du voyage. [codex]
 5534,reproduire,verbe,,produire,sens proche,0.83,produire,,,,
-5535,déficit,nom,m,faible+maladie,composition proposée,0.53,problème,faible+nombre | marché+maladie,,,
-5540,pseudo,nom,m,vrai+nom,composition proposée,0.56,prénom,nom+mot | nom+chat,,,
-5541,héritier,nom,m,roi+père,composition proposée,0.60,fils,épouse+roi | roi+frère,,,
-5542,écliptique,qualité,,étoile+ensemble,composition proposée,0.47,équation,lumière+autre | histoire+courbe,,,
-5543,regretter,verbe,,oublier+craindre,composition proposée,0.67,craindre,manquer+craindre | saluer+craindre,,,
+5535,déficit,nom,m,faible+maladie,composition proposée,0.53,problème,faible+nombre | marché+maladie,,manquer+compter+nombre,La quantité qui manque pour atteindre l’équilibre — nombre mesure le manque. [codex]
+5540,pseudo,nom,m,vrai+nom,composition proposée,0.56,prénom,nom+mot | nom+chat,,cacher+autre+nom,Un nom utilisé à la place du vrai nom — autre indique le remplacement. [codex]
+5541,héritier,nom,m,roi+père,composition proposée,0.60,fils,épouse+roi | roi+frère,,mourir+recevoir+personne,Une personne qui reçoit les biens d’un défunt — recevoir indique son rôle après la mort. [codex]
+5542,écliptique,qualité,,étoile+ensemble,composition proposée,0.47,équation,lumière+autre | histoire+courbe,,?,« écliptique » n'est pas dans la liste — Les racines ne distinguent pas ce plan de référence. [codex]
+5543,regretter,verbe,,oublier+craindre,composition proposée,0.67,craindre,manquer+craindre | saluer+craindre,,passer+triste+penser,Penser avec tristesse à ce qui s’est passé — triste indique le sentiment. [codex]
 5547,cousin,nom,m,frère,sens proche,0.83,frère,,,,
-5549,asile,nom,m,étranger+paix,composition proposée,0.40,hôpital,étranger+loi | étranger+roi,,,
+5549,asile,nom,m,étranger+paix,composition proposée,0.40,hôpital,étranger+loi | étranger+roi,,garder+endroit,Un lieu où l’on trouve une protection — endroit désigne le refuge. [codex]
 5550,affecter,verbe,,conduire+ajouter,composition proposée,0.63,expliquer,conduire+changer | souffrir+ajouter,,,
 5556,encadrement,nom,m,ensemble+travail,composition proposée,0.71,ensemble,ensemble+vêtement | vêtement+travail,,,
 5557,réservoir,nom,m,permettre+eau,composition proposée,0.62,transporter,vêtement+eau | utiliser+eau,,,
