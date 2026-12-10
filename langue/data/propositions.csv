@@ -1365,65 +1365,65 @@
 3050,poudre,nom,f,huile+cendre,composition proposée,0.59,liquide,poussière+huile | graine+cendre,,mince+poussière,Une matière réduite en grains très fins — mince précise la finesse des particules. [codex]
 3052,copie,nom,f,papier+image,composition proposée,0.55,lettre,personne+papier | image+feuille,,même+faire+image,Une reproduction qui ressemble à l’original — même indique que l’image reprend une forme existante. [codex]
 3053,vertu,nom,f,raison+loi,composition proposée,0.48,matière,droit+raison | droit+loi,,bon+faire+côté,Une qualité qui conduit à bien agir — faire indique que le bon côté se manifeste dans les actes. [codex]
-3054,tube,nom,m,trou+métal,composition proposée,0.67,tuyau,lisse+trou | métal+chat,,,
+3054,tube,nom,m,trou+métal,composition proposée,0.67,tuyau,lisse+trou | métal+chat,,long+trou+partie,Une pièce creuse et allongée — long et trou indiquent sa forme. [codex]
 3060,contribution,nom,f,évolution,sens proche,0.74,évolution,,,,
-3067,optique,qualité,,image+important,composition proposée,0.73,technique,lumière+important | image+ensemble,,,
-3069,normalement,qualité,,intestins+même,composition proposée,0.82,seulement,vêtement+même | même+ensemble,,,
-3078,voile,nom,f,vêtement+bateau,composition proposée,0.49,bateau,brouillard+bateau | ombre+bateau,,,
+3067,optique,qualité,,image+important,composition proposée,0.73,technique,lumière+important | image+ensemble,,œil+voir+propre,Qui se rapporte à la vue ou à la lumière — œil et voir situent le domaine. [codex]
+3069,normalement,qualité,,intestins+même,composition proposée,0.82,seulement,vêtement+même | même+ensemble,,faire+même,De la façon habituelle — même indique qu’on suit l’usage. [codex]
+3078,voile,nom,f,vêtement+bateau,composition proposée,0.49,bateau,brouillard+bateau | ombre+bateau,,vent+bateau+vêtement,Une pièce de tissu qui prend le vent pour faire avancer un bateau — vent indique ce qui agit sur le tissu. [codex]
 3079,destruction,nom,f,multiplication,sens proche,0.72,multiplication,,,,
-3080,lot,nom,m,sac+nombre,composition proposée,0.33,sac,sac+marché | sac+pain,,,
-3081,sensation,nom,f,manière+douleur,composition proposée,0.70,réaction,ressentir+manière | ensemble+douleur,,,
-3084,caméra,nom,f,voiture+fenêtre,composition proposée,0.60,capteur,voiture+image | roue+fenêtre,,,
-3086,lunette,nom,f,fenêtre+chaussure,composition proposée,0.57,lampe,lune+chaussure | étoile+chaussure,,,
-3089,monnaie,nom,f,langue+argent,composition proposée,0.50,argent,manière+argent | arme+argent,,,
+3080,lot,nom,m,sac+nombre,composition proposée,0.33,sac,sac+marché | sac+pain,,ranger+ensemble+partie,Un groupe d’objets réunis comme un tout — ensemble indique l’unité du lot. [codex]
+3081,sensation,nom,f,manière+douleur,composition proposée,0.70,réaction,ressentir+manière | ensemble+douleur,,corps+ressentir+côté,Ce que l’on éprouve par le corps — côté distingue l’aspect ressenti. [codex]
+3084,caméra,nom,f,voiture+fenêtre,composition proposée,0.60,capteur,voiture+image | roue+fenêtre,,garder+image+outil,Un appareil qu’on utilise pour enregistrer des images — garder précise sa fonction. [codex]
+3086,lunette,nom,f,fenêtre+chaussure,composition proposée,0.57,lampe,lune+chaussure | étoile+chaussure,,œil+voir+outil,Un instrument avec lequel on voit plus clairement — œil précise l’organe qu’il aide. [codex]
+3089,monnaie,nom,f,langue+argent,composition proposée,0.50,argent,manière+argent | arme+argent,,acheter+payer+argent,Ce qui sert à payer les achats — payer indique la fonction de cette forme d’argent. [codex]
 3090,habitation,nom,f,habiter,dérivé,1.00,bâtiment,,,,
 3093,libération,nom,f,fraction,sens proche,0.72,fraction,,,,
-3095,regrouper,verbe,,couvrir+construire,composition proposée,0.69,diviser,partager+couvrir | partager+construire,,,
+3095,regrouper,verbe,,couvrir+construire,composition proposée,0.69,diviser,partager+couvrir | partager+construire,,ensemble+lier,Réunir des éléments en un groupe — ensemble décrit le résultat du lien. [codex]
 3097,impliquer,verbe,,expliquer,sens proche,0.78,expliquer,,,,
-3100,cathédrale,verbe,,,à composer,0.83,église,,,,
-3101,pousse,verbe,,pousser+vouloir,composition proposée,0.66,pousser,pousser+laisser | pousser+permettre,,,
-3102,interface,nom,f,utiliser+image,composition proposée,0.65,ordinateur,outil+image | outil+manière,,,
-3105,commandant,nom,m,premier+ennemi,composition proposée,0.57,chef,premier+guerre | partir+ennemi,,,
-3106,recrutement,nom,m,étranger+travail,composition proposée,0.67,information,répondre+travail | important+travail,,,
+3100,cathédrale,verbe,,,à composer,0.83,église,,,?,"la tête « maison » est un(e) nom, il faut un(e) verbe — La classe verbale du CSV ne correspond pas à ce nom. [codex]"
+3101,pousse,verbe,,pousser+vouloir,composition proposée,0.66,pousser,pousser+laisser | pousser+permettre,,pousser,Exerce une force pour déplacer ou faire avancer — pousser est l’infinitif. [codex]
+3102,interface,nom,f,utiliser+image,composition proposée,0.65,ordinateur,outil+image | outil+manière,,entre+utiliser+outil,Ce qui permet de faire fonctionner ou de relier deux systèmes — entre place cet élément à leur jonction. [codex]
+3105,commandant,nom,m,premier+ennemi,composition proposée,0.57,chef,premier+guerre | partir+ennemi,,guerre+conduire+personne,Un chef qui dirige une unité militaire — guerre précise le domaine de son commandement. [codex]
+3106,recrutement,nom,m,étranger+travail,composition proposée,0.67,information,répondre+travail | important+travail,,travailler+choisir+fois,Le fait de choisir quelqu’un pour un travail — travailler indique le but du choix. [codex]
 3108,intervenir,verbe,,conduire,sens proche,0.76,conduire,,,,
-3109,législatif,qualité,,loi+premier,composition proposée,0.60,loi,loi+nouveau | loi+important,,,
+3109,législatif,qualité,,loi+premier,composition proposée,0.60,loi,loi+nouveau | loi+important,,loi+faire+propre,Qui concerne l’élaboration des lois — faire indique le travail exercé sur les lois. [codex]
 3111,édifice,nom,m,bâtiment,sens proche,0.73,bâtiment,,,,
 3114,évoquer,verbe,,expliquer,sens proche,0.80,expliquer,,,,
 3115,adopter,verbe,,changer,sens proche,0.72,changer,,,,
-3119,bijou,nom,m,sac+métal,composition proposée,0.48,joli,sac+fleur | métal+livre,,,
-3121,discipline,nom,f,école+manière,composition proposée,0.65,science,travail+langue | travail+manière,,,
+3119,bijou,nom,m,sac+métal,composition proposée,0.48,joli,sac+fleur | métal+livre,,métal+beau+vêtement,Un objet décoratif qu’on porte sur soi — vêtement indique qu’on le porte. [codex]
+3121,discipline,nom,f,école+manière,composition proposée,0.65,science,travail+langue | travail+manière,,apprendre+suivre+loi,Un ensemble de règles qu’on apprend à suivre — loi indique ce à quoi on se tient. [codex]
 3124,aluminium,nom,m,métal,sens proche,0.77,métal,,,,
 3127,compositeur,nom,m,chanteur,sens proche,0.74,chanteur,,,,
-3128,race,nom,f,vache+langue,composition proposée,0.57,espèce,vache+famille | poule+langue,,,
-3129,maintenance,nom,f,réparer+travail,composition proposée,0.64,conception,voiture+travail | rapide+travail,,,
-3130,beurre,nom,m,sucre+pain,composition proposée,0.63,sucre,sucre+lait | pain+lait,,,
-3131,évènement,nom,m,ensemble+vêtement,composition proposée,0.65,élément,ensemble+histoire | ensemble+campagne,,,
-3132,orange,nom,m,jaune+couleur,composition proposée,0.77,jaune,jaune+fleur | rouge+couleur,,,
-3135,remarque,verbe,,porte+penser,composition proposée,0.52,expliquer,oreille+penser | porte+montrer,,,
-3137,chrétien,qualité,,peuple+étranger,composition proposée,0.60,peuple,peuple+important | peuple+profond,,,
-3140,bac,nom,m,sac+sable,composition proposée,0.36,tuyau,sac+eau | sec+sac,,,
-3141,écologique,qualité,,construire+important,composition proposée,0.67,conception,travail+important | propre+important,,,
-3142,intense,qualité,,rapide+profond,composition proposée,0.65,profond,profond+faible | profond+difficile,,,
+3128,race,nom,f,vache+langue,composition proposée,0.57,espèce,vache+famille | poule+langue,,animal+ressembler+famille,Un groupe d’animaux d’une même espèce ayant certains traits communs — ressembler indique les traits de la famille. [codex]
+3129,maintenance,nom,f,réparer+travail,composition proposée,0.64,conception,voiture+travail | rapide+travail,,réparer+garder+manière,Ce qu’on fait pour garder un matériel en bon état — garder indique le but de l’entretien. [codex]
+3130,beurre,nom,m,sucre+pain,composition proposée,0.63,sucre,sucre+lait | pain+lait,,lait+dur+graisse,Une matière grasse solide tirée du lait — lait donne l’origine de la graisse. [codex]
+3131,évènement,nom,m,ensemble+vêtement,composition proposée,0.65,élément,ensemble+histoire | ensemble+campagne,,important+arriver+fois,Un fait qui arrive et mérite qu’on le remarque — important précise le caractère de l’occurrence. [codex]
+3132,orange,nom,m,jaune+couleur,composition proposée,0.77,jaune,jaune+fleur | rouge+couleur,,?,« orange » n'est pas dans la liste — La racine fruit ne permet pas de distinguer cet agrume. [codex]
+3135,remarque,verbe,,porte+penser,composition proposée,0.52,expliquer,oreille+penser | porte+montrer,,voir+dire,Dit ce qu’il vient d’observer — voir indique ce qui motive la parole. [codex]
+3137,chrétien,qualité,,peuple+étranger,composition proposée,0.60,peuple,peuple+important | peuple+profond,,?,« chrétien » n'est pas dans la liste — Les racines ne distinguent pas cette religion. [codex]
+3140,bac,nom,m,sac+sable,composition proposée,0.36,tuyau,sac+eau | sec+sac,,eau+garder+boîte,Un récipient qui contient des choses ou du liquide — boîte indique la forme du contenant. [codex]
+3141,écologique,qualité,,construire+important,composition proposée,0.67,conception,travail+important | propre+important,,terre+garder+propre,Qui concerne la préservation du milieu naturel — garder indique la protection de la terre. [codex]
+3142,intense,qualité,,rapide+profond,composition proposée,0.65,profond,profond+faible | profond+difficile,,très+fort,Qui se manifeste avec beaucoup de force — très marque le degré. [codex]
 3143,concentration,nom,f,multiplication,sens proche,0.81,multiplication,,,,
-3146,poète,qualité,,ami+jeune,composition proposée,0.80,écrivain,livre+jeune | plume+jeune,,,
-3148,autonome,qualité,,travailler+libre,composition proposée,0.56,électrique,construire+libre | propre+libre,,,
+3146,poète,qualité,,ami+jeune,composition proposée,0.80,écrivain,livre+jeune | plume+jeune,,?,"la tête « personne » est un(e) nom, il faut un(e) qualité — Le CSV la classe comme qualité, alors que le sens courant est nominal. [codex]"
+3148,autonome,qualité,,travailler+libre,composition proposée,0.56,électrique,construire+libre | propre+libre,,seul+décider+libre,Qui peut décider et agir par soi-même — seul précise l’autonomie de décision. [codex]
 3149,supprimer,verbe,,retirer,sens proche,0.71,retirer,,,,
 3150,smartphone,nom,m,téléphone,sens proche,0.71,téléphone,,,,
 3152,thèse,nom,f,théorie,sens proche,0.70,théorie,,,,
 3153,vocation,nom,f,conception,sens proche,0.71,conception,,,,
-3154,priorité,nom,f,important+raison,composition proposée,0.64,question,ensemble+raison | important+personne,,,
-3155,satisfaction,nom,f,répondre+manière,composition proposée,0.69,expérience,ensemble+raison | travail+manière,,,
-3158,précieux,qualité,,argent+important,composition proposée,0.62,important,important+heureux | riche+important,,,
-3161,administratif,qualité,,travail+droit,composition proposée,0.60,information,important+droit | loi+important,,,
-3163,météo,nom,f,pluie+neige,composition proposée,0.50,pluie,pluie+semaine | pluie+heure,,,
-3166,remboursement,nom,m,compter+vêtement,composition proposée,0.63,seulement,payer+travail | payer+vêtement,,,
+3154,priorité,nom,f,important+raison,composition proposée,0.64,question,ensemble+raison | important+personne,,faire+premier+partie,La tâche qu’on doit faire avant les autres — premier place cette tâche en tête. [codex]
+3155,satisfaction,nom,f,répondre+manière,composition proposée,0.69,expérience,ensemble+raison | travail+manière,,réussir+joie,Le plaisir d’avoir obtenu ce qu’on voulait — réussir indique l’origine de la joie. [codex]
+3158,précieux,qualité,,argent+important,composition proposée,0.62,important,important+heureux | riche+important,,argent+haut+important,Qui a beaucoup de valeur — argent indique une forme de valeur et important le degré. [codex]
+3161,administratif,qualité,,travail+droit,composition proposée,0.60,information,important+droit | loi+important,,loi+ranger+propre,Qui concerne l’organisation des services et de leurs règles — ranger indique la gestion selon les règles. [codex]
+3163,météo,nom,f,pluie+neige,composition proposée,0.50,pluie,pluie+semaine | pluie+heure,,air+jour+temps,L’état de l’air et du ciel à un moment donné — air indique le milieu dont on décrit l’état. [codex]
+3166,remboursement,nom,m,compter+vêtement,composition proposée,0.63,seulement,payer+travail | payer+vêtement,,retourner+payer+argent,L’argent qu’on rend après un paiement — retourner indique le mouvement inverse du paiement. [codex]
 3173,énormément,qualité,,beaucoup,sens proche,0.88,beaucoup,,,,
 3175,compléter,verbe,,ajouter,sens proche,0.74,ajouter,,,,
-3176,remarquable,qualité,,riche+important,composition proposée,0.62,semblable,tranchant+important | tranchant+riche,,,
-3177,paramètre,nom,m,courbe+outil,composition proposée,0.65,élément,courbe+champ | faible+outil,,,
-3178,boulot,nom,m,dormir+travail,composition proposée,0.58,copain,sale+travail | fatigué+travail,,,
+3176,remarquable,qualité,,riche+important,composition proposée,0.62,semblable,tranchant+important | tranchant+riche,,voir+important,Qui mérite d’être remarqué — important indique pourquoi on le remarque. [codex]
+3177,paramètre,nom,m,courbe+outil,composition proposée,0.65,élément,courbe+champ | faible+outil,,changer+choisir+nombre,Une valeur qu’on fixe pour faire varier un résultat — changer indique le rôle de la valeur choisie. [codex]
+3178,boulot,nom,m,dormir+travail,composition proposée,0.58,copain,sale+travail | fatigué+travail,,travailler+manière,Un travail que quelqu’un fait — manière désigne l’activité concrète de travail. [codex]
 3180,docteur,nom,m,professeur,sens proche,0.79,professeur,,,,
-3181,villa,nom,f,village+maison,composition proposée,0.68,maison,ville+maison | maison+île,,,
+3181,villa,nom,f,village+maison,composition proposée,0.68,maison,ville+maison | maison+île,,dehors+grand+maison,"Une grande maison individuelle, souvent avec jardin — dehors évoque l’espace autour de cette maison. [codex]"
 3182,paire,nom,f,couleur+chaussure,composition proposée,0.61,chaussure,étoile+chaussure | chaussure+personne,,,
 3183,fréquence,nom,f,faible+manière,composition proposée,0.68,température,courbe+raison | courbe+intestins,,,
 3187,profession,nom,f,personne+travail,composition proposée,0.66,information,travail+famille | étranger+travail,,,
