@@ -630,61 +630,61 @@
 1606,multiple,qualité,,large+ensemble,composition proposée,0.69,multiplication,langage+large | faible+ensemble,,partie+beaucoup,Qui comporte plusieurs éléments — beaucoup qualifie le nombre de parties. [codex]
 1608,accéder,verbe,,recevoir+ouvrir,composition proposée,0.69,ouvrir,entrer+ajouter | utiliser+ouvrir,,entrer,Parvenir à entrer dans un lieu — entrer donne le sens concret de l’action. [codex]
 1613,réunion,nom,f,semaine+campagne,composition proposée,0.57,journée,semaine+fête | fête+campagne,,rencontrer+ensemble+fois,Un moment où plusieurs personnes se retrouvent — ensemble indique le caractère collectif de la rencontre. [codex]
-1614,tombe,verbe,,tomber+descendre,composition proposée,0.67,tomber,tomber+frapper | tomber+cracher,,,
-1615,moindre,qualité,,craindre+faible,composition proposée,0.65,même,même+faible | laisser+faible,,,
+1614,tombe,verbe,,tomber+descendre,composition proposée,0.67,tomber,tomber+frapper | tomber+cracher,,tomber,Se déplace vers le bas sans appui — tomber est l’infinitif de cette forme. [codex]
+1615,moindre,qualité,,craindre+faible,composition proposée,0.65,même,même+faible | laisser+faible,,peu+bas,Qui est plus petit en quantité ou en importance — bas indique une valeur réduite. [codex]
 1616,correspondre,verbe,,répondre,sens proche,0.74,répondre,,,,
-1617,étage,nom,m,toit+chambre,composition proposée,0.60,escalier,toit+endroit | mur+chambre,,,
-1618,option,nom,f,utiliser+manière,composition proposée,0.68,addition,utiliser+partie | utiliser+image,,,
-1621,promotion,nom,f,travail+campagne,composition proposée,0.68,information,ensemble+campagne | connaître+campagne,,,
-1623,enfance,nom,f,histoire+enfant,composition proposée,0.61,enfant,histoire+famille | mère+histoire,,,
+1617,étage,nom,m,toit+chambre,composition proposée,0.60,escalier,toit+endroit | mur+chambre,,maison+haut+partie,Une partie d’un bâtiment qui occupe un niveau — haut distingue les parties superposées. [codex]
+1618,option,nom,f,utiliser+manière,composition proposée,0.68,addition,utiliser+partie | utiliser+image,,choisir+chemin,Une possibilité parmi plusieurs qu’on peut choisir — chemin représente une voie qu’on peut suivre. [codex]
+1621,promotion,nom,f,travail+campagne,composition proposée,0.68,information,ensemble+campagne | connaître+campagne,,vendre+bas+argent,Une vente avec un prix réduit — bas indique la baisse de l’argent demandé. [codex]
+1623,enfance,nom,f,histoire+enfant,composition proposée,0.61,enfant,histoire+famille | mère+histoire,,enfant+temps,Le temps où l’on est enfant — enfant indique l’âge concerné. [codex]
 1625,littérature,nom,f,science,sens proche,0.74,science,,,,
-1627,meuble,nom,m,chaussure+bois,composition proposée,0.52,chaise,table+bois | lit+bois,,,
-1628,stade,nom,m,poule+début,composition proposée,0.42,barrage,soir+milieu | poule+milieu,,,
+1627,meuble,nom,m,chaussure+bois,composition proposée,0.52,chaise,table+bois | lit+bois,,maison+utiliser+bois,"Un objet qui équipe une pièce, comme une table ou une armoire — bois représente le matériau courant de ces objets. [codex]"
+1628,stade,nom,m,poule+début,composition proposée,0.42,barrage,soir+milieu | poule+milieu,,corps+jouer+endroit,Un grand lieu où l’on pratique et regarde des sports — corps et jouer précisent l’usage du lieu. [codex]
 1629,distribution,nom,f,multiplication,sens proche,0.74,multiplication,,,,
 1630,équipement,nom,m,transport,sens proche,0.70,transport,,,,
-1631,demeure,verbe,,ville+rester,composition proposée,0.65,demeurer,ville+sembler | maison+rester,,,
-1632,utile,qualité,,important+facile,composition proposée,0.67,facile,utiliser+difficile | utiliser+facile,,,
-1633,accessoire,nom,m,vêtement+outil,composition proposée,0.66,vêtement,outil+chaussure | outil+couleur,,,
-1634,épreuve,nom,f,saison+histoire,composition proposée,0.48,journée,histoire+année | saison+manière,,,
-1636,artistique,qualité,,histoire+propre,composition proposée,0.70,scientifique,histoire+ensemble | travail+propre,,,
-1637,tradition,nom,f,langue+histoire,composition proposée,0.65,histoire,partie+histoire | histoire+famille,,,
-1640,réflexion,nom,f,travail+idée,composition proposée,0.68,pensée,travail+histoire | travail+manière,,,
-1642,civil,qualité,,guerre+droit,composition proposée,0.40,droit,loi+droit | loi+étranger,,,
-1644,officiel,qualité,,premier+nouveau,composition proposée,0.51,premier,nom+nouveau | premier+étranger,,,
-1645,légèrement,qualité,,vêtement+tranchant,composition proposée,0.67,tranchant,tranchant+peu | vêtement+peu,,,
+1631,demeure,verbe,,ville+rester,composition proposée,0.65,demeurer,ville+sembler | maison+rester,,rester,Continue à être dans un lieu ou dans un état — rester exprime ce sens. [codex]
+1632,utile,qualité,,important+facile,composition proposée,0.67,facile,utiliser+difficile | utiliser+facile,,aider+bon,Qui aide à faire quelque chose — aider précise en quoi la chose est bonne. [codex]
+1633,accessoire,nom,m,vêtement+outil,composition proposée,0.66,vêtement,outil+chaussure | outil+couleur,,ajouter+outil,Un petit objet qu’on ajoute à un équipement — ajouter indique que l’objet complète l’équipement. [codex]
+1634,épreuve,nom,f,saison+histoire,composition proposée,0.48,journée,histoire+année | saison+manière,,essayer+dur+fois,Une situation difficile qui met quelqu’un à l’essai — dur précise le type d’essai. [codex]
+1636,artistique,qualité,,histoire+propre,composition proposée,0.70,scientifique,histoire+ensemble | travail+propre,,faire+beau,Qui relève de la création d’œuvres — faire indique la création et beau son aspect esthétique. [codex]
+1637,tradition,nom,f,langue+histoire,composition proposée,0.65,histoire,partie+histoire | histoire+famille,,vieux+suivre+manière,Une façon de faire transmise depuis longtemps — suivre indique qu’on reprend une pratique ancienne. [codex]
+1640,réflexion,nom,f,travail+idée,composition proposée,0.68,pensée,travail+histoire | travail+manière,,penser+temps+idée,Le fait de prendre du temps pour examiner une idée — temps précise qu’on s’arrête pour penser. [codex]
+1642,civil,qualité,,guerre+droit,composition proposée,0.40,droit,loi+droit | loi+étranger,,guerre+sans+libre,Qui relève de la vie hors de l’armée — sans écarte le cadre de la guerre. [codex]
+1644,officiel,qualité,,premier+nouveau,composition proposée,0.51,premier,nom+nouveau | premier+étranger,,loi+accepter+sûr,Reconnu par une autorité — accepter indique que la chose a reçu une reconnaissance formelle. [codex]
+1645,légèrement,qualité,,vêtement+tranchant,composition proposée,0.67,tranchant,tranchant+peu | vêtement+peu,,peu+faible,Avec peu de force ou dans une faible mesure — peu précise le faible degré. [codex]
 1647,décoration,nom,f,conception,sens proche,0.76,conception,,,,
-1649,accueillir,verbe,,recevoir+construire,composition proposée,0.67,offrir,recevoir+couvrir | rencontrer+recevoir,,,
-1650,gérer,verbe,,utiliser+préparer,composition proposée,0.69,concevoir,préparer+comprendre | remplir+comprendre,,,
+1649,accueillir,verbe,,recevoir+construire,composition proposée,0.67,offrir,recevoir+couvrir | rencontrer+recevoir,,arriver+recevoir,Recevoir quelqu’un qui arrive — arriver précise la situation dans laquelle on reçoit. [codex]
+1650,gérer,verbe,,utiliser+préparer,composition proposée,0.69,concevoir,préparer+comprendre | remplir+comprendre,,ranger+conduire,Organiser et faire fonctionner une activité — ranger indique la mise en ordre et conduire le suivi. [codex]
 1651,apprentissage,nom,m,travail,sens proche,0.70,travail,,,,
-1652,comité,nom,m,travail+loi,composition proposée,0.56,organe,école+travail | droit+travail,,,
+1652,comité,nom,m,travail+loi,composition proposée,0.56,organe,école+travail | droit+travail,,décider+ensemble+personne,Un groupe chargé de prendre des décisions — ensemble indique que le groupe décide collectivement. [codex]
 1654,absolument,qualité,,vraiment,sens proche,0.85,vraiment,,,,
-1656,consulter,verbe,,suivre+demander,composition proposée,0.70,rechercher,suivre+recevoir | utiliser+suivre,,,
-1657,immobilier,nom,m,vendre+marché,composition proposée,0.48,bâtiment,construire+marché | étranger+marché,,,
+1656,consulter,verbe,,suivre+demander,composition proposée,0.70,rechercher,suivre+recevoir | utiliser+suivre,,savoir+demander,Demander l’avis de quelqu’un ou chercher une information — savoir indique ce qu’on cherche en demandant. [codex]
+1657,immobilier,nom,m,vendre+marché,composition proposée,0.48,bâtiment,construire+marché | étranger+marché,,maison+terre+marché,Le domaine de l’achat et de la vente de logements ou de terrains — marché situe les échanges de maisons et de terrains. [codex]
 1658,remettre,verbe,,mettre,sens proche,0.84,mettre,,,,
 1659,fonctionner,verbe,,utiliser,sens proche,0.82,utiliser,,,,
-1660,violence,nom,f,manière+colère,composition proposée,0.65,réaction,guerre+douleur | raison+colère,,,
-1664,excellent,qualité,,important+bon,composition proposée,0.64,bon,riche+bon | ensemble+bon,,,
-1667,investissement,nom,m,important+marché,composition proposée,0.68,évolution,travail+marché | ensemble+marché,,,
-1668,baisse,nom,f,faible+année,composition proposée,0.59,faible,faible+semaine | faible+raison,,,
-1672,procédure,nom,f,manière+loi,composition proposée,0.69,décision,permettre+loi | demander+loi,,,
-1674,seconde,nom,f,premier+heure,composition proposée,0.60,nouvelle,premier+fois | autre+début,,,
+1660,violence,nom,f,manière+colère,composition proposée,0.65,réaction,guerre+douleur | raison+colère,,frapper+fort+manière,Un usage de la force qui fait du mal — fort indique la force employée pour frapper. [codex]
+1664,excellent,qualité,,important+bon,composition proposée,0.64,bon,riche+bon | ensemble+bon,,très+bon,D’une très bonne qualité — très renforce le jugement bon. [codex]
+1667,investissement,nom,m,important+marché,composition proposée,0.68,évolution,travail+marché | ensemble+marché,,mettre+gagner+argent,De l’argent qu’on engage en espérant un résultat — gagner indique le résultat attendu de la somme engagée. [codex]
+1668,baisse,nom,f,faible+année,composition proposée,0.59,faible,faible+semaine | faible+raison,,descendre+nombre,Une diminution de quantité ou de niveau — descendre indique que la mesure devient plus petite. [codex]
+1672,procédure,nom,f,manière+loi,composition proposée,0.69,décision,permettre+loi | demander+loi,,suivre+loi+manière,Les étapes à suivre pour faire quelque chose selon une règle — suivre et loi précisent que la manière est prescrite. [codex]
+1674,seconde,nom,f,premier+heure,composition proposée,0.60,nouvelle,premier+fois | autre+début,,?,« seconde » n'est pas dans la liste — Il faut préciser cette unité. [codex]
 1675,augmenter,verbe,,atteindre,sens proche,0.74,atteindre,,,,
-1677,troupe,nom,f,famille+campagne,composition proposée,0.50,famille,famille+ennemi | danser+famille,,,
-1680,noter,verbe,,compter+ajouter,composition proposée,0.59,ajouter,dire+ajouter | croire+ajouter,,,
+1677,troupe,nom,f,famille+campagne,composition proposée,0.50,famille,famille+ennemi | danser+famille,,marcher+ensemble+personne,Des personnes qui se déplacent ou agissent en groupe — marcher représente leur mouvement collectif. [codex]
+1680,noter,verbe,,compter+ajouter,composition proposée,0.59,ajouter,dire+ajouter | croire+ajouter,,garder+écrire,Écrire quelque chose pour le garder en mémoire — garder indique la raison pour laquelle on écrit. [codex]
 1682,évaluation,nom,f,analyse,sens proche,0.81,analyse,,,,
-1683,disque,nom,m,dur+livre,composition proposée,0.53,ordinateur,métal+livre | dur+image,,,
+1683,disque,nom,m,dur+livre,composition proposée,0.53,ordinateur,métal+livre | dur+image,,rond+mince+partie,Un objet de forme ronde et plate — rond et mince décrivent la forme de la pièce. [codex]
 1684,financement,nom,m,information,sens proche,0.70,information,,,,
-1685,échelle,nom,f,ensemble+partie,composition proposée,0.67,fraction,courbe+partie | ensemble+manière,,,
-1689,candidat,nom,m,premier+personne,composition proposée,0.45,étudiant,gauche+personne | refuser+campagne,,,
-1690,urgence,nom,f,permettre+maladie,composition proposée,0.59,information,ensemble+maladie | permettre+raison,,,
-1691,comportement,nom,m,langage+intestins,composition proposée,0.73,seulement,comprendre+manière | comprendre+vêtement,,,
-1695,commercial,qualité,,marché+nouveau,composition proposée,0.55,marché,marché+important | marché+premier,,,
+1685,échelle,nom,f,ensemble+partie,composition proposée,0.67,fraction,courbe+partie | ensemble+manière,,monter+bois,Un objet à barreaux dont on se sert pour monter — bois représente le support et monter son usage. [codex]
+1689,candidat,nom,m,premier+personne,composition proposée,0.45,étudiant,gauche+personne | refuser+campagne,,choisir+vouloir+personne,Quelqu’un qui veut être choisi pour une place — vouloir précise son intention. [codex]
+1690,urgence,nom,f,permettre+maladie,composition proposée,0.59,information,ensemble+maladie | permettre+raison,,attendre+sans+temps,Une situation qui exige d’agir sans délai — temps indique que l’attente est exclue. [codex]
+1691,comportement,nom,m,langage+intestins,composition proposée,0.73,seulement,comprendre+manière | comprendre+vêtement,,personne+faire+manière,La manière dont une personne agit — faire précise qu’il s’agit de ses actes. [codex]
+1695,commercial,qualité,,marché+nouveau,composition proposée,0.55,marché,marché+important | marché+premier,,acheter+vendre+prêt,Qui concerne l’achat et la vente — acheter et vendre indiquent le domaine. [codex]
 1697,rose,qualité,,bleu,sens proche,0.72,bleu,,,,
-1702,essentiellement,qualité,,intestins+ensemble,composition proposée,0.83,seulement,important+ensemble | raison+ensemble,,,
+1702,essentiellement,qualité,,intestins+ensemble,composition proposée,0.83,seulement,important+ensemble | raison+ensemble,,important+premier,"Surtout, en ce qui compte le plus — premier place au premier plan ce qui est important. [codex]"
 1704,modifier,verbe,,changer,sens proche,0.75,changer,,,,
-1710,dispositif,nom,m,travail+outil,composition proposée,0.69,programme,permettre+outil | ensemble+outil,,,
+1710,dispositif,nom,m,travail+outil,composition proposée,0.69,programme,permettre+outil | ensemble+outil,,lier+partie+outil,Un ensemble de pièces agencées pour un usage — lier indique que les pièces forment un appareil. [codex]
 1713,reprendre,verbe,,prendre,sens proche,0.84,prendre,,,,
-1716,secrétaire,nom,m,épouse+travail,composition proposée,0.61,chef,épouse+campagne | droit+épouse,,,
+1716,secrétaire,nom,m,épouse+travail,composition proposée,0.61,chef,épouse+campagne | droit+épouse,,aider+écrire+personne,Quelqu’un qui organise les écrits et les rendez-vous d’un bureau — écrire précise une des tâches de cette personne. [codex]
 1718,altitude,nom,f,montagne+rivière,composition proposée,0.60,montagne,montagne+vent | montagne+route,,,
 1719,prison,nom,f,tard+famille,composition proposée,0.50,mort,tard+ville | tuer+ville,,,
 1727,reprise,nom,f,partie+début,composition proposée,0.54,évolution,raison+début | partie+fin,,,
