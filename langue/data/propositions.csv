@@ -896,61 +896,61 @@
 2118,charme,nom,m,calme+fleur,composition proposée,0.61,beauté,calme+vêtement | calme+jardin,,aimer+tirer+raison,Ce qui attire et plaît chez quelqu’un ou quelque chose — raison désigne ce qui suscite l’attirance. [codex]
 2120,potentiel,nom,m,important+champ,composition proposée,0.60,important,important+marché | important+outil,,devenir+fort+côté,Ce qu’une personne ou une chose pourrait réussir ou devenir — devenir indique une force qui peut se développer. [codex]
 2121,révolution,nom,f,évolution,sens proche,0.73,évolution,,,,
-2123,arrondissement,nom,m,ensemble+ville,composition proposée,0.60,bâtiment,ville+partie | compter+ville,,,
+2123,arrondissement,nom,m,ensemble+ville,composition proposée,0.60,bâtiment,ville+partie | compter+ville,,ville+loi+partie,Une division administrative d’une ville — partie indique la division et loi donne son caractère officiel. [codex]
 2126,amélioration,nom,f,évolution,sens proche,0.83,évolution,,,,
-2129,invité,nom,m,heureux+soir,composition proposée,0.43,heureux,heureux+ami | remercier+soir,,,
-2131,mandat,nom,m,droit+mois,composition proposée,0.48,décision,droit+année | décider+mois,,,
-2132,paysage,nom,m,milieu+jardin,composition proposée,0.62,milieu,montagne+milieu | village+milieu,,,
+2129,invité,nom,m,heureux+soir,composition proposée,0.43,heureux,heureux+ami | remercier+soir,,venir+demander+personne,Quelqu’un à qui l’on a demandé de venir — demander indique comment la personne a été conviée. [codex]
+2131,mandat,nom,m,droit+mois,composition proposée,0.48,décision,droit+année | décider+mois,,permettre+faire+temps,La durée pendant laquelle quelqu’un est autorisé à exercer une fonction — temps indique la période de cette autorisation. [codex]
+2132,paysage,nom,m,milieu+jardin,composition proposée,0.62,milieu,montagne+milieu | village+milieu,,terre+voir+image,La vue d’un lieu et de ce qui l’entoure — image représente la terre telle qu’on la voit. [codex]
 2133,remplacer,verbe,,placer,sens proche,0.74,placer,,,,
-2134,régional,qualité,,ville+important,composition proposée,0.45,principal,ville+ensemble | ville+premier,,,
+2134,régional,qualité,,ville+important,composition proposée,0.45,principal,ville+ensemble | ville+premier,,pays+partie+propre,Qui concerne une région particulière — partie situe le domaine dans une portion du pays. [codex]
 2135,poursuivre,verbe,,continuer,sens proche,0.81,continuer,,,,
-2136,nécessité,nom,f,important+manière,composition proposée,0.63,manière,difficile+manière | permettre+manière,,,
-2140,cabinet,nom,m,chambre+travail,composition proposée,0.64,bureau,marché+chambre | nouveau+chambre,,,
-2141,juridique,qualité,,travail+droit,composition proposée,0.67,information,important+droit | ensemble+droit,,,
-2143,député,nom,m,épouse+peuple,composition proposée,0.44,chef,gauche+épouse | campagne+ami,,,
-2148,profondeur,nom,f,profond+lumière,composition proposée,0.74,profond,profond+manière | profond+poussière,,,
-2149,avocat,nom,m,droit+ami,composition proposée,0.56,médecin,droit+père | droit+épouse,,,
-2152,princ,qualité,,roi+ensemble,composition proposée,0.49,roi,roi+important | roi+étranger,,,
-2153,fonder,verbe,,naître+construire,composition proposée,0.68,construire,lier+construire | construire+devenir,,,
-2157,célibataire,qualité,,rencontrer+jeune,composition proposée,0.65,femme,femme+heureux | femme+étranger,,,
-2158,maîtris,qualité,,,à composer,0.00,,,,,
+2136,nécessité,nom,f,important+manière,composition proposée,0.63,manière,difficile+manière | permettre+manière,,manquer+faire+raison,Ce qui rend une action indispensable — raison indique ce qui oblige à agir pour combler le manque. [codex]
+2140,cabinet,nom,m,chambre+travail,composition proposée,0.64,bureau,marché+chambre | nouveau+chambre,,travailler+petit+chambre,Une petite pièce où l’on travaille ou reçoit — chambre désigne la pièce et travailler son usage. [codex]
+2141,juridique,qualité,,travail+droit,composition proposée,0.67,information,important+droit | ensemble+droit,,loi+suivre+sûr,Qui concerne les lois et leur application — loi précise le domaine des règles à suivre. [codex]
+2143,député,nom,m,épouse+peuple,composition proposée,0.44,chef,gauche+épouse | campagne+ami,,peuple+loi+personne,Un élu chargé de représenter les gens et de voter les lois — peuple indique qui il représente et loi son activité. [codex]
+2148,profondeur,nom,f,profond+lumière,composition proposée,0.74,profond,profond+manière | profond+poussière,,profond+nombre,La mesure de la distance vers le fond — nombre mesure jusqu’où descend le fond. [codex]
+2149,avocat,nom,m,droit+ami,composition proposée,0.56,médecin,droit+père | droit+épouse,,loi+aider+personne,Une personne qui conseille ou défend quelqu’un devant la justice — loi indique le domaine dans lequel elle aide. [codex]
+2152,princ,qualité,,roi+ensemble,composition proposée,0.49,roi,roi+important | roi+étranger,,?,« princ » n'est pas dans la liste — Elle ne permet pas de choisir une qualité précise. [codex]
+2153,fonder,verbe,,naître+construire,composition proposée,0.68,construire,lier+construire | construire+devenir,,premier+construire,Créer une organisation ou poser les premières bases d’une chose — premier indique le début de ce qu’on construit. [codex]
+2157,célibataire,qualité,,rencontrer+jeune,composition proposée,0.65,femme,femme+heureux | femme+étranger,,mari+sans+seul,Qui n’est pas marié — mari indique le lien matrimonial absent. [codex]
+2158,maîtris,qualité,,,à composer,0.00,,,,?,« maîtris » n'est pas dans la liste — Elle ne permet pas de choisir une qualité précise. [codex]
 2159,rang,nom,m,ranger,dérivé ?,1.00,classe,,,,
-2160,justement,qualité,,comprendre+même,composition proposée,0.82,toujours,intestins+même | manière+même,,,
-2161,destiner,verbe,,retourner+permettre,composition proposée,0.70,promettre,promettre+construire | promettre+chercher,,,
-2163,pilote,nom,m,premier+bateau,composition proposée,0.55,avion,premier+voiture | premier+bord,,,
-2164,net,qualité,,marché+bon,composition proposée,0.43,internet,marché+clair | clair+bon,,,
-2165,chocolat,nom,m,goûter+sucre,composition proposée,0.64,sucré,goûter+lait | sucre+pain,,,
-2166,hausse,nom,f,faible+année,composition proposée,0.47,faible,faible+semaine | faible+marché,,,
+2160,justement,qualité,,comprendre+même,composition proposée,0.82,toujours,intestins+même | manière+même,,penser+vrai,"Exactement, avec justesse — vrai indique que la pensée ou la parole tombe juste. [codex]"
+2161,destiner,verbe,,retourner+permettre,composition proposée,0.70,promettre,promettre+construire | promettre+chercher,,pour+choisir,Choisir une chose pour un usage ou un destinataire — pour indique le but du choix. [codex]
+2163,pilote,nom,m,premier+bateau,composition proposée,0.55,avion,premier+voiture | premier+bord,,conduire+voiture+personne,Quelqu’un qui dirige un véhicule — conduire indique la tâche de cette personne. [codex]
+2164,net,qualité,,marché+bon,composition proposée,0.43,internet,marché+clair | clair+bon,,voir+clair,"Qu’on voit clairement, avec des contours distincts — voir précise dans quel sens la chose est claire. [codex]"
+2165,chocolat,nom,m,goûter+sucre,composition proposée,0.64,sucré,goûter+lait | sucre+pain,,graine+sucre+nourriture,Un aliment sucré préparé avec des graines de cacao — graine et sucre désignent ce qui entre dans sa préparation. [codex]
+2166,hausse,nom,f,faible+année,composition proposée,0.47,faible,faible+semaine | faible+marché,,monter+nombre,Une augmentation de quantité ou de niveau — monter indique que la mesure devient plus grande. [codex]
 2167,désir,nom,m,désirer,dérivé ?,1.00,esprit,,,,
-2168,tribunal,nom,m,droit+roi,composition proposée,0.48,décision,droit+loi | droit+devant,,,
-2170,réduit,qualité,,faible+important,composition proposée,0.66,faible,faible+court | faible+tranchant,,,
-2172,amateur,nom,m,rencontrer+homme,composition proposée,0.45,chercheur,grand+homme | partager+homme,,,
+2168,tribunal,nom,m,droit+roi,composition proposée,0.48,décision,droit+loi | droit+devant,,loi+décider+maison,Le lieu où des juges tranchent des affaires — maison représente l’établissement où se prennent ces décisions. [codex]
+2170,réduit,qualité,,faible+important,composition proposée,0.66,faible,faible+court | faible+tranchant,,changer+petit,Devenu plus petit — petit indique le résultat du changement. [codex]
+2172,amateur,nom,m,rencontrer+homme,composition proposée,0.45,chercheur,grand+homme | partager+homme,,aimer+personne,Une personne qui aime et pratique une activité pour le plaisir — aimer précise ce qui la pousse à pratiquer. [codex]
 2173,dimension,nom,f,conception,sens proche,0.70,conception,,,,
-2174,viser,verbe,,tirer+permettre,composition proposée,0.69,amener,utiliser+réussir | tirer+réussir,,,
+2174,viser,verbe,,tirer+permettre,composition proposée,0.69,amener,utiliser+réussir | tirer+réussir,,côté+tirer,Diriger quelque chose vers une cible — côté indique la direction du tir. [codex]
 2176,chauffage,nom,m,chauffer,dérivé,1.00,électricité,,,,
-2181,puissant,qualité,,tranchant+important,composition proposée,0.67,tranchant,tranchant+fort | tranchant+faible,,,
+2181,puissant,qualité,,tranchant+important,composition proposée,0.67,tranchant,tranchant+fort | tranchant+faible,,très+fort,Qui a beaucoup de force ou de pouvoir — très renforce fort. [codex]
 2183,intéresser,verbe,,expliquer,sens proche,0.79,expliquer,,,,
-2184,fixe,verbe,,faible+remplir,composition proposée,0.65,fixer,dessous+changer | courbe+changer,,,
-2186,essai,nom,m,essayer+livre,composition proposée,0.41,livre,outil+livre | premier+livre,,,
-2187,bouton,nom,m,ongle+fenêtre,composition proposée,0.57,écran,fenêtre+doigt | outil+fenêtre,,,
-2188,auparavant,qualité,,aujourd'hui+tard,composition proposée,0.65,pendant,été+tard | tard+même,,,
+2184,fixe,verbe,,faible+remplir,composition proposée,0.65,fixer,dessous+changer | courbe+changer,,lier+tenir,Maintient quelque chose à une place — lier indique comment on tient la chose en place. [codex]
+2186,essai,nom,m,essayer+livre,composition proposée,0.41,livre,outil+livre | premier+livre,,essayer+fois,Une tentative pour voir si on peut réussir — fois désigne l’occasion où on essaie. [codex]
+2187,bouton,nom,m,ongle+fenêtre,composition proposée,0.57,écran,fenêtre+doigt | outil+fenêtre,,pousser+petit+outil,Une petite commande sur laquelle on appuie — pousser précise comment on l’actionne. [codex]
+2188,auparavant,qualité,,aujourd'hui+tard,composition proposée,0.65,pendant,été+tard | tard+même,,temps+avant,À un moment antérieur — avant indique la place de ce moment. [codex]
 2190,humanité,nom,f,vérité,sens proche,0.71,vérité,,,,
-2192,leader,qualité,,marché+premier,composition proposée,0.40,chef,marché+nouveau | marché+dernier,,,
-2195,hasard,nom,m,triste+dessus,composition proposée,0.42,moment,autre+jour | vrai+dessus,,,
+2192,leader,qualité,,marché+premier,composition proposée,0.40,chef,marché+nouveau | marché+dernier,,conduire+premier,Qui guide les autres ou est en tête — premier indique la position à la tête du groupe. [codex]
+2195,hasard,nom,m,triste+dessus,composition proposée,0.42,moment,autre+jour | vrai+dessus,,sans+choisir+fois,Ce qui arrive sans que personne ait décidé que cela arrive — sans choisir précise le caractère imprévu de l’événement. [codex]
 2199,faciliter,verbe,,permettre,sens proche,0.76,permettre,,,,
-2203,individu,nom,m,personne+animal,composition proposée,0.67,personne,propre+personne | propre+animal,,,
+2203,individu,nom,m,personne+animal,composition proposée,0.67,personne,propre+personne | propre+animal,,personne,Une personne considérée séparément du groupe — personne suffit dans ce sens courant. [codex]
 2206,renseignement,nom,m,information,sens proche,0.79,information,,,,
-2208,humour,nom,m,rire+esprit,composition proposée,0.58,amour,rire+histoire | rire+livre,,,
-2209,accompagnement,nom,m,ensemble+travail,composition proposée,0.70,information,permettre+travail | répondre+travail,,,
-2210,cookie,nom,m,utiliser+mot,composition proposée,0.43,ordinateur,outil+mot | mot+fenêtre,,,
+2208,humour,nom,m,rire+esprit,composition proposée,0.58,amour,rire+histoire | rire+livre,,rire+dire+manière,Une façon de parler ou de faire qui provoque le rire — rire indique l’effet recherché. [codex]
+2209,accompagnement,nom,m,ensemble+travail,composition proposée,0.70,information,permettre+travail | répondre+travail,,suivre+aider+manière,L’aide apportée à quelqu’un pendant un parcours — suivre indique que l’aide se poursuit dans le temps. [codex]
+2210,cookie,nom,m,utiliser+mot,composition proposée,0.43,ordinateur,outil+mot | mot+fenêtre,,sucre+cuire+pain,Un petit biscuit sucré cuit au four — sucre et cuire décrivent ce biscuit. [codex]
 2213,notion,nom,f,théorie,sens proche,0.75,théorie,,,,
-2214,licence,nom,f,droit+année,composition proposée,0.52,information,droit+saison | droit+partie,,,
+2214,licence,nom,f,droit+année,composition proposée,0.52,information,droit+saison | droit+partie,,permettre+écrire+papier,Un document qui autorise un usage ou une activité — permettre indique ce que le papier accorde. [codex]
 2215,transformation,nom,f,évolution,sens proche,0.84,évolution,,,,
 2216,imposer,verbe,,affirmer,sens proche,0.77,affirmer,,,,
-2217,spécial,qualité,,utiliser+nouveau,composition proposée,0.42,nouveau,nouveau+important | choisir+nouveau,,,
+2217,spécial,qualité,,utiliser+nouveau,composition proposée,0.42,nouveau,nouveau+important | choisir+nouveau,,autre+important,Qui se distingue des autres par un trait particulier — autre marque la différence que l’on remarque. [codex]
 2219,innovation,nom,f,conception,sens proche,0.78,conception,,,,
-2222,officiellement,qualité,,partie+nouveau,composition proposée,0.69,seulement,aujourd'hui+nouveau | aujourd'hui+premier,,,
-2223,intituler,verbe,,écrire+ouvrir,composition proposée,0.60,écrire,écrire+sortir | livre+ouvrir,,,
+2222,officiellement,qualité,,partie+nouveau,composition proposée,0.69,seulement,aujourd'hui+nouveau | aujourd'hui+premier,,loi+dire+sûr,D’une façon reconnue par l’autorité et rendue publique — loi et dire indiquent la reconnaissance exprimée. [codex]
+2223,intituler,verbe,,écrire+ouvrir,composition proposée,0.60,écrire,écrire+sortir | livre+ouvrir,,nom+donner,Donner un titre à un texte ou à une œuvre — nom précise ce qu’on attribue. [codex]
 2224,intention,nom,f,décision,sens proche,0.70,décision,,,,
 2225,alimentaire,qualité,,nourriture+important,composition proposée,0.66,médicament,viande+important | graisse+important,,,
 2226,baser,verbe,,utiliser+lier,composition proposée,0.54,placer,utiliser+tenir | utiliser+mentir,,,
