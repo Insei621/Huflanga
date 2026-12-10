@@ -1482,63 +1482,63 @@
 3274,contrainte,nom,f,pression,sens proche,0.74,pression,,,,
 3275,observation,nom,f,observer,dérivé,1.00,évolution,,,,
 3277,époux,nom,m,mari,sens proche,0.73,mari,,,,
-3278,touristique,qualité,,ville+important,composition proposée,0.56,ville,montagne+important | ville+ensemble,,,
+3278,touristique,qualité,,ville+important,composition proposée,0.56,ville,montagne+important | ville+ensemble,,voyager+voir+propre,Qui concerne la visite de lieux en voyage — voir indique le but du voyage. [codex]
 3281,constitution,nom,f,fraction,sens proche,0.73,fraction,,,,
-3282,situé,nom,m,village+lac,composition proposée,0.46,village,village+rivière | village+ville,,,
+3282,situé,nom,m,village+lac,composition proposée,0.46,village,village+rivière | village+ville,,?,"la tête « mettre » est un(e) verbe, il faut un(e) nom — Le CSV exige un nom pour cette forme du verbe. [codex]"
 3283,conserve,verbe,,conserver,sens proche,0.76,conserver,,,,
-3285,liaison,nom,f,route+partie,composition proposée,0.50,réaction,route+manière | courbe+partie,,,
-3288,fournisseur,nom,m,utiliser+marché,composition proposée,0.59,vendeur,recevoir+marché | demander+marché,,,
+3285,liaison,nom,f,route+partie,composition proposée,0.50,réaction,route+manière | courbe+partie,,lier+entre+chemin,Un lien qui permet de passer entre deux endroits — entre indique les points reliés. [codex]
+3288,fournisseur,nom,m,utiliser+marché,composition proposée,0.59,vendeur,recevoir+marché | demander+marché,,vendre+donner+personne,Celui qui procure des biens à un client — donner indique ce qu’il fournit après la vente. [codex]
 3290,satisfaire,verbe,,répondre,sens proche,0.82,répondre,,,,
-3291,dose,nom,f,heure+douleur,composition proposée,0.47,molécule,sucre+douleur | nourriture+douleur,,,
+3291,dose,nom,f,heure+douleur,composition proposée,0.47,molécule,sucre+douleur | nourriture+douleur,,nombre+prendre+partie,Une quantité déterminée qu’on doit prendre — partie représente la portion mesurée. [codex]
 3293,adoption,nom,f,évolution,sens proche,0.71,évolution,,,,
-3295,constructeur,nom,m,construire+marché,composition proposée,0.66,conception,utiliser+marché | important+marché,,,
+3295,constructeur,nom,m,construire+marché,composition proposée,0.66,conception,utiliser+marché | important+marché,,main+construire+personne,Celui qui fabrique un bâtiment ou un véhicule — construire indique son travail. [codex]
 3296,paroisse,nom,f,église,sens proche,0.75,église,,,,
-3298,mobilier,nom,m,vêtement+jardin,composition proposée,0.63,bâtiment,ensemble+jardin | marché+jardin,,,
-3300,traite,nom,f,comprendre+maladie,composition proposée,0.49,considérer,intestins+histoire | parler+intestins,,,
-3301,pro,qualité,,outil+bon,composition proposée,0.30,bonjour,acheter+bon | bon+dur,,,
+3298,mobilier,nom,m,vêtement+jardin,composition proposée,0.63,bâtiment,ensemble+jardin | marché+jardin,,maison+utiliser+bois,Les meubles qui équipent un lieu — bois représente leur matériau courant. [codex]
+3300,traite,nom,f,comprendre+maladie,composition proposée,0.49,considérer,intestins+histoire | parler+intestins,,lait+prendre+fois,Le fait de tirer le lait d’un animal — lait désigne ce qu’on obtient lors de cette action. [codex]
+3301,pro,qualité,,outil+bon,composition proposée,0.30,bonjour,acheter+bon | bon+dur,,travailler+savoir+prêt,Qui relève d’un métier ou montre qu’on le connaît — savoir précise la compétence du métier. [codex]
 3303,continent,nom,m,pays,sens proche,0.71,pays,,,,
-3305,odeur,nom,f,écorce+fumée,composition proposée,0.59,fumée,herbe+fumée | peau+fumée,,,
+3305,odeur,nom,f,écorce+fumée,composition proposée,0.59,fumée,herbe+fumée | peau+fumée,,nez+sentir+air,Ce qu’on perçoit par le nez dans l’air — nez indique comment l’air est perçu. [codex]
 3307,reproduction,nom,f,multiplication,sens proche,0.73,multiplication,,,,
 3310,conner,verbe,,comprendre,sens proche,0.78,comprendre,,,,
-3312,ballon,nom,m,rond+genou,composition proposée,0.45,genou,trou+genou | genou+bateau,,,
-3315,ben,qualité,,pou+vrai,composition proposée,0.71,oui,dire+sale | pou+sale,,,
-3316,streaming,qualité,,,à composer,0.34,regarder,,,,
-3318,employeur,nom,m,personne+travail,composition proposée,0.53,travail,refuser+travail | accepter+travail,,,
-3321,élevag,qualité,,,à composer,0.00,,,,,
-3322,pause,nom,f,goûter+semaine,composition proposée,0.54,journée,goûter+heure | boire+semaine,,,
-3326,quasi,nom,f,vide+aujourd'hui,composition proposée,0.73,presque,tranchant+aujourd'hui | même+aujourd'hui,,,
+3312,ballon,nom,m,rond+genou,composition proposée,0.45,genou,trou+genou | genou+bateau,,air+rond+partie,Un objet rond souvent rempli d’air — air et rond indiquent son contenu et sa forme. [codex]
+3315,ben,qualité,,pou+vrai,composition proposée,0.71,oui,dire+sale | pou+sale,,?,« ben » n'est pas dans la liste — Le CSV demande une qualité et l’interjection n’a pas de racine équivalente. [codex]
+3316,streaming,qualité,,,à composer,0.34,regarder,,,?,« streaming » n'est pas dans la liste — Il manque des racines qui distinguent la diffusion numérique en continu. [codex]
+3318,employeur,nom,m,personne+travail,composition proposée,0.53,travail,refuser+travail | accepter+travail,,travailler+payer+personne,Quelqu’un qui paie une autre personne pour travailler — payer indique le rôle de la personne qui embauche. [codex]
+3321,élevag,qualité,,,à composer,0.00,,,,?,« élevag » n'est pas dans la liste — Le CSV attend une qualité et le sens reste à confirmer. [codex]
+3322,pause,nom,f,goûter+semaine,composition proposée,0.54,journée,goûter+heure | boire+semaine,,attendre+court+temps,Un arrêt court au milieu d’une activité — court limite la durée de l’arrêt. [codex]
+3326,quasi,nom,f,vide+aujourd'hui,composition proposée,0.73,presque,tranchant+aujourd'hui | même+aujourd'hui,,?,"la tête « presque » est un(e) outil, il faut un(e) nom — La racine est un mot-outil et le CSV exige un nom. [codex]"
 3327,traverser,verbe,,descendre,sens proche,0.78,descendre,,,,
-3328,foyer,nom,m,milieu+maison,composition proposée,0.49,bâtiment,village+enfant | milieu+chambre,,,
+3328,foyer,nom,m,milieu+maison,composition proposée,0.49,bâtiment,village+enfant | milieu+chambre,,famille+vivre+maison,Le lieu où vivent ensemble les membres d’une famille — famille indique qui habite cette maison. [codex]
 3329,configuration,nom,f,conception,sens proche,0.82,conception,,,,
-3330,astéroïde,nom,f,étoile+insecte,composition proposée,0.35,galaxie,épouse+insecte | étoile+homme,,,
-3331,pédagogique,qualité,,travail+ensemble,composition proposée,0.73,scientifique,école+ensemble | outil+ensemble,,,
-3334,sauvage,qualité,,forêt+sombre,composition proposée,0.57,forêt,animal+sombre | forêt+pauvre,,,
+3330,astéroïde,nom,f,étoile+insecte,composition proposée,0.35,galaxie,épouse+insecte | étoile+homme,,ciel+tourner+pierre,Un petit corps rocheux qui tourne dans l’espace — tourner indique le déplacement de cette pierre céleste. [codex]
+3331,pédagogique,qualité,,travail+ensemble,composition proposée,0.73,scientifique,école+ensemble | outil+ensemble,,apprendre+aider+propre,Qui sert à faire apprendre — aider décrit la fonction de la méthode. [codex]
+3334,sauvage,qualité,,forêt+sombre,composition proposée,0.57,forêt,animal+sombre | forêt+pauvre,,animal+libre,"Qui vit libre, sans être domestiqué — libre qualifie l’animal hors de la domestication. [codex]"
 3336,profondément,qualité,,profond,sens proche,0.74,profond,,,,
 3341,refus,nom,m,refuser,dérivé ?,1.00,refuser,,,,
-3343,vague,nom,f,colère+campagne,composition proposée,0.57,tempête,sombre+campagne | fois+colère,,,
-3344,présidence,nom,f,loi+campagne,composition proposée,0.55,décision,épouse+campagne | dernier+campagne,,,
-3352,absolu,qualité,,esprit+seul,composition proposée,0.56,infini,vrai+seul | esprit+vrai,,,
-3354,régulier,qualité,,rapide+important,composition proposée,0.55,important,rapide+premier | travail+rapide,,,
-3356,largeur,nom,f,large+couleur,composition proposée,0.61,surface,large+roue | large+corde,,,
-3361,photographe,nom,m,jeune+livre,composition proposée,0.59,écrivain,image+ami | jeune+image,,,
-3362,attirer,verbe,,tirer+rencontrer,composition proposée,0.70,amener,tirer+montrer | montrer+gagner,,,
+3343,vague,nom,f,colère+campagne,composition proposée,0.57,tempête,sombre+campagne | fois+colère,,eau+lever+partie,Une masse d’eau qui se soulève et avance — lever décrit le mouvement de cette partie de l’eau. [codex]
+3344,présidence,nom,f,loi+campagne,composition proposée,0.55,décision,épouse+campagne | dernier+campagne,,pays+conduire+temps,La période durant laquelle une personne préside — temps délimite la durée de cette fonction. [codex]
+3352,absolu,qualité,,esprit+seul,composition proposée,0.56,infini,vrai+seul | esprit+vrai,,sans+bord+plein,Qui ne dépend d’aucune restriction — plein indique le caractère total. [codex]
+3354,régulier,qualité,,rapide+important,composition proposée,0.55,important,rapide+premier | travail+rapide,,temps+suivre+même,Qui revient selon le même rythme — même indique la constance dans le temps. [codex]
+3356,largeur,nom,f,large+couleur,composition proposée,0.61,surface,large+roue | large+corde,,large+nombre,La mesure d’un bord à l’autre dans le sens de la largeur — nombre indique combien la chose est large. [codex]
+3361,photographe,nom,m,jeune+livre,composition proposée,0.59,écrivain,image+ami | jeune+image,,lumière+image+personne,Quelqu’un qui prend des photos — lumière et image indiquent le type d’image produit. [codex]
+3362,attirer,verbe,,tirer+rencontrer,composition proposée,0.70,amener,tirer+montrer | montrer+gagner,,près+tirer,Faire venir plus près — près indique vers où on tire. [codex]
 3363,investir,verbe,,dépenser,sens proche,0.74,dépenser,,,,
-3364,humeur,nom,f,joie+esprit,composition proposée,0.53,joie,joie+idée | manière+joie,,,
-3365,officier,nom,m,étranger+père,composition proposée,0.65,soldat,premier+père | premier+homme,,,
+3364,humeur,nom,f,joie+esprit,composition proposée,0.53,joie,joie+idée | manière+joie,,temps+ressentir+esprit,La disposition d’esprit ressentie à un moment donné — temps indique que l’état peut changer. [codex]
+3365,officier,nom,m,étranger+père,composition proposée,0.65,soldat,premier+père | premier+homme,,guerre+haut+personne,Un militaire qui exerce un commandement — haut indique le rang dans les forces armées. [codex]
 3366,préserver,verbe,,conserver,sens proche,0.89,conserver,,,,
-3367,collecte,nom,f,utiliser+campagne,composition proposée,0.60,information,permettre+campagne | ensemble+campagne,,,
+3367,collecte,nom,f,utiliser+campagne,composition proposée,0.60,information,permettre+campagne | ensemble+campagne,,prendre+ensemble+fois,Le fait de rassembler ce qu’on reçoit de plusieurs sources — ensemble indique le résultat de la collecte. [codex]
 3369,comparaison,nom,f,multiplication,sens proche,0.72,multiplication,,,,
-3370,vingtaine,nom,f,près+nombre,composition proposée,0.48,moitié,près+partie | nombre+partie,,,
+3370,vingtaine,nom,f,près+nombre,composition proposée,0.48,moitié,près+partie | nombre+partie,,?,« vingt » n'est pas dans la liste — La quantité précise vingt manque. [codex]
 3372,échanger,verbe,,partager,sens proche,0.80,partager,,,,
-3379,couvert,nom,m,couvrir+toit,composition proposée,0.49,couvrir,couvrir+poussière | couvrir+sable,,,
-3381,commandement,nom,m,combattre+partie,composition proposée,0.61,seulement,partie+ennemi | ensemble+guerre,,,
-3382,live,nom,m,soir+chat,composition proposée,0.41,chanson,chanter+chat | danser+chat,,,
+3379,couvert,nom,m,couvrir+toit,composition proposée,0.49,couvrir,couvrir+poussière | couvrir+sable,,table+manger+outil,Un objet qu’on utilise à table pour manger — manger précise l’usage de l’objet. [codex]
+3381,commandement,nom,m,combattre+partie,composition proposée,0.61,seulement,partie+ennemi | ensemble+guerre,,conduire+dire+mot,Un ordre dit par une personne qui dirige — conduire indique l’autorité de celui qui parle. [codex]
+3382,live,nom,m,soir+chat,composition proposée,0.41,chanson,chanter+chat | danser+chat,,temps+même+voix,Une diffusion transmise pendant qu’elle se produit — même indique la simultanéité. [codex]
 3383,transmettre,verbe,,donner,sens proche,0.78,donner,,,,
-3385,possession,nom,f,étranger+partie,composition proposée,0.62,soustraction,conduire+partie | personne+partie,,,
-3389,alentours,nom,m,près+ville,composition proposée,0.59,près,près+montagne | partir+ville,,,
-3391,kit,nom,m,sac+outil,composition proposée,0.45,modèle,outil+boîte | sac+métal,,,
-3396,del,qualité,,montagne+rouge,composition proposée,0.25,colline,lac+rouge | lac+sombre,,,
-3399,vainqueur,nom,m,premier+poule,composition proposée,0.35,premier,dernier+poule | saison+ennemi,,,
+3385,possession,nom,f,étranger+partie,composition proposée,0.62,soustraction,conduire+partie | personne+partie,,prendre+garder+partie,Ce qu’on possède et garde pour soi — garder indique le lien durable avec ce bien. [codex]
+3389,alentours,nom,m,près+ville,composition proposée,0.59,près,près+montagne | partir+ville,,près+endroit,Les lieux situés autour d’un point — près décrit leur distance par rapport à ce point. [codex]
+3391,kit,nom,m,sac+outil,composition proposée,0.45,modèle,outil+boîte | sac+métal,,partie+ensemble+outil,Des pièces réunies pour un usage commun — ensemble indique que les éléments forment un équipement. [codex]
+3396,del,qualité,,montagne+rouge,composition proposée,0.25,colline,lac+rouge | lac+sombre,,?,« del » n'est pas dans la liste — Le contexte manque pour identifier une qualité. [codex]
+3399,vainqueur,nom,m,premier+poule,composition proposée,0.35,premier,dernier+poule | saison+ennemi,,gagner+personne,Celui qui remporte une épreuve — gagner indique le résultat qui le distingue. [codex]
 3400,lol,qualité,,pou+vrai,composition proposée,0.67,oui,pou+sale | pou+peu,,,
 3405,orchestre,nom,m,chanter+école,composition proposée,0.62,chanteur,chanter+année | chanter+histoire,,,
 3406,tire,verbe,,porte+tirer,composition proposée,0.60,tirer,tirer+cracher | tirer+tomber,,,
