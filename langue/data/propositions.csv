@@ -2841,57 +2841,57 @@
 6098,existant,qualité,,construire+important,composition proposée,0.67,différent,exister+important | exister+ensemble,,être+vrai,Qui existe effectivement — vrai indique la réalité. [codex]
 6101,livret,nom,m,livre+papier,composition proposée,0.63,livre,livre+feuille | livre+enfant,,petit+livre,Un livre de petit format — petit indique sa taille. [codex]
 6102,intimité,nom,f,propre+ombre,composition proposée,0.55,beauté,personne+ombre | profond+personne,,seul+garder+partie,La part de sa vie qu’une personne garde pour elle — seul précise l’accès à cette part. [codex]
-6103,accélérer,verbe,,permettre+attendre,composition proposée,0.67,continuer,permettre+changer | suivre+permettre,,,
-6104,éventuel,qualité,,refuser+important,composition proposée,0.45,permettre,demander+important | permettre+autre,,,
-6108,sphère,nom,f,manière+champ,composition proposée,0.58,pensée,lumière+champ | personne+champ,,,
-6109,minéral,nom,m,riche+sable,composition proposée,0.61,matériau,riche+métal | profond+sel,,,
-6111,misère,nom,f,pauvre+faim,composition proposée,0.59,tristesse,triste+faim | faim+colère,,,
+6103,accélérer,verbe,,permettre+attendre,composition proposée,0.67,continuer,permettre+changer | suivre+permettre,,rapide+devenir+ǁa,Faire aller une chose plus vite — ǁa marque le changement de vitesse qu’on provoque. [codex]
+6104,éventuel,qualité,,refuser+important,composition proposée,0.45,permettre,demander+important | permettre+autre,,arriver+presque+sûr,Qui pourrait se produire — presque laisse ouverte la possibilité que le fait n’arrive pas. [codex]
+6108,sphère,nom,f,manière+champ,composition proposée,0.58,pensée,lumière+champ | personne+champ,,rond+plein+partie,Un objet rond en trois dimensions — plein indique le volume. [codex]
+6109,minéral,nom,m,riche+sable,composition proposée,0.61,matériau,riche+métal | profond+sel,,terre+dur+pierre,Une matière naturelle du sol qui ne provient pas d’un être vivant — pierre indique le type de matière. [codex]
+6111,misère,nom,f,pauvre+faim,composition proposée,0.59,tristesse,triste+faim | faim+colère,,pauvre+souffrir+temps,Une situation de grande pauvreté et de souffrance — pauvre et souffrir caractérisent cette période. [codex]
 6114,portion,nom,f,fraction,sens proche,0.82,fraction,,,,
-6115,brigade,nom,f,campagne+arme,composition proposée,0.56,division,ville+arme | famille+arme,,,
-6119,intégral,qualité,,libre+ensemble,composition proposée,0.51,conception,utiliser+ensemble | ensemble+droit,,,
-6120,descendant,nom,m,descendre+père,composition proposée,0.66,descendre,descendre+famille | descendre+rivière,,,
-6121,bienfait,nom,m,important+joie,composition proposée,0.58,bonheur,heureux+nourriture | heureux+vêtement,,,
+6115,brigade,nom,f,campagne+arme,composition proposée,0.56,division,ville+arme | famille+arme,,loi+ranger+personne,Une unité organisée chargée d’un service ou d’une mission — ranger indique le groupement. [codex]
+6119,intégral,qualité,,libre+ensemble,composition proposée,0.51,conception,utiliser+ensemble | ensemble+droit,,sans+couper+plein,Qui est pris ou conservé en entier — sans couper indique que toutes les parties restent. [codex]
+6120,descendant,nom,m,descendre+père,composition proposée,0.66,descendre,descendre+famille | descendre+rivière,,famille+après+personne,Une personne issue d’une autre dans une lignée — après situe sa génération. [codex]
+6121,bienfait,nom,m,important+joie,composition proposée,0.58,bonheur,heureux+nourriture | heureux+vêtement,,bon+aider+fruit,Le résultat favorable d’une aide — fruit indique ce qui découle de l’acte. [codex]
 6123,perfection,nom,f,conception,sens proche,0.75,conception,,,,
-6124,taxi,nom,m,voiture+bateau,composition proposée,0.47,avion,voiture+ami | voiture+matin,,,
+6124,taxi,nom,m,voiture+bateau,composition proposée,0.47,avion,voiture+ami | voiture+matin,,payer+porter+voiture,Une voiture qui transporte quelqu’un contre paiement — payer distingue ce service. [codex]
 6126,théologie,nom,f,science,sens proche,0.75,science,,,,
-6129,locataire,nom,m,droit+personne,composition proposée,0.58,vendeur,payer+personne | demander+personne,,,
+6129,locataire,nom,m,droit+personne,composition proposée,0.58,vendeur,payer+personne | demander+personne,,maison+payer+personne,Quelqu’un qui paie pour habiter un lieu qui ne lui appartient pas — payer indique le lien à son logement. [codex]
 6130,probabilité,nom,f,équation,sens proche,0.70,équation,,,,
-6132,metal,qualité,,métal+sombre,composition proposée,0.46,métal,métal+vrai | métal+peu,,,
-6134,évacuation,nom,f,construire+intestins,composition proposée,0.66,pression,conduire+eau | conduire+intestins,,,
-6135,basque,qualité,,montagne+premier,composition proposée,0.40,montagne,langue+blanc | montagne+étranger,,,
-6136,firme,verbe,,marché+vendre,composition proposée,0.46,usine,été+vendre | campagne+vendre,,,
-6138,soudain,qualité,,colère+sombre,composition proposée,0.54,colère,brouillard+triste | colère+vide,,,
-6139,développeur,nom,m,construire+outil,composition proposée,0.58,technologie,utiliser+outil | travailler+langage,,,
-6140,juridiction,nom,f,partie+loi,composition proposée,0.69,décision,droit+partie | manière+loi,,,
+6132,metal,qualité,,métal+sombre,composition proposée,0.46,métal,métal+vrai | métal+peu,,?,« metal » n'est pas dans la liste — La classe qualité et le contexte ne permettent pas de choisir le sens. [codex]
+6134,évacuation,nom,f,construire+intestins,composition proposée,0.66,pression,conduire+eau | conduire+intestins,,craindre+sortir+fois,Le fait de faire sortir des gens d’un lieu dangereux — sortir décrit l’action de mise à l’abri. [codex]
+6135,basque,qualité,,montagne+premier,composition proposée,0.40,montagne,langue+blanc | montagne+étranger,,?,« basque » n'est pas dans la liste — Le repère propre manque. [codex]
+6136,firme,verbe,,marché+vendre,composition proposée,0.46,usine,été+vendre | campagne+vendre,,?,« firme » n'est pas dans la liste — Le CSV exige un verbe et le contexte est ambigu. [codex]
+6138,soudain,qualité,,colère+sombre,composition proposée,0.54,colère,brouillard+triste | colère+vide,,sans+attendre+rapide,Qui arrive brusquement — sans attendre indique l’absence de délai. [codex]
+6139,développeur,nom,m,construire+outil,composition proposée,0.58,technologie,utiliser+outil | travailler+langage,,outil+écrire+personne,Quelqu’un qui écrit les instructions d’un outil informatique — écrire indique ce qu’il crée. [codex]
+6140,juridiction,nom,f,partie+loi,composition proposée,0.69,décision,droit+partie | manière+loi,,loi+décider+endroit,Le territoire ou l’instance où une autorité judiciaire peut décider — endroit indique la portée de ce pouvoir. [codex]
 6143,rembourser,verbe,,payer,sens proche,0.81,payer,,,,
 6146,révélation,nom,f,réaction,sens proche,0.73,réaction,,,,
 6149,cri,nom,m,crier,dérivé ?,1.00,hurler,,,,
 6151,alimenter,verbe,,produire,sens proche,0.74,produire,,,,
 6156,renouveler,verbe,,conserver,sens proche,0.71,conserver,,,,
-6160,doré,qualité,,bleu+blanc,composition proposée,0.69,blanc,jaune+blanc | métal+bleu,,,
-6163,rédacteur,nom,m,travailler+livre,composition proposée,0.55,professeur,travail+ami | premier+livre,,,
-6164,lâcher,verbe,,sauter+laisser,composition proposée,0.70,sauter,sauter+oublier | sauter+cacher,,,
-6165,réfrigérateur,nom,m,cuire+table,composition proposée,0.67,four,table+lait | chaud+table,,,
-6169,céder,verbe,,vendre+plier,composition proposée,0.70,retirer,plier+payer | plier+accepter,,,
-6171,productivité,nom,f,travail+marché,composition proposée,0.70,multiplication,faible+travail | travail+manière,,,
+6160,doré,qualité,,bleu+blanc,composition proposée,0.69,blanc,jaune+blanc | métal+bleu,,jaune+lumière+beau,D’un jaune brillant qui rappelle l’or — jaune et lumière donnent l’effet visuel. [codex]
+6163,rédacteur,nom,m,travailler+livre,composition proposée,0.55,professeur,travail+ami | premier+livre,,mot+écrire+personne,Quelqu’un qui écrit ou prépare un texte — écrire indique son activité. [codex]
+6164,lâcher,verbe,,sauter+laisser,composition proposée,0.70,sauter,sauter+oublier | sauter+cacher,,tenir+laisser,Cesser de tenir une chose — laisser indique qu’on libère la prise. [codex]
+6165,réfrigérateur,nom,m,cuire+table,composition proposée,0.67,four,table+lait | chaud+table,,nourriture+froid+boîte,Un appareil fermé qui conserve des aliments au froid — froid indique son mode de conservation. [codex]
+6169,céder,verbe,,vendre+plier,composition proposée,0.70,retirer,plier+payer | plier+accepter,,autre+laisser,Relâcher ce qu’on tient ou laisser la place à autrui — laisser indique le renoncement. [codex]
+6171,productivité,nom,f,travail+marché,composition proposée,0.70,multiplication,faible+travail | travail+manière,,travailler+fruit+nombre,La quantité produite par rapport au travail fourni — nombre mesure le résultat du travail. [codex]
 6176,tromper,verbe,,mentir,sens proche,0.74,mentir,,,,
-6180,panique,qualité,,colère+important,composition proposée,0.65,réaction,douleur+important | colère+autre,,,
-6183,couvent,nom,f,village+intestins,composition proposée,0.59,église,vêtement+village | milieu+maison,,,
-6184,textile,nom,m,vêtement+métal,composition proposée,0.56,vêtement,vêtement+papier | papier+chaussure,,,
-6186,adolescence,nom,f,histoire+enfant,composition proposée,0.61,histoire,jeune+histoire | histoire+douleur,,,
-6187,préalablement,qualité,,être+ensemble,composition proposée,0.68,seulement,personne+ensemble | demander+ensemble,,,
+6180,panique,qualité,,colère+important,composition proposée,0.65,réaction,douleur+important | colère+autre,,craindre+très+fort,Saisi d’une peur très forte et soudaine — très fort indique l’intensité de la peur. [codex]
+6183,couvent,nom,f,village+intestins,composition proposée,0.59,église,vêtement+village | milieu+maison,,dieu+ensemble+maison,Une maison où vit une communauté religieuse — ensemble indique la vie de la communauté. [codex]
+6184,textile,nom,m,vêtement+métal,composition proposée,0.56,vêtement,vêtement+papier | papier+chaussure,,corde+coudre+partie,Une matière faite de fils assemblés — corde représente les fils de la matière. [codex]
+6186,adolescence,nom,f,histoire+enfant,composition proposée,0.61,histoire,jeune+histoire | histoire+douleur,,enfant+grand+temps,L’âge où l’on passe de l’enfance à l’âge adulte — temps désigne cette période de croissance. [codex]
+6187,préalablement,qualité,,être+ensemble,composition proposée,0.68,seulement,personne+ensemble | demander+ensemble,,temps+avant,À un moment qui précède l’action — avant indique l’ordre. [codex]
 6190,orienter,verbe,,guider,sens proche,0.74,guider,,,,
-6191,végétal,nom,m,bois+animal,composition proposée,0.59,plante,graine+animal | graine+bois,,,
-6193,orgu,qualité,,,à composer,0.00,,,,,
-6195,synonyme,qualité,,signe+vrai,composition proposée,0.39,signe,signe+facile | signe+difficile,,,
-6197,tolérance,nom,f,raison+manière,composition proposée,0.65,réaction,raison+paix | raison+esprit,,,
-6198,verbe,nom,m,mot+langage,composition proposée,0.61,mot,mot+manière | mot+langue,,,
-6200,végétation,nom,f,manière+forêt,composition proposée,0.70,plante,montagne+manière | intestins+forêt,,,
-6201,musculaire,qualité,,douleur+rapide,composition proposée,0.72,muscle,douleur+important | intestins+courbe,,,
-6203,pari,nom,m,gagner+mot,composition proposée,0.36,jeu,gagner+marché | réussir+marché,,,
-6204,gestionnaire,qualité,,travail+important,composition proposée,0.70,information,travail+ensemble | outil+important,,,
-6205,faille,nom,f,difficile+fenêtre,composition proposée,0.49,force,trou+raison | difficile+partie,,,
-6206,humanitaire,qualité,,travail+étranger,composition proposée,0.63,scientifique,paix+étranger | guerre+étranger,,,
+6191,végétal,nom,m,bois+animal,composition proposée,0.59,plante,graine+animal | graine+bois,,terre+vivre+herbe,Une plante ou un autre être végétal — herbe représente la catégorie des plantes. [codex]
+6193,orgu,qualité,,,à composer,0.00,,,,?,« orgu » n'est pas dans la liste — Le contexte manque pour choisir une qualité. [codex]
+6195,synonyme,qualité,,signe+vrai,composition proposée,0.39,signe,signe+facile | signe+difficile,,mot+même,Qui donne le même sens qu’un autre mot — même indique l’équivalence de sens. [codex]
+6197,tolérance,nom,f,raison+manière,composition proposée,0.65,réaction,raison+paix | raison+esprit,,autre+accepter+manière,Le fait d’accepter des choix ou des opinions différents — autre précise l’objet de l’acceptation. [codex]
+6198,verbe,nom,m,mot+langage,composition proposée,0.61,mot,mot+manière | mot+langue,,faire+dire+mot,Un mot qui exprime une action ou un état — faire représente le sens d’action. [codex]
+6200,végétation,nom,f,manière+forêt,composition proposée,0.70,plante,montagne+manière | intestins+forêt,,endroit+vivre+herbe,L’ensemble des plantes qui poussent en un lieu — endroit fixe leur répartition. [codex]
+6201,musculaire,qualité,,douleur+rapide,composition proposée,0.72,muscle,douleur+important | intestins+courbe,,corps+fort+propre,Qui concerne les muscles — corps et fort situent ce qui produit l’effort. [codex]
+6203,pari,nom,m,gagner+mot,composition proposée,0.36,jeu,gagner+marché | réussir+marché,,gagner+croire+argent,Une mise sur un résultat incertain — gagner indique le résultat espéré de la mise. [codex]
+6204,gestionnaire,qualité,,travail+important,composition proposée,0.70,information,travail+ensemble | outil+important,,ranger+travailler+prêt,Qui organise ou administre une activité — ranger indique la gestion. [codex]
+6205,faille,nom,f,difficile+fenêtre,composition proposée,0.49,force,trou+raison | difficile+partie,,casser+mince+trou,Une fente dans une matière ou un terrain — trou indique l’ouverture créée par la rupture. [codex]
+6206,humanitaire,qualité,,travail+étranger,composition proposée,0.63,scientifique,paix+étranger | guerre+étranger,,aider+personne+propre,Qui vise à aider des personnes en difficulté — aider précise le but. [codex]
 6207,indemnité,nom,f,verser+maladie,composition proposée,0.47,fraction,verser+raison | verser+personne,,,
 6208,chauffe,verbe,,chauffer,sens proche,0.77,chauffer,,,,
 6210,répétition,nom,f,multiplication,sens proche,0.75,multiplication,,,,
