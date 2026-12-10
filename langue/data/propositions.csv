@@ -1318,53 +1318,53 @@
 2961,magique,qualité,,fleur+autre,composition proposée,0.57,semblable,fleur+propre | lumière+autre,,mot+changer+autre,Qui semble produire des effets par un pouvoir extraordinaire — mot évoque la formule qui est censée agir. [codex]
 2962,pur,qualité,,vrai+doux,composition proposée,0.44,doux,bon+blanc | doux+bon,,sans+mélanger+propre,Qui ne contient rien d’étranger à sa matière — sans mélanger indique l’absence de mélange. [codex]
 2963,envoi,nom,m,envoyer+semaine,composition proposée,0.65,envoyer,envoyer+jour | envoyer+heure,,envoyer+fois,Le fait d’expédier quelque chose — fois désigne l’occasion de l’expédition. [codex]
-2964,geste,nom,m,visage+langage,composition proposée,0.57,sourire,visage+mot | tranchant+mot,,,
-2966,fusion,nom,f,mélanger+partie,composition proposée,0.64,fraction,mélanger+loi | ensemble+guerre,,,
-2967,circonstance,nom,f,raison+manière,composition proposée,0.68,raison,raison+personne | personne+manière,,,
-2968,impôt,nom,m,loi+argent,composition proposée,0.40,addition,payer+loi | droit+argent,,,
+2964,geste,nom,m,visage+langage,composition proposée,0.57,sourire,visage+mot | tranchant+mot,,main+montrer+fois,Un mouvement du corps qui exprime ou fait quelque chose — main est l’organe qui fait souvent ce mouvement. [codex]
+2966,fusion,nom,f,mélanger+partie,composition proposée,0.64,fraction,mélanger+loi | ensemble+guerre,,mélanger+ensemble+fruit,Le résultat de plusieurs choses réunies en une seule — fruit désigne ce qui résulte du mélange. [codex]
+2967,circonstance,nom,f,raison+manière,composition proposée,0.68,raison,raison+personne | personne+manière,,arriver+près+temps,La situation autour d’un événement — temps indique ce qui se passe au moment du fait. [codex]
+2968,impôt,nom,m,loi+argent,composition proposée,0.40,addition,payer+loi | droit+argent,,loi+payer+argent,Une somme qu’il faut payer à la collectivité — loi indique que le paiement est obligatoire. [codex]
 2969,confirmer,verbe,,prouver,sens proche,0.80,prouver,,,,
-2972,disparition,nom,f,partie+maladie,composition proposée,0.68,évolution,raison+histoire | maladie+histoire,,,
-2975,positif,qualité,,important+faible,composition proposée,0.59,important,important+clair | important+mauvais,,,
-2976,global,qualité,,marché+important,composition proposée,0.54,évolution,important+ensemble | faible+ensemble,,,
-2977,correctement,qualité,,manière+même,composition proposée,0.74,seulement,manière+important | permettre+même,,,
-2978,recensement,nom,m,nombre+partie,composition proposée,0.59,multiplication,nombre+campagne | partir+nombre,,,
-2983,provenir,verbe,,exister+couvrir,composition proposée,0.66,exister,ressembler+exister | exister+conduire,,,
-2985,grossesse,nom,f,maladie+bébé,composition proposée,0.56,douleur,semaine+douleur | semaine+maladie,,,
-2987,informer,verbe,,demander+connaître,composition proposée,0.70,expliquer,répondre+demander | répondre+connaître,,,
-2989,adversair,qualité,,,à composer,0.00,,,,,
+2972,disparition,nom,f,partie+maladie,composition proposée,0.68,évolution,raison+histoire | maladie+histoire,,voir+perdre+fois,Le moment où une chose cesse d’être visible ou présente — perdre indique que la chose échappe à la vue. [codex]
+2975,positif,qualité,,important+faible,composition proposée,0.59,important,important+clair | important+mauvais,,bon,Qui va dans un sens favorable — bon exprime directement ce jugement. [codex]
+2976,global,qualité,,marché+important,composition proposée,0.54,évolution,important+ensemble | faible+ensemble,,partie+ensemble,Qui prend toutes les parties comme un ensemble — ensemble indique le point de vue d’ensemble. [codex]
+2977,correctement,qualité,,manière+même,composition proposée,0.74,seulement,manière+important | permettre+même,,faire+bon+droit,Conformément à ce qui est juste ou attendu — droit représente la conformité à la règle. [codex]
+2978,recensement,nom,m,nombre+partie,composition proposée,0.59,multiplication,nombre+campagne | partir+nombre,,personne+compter+nombre,Le compte des personnes qui vivent dans un lieu — nombre exprime le résultat du décompte. [codex]
+2983,provenir,verbe,,exister+couvrir,composition proposée,0.66,exister,ressembler+exister | exister+conduire,,commencer+venir,Venir d’une origine donnée — commencer situe le point d’origine. [codex]
+2985,grossesse,nom,f,maladie+bébé,composition proposée,0.56,douleur,semaine+douleur | semaine+maladie,,bébé+ventre+temps,Le temps pendant lequel un bébé se développe dans le ventre — temps désigne cette période. [codex]
+2987,informer,verbe,,demander+connaître,composition proposée,0.70,expliquer,répondre+demander | répondre+connaître,,savoir+dire,Dire quelque chose pour que quelqu’un le sache — savoir précise ce qu’on cherche à transmettre. [codex]
+2989,adversair,qualité,,,à composer,0.00,,,,?,"« adversair » n'est pas dans la liste — Elle évoque « adversaire », qui est ordinairement un nom. [codex]"
 2990,réservation,nom,f,information,sens proche,0.72,information,,,,
-2991,équivalent,nom,m,faible+argent,composition proposée,0.58,addition,faible+nombre | faible+marché,,,
-2993,horaire,nom,m,travail+heure,composition proposée,0.50,heure,choisir+heure | courbe+heure,,,
-2999,ère,nom,f,histoire+année,composition proposée,0.44,aube,histoire+début | monde+année,,,
-3002,audio,nom,m,lire+outil,composition proposée,0.51,ordinateur,outil+image | voix+outil,,,
-3004,extraordinaire,qualité,,riche+autre,composition proposée,0.62,semblable,riche+même | esprit+riche,,,
-3005,catalogue,nom,m,marché+livre,composition proposée,0.52,livre,ensemble+livre | outil+livre,,,
-3006,réserver,verbe,,préparer+acheter,composition proposée,0.64,trouver,recevoir+choisir | préparer+choisir,,,
+2991,équivalent,nom,m,faible+argent,composition proposée,0.58,addition,faible+nombre | faible+marché,,même+payer+nombre,Une valeur qui correspond à une autre — même indique qu’une quantité peut correspondre à l’autre. [codex]
+2993,horaire,nom,m,travail+heure,composition proposée,0.50,heure,choisir+heure | courbe+heure,,heure+ranger+papier,Un document qui indique les heures prévues — ranger précise comment les heures y sont disposées. [codex]
+2999,ère,nom,f,histoire+année,composition proposée,0.44,aube,histoire+début | monde+année,,histoire+long+temps,Une longue période qui marque une partie de l’histoire — long indique l’étendue de cette période. [codex]
+3002,audio,nom,m,lire+outil,composition proposée,0.51,ordinateur,outil+image | voix+outil,,entendre+garder+bruit,Un contenu sonore qu’on peut écouter — bruit désigne le son conservé pour l’écoute. [codex]
+3004,extraordinaire,qualité,,riche+autre,composition proposée,0.62,semblable,riche+même | esprit+riche,,autre+très+important,Qui sort fortement de l’ordinaire — autre indique l’écart et très l’intensité. [codex]
+3005,catalogue,nom,m,marché+livre,composition proposée,0.52,livre,ensemble+livre | outil+livre,,choisir+ranger+livre,Un document qui présente des articles pour qu’on puisse choisir — ranger indique la disposition des articles dans le livre. [codex]
+3006,réserver,verbe,,préparer+acheter,composition proposée,0.64,trouver,recevoir+choisir | préparer+choisir,,avant+garder,Garder quelque chose à l’avance pour un usage ou une personne — avant indique que la chose est retenue avant usage. [codex]
 3007,étendre,verbe,,approcher,sens proche,0.75,approcher,,,,
-3008,retrait,nom,m,dernier+raison,composition proposée,0.58,seulement,retourner+raison | dernier+travail,,,
+3008,retrait,nom,m,dernier+raison,composition proposée,0.58,seulement,retourner+raison | dernier+travail,,enlever+fois,Le fait de retirer quelque chose de sa place — fois désigne l’occasion où on l’enlève. [codex]
 3014,conservation,nom,f,conserver,dérivé,1.00,conception,,,,
-3015,session,nom,f,manière+année,composition proposée,0.57,journée,semaine+manière | permettre+année,,,
-3016,quart,nom,m,près+poule,composition proposée,0.57,moitié,près+saison | près+heure,,,
-3017,bloc,nom,m,outil+mur,composition proposée,0.49,mur,métal+mur | trou+mur,,,
-3018,orbite,nom,f,courbe+étoile,composition proposée,0.47,galaxie,étoile+aile | étoile+champ,,,
-3022,fondation,nom,f,construire+campagne,composition proposée,0.66,conception,construire+partie | construire+histoire,,,
-3024,réputation,nom,f,partie+manière,composition proposée,0.65,expérience,raison+partie | propre+partie,,,
+3015,session,nom,f,manière+année,composition proposée,0.57,journée,semaine+manière | permettre+année,,ensemble+faire+temps,Une période réservée à une activité déterminée — temps délimite la durée de cette activité. [codex]
+3016,quart,nom,m,près+poule,composition proposée,0.57,moitié,près+saison | près+heure,,?,« quatre » n'est pas dans la liste — Il faut préciser la division en quatre. [codex]
+3017,bloc,nom,m,outil+mur,composition proposée,0.49,mur,métal+mur | trou+mur,,dur+serrer+partie,Une masse compacte et solide — dur et serrer décrivent la compacité de la pièce. [codex]
+3018,orbite,nom,f,courbe+étoile,composition proposée,0.47,galaxie,étoile+aile | étoile+champ,,milieu+tourner+chemin,La trajectoire d’un objet autour d’un autre — tourner indique la forme du chemin. [codex]
+3022,fondation,nom,f,construire+campagne,composition proposée,0.66,conception,construire+partie | construire+histoire,,construire+dessous+partie,La partie du bas qui soutient une construction — dessous situe les éléments sur lesquels elle repose. [codex]
+3024,réputation,nom,f,partie+manière,composition proposée,0.65,expérience,raison+partie | propre+partie,,peuple+dire+nom,Ce qu’on dit généralement d’une personne ou d’une chose — nom représente la personne telle que les autres en parlent. [codex]
 3025,constater,verbe,,considérer,sens proche,0.76,considérer,,,,
-3026,respectivement,qualité,,raison+ensemble,composition proposée,0.76,seulement,intestins+ensemble | compter+ensemble,,,
-3028,royal,qualité,,roi+nouveau,composition proposée,0.61,roi,roi+premier | roi+grand,,,
+3026,respectivement,qualité,,raison+ensemble,composition proposée,0.76,seulement,intestins+ensemble | compter+ensemble,,suivre+même+ensemble,Dans l’ordre où les éléments ont été énumérés — même indique que les listes suivent le même ordre. [codex]
+3028,royal,qualité,,roi+nouveau,composition proposée,0.61,roi,roi+premier | roi+grand,,roi+propre,Qui appartient à un roi ou le concerne — roi précise à qui la chose se rapporte. [codex]
 3029,déplacer,verbe,,placer,sens proche,0.80,placer,,,,
-3031,gars,nom,m,sucer+cochon,composition proposée,0.66,copain,rire+cochon | sucer+ami,,,
-3033,duo,nom,m,chanter+ami,composition proposée,0.63,chanteur,danser+ami | chanter+frère,,,
-3040,gras,qualité,,foie+épais,composition proposée,0.57,graisse,foie+mou | viande+mou,,,
-3041,exceptionnel,qualité,,important+ensemble,composition proposée,0.63,important,grand+ensemble | nouveau+important,,,
+3031,gars,nom,m,sucer+cochon,composition proposée,0.66,copain,rire+cochon | sucer+ami,,homme,"Un homme, en langage familier — homme donne le sens du mot. [codex]"
+3033,duo,nom,m,chanter+ami,composition proposée,0.63,chanteur,danser+ami | chanter+frère,,?,« deux » n'est pas dans la liste — Le nombre exact des personnes doit être précisé. [codex]
+3040,gras,qualité,,foie+épais,composition proposée,0.57,graisse,foie+mou | viande+mou,,graisse+plein,Qui contient beaucoup de graisse — plein indique l’abondance de graisse. [codex]
+3041,exceptionnel,qualité,,important+ensemble,composition proposée,0.63,important,grand+ensemble | nouveau+important,,trouver+difficile+bon,D’une qualité si rare qu’elle ressort — difficile indique qu’on en trouve rarement de comparables. [codex]
 3044,sûrement,qualité,,sûr,dérivé,1.00,toujours,,,,
-3045,alliance,nom,f,partie+paix,composition proposée,0.54,promesse,paix+manière | paix+histoire,,,
-3047,diagnostic,nom,m,outil+maladie,composition proposée,0.56,analyse,travail+maladie | travail+outil,,,
-3048,grec,qualité,,mot+vieux,composition proposée,0.39,dieu,mot+riche | racine+vieux,,,
-3049,éventuellement,qualité,,permettre+même,composition proposée,0.77,seulement,permettre+autre | permettre+ensemble,,,
-3050,poudre,nom,f,huile+cendre,composition proposée,0.59,liquide,poussière+huile | graine+cendre,,,
-3052,copie,nom,f,papier+image,composition proposée,0.55,lettre,personne+papier | image+feuille,,,
-3053,vertu,nom,f,raison+loi,composition proposée,0.48,matière,droit+raison | droit+loi,,,
+3045,alliance,nom,f,partie+paix,composition proposée,0.54,promesse,paix+manière | paix+histoire,,promettre+lier+manière,Une union établie par une promesse mutuelle — promettre indique ce qui crée le lien. [codex]
+3047,diagnostic,nom,m,outil+maladie,composition proposée,0.56,analyse,travail+maladie | travail+outil,,malade+chercher+nom,Le nom qu’on donne à une maladie après avoir examiné les signes — chercher indique comment on détermine cette maladie. [codex]
+3048,grec,qualité,,mot+vieux,composition proposée,0.39,dieu,mot+riche | racine+vieux,,?,« grec » n'est pas dans la liste — Les racines ne désignent pas cette origine. [codex]
+3049,éventuellement,qualité,,permettre+même,composition proposée,0.77,seulement,permettre+autre | permettre+ensemble,,arriver+presque+sûr,Cela peut se produire selon la situation — presque sûr indique la possibilité sans certitude. [codex]
+3050,poudre,nom,f,huile+cendre,composition proposée,0.59,liquide,poussière+huile | graine+cendre,,mince+poussière,Une matière réduite en grains très fins — mince précise la finesse des particules. [codex]
+3052,copie,nom,f,papier+image,composition proposée,0.55,lettre,personne+papier | image+feuille,,même+faire+image,Une reproduction qui ressemble à l’original — même indique que l’image reprend une forme existante. [codex]
+3053,vertu,nom,f,raison+loi,composition proposée,0.48,matière,droit+raison | droit+loi,,bon+faire+côté,Une qualité qui conduit à bien agir — faire indique que le bon côté se manifeste dans les actes. [codex]
 3054,tube,nom,m,trou+métal,composition proposée,0.67,tuyau,lisse+trou | métal+chat,,,
 3060,contribution,nom,f,évolution,sens proche,0.74,évolution,,,,
 3067,optique,qualité,,image+important,composition proposée,0.73,technique,lumière+important | image+ensemble,,,
