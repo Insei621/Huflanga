@@ -1750,57 +1750,57 @@
 3843,climatique,qualité,,lumière+important,composition proposée,0.69,climat,conduire+important | raison+important,,air+saison+propre,Qui concerne le climat d’un lieu — air et saison indiquent le temps suivi sur la durée. [codex]
 3848,agglomération,nom,f,ensemble+ville,composition proposée,0.65,fraction,ville+partie | important+ville,,ville+près+endroit,Une ville et les lieux bâtis qui la touchent — près indique la continuité autour de la ville. [codex]
 3849,fondre,verbe,,couler,sens proche,0.75,couler,,,,
-3850,curieux,qualité,,heureux+beaucoup,composition proposée,0.57,heureux,vieux+heureux | vrai+heureux,,,
-3851,maternelle,nom,f,école+enfant,composition proposée,0.57,enfant,langue+enfant | personne+école,,,
-3853,masque,nom,m,vêtement+visage,composition proposée,0.70,visage,visage+couleur | visage+brouillard,,,
-3855,prisonnier,nom,m,père+ennemi,composition proposée,0.66,soldat,roi+ennemi | frère+ennemi,,,
-3856,abriter,verbe,,couvrir+construire,composition proposée,0.66,couvrir,entrer+couvrir | construire+cacher,,,
-3861,fréquemment,qualité,,intestins+beaucoup,composition proposée,0.68,seulement,intestins+important | intestins+même,,,
-3863,occidental,qualité,,peuple+important,composition proposée,0.53,mouvement,peuple+étroit | pays+autre,,,
+3850,curieux,qualité,,heureux+beaucoup,composition proposée,0.57,heureux,vieux+heureux | vrai+heureux,,savoir+vouloir+prêt,Qui a envie d’apprendre ou de comprendre — vouloir précise l’intérêt pour ce qu’on ignore. [codex]
+3851,maternelle,nom,f,école+enfant,composition proposée,0.57,enfant,langue+enfant | personne+école,,petit+enfant+école,L’école des enfants les plus jeunes — petit précise l’âge des enfants. [codex]
+3853,masque,nom,m,vêtement+visage,composition proposée,0.70,visage,visage+couleur | visage+brouillard,,visage+couvrir+vêtement,Un objet qu’on porte devant le visage — couvrir montre ce que fait le vêtement. [codex]
+3855,prisonnier,nom,m,père+ennemi,composition proposée,0.66,soldat,roi+ennemi | frère+ennemi,,fermer+garder+personne,Quelqu’un qu’on garde enfermé — fermer indique que la personne ne peut pas sortir. [codex]
+3856,abriter,verbe,,couvrir+construire,composition proposée,0.66,couvrir,entrer+couvrir | construire+cacher,,dehors+garder,Protéger quelqu’un de ce qui vient du dehors — garder indique la protection. [codex]
+3861,fréquemment,qualité,,intestins+beaucoup,composition proposée,0.68,seulement,intestins+important | intestins+même,,fois+beaucoup,Souvent — beaucoup qualifie le nombre de fois. [codex]
+3863,occidental,qualité,,peuple+important,composition proposée,0.53,mouvement,peuple+étroit | pays+autre,,soleil+descendre+propre,Qui se rapporte à l’ouest — descendre indique le sens du coucher du soleil. [codex]
 3864,frappe,nom,f,frapper,dérivé,1.00,frapper,,,,
-3866,pauvreté,nom,f,pauvre+maladie,composition proposée,0.52,pauvre,pauvre+paix | pauvre+raison,,,
-3868,black,nom,f,noir+femme,composition proposée,0.42,sucer,sucer+femme | sucer+chat,,,
-3870,disponibilité,nom,f,permettre+travail,composition proposée,0.68,information,permettre+raison | utiliser+travail,,,
-3873,juif,qualité,,peuple+vieux,composition proposée,0.48,peuple,peuple+seul | peuple+pauvre,,,
-3876,diabète,nom,f,sucre+maladie,composition proposée,0.50,sucre,guérir+sucre | sucre+foie,,,
-3878,ultra,qualité,,rapide+lisse,composition proposée,0.58,très,chaussure+doux | chaussure+lisse,,,
-3880,salut,qualité,,dieu+heureux,composition proposée,0.45,paix,paix+vrai | peuple+heureux,,,
-3881,marchandise,nom,f,nourriture+marché,composition proposée,0.57,marchand,voiture+nourriture | personne+marché,,,
+3866,pauvreté,nom,f,pauvre+maladie,composition proposée,0.52,pauvre,pauvre+paix | pauvre+raison,,argent+peu+côté,Le fait de ne disposer que de peu d’argent ou de biens — peu indique le manque de moyens. [codex]
+3868,black,nom,f,noir+femme,composition proposée,0.42,sucer,sucer+femme | sucer+chat,,noir+personne,"Une personne noire, dans cet emprunt familier — noir précise le groupe désigné. [codex]"
+3870,disponibilité,nom,f,permettre+travail,composition proposée,0.68,information,permettre+raison | utiliser+travail,,utiliser+prêt+temps,Le temps où quelqu’un ou quelque chose est à disposition — temps indique quand l’usage est possible. [codex]
+3873,juif,qualité,,peuple+vieux,composition proposée,0.48,peuple,peuple+seul | peuple+pauvre,,?,« juif » n'est pas dans la liste — Les racines ne distinguent ni le peuple ni la religion. [codex]
+3876,diabète,nom,f,sucre+maladie,composition proposée,0.50,sucre,guérir+sucre | sucre+foie,,?,« diabète » n'est pas dans la liste — Cette formulation seule ne distingue pas suffisamment la maladie de son signe. [codex]
+3878,ultra,qualité,,rapide+lisse,composition proposée,0.58,très,chaussure+doux | chaussure+lisse,,très+fort,Au plus haut degré — très renforce l’intensité. [codex]
+3880,salut,qualité,,dieu+heureux,composition proposée,0.45,paix,paix+vrai | peuple+heureux,,?,"la tête « saluer » est un(e) verbe, il faut un(e) qualité — La racine verbale ne donne pas la qualité demandée. [codex]"
+3881,marchandise,nom,f,nourriture+marché,composition proposée,0.57,marchand,voiture+nourriture | personne+marché,,vendre+prendre+partie,Un objet ou un produit destiné à être vendu — vendre donne la destination. [codex]
 3885,instruction,nom,f,information,sens proche,0.76,information,,,,
-3887,horizon,nom,m,ensemble+ciel,composition proposée,0.47,ombre,ombre+champ | ensemble+nuage,,,
-3888,délégation,nom,f,étranger+campagne,composition proposée,0.64,décision,ensemble+campagne | étranger+partie,,,
-3889,invitation,nom,f,étranger+table,composition proposée,0.64,information,ensemble+campagne | ensemble+idée,,,
-3892,variable,qualité,,faible+courbe,composition proposée,0.67,faible,important+courbe | manière+faible,,,
-3893,conducteur,nom,m,conduire+voiture,composition proposée,0.62,électrique,voiture+travail | conduire+personne,,,
-3895,panier,nom,m,sac+riz,composition proposée,0.54,sac,sac+pain | sac+poisson,,,
-3896,nord-ouest,nom,m,près+rivière,composition proposée,0.61,rivière,village+rivière | ville+rivière,,,
-3897,créativité,nom,f,travail+esprit,composition proposée,0.64,expérience,propre+travail | travailler+esprit,,,
+3887,horizon,nom,m,ensemble+ciel,composition proposée,0.47,ombre,ombre+champ | ensemble+nuage,,ciel+terre+bord,La ligne où le ciel paraît toucher la terre — bord indique la limite visible. [codex]
+3888,délégation,nom,f,étranger+campagne,composition proposée,0.64,décision,ensemble+campagne | étranger+partie,,envoyer+parler+personne,Les personnes envoyées pour en représenter d’autres — envoyer indique le mandat des représentants. [codex]
+3889,invitation,nom,f,étranger+table,composition proposée,0.64,information,ensemble+campagne | ensemble+idée,,venir+demander+mot,Un message qui demande à quelqu’un de venir — venir indique le contenu de la demande. [codex]
+3892,variable,qualité,,faible+courbe,composition proposée,0.67,faible,important+courbe | manière+faible,,changer+facile,Susceptible de changer — facile précise que la variation peut se produire. [codex]
+3893,conducteur,nom,m,conduire+voiture,composition proposée,0.62,électrique,voiture+travail | conduire+personne,,conduire+voiture+personne,Quelqu’un qui conduit un véhicule — voiture précise ce qu’il dirige. [codex]
+3895,panier,nom,m,sac+riz,composition proposée,0.54,sac,sac+pain | sac+poisson,,porter+garder+sac,Un contenant avec lequel on porte des objets — sac représente le contenant portatif. [codex]
+3896,nord-ouest,nom,m,près+rivière,composition proposée,0.61,rivière,village+rivière | ville+rivière,,?,« nord » n'est pas dans la liste — Les directions nécessaires manquent dans les racines. [codex]
+3897,créativité,nom,f,travail+esprit,composition proposée,0.64,expérience,propre+travail | travailler+esprit,,nouveau+penser+manière,L’aptitude à imaginer des choses nouvelles — nouveau caractérise ce qu’on pense. [codex]
 3899,provoquer,verbe,,conduire,sens proche,0.72,conduire,,,,
-3901,parisien,qualité,,soir+grand,composition proposée,0.43,ouvrier,nouveau+grand | grand+dernier,,,
+3901,parisien,qualité,,soir+grand,composition proposée,0.43,ouvrier,nouveau+grand | grand+dernier,,?,« parisien » n'est pas dans la liste — Il faut un repère propre à Paris. [codex]
 3903,souffrance,nom,f,douleur,sens proche,0.77,douleur,,,,
-3904,maritime,qualité,,mer+important,composition proposée,0.56,port,mer+étranger | bateau+important,,,
-3905,manuel,nom,m,outil+livre,composition proposée,0.48,outil,rapide+livre | utiliser+livre,,,
-3909,chair,nom,f,viande+peau,composition proposée,0.57,peau,viande+serpent | viande+corps,,,
-3910,micro,nom,m,oreille+bruit,composition proposée,0.53,capteur,lisse+bruit | gratter+bruit,,,
-3913,zéro,qualité,,vide+faible,composition proposée,0.35,égal,faible+courbe | prêt+faible,,,
+3904,maritime,qualité,,mer+important,composition proposée,0.56,port,mer+étranger | bateau+important,,mer+propre,Qui se rapporte à la mer ou à la navigation — mer indique le milieu. [codex]
+3905,manuel,nom,m,outil+livre,composition proposée,0.48,outil,rapide+livre | utiliser+livre,,savoir+apprendre+livre,Un livre qui sert à apprendre une matière ou une tâche — apprendre donne l’usage du livre. [codex]
+3909,chair,nom,f,viande+peau,composition proposée,0.57,peau,viande+serpent | viande+corps,,corps+mou+partie,La partie tendre du corps autour des os — mou distingue les tissus des os. [codex]
+3910,micro,nom,m,oreille+bruit,composition proposée,0.53,capteur,lisse+bruit | gratter+bruit,,voix+prendre+outil,Un appareil qui capte les sons de la voix — prendre indique ce qu’il fait du son. [codex]
+3913,zéro,qualité,,vide+faible,composition proposée,0.35,égal,faible+courbe | prêt+faible,,?,« zéro » n'est pas dans la liste — Les racines ne nomment pas la valeur numérique exacte. [codex]
 3914,explorer,verbe,,découvrir,sens proche,0.81,découvrir,,,,
-3915,électeur,nom,m,important+roi,composition proposée,0.50,celui-ci,étranger+roi | nouveau+personne,,,
-3918,directrice,nom,f,épouse+école,composition proposée,0.54,professeur,épouse+travail | travailler+épouse,,,
+3915,électeur,nom,m,important+roi,composition proposée,0.50,celui-ci,étranger+roi | nouveau+personne,,choisir+signe+personne,Quelqu’un qui exprime son choix par un vote — signe indique comment la personne fait connaître son choix. [codex]
+3918,directrice,nom,f,épouse+école,composition proposée,0.54,professeur,épouse+travail | travailler+épouse,,femme+conduire+personne,Une femme qui dirige une organisation — conduire précise sa fonction. [codex]
 3919,identification,nom,f,information,sens proche,0.81,information,,,,
-3920,interdiction,nom,f,étranger+loi,composition proposée,0.68,soustraction,permettre+loi | manière+loi,,,
-3924,éthique,qualité,,travail+propre,composition proposée,0.74,scientifique,travail+autre | histoire+propre,,,
-3925,pot,nom,m,sac+légume,composition proposée,0.49,tasse,trou+légume | sac+arbre,,,
+3920,interdiction,nom,f,étranger+loi,composition proposée,0.68,soustraction,permettre+loi | manière+loi,,loi+refuser+mot,Une règle qui dit qu’une action n’est pas permise — refuser indique ce que la règle impose. [codex]
+3924,éthique,qualité,,travail+propre,composition proposée,0.74,scientifique,travail+autre | histoire+propre,,faire+bon+propre,Qui se rapporte aux principes de bonne conduite — faire et bon indiquent le jugement sur les actes. [codex]
+3925,pot,nom,m,sac+légume,composition proposée,0.49,tasse,trou+légume | sac+arbre,,garder+petit+boîte,Un petit récipient qui contient des choses — boîte indique la fonction de contenant. [codex]
 3926,isolation,nom,f,conception,sens proche,0.72,conception,,,,
-3928,géant,nom,m,serpent+marché,composition proposée,0.39,serpent,ver+marché | petit+marché,,,
+3928,géant,nom,m,serpent+marché,composition proposée,0.39,serpent,ver+marché | petit+marché,,grand+haut+personne,Une personne de taille extraordinairement grande — haut indique l’ampleur de cette taille. [codex]
 3930,haine,nom,f,colère,sens proche,0.71,colère,,,,
-3931,fiable,qualité,,rapide+important,composition proposée,0.67,rapide,outil+rapide | rapide+facile,,,
+3931,fiable,qualité,,rapide+important,composition proposée,0.67,rapide,outil+rapide | rapide+facile,,croire+sûr,Sur qui ou sur quoi on peut compter — sûr indique la confiance qu’on peut avoir. [codex]
 3933,stable,qualité,,solide,sens proche,0.71,solide,,,,
-3935,simplicité,nom,f,propre+manière,composition proposée,0.66,conception,beaucoup+manière | manière+esprit,,,
-3940,scrutin,nom,m,dernier+voix,composition proposée,0.35,résultat,dernier+loi | dernier+peuple,,,
+3935,simplicité,nom,f,propre+manière,composition proposée,0.66,conception,beaucoup+manière | manière+esprit,,facile+comprendre+manière,La qualité de ce qu’on saisit sans difficulté — facile indique comment on comprend la chose. [codex]
+3940,scrutin,nom,m,dernier+voix,composition proposée,0.35,résultat,dernier+loi | dernier+peuple,,choisir+compter+fois,Le vote et le décompte des voix — compter indique la façon de déterminer le résultat. [codex]
 3941,historien,nom,m,écrivain,sens proche,0.76,écrivain,,,,
-3944,régiment,nom,m,guerre+corps,composition proposée,0.60,division,corps+campagne | étranger+corps,,,
+3944,régiment,nom,m,guerre+corps,composition proposée,0.60,division,corps+campagne | étranger+corps,,guerre+ranger+personne,Une unité organisée de soldats — ranger indique le regroupement des combattants. [codex]
 3946,réglementation,nom,f,multiplication,sens proche,0.76,multiplication,,,,
-3947,psychologique,qualité,,travail+profond,composition proposée,0.78,physique,maladie+profond | douleur+important,,,
+3947,psychologique,qualité,,travail+profond,composition proposée,0.78,physique,maladie+profond | douleur+important,,esprit+ressentir+propre,"Qui concerne l’esprit, les pensées ou les sentiments — esprit précise le domaine. [codex]"
 3948,folie,nom,f,sombre+joie,composition proposée,0.58,tristesse,sombre+colère | triste+colère,,,
 3951,introduire,verbe,,additionner,sens proche,0.73,additionner,,,,
 3954,initial,qualité,,premier+important,composition proposée,0.53,premier,premier+nouveau | premier+courbe,,,
