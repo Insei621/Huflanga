@@ -781,55 +781,55 @@
 1893,devis,nom,m,recevoir+toit,composition proposée,0.36,vendeur,demander+toit | réparer+papier,,préparer+payer+papier,Un document qui indique à l’avance la somme à payer — préparer et payer indiquent qu’on prévoit le coût par écrit. [codex]
 1898,prestation,nom,f,travail+partie,composition proposée,0.69,information,travail+manière | partie+manière,,faire+aider+fois,Un service accompli pour quelqu’un — aider indique que l’action est réalisée au bénéfice d’une autre personne. [codex]
 1900,réussite,nom,f,réussir+manière,composition proposée,0.65,réussir,réussir+travail | réussir+histoire,,réussir+fois,Le fait de parvenir au résultat recherché — fois indique le moment où on réussit. [codex]
-1901,actualité,nom,f,ensemble+histoire,composition proposée,0.65,information,histoire+image | histoire+manière,,,
+1901,actualité,nom,f,ensemble+histoire,composition proposée,0.65,information,histoire+image | histoire+manière,,aujourd'hui+nouveau+histoire,Ce qui arrive ces jours-ci — histoire désigne les faits récents. [codex]
 1905,philosophie,nom,f,science,sens proche,0.80,science,,,,
-1906,japonais,qualité,,étranger+vieux,composition proposée,0.37,comme,vieux+premier | vieux+nouveau,,,
+1906,japonais,qualité,,étranger+vieux,composition proposée,0.37,comme,vieux+premier | vieux+nouveau,,?,« japonais » n'est pas dans la liste — Il manque un repère propre au Japon. [codex]
 1907,décrire,verbe,,expliquer,sens proche,0.81,expliquer,,,,
-1908,agent,nom,m,étranger+ami,composition proposée,0.45,ingénieur,étranger+outil | outil+mari,,,
-1913,crème,nom,f,peau+lait,composition proposée,0.56,peau,peau+huile | lait+couleur,,,
-1914,agriculture,nom,f,travail+terre,composition proposée,0.62,évolution,ensemble+campagne | ville+travail,,,
-1915,mail,nom,f,envoyer+mot,composition proposée,0.58,téléphone,envoyer+boîte | envoyer+chat,,,
-1916,extrêmement,qualité,,manière+beaucoup,composition proposée,0.78,très,intestins+beaucoup | vêtement+beaucoup,,,
-1917,équilibre,nom,m,ensemble+intestins,composition proposée,0.62,élément,ensemble+esprit | important+esprit,,,
-1919,champion,nom,m,saison+frère,composition proposée,0.42,saison,saison+poule | saison+roi,,,
-1921,personnalité,nom,f,personne+histoire,composition proposée,0.67,personne,personne+manière | propre+personne,,,
-1922,reconnaissance,nom,f,ensemble+raison,composition proposée,0.72,reconnaître,connaître+manière | travail+raison,,,
-1925,tournoi,nom,m,jouer+saison,composition proposée,0.53,saison,saison+poule | saison+monde,,,
+1908,agent,nom,m,étranger+ami,composition proposée,0.45,ingénieur,étranger+outil | outil+mari,,faire+envoyer+personne,Une personne qui agit pour un service ou une organisation — envoyer indique qu’elle agit pour le compte de quelqu’un. [codex]
+1913,crème,nom,f,peau+lait,composition proposée,0.56,peau,peau+huile | lait+couleur,,lait+graisse,La partie grasse du lait — graisse précise ce qu’on retire du lait. [codex]
+1914,agriculture,nom,f,travail+terre,composition proposée,0.62,évolution,ensemble+campagne | ville+travail,,champ+planter+manière,Le travail de la terre pour obtenir des récoltes — planter et champ indiquent le travail de culture. [codex]
+1915,mail,nom,f,envoyer+mot,composition proposée,0.58,téléphone,envoyer+boîte | envoyer+chat,,envoyer+écrire+mot,Un message écrit qu’on envoie par voie électronique — écrire et envoyer donnent le principe du message. [codex]
+1916,extrêmement,qualité,,manière+beaucoup,composition proposée,0.78,très,intestins+beaucoup | vêtement+beaucoup,,très+fort,Au plus haut degré — très renforce l’intensité. [codex]
+1917,équilibre,nom,m,ensemble+intestins,composition proposée,0.62,élément,ensemble+esprit | important+esprit,,tenir+même+côté,L’état d’une chose stable qui ne penche d’aucun côté — même indique que les côtés se compensent. [codex]
+1919,champion,nom,m,saison+frère,composition proposée,0.42,saison,saison+poule | saison+roi,,premier+gagner+personne,Celui qui gagne une compétition — premier précise la place obtenue. [codex]
+1921,personnalité,nom,f,personne+histoire,composition proposée,0.67,personne,personne+manière | propre+personne,,personne+être+manière,La façon particulière dont une personne se comporte — manière désigne sa façon d’être. [codex]
+1922,reconnaissance,nom,f,ensemble+raison,composition proposée,0.72,reconnaître,connaître+manière | travail+raison,,remercier+joie,Le sentiment de gratitude pour un bienfait — remercier précise le motif du sentiment. [codex]
+1925,tournoi,nom,m,jouer+saison,composition proposée,0.53,saison,saison+poule | saison+monde,,jouer+gagner+fois,Une compétition faite de plusieurs rencontres — jouer et gagner précisent le but des rencontres. [codex]
 1928,chasse,nom,f,chasser,dérivé,1.00,chasseur,,,,
-1929,peintre,nom,m,épouse+histoire,composition proposée,0.65,écrivain,père+jardin | épouse+livre,,,
-1932,accident,nom,m,voiture+maladie,composition proposée,0.51,maladie,maladie+brouillard | maladie+bruit,,,
+1929,peintre,nom,m,épouse+histoire,composition proposée,0.65,écrivain,père+jardin | épouse+livre,,couleur+image+personne,Une personne qui crée des images avec de la peinture — couleur et image indiquent le travail réalisé. [codex]
+1932,accident,nom,m,voiture+maladie,composition proposée,0.51,maladie,maladie+brouillard | maladie+bruit,,mauvais+arriver+fois,Un événement imprévu qui cause des dégâts — mauvais distingue l’événement par ses conséquences. [codex]
 1933,définition,nom,f,conception,sens proche,0.82,conception,,,,
-1935,piste,nom,f,route+corde,composition proposée,0.66,route,route+voiture | route+roue,,,
+1935,piste,nom,f,route+corde,composition proposée,0.66,route,route+voiture | route+roue,,suivre+chemin,Une voie ou une trace qu’on peut suivre — suivre précise ce qu’on fait sur le chemin. [codex]
 1938,appartenir,verbe,,posséder,sens proche,0.73,posséder,,,,
-1939,norme,nom,f,courbe+loi,composition proposée,0.50,conception,faible+loi | loi+couleur,,,
-1941,signer,verbe,,signe+envoyer,composition proposée,0.66,déclarer,signe+demander | signe+accepter,,,
-1943,collectif,qualité,,travail+ensemble,composition proposée,0.52,programme,travail+nouveau | nouveau+ensemble,,,
-1944,pêche,nom,f,poisson+montagne,composition proposée,0.67,pêcheur,poisson+mer | rivière+poisson,,,
-1945,régler,verbe,,réparer+payer,composition proposée,0.66,fixer,tenir+réparer | tenir+payer,,,
-1947,amoureux,qualité,,femme+heureux,composition proposée,0.73,amour,homme+heureux | jeune+heureux,,,
-1949,lecteur,nom,m,livre+langage,composition proposée,0.56,ordinateur,lire+langage | personne+livre,,,
-1952,min,nom,m,sec+heure,composition proposée,0.47,minute,sec+mois | sec+semaine,,,
+1939,norme,nom,f,courbe+loi,composition proposée,0.50,conception,faible+loi | loi+couleur,,même+loi,Une règle ou une référence commune — même indique que la règle s’applique à tous les cas. [codex]
+1941,signer,verbe,,signe+envoyer,composition proposée,0.66,déclarer,signe+demander | signe+accepter,,nom+écrire,Écrire son nom pour approuver un document — nom précise ce qu’on écrit. [codex]
+1943,collectif,qualité,,travail+ensemble,composition proposée,0.52,programme,travail+nouveau | nouveau+ensemble,,personne+ensemble,Qui se fait ou appartient à un groupe — ensemble exprime le caractère commun. [codex]
+1944,pêche,nom,f,poisson+montagne,composition proposée,0.67,pêcheur,poisson+mer | rivière+poisson,,poisson+prendre+manière,L’activité qui consiste à prendre des poissons — poisson indique ce qu’on cherche à prendre. [codex]
+1945,régler,verbe,,réparer+payer,composition proposée,0.66,fixer,tenir+réparer | tenir+payer,,bon+ranger,Mettre en ordre ou ajuster — ranger indique qu’on remet les choses en ordre. [codex]
+1947,amoureux,qualité,,femme+heureux,composition proposée,0.73,amour,homme+heureux | jeune+heureux,,aimer+heureux,Qui éprouve de l’amour pour quelqu’un — aimer indique la cause du sentiment. [codex]
+1949,lecteur,nom,m,livre+langage,composition proposée,0.56,ordinateur,lire+langage | personne+livre,,lire+personne,Quelqu’un qui lit — lire précise son activité. [codex]
+1952,min,nom,m,sec+heure,composition proposée,0.47,minute,sec+mois | sec+semaine,,?,« min » n'est pas dans la liste — La graphie seule ne permet pas de confirmer le sens à composer. [codex]
 1953,accompagner,verbe,,aider,sens proche,0.75,aider,,,,
 1954,tournée,nom,f,tourner,dérivé,1.00,soirée,,,,
 1957,maintenir,verbe,,conserver,sens proche,0.85,conserver,,,,
-1959,religieux,qualité,,peuple+important,composition proposée,0.53,autrefois,peuple+ensemble | peuple+étranger,,,
-1960,vélo,nom,m,voiture+pied,composition proposée,0.56,voiture,voiture+bateau | voiture+sac,,,
-1964,collège,nom,m,école+village,composition proposée,0.67,école,école+milieu | école+ville,,,
-1966,centaine,nom,f,près+nombre,composition proposée,0.52,nombre,ville+nombre | près+partie,,,
-1967,plateau,nom,m,village+table,composition proposée,0.51,colline,table+montagne | toit+montagne,,,
-1969,douche,nom,f,eau+chambre,composition proposée,0.55,cuisine,chambre+bouche | laver+chambre,,,
-1970,animation,nom,f,ensemble+travail,composition proposée,0.70,conception,ensemble+campagne | ensemble+histoire,,,
+1959,religieux,qualité,,peuple+important,composition proposée,0.53,autrefois,peuple+ensemble | peuple+étranger,,dieu+croire+sûr,Qui concerne la foi ou sa pratique — dieu et croire indiquent le domaine. [codex]
+1960,vélo,nom,m,voiture+pied,composition proposée,0.56,voiture,voiture+bateau | voiture+sac,,pied+roue+voiture,Un véhicule à roues qu’on fait avancer en pédalant — pied indique la force qui le fait avancer. [codex]
+1964,collège,nom,m,école+village,composition proposée,0.67,école,école+milieu | école+ville,,enfant+grand+école,L’école que fréquentent les jeunes après le primaire — grand indique l’âge relatif des élèves. [codex]
+1966,centaine,nom,f,près+nombre,composition proposée,0.52,nombre,ville+nombre | près+partie,,?,« cent » n'est pas dans la liste — Il faut représenter la quantité cent. [codex]
+1967,plateau,nom,m,village+table,composition proposée,0.51,colline,table+montagne | toit+montagne,,lisse+porter+outil,Un objet plat qu’on tient à la main pour porter plusieurs choses — porter précise l’usage de l’objet. [codex]
+1969,douche,nom,f,eau+chambre,composition proposée,0.55,cuisine,chambre+bouche | laver+chambre,,eau+laver+fois,Le fait de se laver sous un jet d’eau — eau indique le moyen du lavage. [codex]
+1970,animation,nom,f,ensemble+travail,composition proposée,0.70,conception,ensemble+campagne | ensemble+histoire,,ensemble+jouer+fois,Une activité qui fait participer les gens — ensemble précise la participation collective. [codex]
 1972,établir,verbe,,construire,sens proche,0.73,construire,,,,
-1973,danger,nom,m,craindre+animal,composition proposée,0.60,problème,craindre+ennemi | craindre+maladie,,,
-1975,dirigeant,nom,m,travailler+peuple,composition proposée,0.63,diriger,premier+peuple | nouveau+peuple,,,
-1976,comporte,verbe,,porte+utiliser,composition proposée,0.60,multiplication,porte+ajouter | porte+construire,,,
-1977,phénomène,nom,m,langage+insecte,composition proposée,0.66,mouvement,faible+langage | important+langage,,,
-1980,égard,nom,m,étranger+raison,composition proposée,0.52,raison,raison+esprit | étranger+esprit,,,
-1981,règlement,nom,m,ensemble+loi,composition proposée,0.63,soustraction,vêtement+loi | important+loi,,,
-1982,circuit,nom,m,route+marché,composition proposée,0.50,moteur,marché+bateau | voiture+marché,,,
-1983,aéroport,nom,m,ville+bateau,composition proposée,0.62,avion,voiture+ville | route+bateau,,,
-1985,bilan,nom,m,travail+début,composition proposée,0.57,résultat,travail+mois | travail+année,,,
-1989,cesse,nom,f,vouloir+manière,composition proposée,0.52,vouloir,vouloir+raison | vouloir+histoire,,,
+1973,danger,nom,m,craindre+animal,composition proposée,0.60,problème,craindre+ennemi | craindre+maladie,,craindre+mauvais+raison,Ce qui risque de faire du mal — raison indique ce qui motive la crainte. [codex]
+1975,dirigeant,nom,m,travailler+peuple,composition proposée,0.63,diriger,premier+peuple | nouveau+peuple,,choisir+conduire+personne,Une personne qui dirige un groupe — conduire indique la fonction exercée. [codex]
+1976,comporte,verbe,,porte+utiliser,composition proposée,0.60,multiplication,porte+ajouter | porte+construire,,partie+tenir,Contient ou comprend plusieurs éléments — tenir exprime le fait de contenir. [codex]
+1977,phénomène,nom,m,langage+insecte,composition proposée,0.66,mouvement,faible+langage | important+langage,,arriver+voir+fois,Un fait qu’on peut observer — voir indique qu’on peut constater ce qui arrive. [codex]
+1980,égard,nom,m,étranger+raison,composition proposée,0.52,raison,raison+esprit | étranger+esprit,,penser+personne+côté,L’attention portée à quelqu’un en agissant — personne indique envers qui on prend des précautions. [codex]
+1981,règlement,nom,m,ensemble+loi,composition proposée,0.63,soustraction,vêtement+loi | important+loi,,ranger+écrire+loi,Un ensemble écrit de règles à suivre — écrire indique comment ces règles sont établies. [codex]
+1982,circuit,nom,m,route+marché,composition proposée,0.50,moteur,marché+bateau | voiture+marché,,tourner+retourner+chemin,Un trajet qui revient au point de départ — retourner indique que le parcours forme une boucle. [codex]
+1983,aéroport,nom,m,ville+bateau,composition proposée,0.62,avion,voiture+ville | route+bateau,,air+bateau+endroit,Un lieu où partent et arrivent des avions — air et bateau représentent le véhicule qui se déplace dans le ciel. [codex]
+1985,bilan,nom,m,travail+début,composition proposée,0.57,résultat,travail+mois | travail+année,,finir+compter+papier,Un document qui résume les résultats obtenus — finir indique qu’on compte les résultats au terme de l’activité. [codex]
+1989,cesse,nom,f,vouloir+manière,composition proposée,0.52,vouloir,vouloir+raison | vouloir+histoire,,?,"la tête « finir » est un(e) verbe, il faut un(e) nom — Le CSV demande un nom pour cette forme verbale. [codex]"
 1990,indiquer,verbe,,expliquer,sens proche,0.77,expliquer,,,,
 1991,examen,nom,m,travail+jour,composition proposée,0.48,analyse,travail+loi | demander+travail,,,
 1995,proposition,nom,f,décision,sens proche,0.75,décision,,,,
