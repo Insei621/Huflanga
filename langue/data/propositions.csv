@@ -2103,53 +2103,53 @@
 4563,considérable,qualité,,important,sens proche,0.78,important,,,,
 4564,administrateur,nom,m,droit+travail,composition proposée,0.58,information,demander+travail | étranger+travail,,ranger+conduire+personne,Quelqu’un qui organise le fonctionnement d’un service — ranger donne l’idée de gestion. [codex]
 4565,perspectif,qualité,,travail+nouveau,composition proposée,0.61,évolution,travail+important | nouveau+ensemble,,?,« perspectif » n'est pas dans la liste — Le contexte manque pour choisir la qualité visée. [codex]
-4566,balade,nom,f,goûter+route,composition proposée,0.57,soirée,voyager+fête | goûter+montagne,,,
+4566,balade,nom,f,goûter+route,composition proposée,0.57,soirée,voyager+fête | goûter+montagne,,marcher+joie+chemin,Une promenade faite pour le plaisir — joie indique le but de la marche. [codex]
 4569,voiler,verbe,,cacher,sens proche,0.71,cacher,,,,
 4574,témoigner,verbe,,reconnaître,sens proche,0.77,reconnaître,,,,
-4575,explosion,nom,f,poussière+guerre,composition proposée,0.64,réaction,guerre+fumée | lumière+guerre,,,
+4575,explosion,nom,f,poussière+guerre,composition proposée,0.64,réaction,guerre+fumée | lumière+guerre,,casser+fort+fois,Un éclatement brusque et violent — fort indique son intensité. [codex]
 4579,patte,nom,f,jambe,sens proche,0.71,jambe,,,,
-4580,cahier,nom,m,papier+livre,composition proposée,0.41,livre,livre+feuille | outil+livre,,,
+4580,cahier,nom,m,papier+livre,composition proposée,0.41,livre,livre+feuille | outil+livre,,écrire+feuille+livre,Un ensemble de feuilles reliées sur lesquelles on écrit — écrire précise leur usage. [codex]
 4581,bouger,verbe,,sauter,sens proche,0.72,sauter,,,,
-4582,brut,qualité,,métal+faible,composition proposée,0.36,métal,marché+noir | bois+faible,,,
-4583,maquillage,nom,m,vêtement+ongle,composition proposée,0.59,vêtement,vêtement+visage | vêtement+couleur,,,
+4582,brut,qualité,,métal+faible,composition proposée,0.36,métal,marché+noir | bois+faible,,sans+changer+propre,Qui se trouve dans son état d’origine — sans changer indique l’absence de transformation. [codex]
+4583,maquillage,nom,m,vêtement+ongle,composition proposée,0.59,vêtement,vêtement+visage | vêtement+couleur,,visage+couleur+manière,L’application de couleurs sur le visage — visage indique la zone maquillée. [codex]
 4584,conclure,verbe,,affirmer,sens proche,0.74,affirmer,,,,
-4585,hebdomadaire,nom,m,travail+semaine,composition proposée,0.44,programme,semaine+livre | semaine+outil,,,
-4586,paragraphe,nom,m,loi+dessous,composition proposée,0.48,code,loi+livre | loi+dessus,,,
-4588,corruption,nom,f,raison+guerre,composition proposée,0.66,multiplication,étranger+raison | raison+campagne,,,
-4590,obtention,nom,f,recevoir+travail,composition proposée,0.71,obtenir,conduire+travail | utiliser+travail,,,
-4591,trio,nom,m,chanter+ami,composition proposée,0.58,chanteur,danser+ami | chanter+frère,,,
-4592,poster,verbe,,lire+envoyer,composition proposée,0.67,envoyer,écrire+envoyer | voir+envoyer,,,
-4593,canon,nom,m,trou+arme,composition proposée,0.48,arme,épais+arme | feu+arme,,,
-4594,renouvellement,nom,m,nouveau+travail,composition proposée,0.75,seulement,ensemble+raison | nouveau+raison,,,
-4596,prostitué,nom,f,vieux+femme,composition proposée,0.39,femme,femme+chat | femme+cochon,,,
-4597,plongée,nom,f,nager+montagne,composition proposée,0.48,plage,nager+mer | nager+nuit,,,
-4601,cheminée,nom,f,fenêtre+bois,composition proposée,0.62,escalier,maison+fenêtre | chambre+bois,,,
-4602,cougar,nom,f,sucer+femme,composition proposée,0.50,femme,femme+chat | rencontrer+femme,,,
-4604,surpris,qualité,,émoussé+heureux,composition proposée,0.60,heureux,craindre+heureux | mouillé+heureux,,,
-4606,paquet,nom,m,sac+boîte,composition proposée,0.54,sac,sac+papier | papier+boîte,,,
-4607,ligue,nom,f,saison+poule,composition proposée,0.58,division,saison+école | saison+ville,,,
-4608,desservir,verbe,,couvrir+construire,composition proposée,0.67,transporter,construire+arriver | descendre+construire,,,
-4609,opéra,nom,m,chanter+histoire,composition proposée,0.46,musique,chanter+école | chanter+épouse,,,
+4585,hebdomadaire,nom,m,travail+semaine,composition proposée,0.44,programme,semaine+livre | semaine+outil,,semaine+nouveau+papier,Une publication qui paraît toutes les semaines — semaine fixe sa fréquence. [codex]
+4586,paragraphe,nom,m,loi+dessous,composition proposée,0.48,code,loi+livre | loi+dessus,,écrire+idée+partie,Une partie de texte qui développe une idée — idée indique la cohérence du passage. [codex]
+4588,corruption,nom,f,raison+guerre,composition proposée,0.66,multiplication,étranger+raison | raison+campagne,,argent+loi+fruit,Le fait de détourner une décision en échange d’un avantage — argent indique ce qui détourne l’application de la loi. [codex]
+4590,obtention,nom,f,recevoir+travail,composition proposée,0.71,obtenir,conduire+travail | utiliser+travail,,chercher+recevoir+fois,Le fait de recevoir ce qu’on cherchait à obtenir — chercher indique la démarche préalable. [codex]
+4591,trio,nom,m,chanter+ami,composition proposée,0.58,chanteur,danser+ami | chanter+frère,,?,« trois » n'est pas dans la liste — La quantité exacte trois manque. [codex]
+4592,poster,verbe,,lire+envoyer,composition proposée,0.67,envoyer,écrire+envoyer | voir+envoyer,,papier+envoyer,Envoyer une lettre ou un colis par la poste — papier représente le courrier envoyé. [codex]
+4593,canon,nom,m,trou+arme,composition proposée,0.48,arme,épais+arme | feu+arme,,métal+tirer+arme,Une grande arme qui tire des projectiles — tirer précise sa fonction. [codex]
+4594,renouvellement,nom,m,nouveau+travail,composition proposée,0.75,seulement,ensemble+raison | nouveau+raison,,nouveau+mettre+fois,Le fait de remettre une chose dans un état neuf ou de la reprendre — nouveau indique l’état recherché. [codex]
+4596,prostitué,nom,f,vieux+femme,composition proposée,0.39,femme,femme+chat | femme+cochon,,?,« prostitué » n'est pas dans la liste — Les racines ne fournissent pas les éléments précis pour ce sens. [codex]
+4597,plongée,nom,f,nager+montagne,composition proposée,0.48,plage,nager+mer | nager+nuit,,eau+descendre+fois,Le fait de descendre sous la surface de l’eau — eau précise où on descend. [codex]
+4601,cheminée,nom,f,fenêtre+bois,composition proposée,0.62,escalier,maison+fenêtre | chambre+bois,,fumée+sortir+trou,Un passage qui conduit la fumée vers l’extérieur — sortir indique le trajet de la fumée. [codex]
+4602,cougar,nom,f,sucer+femme,composition proposée,0.50,femme,femme+chat | rencontrer+femme,,?,« cougar » n'est pas dans la liste — Il manque des racines qui distinguent cet animal. [codex]
+4604,surpris,qualité,,émoussé+heureux,composition proposée,0.60,heureux,craindre+heureux | mouillé+heureux,,arriver+penser+autre,Qui s’attendait à autre chose — autre indique l’écart avec ce qu’on pensait. [codex]
+4606,paquet,nom,m,sac+boîte,composition proposée,0.54,sac,sac+papier | papier+boîte,,lier+ensemble+partie,Un groupe d’objets réunis ou emballés ensemble — lier indique la façon dont ils sont réunis. [codex]
+4607,ligue,nom,f,saison+poule,composition proposée,0.58,division,saison+école | saison+ville,,jouer+lier+personne,Une association de clubs ou de joueurs — lier indique la constitution du groupe dans le sport. [codex]
+4608,desservir,verbe,,couvrir+construire,composition proposée,0.67,transporter,construire+arriver | descendre+construire,,endroit+aller,Faire passer un service de transport par un lieu — endroit précise le point d’arrêt du transport. [codex]
+4609,opéra,nom,m,chanter+histoire,composition proposée,0.46,musique,chanter+école | chanter+épouse,,chanter+jouer+histoire,Une œuvre où une histoire est jouée et chantée — chanter distingue la forme du récit. [codex]
 4610,envisager,verbe,,décider,sens proche,0.74,décider,,,,
-4612,conquête,nom,f,guerre+campagne,composition proposée,0.62,guerre,combattre+campagne | histoire+campagne,,,
-4613,puits,nom,m,trou+eau,composition proposée,0.54,charbon,chemin+eau | village+eau,,,
-4614,case,nom,f,fenêtre+boîte,composition proposée,0.42,boîte,mot+boîte | courbe+boîte,,,
-4616,cardiaque,qualité,,foie+malade,composition proposée,0.48,douleur,maladie+rapide | douleur+malade,,,
-4617,territorial,qualité,,loi+ensemble,composition proposée,0.50,scientifique,loi+important | ville+ensemble,,,
-4618,réagir,verbe,,répondre+frapper,composition proposée,0.68,répondre,répondre+craindre | répondre+entendre,,,
-4621,extrémité,nom,f,courbe+côté,composition proposée,0.55,surface,étroit+aile | rivière+côté,,,
-4622,partisan,nom,m,important+peuple,composition proposée,0.58,mouvement,peuple+partie | peuple+campagne,,,
-4623,assistant,qualité,,travailler+premier,composition proposée,0.62,professeur,travail+premier | travailler+nouveau,,,
-4628,instar,nom,m,étranger+côté,composition proposée,0.58,comme,étranger+ombre | ressembler+ombre,,,
-4630,islamique,qualité,,guerre+ensemble,composition proposée,0.58,scientifique,peuple+important | guerre+propre,,,
+4612,conquête,nom,f,guerre+campagne,composition proposée,0.62,guerre,combattre+campagne | histoire+campagne,,combattre+prendre+fois,Le fait de prendre un territoire par la force — combattre indique comment on le prend. [codex]
+4613,puits,nom,m,trou+eau,composition proposée,0.54,charbon,chemin+eau | village+eau,,creuser+eau+trou,Un trou qu’on creuse pour atteindre de l’eau — eau indique le but de l’ouverture. [codex]
+4614,case,nom,f,fenêtre+boîte,composition proposée,0.42,boîte,mot+boîte | courbe+boîte,,bord+petit+endroit,Un petit emplacement délimité — bord précise la séparation. [codex]
+4616,cardiaque,qualité,,foie+malade,composition proposée,0.48,douleur,maladie+rapide | douleur+malade,,cœur+propre,Qui se rapporte au cœur — cœur indique l’organe. [codex]
+4617,territorial,qualité,,loi+ensemble,composition proposée,0.50,scientifique,loi+important | ville+ensemble,,terre+bord+propre,Qui concerne une étendue de terre délimitée — bord précise la notion de territoire. [codex]
+4618,réagir,verbe,,répondre+frapper,composition proposée,0.68,répondre,répondre+craindre | répondre+entendre,,après+répondre,Répondre par un acte ou un sentiment à ce qui se passe — après situe la réponse. [codex]
+4621,extrémité,nom,f,courbe+côté,composition proposée,0.55,surface,étroit+aile | rivière+côté,,dernier+bord,Le point situé tout au bout — dernier précise le bord considéré. [codex]
+4622,partisan,nom,m,important+peuple,composition proposée,0.58,mouvement,peuple+partie | peuple+campagne,,croire+aider+personne,Quelqu’un qui soutient une cause ou un camp — croire indique son adhésion. [codex]
+4623,assistant,qualité,,travailler+premier,composition proposée,0.62,professeur,travail+premier | travailler+nouveau,,aider+prêt,Qui sert à apporter une aide — aider indique la fonction. [codex]
+4628,instar,nom,m,étranger+côté,composition proposée,0.58,comme,étranger+ombre | ressembler+ombre,,même+manière,"Une façon semblable, dans « à l’instar de » — même indique qu’on prend un modèle comparable. [codex]"
+4630,islamique,qualité,,guerre+ensemble,composition proposée,0.58,scientifique,peuple+important | guerre+propre,,?,« islamique » n'est pas dans la liste — Les racines ne distinguent pas cette religion. [codex]
 4631,renommer,verbe,,nommer,sens proche,0.71,nommer,,,,
-4632,électoral,qualité,,loi+nouveau,composition proposée,0.50,décision,loi+premier | loi+important,,,
-4633,jouet,nom,m,jouer+bébé,composition proposée,0.52,chien,jouer+chien | gratter+bébé,,,
-4634,dramatique,qualité,,histoire+important,composition proposée,0.61,scientifique,histoire+profond | histoire+propre,,,
-4636,poignée,nom,f,roue+main,composition proposée,0.55,corde,main+corde | corde+boîte,,,
-4637,amuser,verbe,,jouer+aimer,composition proposée,0.68,aimer,sortir+aimer | sauter+aimer,,,
-4638,légal,qualité,,loi+droit,composition proposée,0.50,droit,loi+seul | loi+étranger,,,
-4639,sérieusement,qualité,,manière+beaucoup,composition proposée,0.78,seulement,intestins+beaucoup | intestins+même,,,
+4632,électoral,qualité,,loi+nouveau,composition proposée,0.50,décision,loi+premier | loi+important,,peuple+choisir+propre,Qui concerne le choix fait par les électeurs — peuple indique qui choisit. [codex]
+4633,jouet,nom,m,jouer+bébé,composition proposée,0.52,chien,jouer+chien | gratter+bébé,,enfant+jouer+outil,Un objet avec lequel joue un enfant — jouer précise l’usage. [codex]
+4634,dramatique,qualité,,histoire+important,composition proposée,0.61,scientifique,histoire+profond | histoire+propre,,souffrir+important,Qui entraîne une grande souffrance ou une situation grave — important indique l’ampleur. [codex]
+4636,poignée,nom,f,roue+main,composition proposée,0.55,corde,main+corde | corde+boîte,,main+tenir+partie,La partie d’un objet que l’on tient en main — main précise le point de prise. [codex]
+4637,amuser,verbe,,jouer+aimer,composition proposée,0.68,aimer,sortir+aimer | sauter+aimer,,rire+ǁa,Faire rire ou divertir quelqu’un — ǁa marque le fait de provoquer le rire. [codex]
+4638,légal,qualité,,loi+droit,composition proposée,0.50,droit,loi+seul | loi+étranger,,loi+accepter+sûr,Qui est permis par la loi — accepter indique l’autorisation. [codex]
+4639,sérieusement,qualité,,manière+beaucoup,composition proposée,0.78,seulement,intestins+beaucoup | intestins+même,,faire+important+sûr,"De façon appliquée, en prenant la chose au sérieux — important indique l’attention qu’on lui accorde. [codex]"
 4640,suprême,qualité,,peuple+premier,composition proposée,0.46,peuple,peuple+dernier | peuple+nouveau,,,
 4641,fermé,qualité,,fermer+étroit,composition proposée,0.64,fermer,fermer+vide | fermer+mouillé,,,
 4649,typique,qualité,,montagne+riche,composition proposée,0.57,semblable,riche+courbe | montagne+important,,,
